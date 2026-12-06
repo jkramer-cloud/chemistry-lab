@@ -1,0 +1,5299 @@
+[
+  {
+    "id": "PH0001",
+    "skill": "pH classification",
+    "level": 1,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "An aqueous sample at 25 °C has pH 0. Classify it as acidic, neutral or basic.",
+    "answer": "acidic",
+    "out": "text",
+    "hint": "Compare pH with the neutral value at 25 °C.",
+    "steps": "pH 0 is below 7. The sample is acidic.",
+    "meta": {
+      "p": 0.0
+    }
+  },
+  {
+    "id": "PH0002",
+    "skill": "pH classification",
+    "level": 1,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "An aqueous sample at 25 °C has pH 0.5. Classify it as acidic, neutral or basic.",
+    "answer": "acidic",
+    "out": "text",
+    "hint": "Compare pH with the neutral value at 25 °C.",
+    "steps": "pH 0.5 is below 7. The sample is acidic.",
+    "meta": {
+      "p": 0.5
+    }
+  },
+  {
+    "id": "PH0003",
+    "skill": "pH classification",
+    "level": 1,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "An aqueous sample at 25 °C has pH 1. Classify it as acidic, neutral or basic.",
+    "answer": "acidic",
+    "out": "text",
+    "hint": "Compare pH with the neutral value at 25 °C.",
+    "steps": "pH 1 is below 7. The sample is acidic.",
+    "meta": {
+      "p": 1.0
+    }
+  },
+  {
+    "id": "PH0004",
+    "skill": "pH classification",
+    "level": 1,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "An aqueous sample at 25 °C has pH 1.5. Classify it as acidic, neutral or basic.",
+    "answer": "acidic",
+    "out": "text",
+    "hint": "Compare pH with the neutral value at 25 °C.",
+    "steps": "pH 1.5 is below 7. The sample is acidic.",
+    "meta": {
+      "p": 1.5
+    }
+  },
+  {
+    "id": "PH0005",
+    "skill": "pH classification",
+    "level": 1,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "An aqueous sample at 25 °C has pH 2. Classify it as acidic, neutral or basic.",
+    "answer": "acidic",
+    "out": "text",
+    "hint": "Compare pH with the neutral value at 25 °C.",
+    "steps": "pH 2 is below 7. The sample is acidic.",
+    "meta": {
+      "p": 2.0
+    }
+  },
+  {
+    "id": "PH0006",
+    "skill": "pH classification",
+    "level": 1,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "An aqueous sample at 25 °C has pH 2.5. Classify it as acidic, neutral or basic.",
+    "answer": "acidic",
+    "out": "text",
+    "hint": "Compare pH with the neutral value at 25 °C.",
+    "steps": "pH 2.5 is below 7. The sample is acidic.",
+    "meta": {
+      "p": 2.5
+    }
+  },
+  {
+    "id": "PH0007",
+    "skill": "pH classification",
+    "level": 1,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "An aqueous sample at 25 °C has pH 3. Classify it as acidic, neutral or basic.",
+    "answer": "acidic",
+    "out": "text",
+    "hint": "Compare pH with the neutral value at 25 °C.",
+    "steps": "pH 3 is below 7. The sample is acidic.",
+    "meta": {
+      "p": 3.0
+    }
+  },
+  {
+    "id": "PH0008",
+    "skill": "pH classification",
+    "level": 1,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "An aqueous sample at 25 °C has pH 3.5. Classify it as acidic, neutral or basic.",
+    "answer": "acidic",
+    "out": "text",
+    "hint": "Compare pH with the neutral value at 25 °C.",
+    "steps": "pH 3.5 is below 7. The sample is acidic.",
+    "meta": {
+      "p": 3.5
+    }
+  },
+  {
+    "id": "PH0009",
+    "skill": "pH classification",
+    "level": 1,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "An aqueous sample at 25 °C has pH 4. Classify it as acidic, neutral or basic.",
+    "answer": "acidic",
+    "out": "text",
+    "hint": "Compare pH with the neutral value at 25 °C.",
+    "steps": "pH 4 is below 7. The sample is acidic.",
+    "meta": {
+      "p": 4.0
+    }
+  },
+  {
+    "id": "PH0010",
+    "skill": "pH classification",
+    "level": 1,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "An aqueous sample at 25 °C has pH 4.5. Classify it as acidic, neutral or basic.",
+    "answer": "acidic",
+    "out": "text",
+    "hint": "Compare pH with the neutral value at 25 °C.",
+    "steps": "pH 4.5 is below 7. The sample is acidic.",
+    "meta": {
+      "p": 4.5
+    }
+  },
+  {
+    "id": "PH0011",
+    "skill": "pH classification",
+    "level": 1,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "An aqueous sample at 25 °C has pH 5. Classify it as acidic, neutral or basic.",
+    "answer": "acidic",
+    "out": "text",
+    "hint": "Compare pH with the neutral value at 25 °C.",
+    "steps": "pH 5 is below 7. The sample is acidic.",
+    "meta": {
+      "p": 5.0
+    }
+  },
+  {
+    "id": "PH0012",
+    "skill": "pH classification",
+    "level": 1,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "An aqueous sample at 25 °C has pH 5.5. Classify it as acidic, neutral or basic.",
+    "answer": "acidic",
+    "out": "text",
+    "hint": "Compare pH with the neutral value at 25 °C.",
+    "steps": "pH 5.5 is below 7. The sample is acidic.",
+    "meta": {
+      "p": 5.5
+    }
+  },
+  {
+    "id": "PH0013",
+    "skill": "pH classification",
+    "level": 1,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "An aqueous sample at 25 °C has pH 6. Classify it as acidic, neutral or basic.",
+    "answer": "acidic",
+    "out": "text",
+    "hint": "Compare pH with the neutral value at 25 °C.",
+    "steps": "pH 6 is below 7. The sample is acidic.",
+    "meta": {
+      "p": 6.0
+    }
+  },
+  {
+    "id": "PH0014",
+    "skill": "pH classification",
+    "level": 1,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "An aqueous sample at 25 °C has pH 6.5. Classify it as acidic, neutral or basic.",
+    "answer": "acidic",
+    "out": "text",
+    "hint": "Compare pH with the neutral value at 25 °C.",
+    "steps": "pH 6.5 is below 7. The sample is acidic.",
+    "meta": {
+      "p": 6.5
+    }
+  },
+  {
+    "id": "PH0015",
+    "skill": "pH classification",
+    "level": 1,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "An aqueous sample at 25 °C has pH 7. Classify it as acidic, neutral or basic.",
+    "answer": "neutral",
+    "out": "text",
+    "hint": "Compare pH with the neutral value at 25 °C.",
+    "steps": "pH 7 is equal to 7. The sample is neutral.",
+    "meta": {
+      "p": 7.0
+    }
+  },
+  {
+    "id": "PH0016",
+    "skill": "pH classification",
+    "level": 1,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "An aqueous sample at 25 °C has pH 7.5. Classify it as acidic, neutral or basic.",
+    "answer": "basic",
+    "out": "text",
+    "hint": "Compare pH with the neutral value at 25 °C.",
+    "steps": "pH 7.5 is above 7. The sample is basic.",
+    "meta": {
+      "p": 7.5
+    }
+  },
+  {
+    "id": "PH0017",
+    "skill": "pH classification",
+    "level": 1,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "An aqueous sample at 25 °C has pH 8. Classify it as acidic, neutral or basic.",
+    "answer": "basic",
+    "out": "text",
+    "hint": "Compare pH with the neutral value at 25 °C.",
+    "steps": "pH 8 is above 7. The sample is basic.",
+    "meta": {
+      "p": 8.0
+    }
+  },
+  {
+    "id": "PH0018",
+    "skill": "pH classification",
+    "level": 1,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "An aqueous sample at 25 °C has pH 8.5. Classify it as acidic, neutral or basic.",
+    "answer": "basic",
+    "out": "text",
+    "hint": "Compare pH with the neutral value at 25 °C.",
+    "steps": "pH 8.5 is above 7. The sample is basic.",
+    "meta": {
+      "p": 8.5
+    }
+  },
+  {
+    "id": "PH0019",
+    "skill": "pH classification",
+    "level": 1,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "An aqueous sample at 25 °C has pH 9. Classify it as acidic, neutral or basic.",
+    "answer": "basic",
+    "out": "text",
+    "hint": "Compare pH with the neutral value at 25 °C.",
+    "steps": "pH 9 is above 7. The sample is basic.",
+    "meta": {
+      "p": 9.0
+    }
+  },
+  {
+    "id": "PH0020",
+    "skill": "pH classification",
+    "level": 1,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "An aqueous sample at 25 °C has pH 9.5. Classify it as acidic, neutral or basic.",
+    "answer": "basic",
+    "out": "text",
+    "hint": "Compare pH with the neutral value at 25 °C.",
+    "steps": "pH 9.5 is above 7. The sample is basic.",
+    "meta": {
+      "p": 9.5
+    }
+  },
+  {
+    "id": "PH0021",
+    "skill": "pH classification",
+    "level": 1,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "An aqueous sample at 25 °C has pH 10. Classify it as acidic, neutral or basic.",
+    "answer": "basic",
+    "out": "text",
+    "hint": "Compare pH with the neutral value at 25 °C.",
+    "steps": "pH 10 is above 7. The sample is basic.",
+    "meta": {
+      "p": 10.0
+    }
+  },
+  {
+    "id": "PH0022",
+    "skill": "pH classification",
+    "level": 1,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "An aqueous sample at 25 °C has pH 10.5. Classify it as acidic, neutral or basic.",
+    "answer": "basic",
+    "out": "text",
+    "hint": "Compare pH with the neutral value at 25 °C.",
+    "steps": "pH 10.5 is above 7. The sample is basic.",
+    "meta": {
+      "p": 10.5
+    }
+  },
+  {
+    "id": "PH0023",
+    "skill": "pH classification",
+    "level": 1,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "An aqueous sample at 25 °C has pH 11. Classify it as acidic, neutral or basic.",
+    "answer": "basic",
+    "out": "text",
+    "hint": "Compare pH with the neutral value at 25 °C.",
+    "steps": "pH 11 is above 7. The sample is basic.",
+    "meta": {
+      "p": 11.0
+    }
+  },
+  {
+    "id": "PH0024",
+    "skill": "pH classification",
+    "level": 1,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "An aqueous sample at 25 °C has pH 11.5. Classify it as acidic, neutral or basic.",
+    "answer": "basic",
+    "out": "text",
+    "hint": "Compare pH with the neutral value at 25 °C.",
+    "steps": "pH 11.5 is above 7. The sample is basic.",
+    "meta": {
+      "p": 11.5
+    }
+  },
+  {
+    "id": "PH0025",
+    "skill": "pH classification",
+    "level": 1,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "An aqueous sample at 25 °C has pH 12. Classify it as acidic, neutral or basic.",
+    "answer": "basic",
+    "out": "text",
+    "hint": "Compare pH with the neutral value at 25 °C.",
+    "steps": "pH 12 is above 7. The sample is basic.",
+    "meta": {
+      "p": 12.0
+    }
+  },
+  {
+    "id": "PH0026",
+    "skill": "pH classification",
+    "level": 1,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "An aqueous sample at 25 °C has pH 12.5. Classify it as acidic, neutral or basic.",
+    "answer": "basic",
+    "out": "text",
+    "hint": "Compare pH with the neutral value at 25 °C.",
+    "steps": "pH 12.5 is above 7. The sample is basic.",
+    "meta": {
+      "p": 12.5
+    }
+  },
+  {
+    "id": "PH0027",
+    "skill": "pH classification",
+    "level": 1,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "An aqueous sample at 25 °C has pH 13. Classify it as acidic, neutral or basic.",
+    "answer": "basic",
+    "out": "text",
+    "hint": "Compare pH with the neutral value at 25 °C.",
+    "steps": "pH 13 is above 7. The sample is basic.",
+    "meta": {
+      "p": 13.0
+    }
+  },
+  {
+    "id": "PH0028",
+    "skill": "pH classification",
+    "level": 1,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "An aqueous sample at 25 °C has pH 13.5. Classify it as acidic, neutral or basic.",
+    "answer": "basic",
+    "out": "text",
+    "hint": "Compare pH with the neutral value at 25 °C.",
+    "steps": "pH 13.5 is above 7. The sample is basic.",
+    "meta": {
+      "p": 13.5
+    }
+  },
+  {
+    "id": "PH0029",
+    "skill": "pH classification",
+    "level": 1,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "An aqueous sample at 25 °C has pH 14. Classify it as acidic, neutral or basic.",
+    "answer": "basic",
+    "out": "text",
+    "hint": "Compare pH with the neutral value at 25 °C.",
+    "steps": "pH 14 is above 7. The sample is basic.",
+    "meta": {
+      "p": 14.0
+    }
+  },
+  {
+    "id": "PH0030",
+    "skill": "pH and pOH",
+    "level": 1,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "A solution has pH 0.5 at 25 °C. Find pOH.",
+    "answer": 13.5,
+    "out": "pOH",
+    "hint": "At 25 °C, pH + pOH = 14.",
+    "steps": "14 − 0.5 = 13.5.",
+    "meta": {
+      "p": 0.5,
+      "direction": "pOH"
+    }
+  },
+  {
+    "id": "PH0031",
+    "skill": "pH from hydronium",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "[H₃O⁺] = 0.31622777 M. Calculate pH.",
+    "answer": 0.4999999945296856,
+    "out": "pH",
+    "hint": "Use the negative base-10 logarithm of hydronium concentration.",
+    "steps": "−log₁₀(0.31622777) = 0.5.",
+    "meta": {
+      "c": 0.31622777
+    }
+  },
+  {
+    "id": "PH0032",
+    "skill": "pH from hydroxide",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "[OH⁻] = 3.1622777e-14 M at 25 °C. Calculate pH.",
+    "answer": 0.500000005470314,
+    "out": "pH",
+    "hint": "Calculate pOH, then subtract from 14.",
+    "steps": "14 + log₁₀(3.1622777e-14) = 0.5.",
+    "meta": {
+      "c": 3.1622777e-14
+    }
+  },
+  {
+    "id": "PH0033",
+    "skill": "Ion concentrations",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "pH = 0.5. Calculate [H₃O⁺] in mol/L.",
+    "answer": 0.31622776601683794,
+    "out": "M",
+    "hint": "Undo the logarithm using 10 raised to a power.",
+    "steps": "10^(−0.5) = 0.31622777 M.",
+    "meta": {
+      "p": 0.5,
+      "ion": "H"
+    }
+  },
+  {
+    "id": "PH0034",
+    "skill": "Ion concentrations",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "pH = 0.5 at 25 °C. Calculate [OH⁻] in mol/L.",
+    "answer": 3.1622776601683796e-14,
+    "out": "M",
+    "hint": "Find pOH, then undo the logarithm.",
+    "steps": "10^(−13.5) = 3.1622777e-14 M.",
+    "meta": {
+      "p": 0.5,
+      "ion": "OH"
+    }
+  },
+  {
+    "id": "PH0035",
+    "skill": "pH and pOH",
+    "level": 1,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "A solution has pH 1 at 25 °C. Find pOH.",
+    "answer": 13,
+    "out": "pOH",
+    "hint": "At 25 °C, pH + pOH = 14.",
+    "steps": "14 − 1 = 13.",
+    "meta": {
+      "p": 1,
+      "direction": "pOH"
+    }
+  },
+  {
+    "id": "PH0036",
+    "skill": "pH from hydronium",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "[H₃O⁺] = 0.1 M. Calculate pH.",
+    "answer": 1.0,
+    "out": "pH",
+    "hint": "Use the negative base-10 logarithm of hydronium concentration.",
+    "steps": "−log₁₀(0.1) = 1.",
+    "meta": {
+      "c": 0.1
+    }
+  },
+  {
+    "id": "PH0037",
+    "skill": "pH from hydroxide",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "[OH⁻] = 1e-13 M at 25 °C. Calculate pH.",
+    "answer": 1.0,
+    "out": "pH",
+    "hint": "Calculate pOH, then subtract from 14.",
+    "steps": "14 + log₁₀(1e-13) = 1.",
+    "meta": {
+      "c": 1e-13
+    }
+  },
+  {
+    "id": "PH0038",
+    "skill": "Ion concentrations",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "pH = 1. Calculate [H₃O⁺] in mol/L.",
+    "answer": 0.1,
+    "out": "M",
+    "hint": "Undo the logarithm using 10 raised to a power.",
+    "steps": "10^(−1) = 0.1 M.",
+    "meta": {
+      "p": 1,
+      "ion": "H"
+    }
+  },
+  {
+    "id": "PH0039",
+    "skill": "Ion concentrations",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "pH = 1 at 25 °C. Calculate [OH⁻] in mol/L.",
+    "answer": 1e-13,
+    "out": "M",
+    "hint": "Find pOH, then undo the logarithm.",
+    "steps": "10^(−13) = 1e-13 M.",
+    "meta": {
+      "p": 1,
+      "ion": "OH"
+    }
+  },
+  {
+    "id": "PH0040",
+    "skill": "pH and pOH",
+    "level": 1,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "A solution has pH 1.5 at 25 °C. Find pOH.",
+    "answer": 12.5,
+    "out": "pOH",
+    "hint": "At 25 °C, pH + pOH = 14.",
+    "steps": "14 − 1.5 = 12.5.",
+    "meta": {
+      "p": 1.5,
+      "direction": "pOH"
+    }
+  },
+  {
+    "id": "PH0041",
+    "skill": "pH from hydronium",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "[H₃O⁺] = 0.031622777 M. Calculate pH.",
+    "answer": 1.4999999945296856,
+    "out": "pH",
+    "hint": "Use the negative base-10 logarithm of hydronium concentration.",
+    "steps": "−log₁₀(0.031622777) = 1.5.",
+    "meta": {
+      "c": 0.031622777
+    }
+  },
+  {
+    "id": "PH0042",
+    "skill": "pH from hydroxide",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "[OH⁻] = 3.1622777e-13 M at 25 °C. Calculate pH.",
+    "answer": 1.500000005470314,
+    "out": "pH",
+    "hint": "Calculate pOH, then subtract from 14.",
+    "steps": "14 + log₁₀(3.1622777e-13) = 1.5.",
+    "meta": {
+      "c": 3.1622777e-13
+    }
+  },
+  {
+    "id": "PH0043",
+    "skill": "Ion concentrations",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "pH = 1.5. Calculate [H₃O⁺] in mol/L.",
+    "answer": 0.03162277660168379,
+    "out": "M",
+    "hint": "Undo the logarithm using 10 raised to a power.",
+    "steps": "10^(−1.5) = 0.031622777 M.",
+    "meta": {
+      "p": 1.5,
+      "ion": "H"
+    }
+  },
+  {
+    "id": "PH0044",
+    "skill": "Ion concentrations",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "pH = 1.5 at 25 °C. Calculate [OH⁻] in mol/L.",
+    "answer": 3.162277660168379e-13,
+    "out": "M",
+    "hint": "Find pOH, then undo the logarithm.",
+    "steps": "10^(−12.5) = 3.1622777e-13 M.",
+    "meta": {
+      "p": 1.5,
+      "ion": "OH"
+    }
+  },
+  {
+    "id": "PH0045",
+    "skill": "pH and pOH",
+    "level": 1,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "A solution has pH 2 at 25 °C. Find pOH.",
+    "answer": 12,
+    "out": "pOH",
+    "hint": "At 25 °C, pH + pOH = 14.",
+    "steps": "14 − 2 = 12.",
+    "meta": {
+      "p": 2,
+      "direction": "pOH"
+    }
+  },
+  {
+    "id": "PH0046",
+    "skill": "pH from hydronium",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "[H₃O⁺] = 0.01 M. Calculate pH.",
+    "answer": 2.0,
+    "out": "pH",
+    "hint": "Use the negative base-10 logarithm of hydronium concentration.",
+    "steps": "−log₁₀(0.01) = 2.",
+    "meta": {
+      "c": 0.01
+    }
+  },
+  {
+    "id": "PH0047",
+    "skill": "pH from hydroxide",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "[OH⁻] = 1e-12 M at 25 °C. Calculate pH.",
+    "answer": 2.0,
+    "out": "pH",
+    "hint": "Calculate pOH, then subtract from 14.",
+    "steps": "14 + log₁₀(1e-12) = 2.",
+    "meta": {
+      "c": 1e-12
+    }
+  },
+  {
+    "id": "PH0048",
+    "skill": "Ion concentrations",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "pH = 2. Calculate [H₃O⁺] in mol/L.",
+    "answer": 0.01,
+    "out": "M",
+    "hint": "Undo the logarithm using 10 raised to a power.",
+    "steps": "10^(−2) = 0.01 M.",
+    "meta": {
+      "p": 2,
+      "ion": "H"
+    }
+  },
+  {
+    "id": "PH0049",
+    "skill": "Ion concentrations",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "pH = 2 at 25 °C. Calculate [OH⁻] in mol/L.",
+    "answer": 1e-12,
+    "out": "M",
+    "hint": "Find pOH, then undo the logarithm.",
+    "steps": "10^(−12) = 1e-12 M.",
+    "meta": {
+      "p": 2,
+      "ion": "OH"
+    }
+  },
+  {
+    "id": "PH0050",
+    "skill": "pH and pOH",
+    "level": 1,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "A solution has pH 2.5 at 25 °C. Find pOH.",
+    "answer": 11.5,
+    "out": "pOH",
+    "hint": "At 25 °C, pH + pOH = 14.",
+    "steps": "14 − 2.5 = 11.5.",
+    "meta": {
+      "p": 2.5,
+      "direction": "pOH"
+    }
+  },
+  {
+    "id": "PH0051",
+    "skill": "pH from hydronium",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "[H₃O⁺] = 0.0031622777 M. Calculate pH.",
+    "answer": 2.4999999945296856,
+    "out": "pH",
+    "hint": "Use the negative base-10 logarithm of hydronium concentration.",
+    "steps": "−log₁₀(0.0031622777) = 2.5.",
+    "meta": {
+      "c": 0.0031622777
+    }
+  },
+  {
+    "id": "PH0052",
+    "skill": "pH from hydroxide",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "[OH⁻] = 3.1622777e-12 M at 25 °C. Calculate pH.",
+    "answer": 2.500000005470314,
+    "out": "pH",
+    "hint": "Calculate pOH, then subtract from 14.",
+    "steps": "14 + log₁₀(3.1622777e-12) = 2.5.",
+    "meta": {
+      "c": 3.1622777e-12
+    }
+  },
+  {
+    "id": "PH0053",
+    "skill": "Ion concentrations",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "pH = 2.5. Calculate [H₃O⁺] in mol/L.",
+    "answer": 0.0031622776601683794,
+    "out": "M",
+    "hint": "Undo the logarithm using 10 raised to a power.",
+    "steps": "10^(−2.5) = 0.0031622777 M.",
+    "meta": {
+      "p": 2.5,
+      "ion": "H"
+    }
+  },
+  {
+    "id": "PH0054",
+    "skill": "Ion concentrations",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "pH = 2.5 at 25 °C. Calculate [OH⁻] in mol/L.",
+    "answer": 3.1622776601683794e-12,
+    "out": "M",
+    "hint": "Find pOH, then undo the logarithm.",
+    "steps": "10^(−11.5) = 3.1622777e-12 M.",
+    "meta": {
+      "p": 2.5,
+      "ion": "OH"
+    }
+  },
+  {
+    "id": "PH0055",
+    "skill": "pH and pOH",
+    "level": 1,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "A solution has pH 3 at 25 °C. Find pOH.",
+    "answer": 11,
+    "out": "pOH",
+    "hint": "At 25 °C, pH + pOH = 14.",
+    "steps": "14 − 3 = 11.",
+    "meta": {
+      "p": 3,
+      "direction": "pOH"
+    }
+  },
+  {
+    "id": "PH0056",
+    "skill": "pH from hydronium",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "[H₃O⁺] = 0.001 M. Calculate pH.",
+    "answer": 3.0,
+    "out": "pH",
+    "hint": "Use the negative base-10 logarithm of hydronium concentration.",
+    "steps": "−log₁₀(0.001) = 3.",
+    "meta": {
+      "c": 0.001
+    }
+  },
+  {
+    "id": "PH0057",
+    "skill": "pH from hydroxide",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "[OH⁻] = 1e-11 M at 25 °C. Calculate pH.",
+    "answer": 3.0,
+    "out": "pH",
+    "hint": "Calculate pOH, then subtract from 14.",
+    "steps": "14 + log₁₀(1e-11) = 3.",
+    "meta": {
+      "c": 1e-11
+    }
+  },
+  {
+    "id": "PH0058",
+    "skill": "Ion concentrations",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "pH = 3. Calculate [H₃O⁺] in mol/L.",
+    "answer": 0.001,
+    "out": "M",
+    "hint": "Undo the logarithm using 10 raised to a power.",
+    "steps": "10^(−3) = 0.001 M.",
+    "meta": {
+      "p": 3,
+      "ion": "H"
+    }
+  },
+  {
+    "id": "PH0059",
+    "skill": "Ion concentrations",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "pH = 3 at 25 °C. Calculate [OH⁻] in mol/L.",
+    "answer": 1e-11,
+    "out": "M",
+    "hint": "Find pOH, then undo the logarithm.",
+    "steps": "10^(−11) = 1e-11 M.",
+    "meta": {
+      "p": 3,
+      "ion": "OH"
+    }
+  },
+  {
+    "id": "PH0060",
+    "skill": "pH and pOH",
+    "level": 1,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "A solution has pH 3.5 at 25 °C. Find pOH.",
+    "answer": 10.5,
+    "out": "pOH",
+    "hint": "At 25 °C, pH + pOH = 14.",
+    "steps": "14 − 3.5 = 10.5.",
+    "meta": {
+      "p": 3.5,
+      "direction": "pOH"
+    }
+  },
+  {
+    "id": "PH0061",
+    "skill": "pH from hydronium",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "[H₃O⁺] = 0.00031622777 M. Calculate pH.",
+    "answer": 3.4999999945296856,
+    "out": "pH",
+    "hint": "Use the negative base-10 logarithm of hydronium concentration.",
+    "steps": "−log₁₀(0.00031622777) = 3.5.",
+    "meta": {
+      "c": 0.00031622777
+    }
+  },
+  {
+    "id": "PH0062",
+    "skill": "pH from hydroxide",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "[OH⁻] = 3.1622777e-11 M at 25 °C. Calculate pH.",
+    "answer": 3.500000005470314,
+    "out": "pH",
+    "hint": "Calculate pOH, then subtract from 14.",
+    "steps": "14 + log₁₀(3.1622777e-11) = 3.5.",
+    "meta": {
+      "c": 3.1622777e-11
+    }
+  },
+  {
+    "id": "PH0063",
+    "skill": "Ion concentrations",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "pH = 3.5. Calculate [H₃O⁺] in mol/L.",
+    "answer": 0.00031622776601683794,
+    "out": "M",
+    "hint": "Undo the logarithm using 10 raised to a power.",
+    "steps": "10^(−3.5) = 0.00031622777 M.",
+    "meta": {
+      "p": 3.5,
+      "ion": "H"
+    }
+  },
+  {
+    "id": "PH0064",
+    "skill": "Ion concentrations",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "pH = 3.5 at 25 °C. Calculate [OH⁻] in mol/L.",
+    "answer": 3.1622776601683794e-11,
+    "out": "M",
+    "hint": "Find pOH, then undo the logarithm.",
+    "steps": "10^(−10.5) = 3.1622777e-11 M.",
+    "meta": {
+      "p": 3.5,
+      "ion": "OH"
+    }
+  },
+  {
+    "id": "PH0065",
+    "skill": "pH and pOH",
+    "level": 1,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "A solution has pH 4 at 25 °C. Find pOH.",
+    "answer": 10,
+    "out": "pOH",
+    "hint": "At 25 °C, pH + pOH = 14.",
+    "steps": "14 − 4 = 10.",
+    "meta": {
+      "p": 4,
+      "direction": "pOH"
+    }
+  },
+  {
+    "id": "PH0066",
+    "skill": "pH from hydronium",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "[H₃O⁺] = 0.0001 M. Calculate pH.",
+    "answer": 4.0,
+    "out": "pH",
+    "hint": "Use the negative base-10 logarithm of hydronium concentration.",
+    "steps": "−log₁₀(0.0001) = 4.",
+    "meta": {
+      "c": 0.0001
+    }
+  },
+  {
+    "id": "PH0067",
+    "skill": "pH from hydroxide",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "[OH⁻] = 1e-10 M at 25 °C. Calculate pH.",
+    "answer": 4.0,
+    "out": "pH",
+    "hint": "Calculate pOH, then subtract from 14.",
+    "steps": "14 + log₁₀(1e-10) = 4.",
+    "meta": {
+      "c": 1e-10
+    }
+  },
+  {
+    "id": "PH0068",
+    "skill": "Ion concentrations",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "pH = 4. Calculate [H₃O⁺] in mol/L.",
+    "answer": 0.0001,
+    "out": "M",
+    "hint": "Undo the logarithm using 10 raised to a power.",
+    "steps": "10^(−4) = 0.0001 M.",
+    "meta": {
+      "p": 4,
+      "ion": "H"
+    }
+  },
+  {
+    "id": "PH0069",
+    "skill": "Ion concentrations",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "pH = 4 at 25 °C. Calculate [OH⁻] in mol/L.",
+    "answer": 1e-10,
+    "out": "M",
+    "hint": "Find pOH, then undo the logarithm.",
+    "steps": "10^(−10) = 1e-10 M.",
+    "meta": {
+      "p": 4,
+      "ion": "OH"
+    }
+  },
+  {
+    "id": "PH0070",
+    "skill": "pH and pOH",
+    "level": 1,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "A solution has pH 4.5 at 25 °C. Find pOH.",
+    "answer": 9.5,
+    "out": "pOH",
+    "hint": "At 25 °C, pH + pOH = 14.",
+    "steps": "14 − 4.5 = 9.5.",
+    "meta": {
+      "p": 4.5,
+      "direction": "pOH"
+    }
+  },
+  {
+    "id": "PH0071",
+    "skill": "pH from hydronium",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "[H₃O⁺] = 3.1622777e-05 M. Calculate pH.",
+    "answer": 4.499999994529686,
+    "out": "pH",
+    "hint": "Use the negative base-10 logarithm of hydronium concentration.",
+    "steps": "−log₁₀(3.1622777e-05) = 4.5.",
+    "meta": {
+      "c": 3.1622777e-05
+    }
+  },
+  {
+    "id": "PH0072",
+    "skill": "pH from hydroxide",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "[OH⁻] = 3.1622777e-10 M at 25 °C. Calculate pH.",
+    "answer": 4.500000005470314,
+    "out": "pH",
+    "hint": "Calculate pOH, then subtract from 14.",
+    "steps": "14 + log₁₀(3.1622777e-10) = 4.5.",
+    "meta": {
+      "c": 3.1622777e-10
+    }
+  },
+  {
+    "id": "PH0073",
+    "skill": "Ion concentrations",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "pH = 4.5. Calculate [H₃O⁺] in mol/L.",
+    "answer": 3.1622776601683795e-05,
+    "out": "M",
+    "hint": "Undo the logarithm using 10 raised to a power.",
+    "steps": "10^(−4.5) = 3.1622777e-05 M.",
+    "meta": {
+      "p": 4.5,
+      "ion": "H"
+    }
+  },
+  {
+    "id": "PH0074",
+    "skill": "Ion concentrations",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "pH = 4.5 at 25 °C. Calculate [OH⁻] in mol/L.",
+    "answer": 3.1622776601683795e-10,
+    "out": "M",
+    "hint": "Find pOH, then undo the logarithm.",
+    "steps": "10^(−9.5) = 3.1622777e-10 M.",
+    "meta": {
+      "p": 4.5,
+      "ion": "OH"
+    }
+  },
+  {
+    "id": "PH0075",
+    "skill": "pH and pOH",
+    "level": 1,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "A solution has pH 5 at 25 °C. Find pOH.",
+    "answer": 9,
+    "out": "pOH",
+    "hint": "At 25 °C, pH + pOH = 14.",
+    "steps": "14 − 5 = 9.",
+    "meta": {
+      "p": 5,
+      "direction": "pOH"
+    }
+  },
+  {
+    "id": "PH0076",
+    "skill": "pH from hydronium",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "[H₃O⁺] = 1e-05 M. Calculate pH.",
+    "answer": 5.0,
+    "out": "pH",
+    "hint": "Use the negative base-10 logarithm of hydronium concentration.",
+    "steps": "−log₁₀(1e-05) = 5.",
+    "meta": {
+      "c": 1e-05
+    }
+  },
+  {
+    "id": "PH0077",
+    "skill": "pH from hydroxide",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "[OH⁻] = 1e-09 M at 25 °C. Calculate pH.",
+    "answer": 5.0,
+    "out": "pH",
+    "hint": "Calculate pOH, then subtract from 14.",
+    "steps": "14 + log₁₀(1e-09) = 5.",
+    "meta": {
+      "c": 1e-09
+    }
+  },
+  {
+    "id": "PH0078",
+    "skill": "Ion concentrations",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "pH = 5. Calculate [H₃O⁺] in mol/L.",
+    "answer": 1e-05,
+    "out": "M",
+    "hint": "Undo the logarithm using 10 raised to a power.",
+    "steps": "10^(−5) = 1e-05 M.",
+    "meta": {
+      "p": 5,
+      "ion": "H"
+    }
+  },
+  {
+    "id": "PH0079",
+    "skill": "Ion concentrations",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "pH = 5 at 25 °C. Calculate [OH⁻] in mol/L.",
+    "answer": 1e-09,
+    "out": "M",
+    "hint": "Find pOH, then undo the logarithm.",
+    "steps": "10^(−9) = 1e-09 M.",
+    "meta": {
+      "p": 5,
+      "ion": "OH"
+    }
+  },
+  {
+    "id": "PH0080",
+    "skill": "pH and pOH",
+    "level": 1,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "A solution has pH 5.5 at 25 °C. Find pOH.",
+    "answer": 8.5,
+    "out": "pOH",
+    "hint": "At 25 °C, pH + pOH = 14.",
+    "steps": "14 − 5.5 = 8.5.",
+    "meta": {
+      "p": 5.5,
+      "direction": "pOH"
+    }
+  },
+  {
+    "id": "PH0081",
+    "skill": "pH from hydronium",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "[H₃O⁺] = 3.1622777e-06 M. Calculate pH.",
+    "answer": 5.499999994529686,
+    "out": "pH",
+    "hint": "Use the negative base-10 logarithm of hydronium concentration.",
+    "steps": "−log₁₀(3.1622777e-06) = 5.5.",
+    "meta": {
+      "c": 3.1622777e-06
+    }
+  },
+  {
+    "id": "PH0082",
+    "skill": "pH from hydroxide",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "[OH⁻] = 3.1622777e-09 M at 25 °C. Calculate pH.",
+    "answer": 5.500000005470314,
+    "out": "pH",
+    "hint": "Calculate pOH, then subtract from 14.",
+    "steps": "14 + log₁₀(3.1622777e-09) = 5.5.",
+    "meta": {
+      "c": 3.1622777e-09
+    }
+  },
+  {
+    "id": "PH0083",
+    "skill": "Ion concentrations",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "pH = 5.5. Calculate [H₃O⁺] in mol/L.",
+    "answer": 3.162277660168379e-06,
+    "out": "M",
+    "hint": "Undo the logarithm using 10 raised to a power.",
+    "steps": "10^(−5.5) = 3.1622777e-06 M.",
+    "meta": {
+      "p": 5.5,
+      "ion": "H"
+    }
+  },
+  {
+    "id": "PH0084",
+    "skill": "Ion concentrations",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "pH = 5.5 at 25 °C. Calculate [OH⁻] in mol/L.",
+    "answer": 3.1622776601683795e-09,
+    "out": "M",
+    "hint": "Find pOH, then undo the logarithm.",
+    "steps": "10^(−8.5) = 3.1622777e-09 M.",
+    "meta": {
+      "p": 5.5,
+      "ion": "OH"
+    }
+  },
+  {
+    "id": "PH0085",
+    "skill": "pH and pOH",
+    "level": 1,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "A solution has pH 6 at 25 °C. Find pOH.",
+    "answer": 8,
+    "out": "pOH",
+    "hint": "At 25 °C, pH + pOH = 14.",
+    "steps": "14 − 6 = 8.",
+    "meta": {
+      "p": 6,
+      "direction": "pOH"
+    }
+  },
+  {
+    "id": "PH0086",
+    "skill": "pH from hydronium",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "[H₃O⁺] = 1e-06 M. Calculate pH.",
+    "answer": 6.0,
+    "out": "pH",
+    "hint": "Use the negative base-10 logarithm of hydronium concentration.",
+    "steps": "−log₁₀(1e-06) = 6.",
+    "meta": {
+      "c": 1e-06
+    }
+  },
+  {
+    "id": "PH0087",
+    "skill": "pH from hydroxide",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "[OH⁻] = 1e-08 M at 25 °C. Calculate pH.",
+    "answer": 6.0,
+    "out": "pH",
+    "hint": "Calculate pOH, then subtract from 14.",
+    "steps": "14 + log₁₀(1e-08) = 6.",
+    "meta": {
+      "c": 1e-08
+    }
+  },
+  {
+    "id": "PH0088",
+    "skill": "Ion concentrations",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "pH = 6. Calculate [H₃O⁺] in mol/L.",
+    "answer": 1e-06,
+    "out": "M",
+    "hint": "Undo the logarithm using 10 raised to a power.",
+    "steps": "10^(−6) = 1e-06 M.",
+    "meta": {
+      "p": 6,
+      "ion": "H"
+    }
+  },
+  {
+    "id": "PH0089",
+    "skill": "Ion concentrations",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "pH = 6 at 25 °C. Calculate [OH⁻] in mol/L.",
+    "answer": 1e-08,
+    "out": "M",
+    "hint": "Find pOH, then undo the logarithm.",
+    "steps": "10^(−8) = 1e-08 M.",
+    "meta": {
+      "p": 6,
+      "ion": "OH"
+    }
+  },
+  {
+    "id": "PH0090",
+    "skill": "pH and pOH",
+    "level": 1,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "A solution has pH 6.5 at 25 °C. Find pOH.",
+    "answer": 7.5,
+    "out": "pOH",
+    "hint": "At 25 °C, pH + pOH = 14.",
+    "steps": "14 − 6.5 = 7.5.",
+    "meta": {
+      "p": 6.5,
+      "direction": "pOH"
+    }
+  },
+  {
+    "id": "PH0091",
+    "skill": "pH from hydronium",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "[H₃O⁺] = 3.1622777e-07 M. Calculate pH.",
+    "answer": 6.499999994529686,
+    "out": "pH",
+    "hint": "Use the negative base-10 logarithm of hydronium concentration.",
+    "steps": "−log₁₀(3.1622777e-07) = 6.5.",
+    "meta": {
+      "c": 3.1622777e-07
+    }
+  },
+  {
+    "id": "PH0092",
+    "skill": "pH from hydroxide",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "[OH⁻] = 3.1622777e-08 M at 25 °C. Calculate pH.",
+    "answer": 6.500000005470314,
+    "out": "pH",
+    "hint": "Calculate pOH, then subtract from 14.",
+    "steps": "14 + log₁₀(3.1622777e-08) = 6.5.",
+    "meta": {
+      "c": 3.1622777e-08
+    }
+  },
+  {
+    "id": "PH0093",
+    "skill": "Ion concentrations",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "pH = 6.5. Calculate [H₃O⁺] in mol/L.",
+    "answer": 3.162277660168379e-07,
+    "out": "M",
+    "hint": "Undo the logarithm using 10 raised to a power.",
+    "steps": "10^(−6.5) = 3.1622777e-07 M.",
+    "meta": {
+      "p": 6.5,
+      "ion": "H"
+    }
+  },
+  {
+    "id": "PH0094",
+    "skill": "Ion concentrations",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "pH = 6.5 at 25 °C. Calculate [OH⁻] in mol/L.",
+    "answer": 3.162277660168379e-08,
+    "out": "M",
+    "hint": "Find pOH, then undo the logarithm.",
+    "steps": "10^(−7.5) = 3.1622777e-08 M.",
+    "meta": {
+      "p": 6.5,
+      "ion": "OH"
+    }
+  },
+  {
+    "id": "PH0095",
+    "skill": "pH and pOH",
+    "level": 1,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "A solution has pH 7 at 25 °C. Find pOH.",
+    "answer": 7,
+    "out": "pOH",
+    "hint": "At 25 °C, pH + pOH = 14.",
+    "steps": "14 − 7 = 7.",
+    "meta": {
+      "p": 7,
+      "direction": "pOH"
+    }
+  },
+  {
+    "id": "PH0096",
+    "skill": "pH from hydronium",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "[H₃O⁺] = 1e-07 M. Calculate pH.",
+    "answer": 7.0,
+    "out": "pH",
+    "hint": "Use the negative base-10 logarithm of hydronium concentration.",
+    "steps": "−log₁₀(1e-07) = 7.",
+    "meta": {
+      "c": 1e-07
+    }
+  },
+  {
+    "id": "PH0097",
+    "skill": "pH from hydroxide",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "[OH⁻] = 1e-07 M at 25 °C. Calculate pH.",
+    "answer": 7.0,
+    "out": "pH",
+    "hint": "Calculate pOH, then subtract from 14.",
+    "steps": "14 + log₁₀(1e-07) = 7.",
+    "meta": {
+      "c": 1e-07
+    }
+  },
+  {
+    "id": "PH0098",
+    "skill": "Ion concentrations",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "pH = 7. Calculate [H₃O⁺] in mol/L.",
+    "answer": 1e-07,
+    "out": "M",
+    "hint": "Undo the logarithm using 10 raised to a power.",
+    "steps": "10^(−7) = 1e-07 M.",
+    "meta": {
+      "p": 7,
+      "ion": "H"
+    }
+  },
+  {
+    "id": "PH0099",
+    "skill": "Ion concentrations",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "pH = 7 at 25 °C. Calculate [OH⁻] in mol/L.",
+    "answer": 1e-07,
+    "out": "M",
+    "hint": "Find pOH, then undo the logarithm.",
+    "steps": "10^(−7) = 1e-07 M.",
+    "meta": {
+      "p": 7,
+      "ion": "OH"
+    }
+  },
+  {
+    "id": "PH0100",
+    "skill": "pH and pOH",
+    "level": 1,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "A solution has pH 7.5 at 25 °C. Find pOH.",
+    "answer": 6.5,
+    "out": "pOH",
+    "hint": "At 25 °C, pH + pOH = 14.",
+    "steps": "14 − 7.5 = 6.5.",
+    "meta": {
+      "p": 7.5,
+      "direction": "pOH"
+    }
+  },
+  {
+    "id": "PH0101",
+    "skill": "pH from hydronium",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "[H₃O⁺] = 3.1622777e-08 M. Calculate pH.",
+    "answer": 7.499999994529686,
+    "out": "pH",
+    "hint": "Use the negative base-10 logarithm of hydronium concentration.",
+    "steps": "−log₁₀(3.1622777e-08) = 7.5.",
+    "meta": {
+      "c": 3.1622777e-08
+    }
+  },
+  {
+    "id": "PH0102",
+    "skill": "pH from hydroxide",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "[OH⁻] = 3.1622777e-07 M at 25 °C. Calculate pH.",
+    "answer": 7.500000005470314,
+    "out": "pH",
+    "hint": "Calculate pOH, then subtract from 14.",
+    "steps": "14 + log₁₀(3.1622777e-07) = 7.5.",
+    "meta": {
+      "c": 3.1622777e-07
+    }
+  },
+  {
+    "id": "PH0103",
+    "skill": "Ion concentrations",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "pH = 7.5. Calculate [H₃O⁺] in mol/L.",
+    "answer": 3.162277660168379e-08,
+    "out": "M",
+    "hint": "Undo the logarithm using 10 raised to a power.",
+    "steps": "10^(−7.5) = 3.1622777e-08 M.",
+    "meta": {
+      "p": 7.5,
+      "ion": "H"
+    }
+  },
+  {
+    "id": "PH0104",
+    "skill": "Ion concentrations",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "pH = 7.5 at 25 °C. Calculate [OH⁻] in mol/L.",
+    "answer": 3.162277660168379e-07,
+    "out": "M",
+    "hint": "Find pOH, then undo the logarithm.",
+    "steps": "10^(−6.5) = 3.1622777e-07 M.",
+    "meta": {
+      "p": 7.5,
+      "ion": "OH"
+    }
+  },
+  {
+    "id": "PH0105",
+    "skill": "pH and pOH",
+    "level": 1,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "A solution has pH 8 at 25 °C. Find pOH.",
+    "answer": 6,
+    "out": "pOH",
+    "hint": "At 25 °C, pH + pOH = 14.",
+    "steps": "14 − 8 = 6.",
+    "meta": {
+      "p": 8,
+      "direction": "pOH"
+    }
+  },
+  {
+    "id": "PH0106",
+    "skill": "pH from hydronium",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "[H₃O⁺] = 1e-08 M. Calculate pH.",
+    "answer": 8.0,
+    "out": "pH",
+    "hint": "Use the negative base-10 logarithm of hydronium concentration.",
+    "steps": "−log₁₀(1e-08) = 8.",
+    "meta": {
+      "c": 1e-08
+    }
+  },
+  {
+    "id": "PH0107",
+    "skill": "pH from hydroxide",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "[OH⁻] = 1e-06 M at 25 °C. Calculate pH.",
+    "answer": 8.0,
+    "out": "pH",
+    "hint": "Calculate pOH, then subtract from 14.",
+    "steps": "14 + log₁₀(1e-06) = 8.",
+    "meta": {
+      "c": 1e-06
+    }
+  },
+  {
+    "id": "PH0108",
+    "skill": "Ion concentrations",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "pH = 8. Calculate [H₃O⁺] in mol/L.",
+    "answer": 1e-08,
+    "out": "M",
+    "hint": "Undo the logarithm using 10 raised to a power.",
+    "steps": "10^(−8) = 1e-08 M.",
+    "meta": {
+      "p": 8,
+      "ion": "H"
+    }
+  },
+  {
+    "id": "PH0109",
+    "skill": "Ion concentrations",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "pH = 8 at 25 °C. Calculate [OH⁻] in mol/L.",
+    "answer": 1e-06,
+    "out": "M",
+    "hint": "Find pOH, then undo the logarithm.",
+    "steps": "10^(−6) = 1e-06 M.",
+    "meta": {
+      "p": 8,
+      "ion": "OH"
+    }
+  },
+  {
+    "id": "PH0110",
+    "skill": "pH and pOH",
+    "level": 1,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "A solution has pH 8.5 at 25 °C. Find pOH.",
+    "answer": 5.5,
+    "out": "pOH",
+    "hint": "At 25 °C, pH + pOH = 14.",
+    "steps": "14 − 8.5 = 5.5.",
+    "meta": {
+      "p": 8.5,
+      "direction": "pOH"
+    }
+  },
+  {
+    "id": "PH0111",
+    "skill": "pH from hydronium",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "[H₃O⁺] = 3.1622777e-09 M. Calculate pH.",
+    "answer": 8.499999994529686,
+    "out": "pH",
+    "hint": "Use the negative base-10 logarithm of hydronium concentration.",
+    "steps": "−log₁₀(3.1622777e-09) = 8.5.",
+    "meta": {
+      "c": 3.1622777e-09
+    }
+  },
+  {
+    "id": "PH0112",
+    "skill": "pH from hydroxide",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "[OH⁻] = 3.1622777e-06 M at 25 °C. Calculate pH.",
+    "answer": 8.500000005470314,
+    "out": "pH",
+    "hint": "Calculate pOH, then subtract from 14.",
+    "steps": "14 + log₁₀(3.1622777e-06) = 8.5.",
+    "meta": {
+      "c": 3.1622777e-06
+    }
+  },
+  {
+    "id": "PH0113",
+    "skill": "Ion concentrations",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "pH = 8.5. Calculate [H₃O⁺] in mol/L.",
+    "answer": 3.1622776601683795e-09,
+    "out": "M",
+    "hint": "Undo the logarithm using 10 raised to a power.",
+    "steps": "10^(−8.5) = 3.1622777e-09 M.",
+    "meta": {
+      "p": 8.5,
+      "ion": "H"
+    }
+  },
+  {
+    "id": "PH0114",
+    "skill": "Ion concentrations",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "pH = 8.5 at 25 °C. Calculate [OH⁻] in mol/L.",
+    "answer": 3.162277660168379e-06,
+    "out": "M",
+    "hint": "Find pOH, then undo the logarithm.",
+    "steps": "10^(−5.5) = 3.1622777e-06 M.",
+    "meta": {
+      "p": 8.5,
+      "ion": "OH"
+    }
+  },
+  {
+    "id": "PH0115",
+    "skill": "pH and pOH",
+    "level": 1,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "A solution has pH 9 at 25 °C. Find pOH.",
+    "answer": 5,
+    "out": "pOH",
+    "hint": "At 25 °C, pH + pOH = 14.",
+    "steps": "14 − 9 = 5.",
+    "meta": {
+      "p": 9,
+      "direction": "pOH"
+    }
+  },
+  {
+    "id": "PH0116",
+    "skill": "pH from hydronium",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "[H₃O⁺] = 1e-09 M. Calculate pH.",
+    "answer": 9.0,
+    "out": "pH",
+    "hint": "Use the negative base-10 logarithm of hydronium concentration.",
+    "steps": "−log₁₀(1e-09) = 9.",
+    "meta": {
+      "c": 1e-09
+    }
+  },
+  {
+    "id": "PH0117",
+    "skill": "pH from hydroxide",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "[OH⁻] = 1e-05 M at 25 °C. Calculate pH.",
+    "answer": 9.0,
+    "out": "pH",
+    "hint": "Calculate pOH, then subtract from 14.",
+    "steps": "14 + log₁₀(1e-05) = 9.",
+    "meta": {
+      "c": 1e-05
+    }
+  },
+  {
+    "id": "PH0118",
+    "skill": "Ion concentrations",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "pH = 9. Calculate [H₃O⁺] in mol/L.",
+    "answer": 1e-09,
+    "out": "M",
+    "hint": "Undo the logarithm using 10 raised to a power.",
+    "steps": "10^(−9) = 1e-09 M.",
+    "meta": {
+      "p": 9,
+      "ion": "H"
+    }
+  },
+  {
+    "id": "PH0119",
+    "skill": "Ion concentrations",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "pH = 9 at 25 °C. Calculate [OH⁻] in mol/L.",
+    "answer": 1e-05,
+    "out": "M",
+    "hint": "Find pOH, then undo the logarithm.",
+    "steps": "10^(−5) = 1e-05 M.",
+    "meta": {
+      "p": 9,
+      "ion": "OH"
+    }
+  },
+  {
+    "id": "PH0120",
+    "skill": "pH and pOH",
+    "level": 1,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "A solution has pH 9.5 at 25 °C. Find pOH.",
+    "answer": 4.5,
+    "out": "pOH",
+    "hint": "At 25 °C, pH + pOH = 14.",
+    "steps": "14 − 9.5 = 4.5.",
+    "meta": {
+      "p": 9.5,
+      "direction": "pOH"
+    }
+  },
+  {
+    "id": "PH0121",
+    "skill": "pH from hydronium",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "[H₃O⁺] = 3.1622777e-10 M. Calculate pH.",
+    "answer": 9.499999994529686,
+    "out": "pH",
+    "hint": "Use the negative base-10 logarithm of hydronium concentration.",
+    "steps": "−log₁₀(3.1622777e-10) = 9.5.",
+    "meta": {
+      "c": 3.1622777e-10
+    }
+  },
+  {
+    "id": "PH0122",
+    "skill": "pH from hydroxide",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "[OH⁻] = 3.1622777e-05 M at 25 °C. Calculate pH.",
+    "answer": 9.500000005470314,
+    "out": "pH",
+    "hint": "Calculate pOH, then subtract from 14.",
+    "steps": "14 + log₁₀(3.1622777e-05) = 9.5.",
+    "meta": {
+      "c": 3.1622777e-05
+    }
+  },
+  {
+    "id": "PH0123",
+    "skill": "Ion concentrations",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "pH = 9.5. Calculate [H₃O⁺] in mol/L.",
+    "answer": 3.1622776601683795e-10,
+    "out": "M",
+    "hint": "Undo the logarithm using 10 raised to a power.",
+    "steps": "10^(−9.5) = 3.1622777e-10 M.",
+    "meta": {
+      "p": 9.5,
+      "ion": "H"
+    }
+  },
+  {
+    "id": "PH0124",
+    "skill": "Ion concentrations",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "pH = 9.5 at 25 °C. Calculate [OH⁻] in mol/L.",
+    "answer": 3.1622776601683795e-05,
+    "out": "M",
+    "hint": "Find pOH, then undo the logarithm.",
+    "steps": "10^(−4.5) = 3.1622777e-05 M.",
+    "meta": {
+      "p": 9.5,
+      "ion": "OH"
+    }
+  },
+  {
+    "id": "PH0125",
+    "skill": "pH and pOH",
+    "level": 1,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "A solution has pH 10 at 25 °C. Find pOH.",
+    "answer": 4,
+    "out": "pOH",
+    "hint": "At 25 °C, pH + pOH = 14.",
+    "steps": "14 − 10 = 4.",
+    "meta": {
+      "p": 10,
+      "direction": "pOH"
+    }
+  },
+  {
+    "id": "PH0126",
+    "skill": "pH from hydronium",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "[H₃O⁺] = 1e-10 M. Calculate pH.",
+    "answer": 10.0,
+    "out": "pH",
+    "hint": "Use the negative base-10 logarithm of hydronium concentration.",
+    "steps": "−log₁₀(1e-10) = 10.",
+    "meta": {
+      "c": 1e-10
+    }
+  },
+  {
+    "id": "PH0127",
+    "skill": "pH from hydroxide",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "[OH⁻] = 0.0001 M at 25 °C. Calculate pH.",
+    "answer": 10.0,
+    "out": "pH",
+    "hint": "Calculate pOH, then subtract from 14.",
+    "steps": "14 + log₁₀(0.0001) = 10.",
+    "meta": {
+      "c": 0.0001
+    }
+  },
+  {
+    "id": "PH0128",
+    "skill": "Ion concentrations",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "pH = 10. Calculate [H₃O⁺] in mol/L.",
+    "answer": 1e-10,
+    "out": "M",
+    "hint": "Undo the logarithm using 10 raised to a power.",
+    "steps": "10^(−10) = 1e-10 M.",
+    "meta": {
+      "p": 10,
+      "ion": "H"
+    }
+  },
+  {
+    "id": "PH0129",
+    "skill": "Ion concentrations",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "pH = 10 at 25 °C. Calculate [OH⁻] in mol/L.",
+    "answer": 0.0001,
+    "out": "M",
+    "hint": "Find pOH, then undo the logarithm.",
+    "steps": "10^(−4) = 0.0001 M.",
+    "meta": {
+      "p": 10,
+      "ion": "OH"
+    }
+  },
+  {
+    "id": "PH0130",
+    "skill": "pH and pOH",
+    "level": 1,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "A solution has pH 10.5 at 25 °C. Find pOH.",
+    "answer": 3.5,
+    "out": "pOH",
+    "hint": "At 25 °C, pH + pOH = 14.",
+    "steps": "14 − 10.5 = 3.5.",
+    "meta": {
+      "p": 10.5,
+      "direction": "pOH"
+    }
+  },
+  {
+    "id": "PH0131",
+    "skill": "pH from hydronium",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "[H₃O⁺] = 3.1622777e-11 M. Calculate pH.",
+    "answer": 10.499999994529686,
+    "out": "pH",
+    "hint": "Use the negative base-10 logarithm of hydronium concentration.",
+    "steps": "−log₁₀(3.1622777e-11) = 10.5.",
+    "meta": {
+      "c": 3.1622777e-11
+    }
+  },
+  {
+    "id": "PH0132",
+    "skill": "pH from hydroxide",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "[OH⁻] = 0.00031622777 M at 25 °C. Calculate pH.",
+    "answer": 10.500000005470314,
+    "out": "pH",
+    "hint": "Calculate pOH, then subtract from 14.",
+    "steps": "14 + log₁₀(0.00031622777) = 10.5.",
+    "meta": {
+      "c": 0.00031622777
+    }
+  },
+  {
+    "id": "PH0133",
+    "skill": "Ion concentrations",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "pH = 10.5. Calculate [H₃O⁺] in mol/L.",
+    "answer": 3.1622776601683794e-11,
+    "out": "M",
+    "hint": "Undo the logarithm using 10 raised to a power.",
+    "steps": "10^(−10.5) = 3.1622777e-11 M.",
+    "meta": {
+      "p": 10.5,
+      "ion": "H"
+    }
+  },
+  {
+    "id": "PH0134",
+    "skill": "Ion concentrations",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "pH = 10.5 at 25 °C. Calculate [OH⁻] in mol/L.",
+    "answer": 0.00031622776601683794,
+    "out": "M",
+    "hint": "Find pOH, then undo the logarithm.",
+    "steps": "10^(−3.5) = 0.00031622777 M.",
+    "meta": {
+      "p": 10.5,
+      "ion": "OH"
+    }
+  },
+  {
+    "id": "PH0135",
+    "skill": "pH and pOH",
+    "level": 1,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "A solution has pH 11 at 25 °C. Find pOH.",
+    "answer": 3,
+    "out": "pOH",
+    "hint": "At 25 °C, pH + pOH = 14.",
+    "steps": "14 − 11 = 3.",
+    "meta": {
+      "p": 11,
+      "direction": "pOH"
+    }
+  },
+  {
+    "id": "PH0136",
+    "skill": "pH from hydronium",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "[H₃O⁺] = 1e-11 M. Calculate pH.",
+    "answer": 11.0,
+    "out": "pH",
+    "hint": "Use the negative base-10 logarithm of hydronium concentration.",
+    "steps": "−log₁₀(1e-11) = 11.",
+    "meta": {
+      "c": 1e-11
+    }
+  },
+  {
+    "id": "PH0137",
+    "skill": "pH from hydroxide",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "[OH⁻] = 0.001 M at 25 °C. Calculate pH.",
+    "answer": 11.0,
+    "out": "pH",
+    "hint": "Calculate pOH, then subtract from 14.",
+    "steps": "14 + log₁₀(0.001) = 11.",
+    "meta": {
+      "c": 0.001
+    }
+  },
+  {
+    "id": "PH0138",
+    "skill": "Ion concentrations",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "pH = 11. Calculate [H₃O⁺] in mol/L.",
+    "answer": 1e-11,
+    "out": "M",
+    "hint": "Undo the logarithm using 10 raised to a power.",
+    "steps": "10^(−11) = 1e-11 M.",
+    "meta": {
+      "p": 11,
+      "ion": "H"
+    }
+  },
+  {
+    "id": "PH0139",
+    "skill": "Ion concentrations",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "pH = 11 at 25 °C. Calculate [OH⁻] in mol/L.",
+    "answer": 0.001,
+    "out": "M",
+    "hint": "Find pOH, then undo the logarithm.",
+    "steps": "10^(−3) = 0.001 M.",
+    "meta": {
+      "p": 11,
+      "ion": "OH"
+    }
+  },
+  {
+    "id": "PH0140",
+    "skill": "pH and pOH",
+    "level": 1,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "A solution has pH 11.5 at 25 °C. Find pOH.",
+    "answer": 2.5,
+    "out": "pOH",
+    "hint": "At 25 °C, pH + pOH = 14.",
+    "steps": "14 − 11.5 = 2.5.",
+    "meta": {
+      "p": 11.5,
+      "direction": "pOH"
+    }
+  },
+  {
+    "id": "PH0141",
+    "skill": "pH from hydronium",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "[H₃O⁺] = 3.1622777e-12 M. Calculate pH.",
+    "answer": 11.499999994529686,
+    "out": "pH",
+    "hint": "Use the negative base-10 logarithm of hydronium concentration.",
+    "steps": "−log₁₀(3.1622777e-12) = 11.5.",
+    "meta": {
+      "c": 3.1622777e-12
+    }
+  },
+  {
+    "id": "PH0142",
+    "skill": "pH from hydroxide",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "[OH⁻] = 0.0031622777 M at 25 °C. Calculate pH.",
+    "answer": 11.500000005470314,
+    "out": "pH",
+    "hint": "Calculate pOH, then subtract from 14.",
+    "steps": "14 + log₁₀(0.0031622777) = 11.5.",
+    "meta": {
+      "c": 0.0031622777
+    }
+  },
+  {
+    "id": "PH0143",
+    "skill": "Ion concentrations",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "pH = 11.5. Calculate [H₃O⁺] in mol/L.",
+    "answer": 3.1622776601683794e-12,
+    "out": "M",
+    "hint": "Undo the logarithm using 10 raised to a power.",
+    "steps": "10^(−11.5) = 3.1622777e-12 M.",
+    "meta": {
+      "p": 11.5,
+      "ion": "H"
+    }
+  },
+  {
+    "id": "PH0144",
+    "skill": "Ion concentrations",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "pH = 11.5 at 25 °C. Calculate [OH⁻] in mol/L.",
+    "answer": 0.0031622776601683794,
+    "out": "M",
+    "hint": "Find pOH, then undo the logarithm.",
+    "steps": "10^(−2.5) = 0.0031622777 M.",
+    "meta": {
+      "p": 11.5,
+      "ion": "OH"
+    }
+  },
+  {
+    "id": "PH0145",
+    "skill": "pH and pOH",
+    "level": 1,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "A solution has pH 12 at 25 °C. Find pOH.",
+    "answer": 2,
+    "out": "pOH",
+    "hint": "At 25 °C, pH + pOH = 14.",
+    "steps": "14 − 12 = 2.",
+    "meta": {
+      "p": 12,
+      "direction": "pOH"
+    }
+  },
+  {
+    "id": "PH0146",
+    "skill": "pH from hydronium",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "[H₃O⁺] = 1e-12 M. Calculate pH.",
+    "answer": 12.0,
+    "out": "pH",
+    "hint": "Use the negative base-10 logarithm of hydronium concentration.",
+    "steps": "−log₁₀(1e-12) = 12.",
+    "meta": {
+      "c": 1e-12
+    }
+  },
+  {
+    "id": "PH0147",
+    "skill": "pH from hydroxide",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "[OH⁻] = 0.01 M at 25 °C. Calculate pH.",
+    "answer": 12.0,
+    "out": "pH",
+    "hint": "Calculate pOH, then subtract from 14.",
+    "steps": "14 + log₁₀(0.01) = 12.",
+    "meta": {
+      "c": 0.01
+    }
+  },
+  {
+    "id": "PH0148",
+    "skill": "Ion concentrations",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "pH = 12. Calculate [H₃O⁺] in mol/L.",
+    "answer": 1e-12,
+    "out": "M",
+    "hint": "Undo the logarithm using 10 raised to a power.",
+    "steps": "10^(−12) = 1e-12 M.",
+    "meta": {
+      "p": 12,
+      "ion": "H"
+    }
+  },
+  {
+    "id": "PH0149",
+    "skill": "Ion concentrations",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "pH = 12 at 25 °C. Calculate [OH⁻] in mol/L.",
+    "answer": 0.01,
+    "out": "M",
+    "hint": "Find pOH, then undo the logarithm.",
+    "steps": "10^(−2) = 0.01 M.",
+    "meta": {
+      "p": 12,
+      "ion": "OH"
+    }
+  },
+  {
+    "id": "PH0150",
+    "skill": "pH and pOH",
+    "level": 1,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "A solution has pH 12.5 at 25 °C. Find pOH.",
+    "answer": 1.5,
+    "out": "pOH",
+    "hint": "At 25 °C, pH + pOH = 14.",
+    "steps": "14 − 12.5 = 1.5.",
+    "meta": {
+      "p": 12.5,
+      "direction": "pOH"
+    }
+  },
+  {
+    "id": "PH0151",
+    "skill": "pH from hydronium",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "[H₃O⁺] = 3.1622777e-13 M. Calculate pH.",
+    "answer": 12.499999994529686,
+    "out": "pH",
+    "hint": "Use the negative base-10 logarithm of hydronium concentration.",
+    "steps": "−log₁₀(3.1622777e-13) = 12.5.",
+    "meta": {
+      "c": 3.1622777e-13
+    }
+  },
+  {
+    "id": "PH0152",
+    "skill": "pH from hydroxide",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "[OH⁻] = 0.031622777 M at 25 °C. Calculate pH.",
+    "answer": 12.500000005470314,
+    "out": "pH",
+    "hint": "Calculate pOH, then subtract from 14.",
+    "steps": "14 + log₁₀(0.031622777) = 12.5.",
+    "meta": {
+      "c": 0.031622777
+    }
+  },
+  {
+    "id": "PH0153",
+    "skill": "Ion concentrations",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "pH = 12.5. Calculate [H₃O⁺] in mol/L.",
+    "answer": 3.162277660168379e-13,
+    "out": "M",
+    "hint": "Undo the logarithm using 10 raised to a power.",
+    "steps": "10^(−12.5) = 3.1622777e-13 M.",
+    "meta": {
+      "p": 12.5,
+      "ion": "H"
+    }
+  },
+  {
+    "id": "PH0154",
+    "skill": "Ion concentrations",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "pH = 12.5 at 25 °C. Calculate [OH⁻] in mol/L.",
+    "answer": 0.03162277660168379,
+    "out": "M",
+    "hint": "Find pOH, then undo the logarithm.",
+    "steps": "10^(−1.5) = 0.031622777 M.",
+    "meta": {
+      "p": 12.5,
+      "ion": "OH"
+    }
+  },
+  {
+    "id": "PH0155",
+    "skill": "pH and pOH",
+    "level": 1,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "A solution has pH 13 at 25 °C. Find pOH.",
+    "answer": 1,
+    "out": "pOH",
+    "hint": "At 25 °C, pH + pOH = 14.",
+    "steps": "14 − 13 = 1.",
+    "meta": {
+      "p": 13,
+      "direction": "pOH"
+    }
+  },
+  {
+    "id": "PH0156",
+    "skill": "pH from hydronium",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "[H₃O⁺] = 1e-13 M. Calculate pH.",
+    "answer": 13.0,
+    "out": "pH",
+    "hint": "Use the negative base-10 logarithm of hydronium concentration.",
+    "steps": "−log₁₀(1e-13) = 13.",
+    "meta": {
+      "c": 1e-13
+    }
+  },
+  {
+    "id": "PH0157",
+    "skill": "pH from hydroxide",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "[OH⁻] = 0.1 M at 25 °C. Calculate pH.",
+    "answer": 13.0,
+    "out": "pH",
+    "hint": "Calculate pOH, then subtract from 14.",
+    "steps": "14 + log₁₀(0.1) = 13.",
+    "meta": {
+      "c": 0.1
+    }
+  },
+  {
+    "id": "PH0158",
+    "skill": "Ion concentrations",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "pH = 13. Calculate [H₃O⁺] in mol/L.",
+    "answer": 1e-13,
+    "out": "M",
+    "hint": "Undo the logarithm using 10 raised to a power.",
+    "steps": "10^(−13) = 1e-13 M.",
+    "meta": {
+      "p": 13,
+      "ion": "H"
+    }
+  },
+  {
+    "id": "PH0159",
+    "skill": "Ion concentrations",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "pH = 13 at 25 °C. Calculate [OH⁻] in mol/L.",
+    "answer": 0.1,
+    "out": "M",
+    "hint": "Find pOH, then undo the logarithm.",
+    "steps": "10^(−1) = 0.1 M.",
+    "meta": {
+      "p": 13,
+      "ion": "OH"
+    }
+  },
+  {
+    "id": "PH0160",
+    "skill": "pH and pOH",
+    "level": 1,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "A solution has pH 13.5 at 25 °C. Find pOH.",
+    "answer": 0.5,
+    "out": "pOH",
+    "hint": "At 25 °C, pH + pOH = 14.",
+    "steps": "14 − 13.5 = 0.5.",
+    "meta": {
+      "p": 13.5,
+      "direction": "pOH"
+    }
+  },
+  {
+    "id": "PH0161",
+    "skill": "pH from hydronium",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "[H₃O⁺] = 3.1622777e-14 M. Calculate pH.",
+    "answer": 13.499999994529686,
+    "out": "pH",
+    "hint": "Use the negative base-10 logarithm of hydronium concentration.",
+    "steps": "−log₁₀(3.1622777e-14) = 13.5.",
+    "meta": {
+      "c": 3.1622777e-14
+    }
+  },
+  {
+    "id": "PH0162",
+    "skill": "pH from hydroxide",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "[OH⁻] = 0.31622777 M at 25 °C. Calculate pH.",
+    "answer": 13.500000005470314,
+    "out": "pH",
+    "hint": "Calculate pOH, then subtract from 14.",
+    "steps": "14 + log₁₀(0.31622777) = 13.5.",
+    "meta": {
+      "c": 0.31622777
+    }
+  },
+  {
+    "id": "PH0163",
+    "skill": "Ion concentrations",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "pH = 13.5. Calculate [H₃O⁺] in mol/L.",
+    "answer": 3.1622776601683796e-14,
+    "out": "M",
+    "hint": "Undo the logarithm using 10 raised to a power.",
+    "steps": "10^(−13.5) = 3.1622777e-14 M.",
+    "meta": {
+      "p": 13.5,
+      "ion": "H"
+    }
+  },
+  {
+    "id": "PH0164",
+    "skill": "Ion concentrations",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "pH = 13.5 at 25 °C. Calculate [OH⁻] in mol/L.",
+    "answer": 0.31622776601683794,
+    "out": "M",
+    "hint": "Find pOH, then undo the logarithm.",
+    "steps": "10^(−0.5) = 0.31622777 M.",
+    "meta": {
+      "p": 13.5,
+      "ion": "OH"
+    }
+  },
+  {
+    "id": "PH0165",
+    "skill": "Strong acid and base pH",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Assume ideal complete dissociation. Find pH of 0.001 M HCl at 25 °C.",
+    "answer": 2.9999999956570553,
+    "out": "pH",
+    "hint": "One mole of this strong acid supplies one mole of acid equivalents.",
+    "steps": "[H₃O⁺] ≈ 0.001 M; pH ≈ 3.00000.",
+    "meta": {
+      "d": 0.001
+    }
+  },
+  {
+    "id": "PH0166",
+    "skill": "Strong acid and base pH",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Assume ideal complete dissociation. Find pH of 0.002 M HCl at 25 °C.",
+    "answer": 2.698970003250283,
+    "out": "pH",
+    "hint": "One mole of this strong acid supplies one mole of acid equivalents.",
+    "steps": "[H₃O⁺] ≈ 0.002 M; pH ≈ 2.69897.",
+    "meta": {
+      "d": 0.002
+    }
+  },
+  {
+    "id": "PH0167",
+    "skill": "Strong acid and base pH",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Assume ideal complete dissociation. Find pH of 0.005 M HCl at 25 °C.",
+    "answer": 2.3010299954902633,
+    "out": "pH",
+    "hint": "One mole of this strong acid supplies one mole of acid equivalents.",
+    "steps": "[H₃O⁺] ≈ 0.005 M; pH ≈ 2.30103.",
+    "meta": {
+      "d": 0.005
+    }
+  },
+  {
+    "id": "PH0168",
+    "skill": "Strong acid and base pH",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Assume ideal complete dissociation. Find pH of 0.01 M HCl at 25 °C.",
+    "answer": 1.9999999999565705,
+    "out": "pH",
+    "hint": "One mole of this strong acid supplies one mole of acid equivalents.",
+    "steps": "[H₃O⁺] ≈ 0.01 M; pH ≈ 2.00000.",
+    "meta": {
+      "d": 0.01
+    }
+  },
+  {
+    "id": "PH0169",
+    "skill": "Strong acid and base pH",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Assume ideal complete dissociation. Find pH of 0.02 M HCl at 25 °C.",
+    "answer": 1.6989700043251614,
+    "out": "pH",
+    "hint": "One mole of this strong acid supplies one mole of acid equivalents.",
+    "steps": "[H₃O⁺] ≈ 0.02 M; pH ≈ 1.69897.",
+    "meta": {
+      "d": 0.02
+    }
+  },
+  {
+    "id": "PH0170",
+    "skill": "Strong acid and base pH",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Assume ideal complete dissociation. Find pH of 0.05 M HCl at 25 °C.",
+    "answer": 1.301029995662244,
+    "out": "pH",
+    "hint": "One mole of this strong acid supplies one mole of acid equivalents.",
+    "steps": "[H₃O⁺] ≈ 0.05 M; pH ≈ 1.30103.",
+    "meta": {
+      "d": 0.05
+    }
+  },
+  {
+    "id": "PH0171",
+    "skill": "Strong acid and base pH",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Assume ideal complete dissociation. Find pH of 0.1 M HCl at 25 °C.",
+    "answer": 0.9999999999995657,
+    "out": "pH",
+    "hint": "One mole of this strong acid supplies one mole of acid equivalents.",
+    "steps": "[H₃O⁺] ≈ 0.1 M; pH ≈ 1.00000.",
+    "meta": {
+      "d": 0.1
+    }
+  },
+  {
+    "id": "PH0172",
+    "skill": "Strong acid and base pH",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Assume ideal complete dissociation. Find pH of 0.2 M HCl at 25 °C.",
+    "answer": 0.6989700043359102,
+    "out": "pH",
+    "hint": "One mole of this strong acid supplies one mole of acid equivalents.",
+    "steps": "[H₃O⁺] ≈ 0.2 M; pH ≈ 0.69897.",
+    "meta": {
+      "d": 0.2
+    }
+  },
+  {
+    "id": "PH0173",
+    "skill": "Strong acid and base pH",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Assume ideal complete dissociation. Find pH of 0.001 M HBr at 25 °C.",
+    "answer": 2.9999999956570553,
+    "out": "pH",
+    "hint": "One mole of this strong acid supplies one mole of acid equivalents.",
+    "steps": "[H₃O⁺] ≈ 0.001 M; pH ≈ 3.00000.",
+    "meta": {
+      "d": 0.001
+    }
+  },
+  {
+    "id": "PH0174",
+    "skill": "Strong acid and base pH",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Assume ideal complete dissociation. Find pH of 0.002 M HBr at 25 °C.",
+    "answer": 2.698970003250283,
+    "out": "pH",
+    "hint": "One mole of this strong acid supplies one mole of acid equivalents.",
+    "steps": "[H₃O⁺] ≈ 0.002 M; pH ≈ 2.69897.",
+    "meta": {
+      "d": 0.002
+    }
+  },
+  {
+    "id": "PH0175",
+    "skill": "Strong acid and base pH",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Assume ideal complete dissociation. Find pH of 0.005 M HBr at 25 °C.",
+    "answer": 2.3010299954902633,
+    "out": "pH",
+    "hint": "One mole of this strong acid supplies one mole of acid equivalents.",
+    "steps": "[H₃O⁺] ≈ 0.005 M; pH ≈ 2.30103.",
+    "meta": {
+      "d": 0.005
+    }
+  },
+  {
+    "id": "PH0176",
+    "skill": "Strong acid and base pH",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Assume ideal complete dissociation. Find pH of 0.01 M HBr at 25 °C.",
+    "answer": 1.9999999999565705,
+    "out": "pH",
+    "hint": "One mole of this strong acid supplies one mole of acid equivalents.",
+    "steps": "[H₃O⁺] ≈ 0.01 M; pH ≈ 2.00000.",
+    "meta": {
+      "d": 0.01
+    }
+  },
+  {
+    "id": "PH0177",
+    "skill": "Strong acid and base pH",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Assume ideal complete dissociation. Find pH of 0.02 M HBr at 25 °C.",
+    "answer": 1.6989700043251614,
+    "out": "pH",
+    "hint": "One mole of this strong acid supplies one mole of acid equivalents.",
+    "steps": "[H₃O⁺] ≈ 0.02 M; pH ≈ 1.69897.",
+    "meta": {
+      "d": 0.02
+    }
+  },
+  {
+    "id": "PH0178",
+    "skill": "Strong acid and base pH",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Assume ideal complete dissociation. Find pH of 0.05 M HBr at 25 °C.",
+    "answer": 1.301029995662244,
+    "out": "pH",
+    "hint": "One mole of this strong acid supplies one mole of acid equivalents.",
+    "steps": "[H₃O⁺] ≈ 0.05 M; pH ≈ 1.30103.",
+    "meta": {
+      "d": 0.05
+    }
+  },
+  {
+    "id": "PH0179",
+    "skill": "Strong acid and base pH",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Assume ideal complete dissociation. Find pH of 0.1 M HBr at 25 °C.",
+    "answer": 0.9999999999995657,
+    "out": "pH",
+    "hint": "One mole of this strong acid supplies one mole of acid equivalents.",
+    "steps": "[H₃O⁺] ≈ 0.1 M; pH ≈ 1.00000.",
+    "meta": {
+      "d": 0.1
+    }
+  },
+  {
+    "id": "PH0180",
+    "skill": "Strong acid and base pH",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Assume ideal complete dissociation. Find pH of 0.2 M HBr at 25 °C.",
+    "answer": 0.6989700043359102,
+    "out": "pH",
+    "hint": "One mole of this strong acid supplies one mole of acid equivalents.",
+    "steps": "[H₃O⁺] ≈ 0.2 M; pH ≈ 0.69897.",
+    "meta": {
+      "d": 0.2
+    }
+  },
+  {
+    "id": "PH0181",
+    "skill": "Strong acid and base pH",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Assume ideal complete dissociation. Find pH of 0.001 M HNO3 at 25 °C.",
+    "answer": 2.9999999956570553,
+    "out": "pH",
+    "hint": "One mole of this strong acid supplies one mole of acid equivalents.",
+    "steps": "[H₃O⁺] ≈ 0.001 M; pH ≈ 3.00000.",
+    "meta": {
+      "d": 0.001
+    }
+  },
+  {
+    "id": "PH0182",
+    "skill": "Strong acid and base pH",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Assume ideal complete dissociation. Find pH of 0.002 M HNO3 at 25 °C.",
+    "answer": 2.698970003250283,
+    "out": "pH",
+    "hint": "One mole of this strong acid supplies one mole of acid equivalents.",
+    "steps": "[H₃O⁺] ≈ 0.002 M; pH ≈ 2.69897.",
+    "meta": {
+      "d": 0.002
+    }
+  },
+  {
+    "id": "PH0183",
+    "skill": "Strong acid and base pH",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Assume ideal complete dissociation. Find pH of 0.005 M HNO3 at 25 °C.",
+    "answer": 2.3010299954902633,
+    "out": "pH",
+    "hint": "One mole of this strong acid supplies one mole of acid equivalents.",
+    "steps": "[H₃O⁺] ≈ 0.005 M; pH ≈ 2.30103.",
+    "meta": {
+      "d": 0.005
+    }
+  },
+  {
+    "id": "PH0184",
+    "skill": "Strong acid and base pH",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Assume ideal complete dissociation. Find pH of 0.01 M HNO3 at 25 °C.",
+    "answer": 1.9999999999565705,
+    "out": "pH",
+    "hint": "One mole of this strong acid supplies one mole of acid equivalents.",
+    "steps": "[H₃O⁺] ≈ 0.01 M; pH ≈ 2.00000.",
+    "meta": {
+      "d": 0.01
+    }
+  },
+  {
+    "id": "PH0185",
+    "skill": "Strong acid and base pH",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Assume ideal complete dissociation. Find pH of 0.02 M HNO3 at 25 °C.",
+    "answer": 1.6989700043251614,
+    "out": "pH",
+    "hint": "One mole of this strong acid supplies one mole of acid equivalents.",
+    "steps": "[H₃O⁺] ≈ 0.02 M; pH ≈ 1.69897.",
+    "meta": {
+      "d": 0.02
+    }
+  },
+  {
+    "id": "PH0186",
+    "skill": "Strong acid and base pH",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Assume ideal complete dissociation. Find pH of 0.05 M HNO3 at 25 °C.",
+    "answer": 1.301029995662244,
+    "out": "pH",
+    "hint": "One mole of this strong acid supplies one mole of acid equivalents.",
+    "steps": "[H₃O⁺] ≈ 0.05 M; pH ≈ 1.30103.",
+    "meta": {
+      "d": 0.05
+    }
+  },
+  {
+    "id": "PH0187",
+    "skill": "Strong acid and base pH",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Assume ideal complete dissociation. Find pH of 0.1 M HNO3 at 25 °C.",
+    "answer": 0.9999999999995657,
+    "out": "pH",
+    "hint": "One mole of this strong acid supplies one mole of acid equivalents.",
+    "steps": "[H₃O⁺] ≈ 0.1 M; pH ≈ 1.00000.",
+    "meta": {
+      "d": 0.1
+    }
+  },
+  {
+    "id": "PH0188",
+    "skill": "Strong acid and base pH",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Assume ideal complete dissociation. Find pH of 0.2 M HNO3 at 25 °C.",
+    "answer": 0.6989700043359102,
+    "out": "pH",
+    "hint": "One mole of this strong acid supplies one mole of acid equivalents.",
+    "steps": "[H₃O⁺] ≈ 0.2 M; pH ≈ 0.69897.",
+    "meta": {
+      "d": 0.2
+    }
+  },
+  {
+    "id": "PH0189",
+    "skill": "Strong acid and base pH",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Assume ideal complete dissociation. Find pH of 0.001 M NaOH at 25 °C.",
+    "answer": 11.000000004342946,
+    "out": "pH",
+    "hint": "Find pOH from hydroxide concentration, then use pH + pOH = 14.",
+    "steps": "[OH⁻] ≈ 0.001 M; pH ≈ 11.00000.",
+    "meta": {
+      "d": -0.001
+    }
+  },
+  {
+    "id": "PH0190",
+    "skill": "Strong acid and base pH",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Assume ideal complete dissociation. Find pH of 0.002 M NaOH at 25 °C.",
+    "answer": 11.301029996749717,
+    "out": "pH",
+    "hint": "Find pOH from hydroxide concentration, then use pH + pOH = 14.",
+    "steps": "[OH⁻] ≈ 0.002 M; pH ≈ 11.30103.",
+    "meta": {
+      "d": -0.002
+    }
+  },
+  {
+    "id": "PH0191",
+    "skill": "Strong acid and base pH",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Assume ideal complete dissociation. Find pH of 0.005 M NaOH at 25 °C.",
+    "answer": 11.698970004509736,
+    "out": "pH",
+    "hint": "Find pOH from hydroxide concentration, then use pH + pOH = 14.",
+    "steps": "[OH⁻] ≈ 0.005 M; pH ≈ 11.69897.",
+    "meta": {
+      "d": -0.005
+    }
+  },
+  {
+    "id": "PH0192",
+    "skill": "Strong acid and base pH",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Assume ideal complete dissociation. Find pH of 0.01 M NaOH at 25 °C.",
+    "answer": 12.00000000004343,
+    "out": "pH",
+    "hint": "Find pOH from hydroxide concentration, then use pH + pOH = 14.",
+    "steps": "[OH⁻] ≈ 0.01 M; pH ≈ 12.00000.",
+    "meta": {
+      "d": -0.01
+    }
+  },
+  {
+    "id": "PH0193",
+    "skill": "Strong acid and base pH",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Assume ideal complete dissociation. Find pH of 0.02 M NaOH at 25 °C.",
+    "answer": 12.301029995674838,
+    "out": "pH",
+    "hint": "Find pOH from hydroxide concentration, then use pH + pOH = 14.",
+    "steps": "[OH⁻] ≈ 0.02 M; pH ≈ 12.30103.",
+    "meta": {
+      "d": -0.02
+    }
+  },
+  {
+    "id": "PH0194",
+    "skill": "Strong acid and base pH",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Assume ideal complete dissociation. Find pH of 0.05 M NaOH at 25 °C.",
+    "answer": 12.698970004337756,
+    "out": "pH",
+    "hint": "Find pOH from hydroxide concentration, then use pH + pOH = 14.",
+    "steps": "[OH⁻] ≈ 0.05 M; pH ≈ 12.69897.",
+    "meta": {
+      "d": -0.05
+    }
+  },
+  {
+    "id": "PH0195",
+    "skill": "Strong acid and base pH",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Assume ideal complete dissociation. Find pH of 0.1 M NaOH at 25 °C.",
+    "answer": 13.000000000000435,
+    "out": "pH",
+    "hint": "Find pOH from hydroxide concentration, then use pH + pOH = 14.",
+    "steps": "[OH⁻] ≈ 0.1 M; pH ≈ 13.00000.",
+    "meta": {
+      "d": -0.1
+    }
+  },
+  {
+    "id": "PH0196",
+    "skill": "Strong acid and base pH",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Assume ideal complete dissociation. Find pH of 0.2 M NaOH at 25 °C.",
+    "answer": 13.30102999566409,
+    "out": "pH",
+    "hint": "Find pOH from hydroxide concentration, then use pH + pOH = 14.",
+    "steps": "[OH⁻] ≈ 0.2 M; pH ≈ 13.30103.",
+    "meta": {
+      "d": -0.2
+    }
+  },
+  {
+    "id": "PH0197",
+    "skill": "Strong acid and base pH",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Assume ideal complete dissociation. Find pH of 0.001 M KOH at 25 °C.",
+    "answer": 11.000000004342946,
+    "out": "pH",
+    "hint": "Find pOH from hydroxide concentration, then use pH + pOH = 14.",
+    "steps": "[OH⁻] ≈ 0.001 M; pH ≈ 11.00000.",
+    "meta": {
+      "d": -0.001
+    }
+  },
+  {
+    "id": "PH0198",
+    "skill": "Strong acid and base pH",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Assume ideal complete dissociation. Find pH of 0.002 M KOH at 25 °C.",
+    "answer": 11.301029996749717,
+    "out": "pH",
+    "hint": "Find pOH from hydroxide concentration, then use pH + pOH = 14.",
+    "steps": "[OH⁻] ≈ 0.002 M; pH ≈ 11.30103.",
+    "meta": {
+      "d": -0.002
+    }
+  },
+  {
+    "id": "PH0199",
+    "skill": "Strong acid and base pH",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Assume ideal complete dissociation. Find pH of 0.005 M KOH at 25 °C.",
+    "answer": 11.698970004509736,
+    "out": "pH",
+    "hint": "Find pOH from hydroxide concentration, then use pH + pOH = 14.",
+    "steps": "[OH⁻] ≈ 0.005 M; pH ≈ 11.69897.",
+    "meta": {
+      "d": -0.005
+    }
+  },
+  {
+    "id": "PH0200",
+    "skill": "Strong acid and base pH",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Assume ideal complete dissociation. Find pH of 0.01 M KOH at 25 °C.",
+    "answer": 12.00000000004343,
+    "out": "pH",
+    "hint": "Find pOH from hydroxide concentration, then use pH + pOH = 14.",
+    "steps": "[OH⁻] ≈ 0.01 M; pH ≈ 12.00000.",
+    "meta": {
+      "d": -0.01
+    }
+  },
+  {
+    "id": "PH0201",
+    "skill": "Strong acid and base pH",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Assume ideal complete dissociation. Find pH of 0.02 M KOH at 25 °C.",
+    "answer": 12.301029995674838,
+    "out": "pH",
+    "hint": "Find pOH from hydroxide concentration, then use pH + pOH = 14.",
+    "steps": "[OH⁻] ≈ 0.02 M; pH ≈ 12.30103.",
+    "meta": {
+      "d": -0.02
+    }
+  },
+  {
+    "id": "PH0202",
+    "skill": "Strong acid and base pH",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Assume ideal complete dissociation. Find pH of 0.05 M KOH at 25 °C.",
+    "answer": 12.698970004337756,
+    "out": "pH",
+    "hint": "Find pOH from hydroxide concentration, then use pH + pOH = 14.",
+    "steps": "[OH⁻] ≈ 0.05 M; pH ≈ 12.69897.",
+    "meta": {
+      "d": -0.05
+    }
+  },
+  {
+    "id": "PH0203",
+    "skill": "Strong acid and base pH",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Assume ideal complete dissociation. Find pH of 0.1 M KOH at 25 °C.",
+    "answer": 13.000000000000435,
+    "out": "pH",
+    "hint": "Find pOH from hydroxide concentration, then use pH + pOH = 14.",
+    "steps": "[OH⁻] ≈ 0.1 M; pH ≈ 13.00000.",
+    "meta": {
+      "d": -0.1
+    }
+  },
+  {
+    "id": "PH0204",
+    "skill": "Strong acid and base pH",
+    "level": 2,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Assume ideal complete dissociation. Find pH of 0.2 M KOH at 25 °C.",
+    "answer": 13.30102999566409,
+    "out": "pH",
+    "hint": "Find pOH from hydroxide concentration, then use pH + pOH = 14.",
+    "steps": "[OH⁻] ≈ 0.2 M; pH ≈ 13.30103.",
+    "meta": {
+      "d": -0.2
+    }
+  },
+  {
+    "id": "PH0205",
+    "skill": "Neutralization volume",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Find mL of 0.1 M NaOH required to neutralize 10 mL of 0.05 M HCl completely.",
+    "answer": 5.0,
+    "out": "mL",
+    "hint": "HCl and NaOH react in a 1:1 mole ratio.",
+    "steps": "V = 10 × 0.05 ÷ 0.1 = 5 mL.",
+    "meta": {
+      "va": 10,
+      "ca": 0.05,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0206",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 10 mL of 0.05 M HCl with 0 mL of 0.1 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 1.301029995662244,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = 0.05 M; ideal pH = 1.30103. At equivalence pH = 7.",
+    "meta": {
+      "va": 10,
+      "ca": 0.05,
+      "vb": 0.0,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0207",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 10 mL of 0.05 M HCl with 2.5 mL of 0.1 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 1.6989700043251614,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = 0.02 M; ideal pH = 1.69897. At equivalence pH = 7.",
+    "meta": {
+      "va": 10,
+      "ca": 0.05,
+      "vb": 2.5,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0208",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 10 mL of 0.05 M HCl with 4.5 mL of 0.1 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 2.4623979975337145,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = 0.0034482759 M; ideal pH = 2.46240. At equivalence pH = 7.",
+    "meta": {
+      "va": 10,
+      "ca": 0.05,
+      "vb": 4.5,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0209",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 10 mL of 0.05 M HCl with 5 mL of 0.1 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 7.0,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = 0 M; ideal pH = 7.00000. At equivalence pH = 7.",
+    "meta": {
+      "va": 10,
+      "ca": 0.05,
+      "vb": 5.0,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0210",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 10 mL of 0.05 M HCl with 5.5 mL of 0.1 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 11.508638306583086,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = -0.0032258065 M; ideal pH = 11.50864. At equivalence pH = 7.",
+    "meta": {
+      "va": 10,
+      "ca": 0.05,
+      "vb": 5.5,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0211",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 10 mL of 0.05 M HCl with 7.5 mL of 0.1 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 12.154901960007024,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = -0.014285714 M; ideal pH = 12.15490. At equivalence pH = 7.",
+    "meta": {
+      "va": 10,
+      "ca": 0.05,
+      "vb": 7.5,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0212",
+    "skill": "Neutralization volume",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Find mL of 0.1 M NaOH required to neutralize 10 mL of 0.1 M HCl completely.",
+    "answer": 10.0,
+    "out": "mL",
+    "hint": "HCl and NaOH react in a 1:1 mole ratio.",
+    "steps": "V = 10 × 0.1 ÷ 0.1 = 10 mL.",
+    "meta": {
+      "va": 10,
+      "ca": 0.1,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0213",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 10 mL of 0.1 M HCl with 0 mL of 0.1 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 0.9999999999995657,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = 0.1 M; ideal pH = 1.00000. At equivalence pH = 7.",
+    "meta": {
+      "va": 10,
+      "ca": 0.1,
+      "vb": 0.0,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0214",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 10 mL of 0.1 M HCl with 5 mL of 0.1 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 1.4771212547157537,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = 0.033333333 M; ideal pH = 1.47712. At equivalence pH = 7.",
+    "meta": {
+      "va": 10,
+      "ca": 0.1,
+      "vb": 5.0,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0215",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 10 mL of 0.1 M HCl with 9 mL of 0.1 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 2.2787536007960485,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = 0.0052631579 M; ideal pH = 2.27875. At equivalence pH = 7.",
+    "meta": {
+      "va": 10,
+      "ca": 0.1,
+      "vb": 9.0,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0216",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 10 mL of 0.1 M HCl with 10 mL of 0.1 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 7.0,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = 0 M; ideal pH = 7.00000. At equivalence pH = 7.",
+    "meta": {
+      "va": 10,
+      "ca": 0.1,
+      "vb": 10.0,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0217",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 10 mL of 0.1 M HCl with 11 mL of 0.1 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 11.677780705457605,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = -0.0047619048 M; ideal pH = 11.67778. At equivalence pH = 7.",
+    "meta": {
+      "va": 10,
+      "ca": 0.1,
+      "vb": 11.0,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0218",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 10 mL of 0.1 M HCl with 15 mL of 0.1 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 12.301029995674838,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = -0.02 M; ideal pH = 12.30103. At equivalence pH = 7.",
+    "meta": {
+      "va": 10,
+      "ca": 0.1,
+      "vb": 15.0,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0219",
+    "skill": "Neutralization volume",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Find mL of 0.05 M NaOH required to neutralize 10 mL of 0.1 M HCl completely.",
+    "answer": 20.0,
+    "out": "mL",
+    "hint": "HCl and NaOH react in a 1:1 mole ratio.",
+    "steps": "V = 10 × 0.1 ÷ 0.05 = 20 mL.",
+    "meta": {
+      "va": 10,
+      "ca": 0.1,
+      "cb": 0.05
+    }
+  },
+  {
+    "id": "PH0220",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 10 mL of 0.1 M HCl with 0 mL of 0.05 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 0.9999999999995657,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = 0.1 M; ideal pH = 1.00000. At equivalence pH = 7.",
+    "meta": {
+      "va": 10,
+      "ca": 0.1,
+      "vb": 0.0,
+      "cb": 0.05
+    }
+  },
+  {
+    "id": "PH0221",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 10 mL of 0.1 M HCl with 10 mL of 0.05 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 1.6020599913210136,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = 0.025 M; ideal pH = 1.60206. At equivalence pH = 7.",
+    "meta": {
+      "va": 10,
+      "ca": 0.1,
+      "vb": 10.0,
+      "cb": 0.05
+    }
+  },
+  {
+    "id": "PH0222",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 10 mL of 0.1 M HCl with 18 mL of 0.05 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 2.4471580310017322,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = 0.0035714286 M; ideal pH = 2.44716. At equivalence pH = 7.",
+    "meta": {
+      "va": 10,
+      "ca": 0.1,
+      "vb": 18.0,
+      "cb": 0.05
+    }
+  },
+  {
+    "id": "PH0223",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 10 mL of 0.1 M HCl with 20 mL of 0.05 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 7.0,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = 0 M; ideal pH = 7.00000. At equivalence pH = 7.",
+    "meta": {
+      "va": 10,
+      "ca": 0.1,
+      "vb": 20.0,
+      "cb": 0.05
+    }
+  },
+  {
+    "id": "PH0224",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 10 mL of 0.1 M HCl with 22 mL of 0.05 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 11.494850022124812,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = -0.003125 M; ideal pH = 11.49485. At equivalence pH = 7.",
+    "meta": {
+      "va": 10,
+      "ca": 0.1,
+      "vb": 22.0,
+      "cb": 0.05
+    }
+  },
+  {
+    "id": "PH0225",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 10 mL of 0.1 M HCl with 30 mL of 0.05 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 12.096910013035851,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = -0.0125 M; ideal pH = 12.09691. At equivalence pH = 7.",
+    "meta": {
+      "va": 10,
+      "ca": 0.1,
+      "vb": 30.0,
+      "cb": 0.05
+    }
+  },
+  {
+    "id": "PH0226",
+    "skill": "Neutralization volume",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Find mL of 0.1 M NaOH required to neutralize 10 mL of 0.2 M HCl completely.",
+    "answer": 20.0,
+    "out": "mL",
+    "hint": "HCl and NaOH react in a 1:1 mole ratio.",
+    "steps": "V = 10 × 0.2 ÷ 0.1 = 20 mL.",
+    "meta": {
+      "va": 10,
+      "ca": 0.2,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0227",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 10 mL of 0.2 M HCl with 0 mL of 0.1 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 0.6989700043359102,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = 0.2 M; ideal pH = 0.69897. At equivalence pH = 7.",
+    "meta": {
+      "va": 10,
+      "ca": 0.2,
+      "vb": 0.0,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0228",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 10 mL of 0.2 M HCl with 10 mL of 0.1 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 1.301029995662244,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = 0.05 M; ideal pH = 1.30103. At equivalence pH = 7.",
+    "meta": {
+      "va": 10,
+      "ca": 0.2,
+      "vb": 10.0,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0229",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 10 mL of 0.2 M HCl with 18 mL of 0.1 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 2.1461280355931165,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = 0.0071428571 M; ideal pH = 2.14613. At equivalence pH = 7.",
+    "meta": {
+      "va": 10,
+      "ca": 0.2,
+      "vb": 18.0,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0230",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 10 mL of 0.2 M HCl with 20 mL of 0.1 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 7.0,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = 0 M; ideal pH = 7.00000. At equivalence pH = 7.",
+    "meta": {
+      "va": 10,
+      "ca": 0.2,
+      "vb": 20.0,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0231",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 10 mL of 0.2 M HCl with 22 mL of 0.1 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 11.795880017455255,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = -0.00625 M; ideal pH = 11.79588. At equivalence pH = 7.",
+    "meta": {
+      "va": 10,
+      "ca": 0.2,
+      "vb": 22.0,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0232",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 10 mL of 0.2 M HCl with 30 mL of 0.1 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 12.397940008678987,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = -0.025 M; ideal pH = 12.39794. At equivalence pH = 7.",
+    "meta": {
+      "va": 10,
+      "ca": 0.2,
+      "vb": 30.0,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0233",
+    "skill": "Neutralization volume",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Find mL of 0.1 M NaOH required to neutralize 20 mL of 0.05 M HCl completely.",
+    "answer": 10.0,
+    "out": "mL",
+    "hint": "HCl and NaOH react in a 1:1 mole ratio.",
+    "steps": "V = 20 × 0.05 ÷ 0.1 = 10 mL.",
+    "meta": {
+      "va": 20,
+      "ca": 0.05,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0234",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 20 mL of 0.05 M HCl with 0 mL of 0.1 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 1.301029995662244,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = 0.05 M; ideal pH = 1.30103. At equivalence pH = 7.",
+    "meta": {
+      "va": 20,
+      "ca": 0.05,
+      "vb": 0.0,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0235",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 20 mL of 0.05 M HCl with 5 mL of 0.1 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 1.6989700043251614,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = 0.02 M; ideal pH = 1.69897. At equivalence pH = 7.",
+    "meta": {
+      "va": 20,
+      "ca": 0.05,
+      "vb": 5.0,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0236",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 20 mL of 0.05 M HCl with 9 mL of 0.1 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 2.4623979975337145,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = 0.0034482759 M; ideal pH = 2.46240. At equivalence pH = 7.",
+    "meta": {
+      "va": 20,
+      "ca": 0.05,
+      "vb": 9.0,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0237",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 20 mL of 0.05 M HCl with 10 mL of 0.1 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 7.0,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = 0 M; ideal pH = 7.00000. At equivalence pH = 7.",
+    "meta": {
+      "va": 20,
+      "ca": 0.05,
+      "vb": 10.0,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0238",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 20 mL of 0.05 M HCl with 11 mL of 0.1 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 11.508638306583086,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = -0.0032258065 M; ideal pH = 11.50864. At equivalence pH = 7.",
+    "meta": {
+      "va": 20,
+      "ca": 0.05,
+      "vb": 11.0,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0239",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 20 mL of 0.05 M HCl with 15 mL of 0.1 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 12.154901960007024,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = -0.014285714 M; ideal pH = 12.15490. At equivalence pH = 7.",
+    "meta": {
+      "va": 20,
+      "ca": 0.05,
+      "vb": 15.0,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0240",
+    "skill": "Neutralization volume",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Find mL of 0.1 M NaOH required to neutralize 20 mL of 0.1 M HCl completely.",
+    "answer": 20.0,
+    "out": "mL",
+    "hint": "HCl and NaOH react in a 1:1 mole ratio.",
+    "steps": "V = 20 × 0.1 ÷ 0.1 = 20 mL.",
+    "meta": {
+      "va": 20,
+      "ca": 0.1,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0241",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 20 mL of 0.1 M HCl with 0 mL of 0.1 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 0.9999999999995657,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = 0.1 M; ideal pH = 1.00000. At equivalence pH = 7.",
+    "meta": {
+      "va": 20,
+      "ca": 0.1,
+      "vb": 0.0,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0242",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 20 mL of 0.1 M HCl with 10 mL of 0.1 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 1.4771212547157537,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = 0.033333333 M; ideal pH = 1.47712. At equivalence pH = 7.",
+    "meta": {
+      "va": 20,
+      "ca": 0.1,
+      "vb": 10.0,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0243",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 20 mL of 0.1 M HCl with 18 mL of 0.1 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 2.2787536007960485,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = 0.0052631579 M; ideal pH = 2.27875. At equivalence pH = 7.",
+    "meta": {
+      "va": 20,
+      "ca": 0.1,
+      "vb": 18.0,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0244",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 20 mL of 0.1 M HCl with 20 mL of 0.1 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 7.0,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = 0 M; ideal pH = 7.00000. At equivalence pH = 7.",
+    "meta": {
+      "va": 20,
+      "ca": 0.1,
+      "vb": 20.0,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0245",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 20 mL of 0.1 M HCl with 22 mL of 0.1 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 11.677780705457605,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = -0.0047619048 M; ideal pH = 11.67778. At equivalence pH = 7.",
+    "meta": {
+      "va": 20,
+      "ca": 0.1,
+      "vb": 22.0,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0246",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 20 mL of 0.1 M HCl with 30 mL of 0.1 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 12.301029995674838,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = -0.02 M; ideal pH = 12.30103. At equivalence pH = 7.",
+    "meta": {
+      "va": 20,
+      "ca": 0.1,
+      "vb": 30.0,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0247",
+    "skill": "Neutralization volume",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Find mL of 0.05 M NaOH required to neutralize 20 mL of 0.1 M HCl completely.",
+    "answer": 40.0,
+    "out": "mL",
+    "hint": "HCl and NaOH react in a 1:1 mole ratio.",
+    "steps": "V = 20 × 0.1 ÷ 0.05 = 40 mL.",
+    "meta": {
+      "va": 20,
+      "ca": 0.1,
+      "cb": 0.05
+    }
+  },
+  {
+    "id": "PH0248",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 20 mL of 0.1 M HCl with 0 mL of 0.05 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 0.9999999999995657,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = 0.1 M; ideal pH = 1.00000. At equivalence pH = 7.",
+    "meta": {
+      "va": 20,
+      "ca": 0.1,
+      "vb": 0.0,
+      "cb": 0.05
+    }
+  },
+  {
+    "id": "PH0249",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 20 mL of 0.1 M HCl with 20 mL of 0.05 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 1.6020599913210136,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = 0.025 M; ideal pH = 1.60206. At equivalence pH = 7.",
+    "meta": {
+      "va": 20,
+      "ca": 0.1,
+      "vb": 20.0,
+      "cb": 0.05
+    }
+  },
+  {
+    "id": "PH0250",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 20 mL of 0.1 M HCl with 36 mL of 0.05 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 2.4471580310017322,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = 0.0035714286 M; ideal pH = 2.44716. At equivalence pH = 7.",
+    "meta": {
+      "va": 20,
+      "ca": 0.1,
+      "vb": 36.0,
+      "cb": 0.05
+    }
+  },
+  {
+    "id": "PH0251",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 20 mL of 0.1 M HCl with 40 mL of 0.05 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 7.0,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = 0 M; ideal pH = 7.00000. At equivalence pH = 7.",
+    "meta": {
+      "va": 20,
+      "ca": 0.1,
+      "vb": 40.0,
+      "cb": 0.05
+    }
+  },
+  {
+    "id": "PH0252",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 20 mL of 0.1 M HCl with 44 mL of 0.05 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 11.494850022124812,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = -0.003125 M; ideal pH = 11.49485. At equivalence pH = 7.",
+    "meta": {
+      "va": 20,
+      "ca": 0.1,
+      "vb": 44.0,
+      "cb": 0.05
+    }
+  },
+  {
+    "id": "PH0253",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 20 mL of 0.1 M HCl with 60 mL of 0.05 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 12.096910013035851,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = -0.0125 M; ideal pH = 12.09691. At equivalence pH = 7.",
+    "meta": {
+      "va": 20,
+      "ca": 0.1,
+      "vb": 60.0,
+      "cb": 0.05
+    }
+  },
+  {
+    "id": "PH0254",
+    "skill": "Neutralization volume",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Find mL of 0.1 M NaOH required to neutralize 20 mL of 0.2 M HCl completely.",
+    "answer": 40.0,
+    "out": "mL",
+    "hint": "HCl and NaOH react in a 1:1 mole ratio.",
+    "steps": "V = 20 × 0.2 ÷ 0.1 = 40 mL.",
+    "meta": {
+      "va": 20,
+      "ca": 0.2,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0255",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 20 mL of 0.2 M HCl with 0 mL of 0.1 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 0.6989700043359102,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = 0.2 M; ideal pH = 0.69897. At equivalence pH = 7.",
+    "meta": {
+      "va": 20,
+      "ca": 0.2,
+      "vb": 0.0,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0256",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 20 mL of 0.2 M HCl with 20 mL of 0.1 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 1.301029995662244,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = 0.05 M; ideal pH = 1.30103. At equivalence pH = 7.",
+    "meta": {
+      "va": 20,
+      "ca": 0.2,
+      "vb": 20.0,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0257",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 20 mL of 0.2 M HCl with 36 mL of 0.1 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 2.1461280355931165,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = 0.0071428571 M; ideal pH = 2.14613. At equivalence pH = 7.",
+    "meta": {
+      "va": 20,
+      "ca": 0.2,
+      "vb": 36.0,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0258",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 20 mL of 0.2 M HCl with 40 mL of 0.1 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 7.0,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = 0 M; ideal pH = 7.00000. At equivalence pH = 7.",
+    "meta": {
+      "va": 20,
+      "ca": 0.2,
+      "vb": 40.0,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0259",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 20 mL of 0.2 M HCl with 44 mL of 0.1 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 11.795880017455255,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = -0.00625 M; ideal pH = 11.79588. At equivalence pH = 7.",
+    "meta": {
+      "va": 20,
+      "ca": 0.2,
+      "vb": 44.0,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0260",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 20 mL of 0.2 M HCl with 60 mL of 0.1 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 12.397940008678987,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = -0.025 M; ideal pH = 12.39794. At equivalence pH = 7.",
+    "meta": {
+      "va": 20,
+      "ca": 0.2,
+      "vb": 60.0,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0261",
+    "skill": "Neutralization volume",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Find mL of 0.1 M NaOH required to neutralize 25 mL of 0.05 M HCl completely.",
+    "answer": 12.5,
+    "out": "mL",
+    "hint": "HCl and NaOH react in a 1:1 mole ratio.",
+    "steps": "V = 25 × 0.05 ÷ 0.1 = 12.5 mL.",
+    "meta": {
+      "va": 25,
+      "ca": 0.05,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0262",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 25 mL of 0.05 M HCl with 0 mL of 0.1 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 1.301029995662244,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = 0.05 M; ideal pH = 1.30103. At equivalence pH = 7.",
+    "meta": {
+      "va": 25,
+      "ca": 0.05,
+      "vb": 0.0,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0263",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 25 mL of 0.05 M HCl with 6.25 mL of 0.1 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 1.6989700043251614,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = 0.02 M; ideal pH = 1.69897. At equivalence pH = 7.",
+    "meta": {
+      "va": 25,
+      "ca": 0.05,
+      "vb": 6.25,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0264",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 25 mL of 0.05 M HCl with 11.25 mL of 0.1 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 2.4623979975337145,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = 0.0034482759 M; ideal pH = 2.46240. At equivalence pH = 7.",
+    "meta": {
+      "va": 25,
+      "ca": 0.05,
+      "vb": 11.25,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0265",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 25 mL of 0.05 M HCl with 12.5 mL of 0.1 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 7.0,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = 0 M; ideal pH = 7.00000. At equivalence pH = 7.",
+    "meta": {
+      "va": 25,
+      "ca": 0.05,
+      "vb": 12.5,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0266",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 25 mL of 0.05 M HCl with 13.75 mL of 0.1 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 11.508638306583086,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = -0.0032258065 M; ideal pH = 11.50864. At equivalence pH = 7.",
+    "meta": {
+      "va": 25,
+      "ca": 0.05,
+      "vb": 13.750000000000002,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0267",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 25 mL of 0.05 M HCl with 18.75 mL of 0.1 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 12.154901960007024,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = -0.014285714 M; ideal pH = 12.15490. At equivalence pH = 7.",
+    "meta": {
+      "va": 25,
+      "ca": 0.05,
+      "vb": 18.75,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0268",
+    "skill": "Neutralization volume",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Find mL of 0.1 M NaOH required to neutralize 25 mL of 0.1 M HCl completely.",
+    "answer": 25.0,
+    "out": "mL",
+    "hint": "HCl and NaOH react in a 1:1 mole ratio.",
+    "steps": "V = 25 × 0.1 ÷ 0.1 = 25 mL.",
+    "meta": {
+      "va": 25,
+      "ca": 0.1,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0269",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 25 mL of 0.1 M HCl with 0 mL of 0.1 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 0.9999999999995657,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = 0.1 M; ideal pH = 1.00000. At equivalence pH = 7.",
+    "meta": {
+      "va": 25,
+      "ca": 0.1,
+      "vb": 0.0,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0270",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 25 mL of 0.1 M HCl with 12.5 mL of 0.1 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 1.4771212547157537,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = 0.033333333 M; ideal pH = 1.47712. At equivalence pH = 7.",
+    "meta": {
+      "va": 25,
+      "ca": 0.1,
+      "vb": 12.5,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0271",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 25 mL of 0.1 M HCl with 22.5 mL of 0.1 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 2.2787536007960485,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = 0.0052631579 M; ideal pH = 2.27875. At equivalence pH = 7.",
+    "meta": {
+      "va": 25,
+      "ca": 0.1,
+      "vb": 22.5,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0272",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 25 mL of 0.1 M HCl with 25 mL of 0.1 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 7.0,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = 0 M; ideal pH = 7.00000. At equivalence pH = 7.",
+    "meta": {
+      "va": 25,
+      "ca": 0.1,
+      "vb": 25.0,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0273",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 25 mL of 0.1 M HCl with 27.5 mL of 0.1 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 11.677780705457605,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = -0.0047619048 M; ideal pH = 11.67778. At equivalence pH = 7.",
+    "meta": {
+      "va": 25,
+      "ca": 0.1,
+      "vb": 27.500000000000004,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0274",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 25 mL of 0.1 M HCl with 37.5 mL of 0.1 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 12.301029995674838,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = -0.02 M; ideal pH = 12.30103. At equivalence pH = 7.",
+    "meta": {
+      "va": 25,
+      "ca": 0.1,
+      "vb": 37.5,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0275",
+    "skill": "Neutralization volume",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Find mL of 0.05 M NaOH required to neutralize 25 mL of 0.1 M HCl completely.",
+    "answer": 50.0,
+    "out": "mL",
+    "hint": "HCl and NaOH react in a 1:1 mole ratio.",
+    "steps": "V = 25 × 0.1 ÷ 0.05 = 50 mL.",
+    "meta": {
+      "va": 25,
+      "ca": 0.1,
+      "cb": 0.05
+    }
+  },
+  {
+    "id": "PH0276",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 25 mL of 0.1 M HCl with 0 mL of 0.05 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 0.9999999999995657,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = 0.1 M; ideal pH = 1.00000. At equivalence pH = 7.",
+    "meta": {
+      "va": 25,
+      "ca": 0.1,
+      "vb": 0.0,
+      "cb": 0.05
+    }
+  },
+  {
+    "id": "PH0277",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 25 mL of 0.1 M HCl with 25 mL of 0.05 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 1.6020599913210136,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = 0.025 M; ideal pH = 1.60206. At equivalence pH = 7.",
+    "meta": {
+      "va": 25,
+      "ca": 0.1,
+      "vb": 25.0,
+      "cb": 0.05
+    }
+  },
+  {
+    "id": "PH0278",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 25 mL of 0.1 M HCl with 45 mL of 0.05 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 2.4471580310017322,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = 0.0035714286 M; ideal pH = 2.44716. At equivalence pH = 7.",
+    "meta": {
+      "va": 25,
+      "ca": 0.1,
+      "vb": 45.0,
+      "cb": 0.05
+    }
+  },
+  {
+    "id": "PH0279",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 25 mL of 0.1 M HCl with 50 mL of 0.05 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 7.0,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = 0 M; ideal pH = 7.00000. At equivalence pH = 7.",
+    "meta": {
+      "va": 25,
+      "ca": 0.1,
+      "vb": 50.0,
+      "cb": 0.05
+    }
+  },
+  {
+    "id": "PH0280",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 25 mL of 0.1 M HCl with 55 mL of 0.05 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 11.494850022124812,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = -0.003125 M; ideal pH = 11.49485. At equivalence pH = 7.",
+    "meta": {
+      "va": 25,
+      "ca": 0.1,
+      "vb": 55.00000000000001,
+      "cb": 0.05
+    }
+  },
+  {
+    "id": "PH0281",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 25 mL of 0.1 M HCl with 75 mL of 0.05 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 12.096910013035851,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = -0.0125 M; ideal pH = 12.09691. At equivalence pH = 7.",
+    "meta": {
+      "va": 25,
+      "ca": 0.1,
+      "vb": 75.0,
+      "cb": 0.05
+    }
+  },
+  {
+    "id": "PH0282",
+    "skill": "Neutralization volume",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Find mL of 0.1 M NaOH required to neutralize 25 mL of 0.2 M HCl completely.",
+    "answer": 50.0,
+    "out": "mL",
+    "hint": "HCl and NaOH react in a 1:1 mole ratio.",
+    "steps": "V = 25 × 0.2 ÷ 0.1 = 50 mL.",
+    "meta": {
+      "va": 25,
+      "ca": 0.2,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0283",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 25 mL of 0.2 M HCl with 0 mL of 0.1 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 0.6989700043359102,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = 0.2 M; ideal pH = 0.69897. At equivalence pH = 7.",
+    "meta": {
+      "va": 25,
+      "ca": 0.2,
+      "vb": 0.0,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0284",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 25 mL of 0.2 M HCl with 25 mL of 0.1 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 1.301029995662244,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = 0.05 M; ideal pH = 1.30103. At equivalence pH = 7.",
+    "meta": {
+      "va": 25,
+      "ca": 0.2,
+      "vb": 25.0,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0285",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 25 mL of 0.2 M HCl with 45 mL of 0.1 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 2.1461280355931165,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = 0.0071428571 M; ideal pH = 2.14613. At equivalence pH = 7.",
+    "meta": {
+      "va": 25,
+      "ca": 0.2,
+      "vb": 45.0,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0286",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 25 mL of 0.2 M HCl with 50 mL of 0.1 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 7.0,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = 0 M; ideal pH = 7.00000. At equivalence pH = 7.",
+    "meta": {
+      "va": 25,
+      "ca": 0.2,
+      "vb": 50.0,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0287",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 25 mL of 0.2 M HCl with 55 mL of 0.1 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 11.795880017455255,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = -0.00625 M; ideal pH = 11.79588. At equivalence pH = 7.",
+    "meta": {
+      "va": 25,
+      "ca": 0.2,
+      "vb": 55.00000000000001,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0288",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 25 mL of 0.2 M HCl with 75 mL of 0.1 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 12.397940008678987,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = -0.025 M; ideal pH = 12.39794. At equivalence pH = 7.",
+    "meta": {
+      "va": 25,
+      "ca": 0.2,
+      "vb": 75.0,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0289",
+    "skill": "Neutralization volume",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Find mL of 0.1 M NaOH required to neutralize 40 mL of 0.05 M HCl completely.",
+    "answer": 20.0,
+    "out": "mL",
+    "hint": "HCl and NaOH react in a 1:1 mole ratio.",
+    "steps": "V = 40 × 0.05 ÷ 0.1 = 20 mL.",
+    "meta": {
+      "va": 40,
+      "ca": 0.05,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0290",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 40 mL of 0.05 M HCl with 0 mL of 0.1 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 1.301029995662244,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = 0.05 M; ideal pH = 1.30103. At equivalence pH = 7.",
+    "meta": {
+      "va": 40,
+      "ca": 0.05,
+      "vb": 0.0,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0291",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 40 mL of 0.05 M HCl with 10 mL of 0.1 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 1.6989700043251614,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = 0.02 M; ideal pH = 1.69897. At equivalence pH = 7.",
+    "meta": {
+      "va": 40,
+      "ca": 0.05,
+      "vb": 10.0,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0292",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 40 mL of 0.05 M HCl with 18 mL of 0.1 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 2.4623979975337145,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = 0.0034482759 M; ideal pH = 2.46240. At equivalence pH = 7.",
+    "meta": {
+      "va": 40,
+      "ca": 0.05,
+      "vb": 18.0,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0293",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 40 mL of 0.05 M HCl with 20 mL of 0.1 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 7.0,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = 0 M; ideal pH = 7.00000. At equivalence pH = 7.",
+    "meta": {
+      "va": 40,
+      "ca": 0.05,
+      "vb": 20.0,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0294",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 40 mL of 0.05 M HCl with 22 mL of 0.1 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 11.508638306583086,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = -0.0032258065 M; ideal pH = 11.50864. At equivalence pH = 7.",
+    "meta": {
+      "va": 40,
+      "ca": 0.05,
+      "vb": 22.0,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0295",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 40 mL of 0.05 M HCl with 30 mL of 0.1 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 12.154901960007024,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = -0.014285714 M; ideal pH = 12.15490. At equivalence pH = 7.",
+    "meta": {
+      "va": 40,
+      "ca": 0.05,
+      "vb": 30.0,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0296",
+    "skill": "Neutralization volume",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Find mL of 0.1 M NaOH required to neutralize 40 mL of 0.1 M HCl completely.",
+    "answer": 40.0,
+    "out": "mL",
+    "hint": "HCl and NaOH react in a 1:1 mole ratio.",
+    "steps": "V = 40 × 0.1 ÷ 0.1 = 40 mL.",
+    "meta": {
+      "va": 40,
+      "ca": 0.1,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0297",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 40 mL of 0.1 M HCl with 0 mL of 0.1 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 0.9999999999995657,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = 0.1 M; ideal pH = 1.00000. At equivalence pH = 7.",
+    "meta": {
+      "va": 40,
+      "ca": 0.1,
+      "vb": 0.0,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0298",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 40 mL of 0.1 M HCl with 20 mL of 0.1 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 1.4771212547157537,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = 0.033333333 M; ideal pH = 1.47712. At equivalence pH = 7.",
+    "meta": {
+      "va": 40,
+      "ca": 0.1,
+      "vb": 20.0,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0299",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 40 mL of 0.1 M HCl with 36 mL of 0.1 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 2.2787536007960485,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = 0.0052631579 M; ideal pH = 2.27875. At equivalence pH = 7.",
+    "meta": {
+      "va": 40,
+      "ca": 0.1,
+      "vb": 36.0,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0300",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 40 mL of 0.1 M HCl with 40 mL of 0.1 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 7.0,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = 0 M; ideal pH = 7.00000. At equivalence pH = 7.",
+    "meta": {
+      "va": 40,
+      "ca": 0.1,
+      "vb": 40.0,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0301",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 40 mL of 0.1 M HCl with 44 mL of 0.1 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 11.677780705457605,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = -0.0047619048 M; ideal pH = 11.67778. At equivalence pH = 7.",
+    "meta": {
+      "va": 40,
+      "ca": 0.1,
+      "vb": 44.0,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0302",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 40 mL of 0.1 M HCl with 60 mL of 0.1 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 12.301029995674838,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = -0.02 M; ideal pH = 12.30103. At equivalence pH = 7.",
+    "meta": {
+      "va": 40,
+      "ca": 0.1,
+      "vb": 60.0,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0303",
+    "skill": "Neutralization volume",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Find mL of 0.05 M NaOH required to neutralize 40 mL of 0.1 M HCl completely.",
+    "answer": 80.0,
+    "out": "mL",
+    "hint": "HCl and NaOH react in a 1:1 mole ratio.",
+    "steps": "V = 40 × 0.1 ÷ 0.05 = 80 mL.",
+    "meta": {
+      "va": 40,
+      "ca": 0.1,
+      "cb": 0.05
+    }
+  },
+  {
+    "id": "PH0304",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 40 mL of 0.1 M HCl with 0 mL of 0.05 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 0.9999999999995657,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = 0.1 M; ideal pH = 1.00000. At equivalence pH = 7.",
+    "meta": {
+      "va": 40,
+      "ca": 0.1,
+      "vb": 0.0,
+      "cb": 0.05
+    }
+  },
+  {
+    "id": "PH0305",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 40 mL of 0.1 M HCl with 40 mL of 0.05 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 1.6020599913210136,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = 0.025 M; ideal pH = 1.60206. At equivalence pH = 7.",
+    "meta": {
+      "va": 40,
+      "ca": 0.1,
+      "vb": 40.0,
+      "cb": 0.05
+    }
+  },
+  {
+    "id": "PH0306",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 40 mL of 0.1 M HCl with 72 mL of 0.05 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 2.4471580310017322,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = 0.0035714286 M; ideal pH = 2.44716. At equivalence pH = 7.",
+    "meta": {
+      "va": 40,
+      "ca": 0.1,
+      "vb": 72.0,
+      "cb": 0.05
+    }
+  },
+  {
+    "id": "PH0307",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 40 mL of 0.1 M HCl with 80 mL of 0.05 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 7.0,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = 0 M; ideal pH = 7.00000. At equivalence pH = 7.",
+    "meta": {
+      "va": 40,
+      "ca": 0.1,
+      "vb": 80.0,
+      "cb": 0.05
+    }
+  },
+  {
+    "id": "PH0308",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 40 mL of 0.1 M HCl with 88 mL of 0.05 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 11.494850022124812,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = -0.003125 M; ideal pH = 11.49485. At equivalence pH = 7.",
+    "meta": {
+      "va": 40,
+      "ca": 0.1,
+      "vb": 88.0,
+      "cb": 0.05
+    }
+  },
+  {
+    "id": "PH0309",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 40 mL of 0.1 M HCl with 120 mL of 0.05 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 12.096910013035851,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = -0.0125 M; ideal pH = 12.09691. At equivalence pH = 7.",
+    "meta": {
+      "va": 40,
+      "ca": 0.1,
+      "vb": 120.0,
+      "cb": 0.05
+    }
+  },
+  {
+    "id": "PH0310",
+    "skill": "Neutralization volume",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Find mL of 0.1 M NaOH required to neutralize 40 mL of 0.2 M HCl completely.",
+    "answer": 80.0,
+    "out": "mL",
+    "hint": "HCl and NaOH react in a 1:1 mole ratio.",
+    "steps": "V = 40 × 0.2 ÷ 0.1 = 80 mL.",
+    "meta": {
+      "va": 40,
+      "ca": 0.2,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0311",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 40 mL of 0.2 M HCl with 0 mL of 0.1 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 0.6989700043359102,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = 0.2 M; ideal pH = 0.69897. At equivalence pH = 7.",
+    "meta": {
+      "va": 40,
+      "ca": 0.2,
+      "vb": 0.0,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0312",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 40 mL of 0.2 M HCl with 40 mL of 0.1 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 1.301029995662244,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = 0.05 M; ideal pH = 1.30103. At equivalence pH = 7.",
+    "meta": {
+      "va": 40,
+      "ca": 0.2,
+      "vb": 40.0,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0313",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 40 mL of 0.2 M HCl with 72 mL of 0.1 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 2.1461280355931165,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = 0.0071428571 M; ideal pH = 2.14613. At equivalence pH = 7.",
+    "meta": {
+      "va": 40,
+      "ca": 0.2,
+      "vb": 72.0,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0314",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 40 mL of 0.2 M HCl with 80 mL of 0.1 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 7.0,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = 0 M; ideal pH = 7.00000. At equivalence pH = 7.",
+    "meta": {
+      "va": 40,
+      "ca": 0.2,
+      "vb": 80.0,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0315",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 40 mL of 0.2 M HCl with 88 mL of 0.1 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 11.795880017455255,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = -0.00625 M; ideal pH = 11.79588. At equivalence pH = 7.",
+    "meta": {
+      "va": 40,
+      "ca": 0.2,
+      "vb": 88.0,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0316",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 40 mL of 0.2 M HCl with 120 mL of 0.1 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 12.397940008678987,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = -0.025 M; ideal pH = 12.39794. At equivalence pH = 7.",
+    "meta": {
+      "va": 40,
+      "ca": 0.2,
+      "vb": 120.0,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0317",
+    "skill": "Neutralization volume",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Find mL of 0.1 M NaOH required to neutralize 50 mL of 0.05 M HCl completely.",
+    "answer": 25.0,
+    "out": "mL",
+    "hint": "HCl and NaOH react in a 1:1 mole ratio.",
+    "steps": "V = 50 × 0.05 ÷ 0.1 = 25 mL.",
+    "meta": {
+      "va": 50,
+      "ca": 0.05,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0318",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 50 mL of 0.05 M HCl with 0 mL of 0.1 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 1.301029995662244,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = 0.05 M; ideal pH = 1.30103. At equivalence pH = 7.",
+    "meta": {
+      "va": 50,
+      "ca": 0.05,
+      "vb": 0.0,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0319",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 50 mL of 0.05 M HCl with 12.5 mL of 0.1 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 1.6989700043251614,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = 0.02 M; ideal pH = 1.69897. At equivalence pH = 7.",
+    "meta": {
+      "va": 50,
+      "ca": 0.05,
+      "vb": 12.5,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0320",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 50 mL of 0.05 M HCl with 22.5 mL of 0.1 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 2.4623979975337145,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = 0.0034482759 M; ideal pH = 2.46240. At equivalence pH = 7.",
+    "meta": {
+      "va": 50,
+      "ca": 0.05,
+      "vb": 22.5,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0321",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 50 mL of 0.05 M HCl with 25 mL of 0.1 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 7.0,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = 0 M; ideal pH = 7.00000. At equivalence pH = 7.",
+    "meta": {
+      "va": 50,
+      "ca": 0.05,
+      "vb": 25.0,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0322",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 50 mL of 0.05 M HCl with 27.5 mL of 0.1 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 11.508638306583086,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = -0.0032258065 M; ideal pH = 11.50864. At equivalence pH = 7.",
+    "meta": {
+      "va": 50,
+      "ca": 0.05,
+      "vb": 27.500000000000004,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0323",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 50 mL of 0.05 M HCl with 37.5 mL of 0.1 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 12.154901960007024,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = -0.014285714 M; ideal pH = 12.15490. At equivalence pH = 7.",
+    "meta": {
+      "va": 50,
+      "ca": 0.05,
+      "vb": 37.5,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0324",
+    "skill": "Neutralization volume",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Find mL of 0.1 M NaOH required to neutralize 50 mL of 0.1 M HCl completely.",
+    "answer": 50.0,
+    "out": "mL",
+    "hint": "HCl and NaOH react in a 1:1 mole ratio.",
+    "steps": "V = 50 × 0.1 ÷ 0.1 = 50 mL.",
+    "meta": {
+      "va": 50,
+      "ca": 0.1,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0325",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 50 mL of 0.1 M HCl with 0 mL of 0.1 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 0.9999999999995657,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = 0.1 M; ideal pH = 1.00000. At equivalence pH = 7.",
+    "meta": {
+      "va": 50,
+      "ca": 0.1,
+      "vb": 0.0,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0326",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 50 mL of 0.1 M HCl with 25 mL of 0.1 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 1.4771212547157537,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = 0.033333333 M; ideal pH = 1.47712. At equivalence pH = 7.",
+    "meta": {
+      "va": 50,
+      "ca": 0.1,
+      "vb": 25.0,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0327",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 50 mL of 0.1 M HCl with 45 mL of 0.1 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 2.2787536007960485,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = 0.0052631579 M; ideal pH = 2.27875. At equivalence pH = 7.",
+    "meta": {
+      "va": 50,
+      "ca": 0.1,
+      "vb": 45.0,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0328",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 50 mL of 0.1 M HCl with 50 mL of 0.1 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 7.0,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = 0 M; ideal pH = 7.00000. At equivalence pH = 7.",
+    "meta": {
+      "va": 50,
+      "ca": 0.1,
+      "vb": 50.0,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0329",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 50 mL of 0.1 M HCl with 55 mL of 0.1 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 11.677780705457605,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = -0.0047619048 M; ideal pH = 11.67778. At equivalence pH = 7.",
+    "meta": {
+      "va": 50,
+      "ca": 0.1,
+      "vb": 55.00000000000001,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0330",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 50 mL of 0.1 M HCl with 75 mL of 0.1 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 12.301029995674838,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = -0.02 M; ideal pH = 12.30103. At equivalence pH = 7.",
+    "meta": {
+      "va": 50,
+      "ca": 0.1,
+      "vb": 75.0,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0331",
+    "skill": "Neutralization volume",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Find mL of 0.05 M NaOH required to neutralize 50 mL of 0.1 M HCl completely.",
+    "answer": 100.0,
+    "out": "mL",
+    "hint": "HCl and NaOH react in a 1:1 mole ratio.",
+    "steps": "V = 50 × 0.1 ÷ 0.05 = 100 mL.",
+    "meta": {
+      "va": 50,
+      "ca": 0.1,
+      "cb": 0.05
+    }
+  },
+  {
+    "id": "PH0332",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 50 mL of 0.1 M HCl with 0 mL of 0.05 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 0.9999999999995657,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = 0.1 M; ideal pH = 1.00000. At equivalence pH = 7.",
+    "meta": {
+      "va": 50,
+      "ca": 0.1,
+      "vb": 0.0,
+      "cb": 0.05
+    }
+  },
+  {
+    "id": "PH0333",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 50 mL of 0.1 M HCl with 50 mL of 0.05 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 1.6020599913210136,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = 0.025 M; ideal pH = 1.60206. At equivalence pH = 7.",
+    "meta": {
+      "va": 50,
+      "ca": 0.1,
+      "vb": 50.0,
+      "cb": 0.05
+    }
+  },
+  {
+    "id": "PH0334",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 50 mL of 0.1 M HCl with 90 mL of 0.05 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 2.4471580310017322,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = 0.0035714286 M; ideal pH = 2.44716. At equivalence pH = 7.",
+    "meta": {
+      "va": 50,
+      "ca": 0.1,
+      "vb": 90.0,
+      "cb": 0.05
+    }
+  },
+  {
+    "id": "PH0335",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 50 mL of 0.1 M HCl with 100 mL of 0.05 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 7.0,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = 0 M; ideal pH = 7.00000. At equivalence pH = 7.",
+    "meta": {
+      "va": 50,
+      "ca": 0.1,
+      "vb": 100.0,
+      "cb": 0.05
+    }
+  },
+  {
+    "id": "PH0336",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 50 mL of 0.1 M HCl with 110 mL of 0.05 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 11.494850022124812,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = -0.003125 M; ideal pH = 11.49485. At equivalence pH = 7.",
+    "meta": {
+      "va": 50,
+      "ca": 0.1,
+      "vb": 110.00000000000001,
+      "cb": 0.05
+    }
+  },
+  {
+    "id": "PH0337",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 50 mL of 0.1 M HCl with 150 mL of 0.05 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 12.096910013035851,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = -0.0125 M; ideal pH = 12.09691. At equivalence pH = 7.",
+    "meta": {
+      "va": 50,
+      "ca": 0.1,
+      "vb": 150.0,
+      "cb": 0.05
+    }
+  },
+  {
+    "id": "PH0338",
+    "skill": "Neutralization volume",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Find mL of 0.1 M NaOH required to neutralize 50 mL of 0.2 M HCl completely.",
+    "answer": 100.0,
+    "out": "mL",
+    "hint": "HCl and NaOH react in a 1:1 mole ratio.",
+    "steps": "V = 50 × 0.2 ÷ 0.1 = 100 mL.",
+    "meta": {
+      "va": 50,
+      "ca": 0.2,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0339",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 50 mL of 0.2 M HCl with 0 mL of 0.1 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 0.6989700043359102,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = 0.2 M; ideal pH = 0.69897. At equivalence pH = 7.",
+    "meta": {
+      "va": 50,
+      "ca": 0.2,
+      "vb": 0.0,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0340",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 50 mL of 0.2 M HCl with 50 mL of 0.1 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 1.301029995662244,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = 0.05 M; ideal pH = 1.30103. At equivalence pH = 7.",
+    "meta": {
+      "va": 50,
+      "ca": 0.2,
+      "vb": 50.0,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0341",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 50 mL of 0.2 M HCl with 90 mL of 0.1 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 2.1461280355931165,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = 0.0071428571 M; ideal pH = 2.14613. At equivalence pH = 7.",
+    "meta": {
+      "va": 50,
+      "ca": 0.2,
+      "vb": 90.0,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0342",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 50 mL of 0.2 M HCl with 100 mL of 0.1 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 7.0,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = 0 M; ideal pH = 7.00000. At equivalence pH = 7.",
+    "meta": {
+      "va": 50,
+      "ca": 0.2,
+      "vb": 100.0,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0343",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 50 mL of 0.2 M HCl with 110 mL of 0.1 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 11.795880017455255,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = -0.00625 M; ideal pH = 11.79588. At equivalence pH = 7.",
+    "meta": {
+      "va": 50,
+      "ca": 0.2,
+      "vb": 110.00000000000001,
+      "cb": 0.1
+    }
+  },
+  {
+    "id": "PH0344",
+    "skill": "Titration pH",
+    "level": 3,
+    "formula": "Acid–base chemistry · 25 °C",
+    "prompt": "Mix 50 mL of 0.2 M HCl with 150 mL of 0.1 M NaOH at 25 °C. Assume ideal solutions and additive volumes. Calculate pH.",
+    "answer": 12.397940008678987,
+    "out": "pH",
+    "hint": "Subtract acid and base moles, divide excess by total volume, then calculate pH or pOH.",
+    "steps": "Net acid equivalents = -0.025 M; ideal pH = 12.39794. At equivalence pH = 7.",
+    "meta": {
+      "va": 50,
+      "ca": 0.2,
+      "vb": 150.0,
+      "cb": 0.1
+    }
+  }
+]

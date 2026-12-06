@@ -1,0 +1,5918 @@
+[
+  {
+    "id": "R001",
+    "level": 1,
+    "kind": "Synthesis",
+    "l": [
+      "H2",
+      "O2"
+    ],
+    "r": [
+      "H2O"
+    ],
+    "counts": [
+      {
+        "H": 2
+      },
+      {
+        "O": 2
+      },
+      {
+        "H": 2,
+        "O": 1
+      }
+    ],
+    "elements": [
+      "H",
+      "O"
+    ],
+    "answer": [
+      2,
+      1,
+      2
+    ],
+    "note": "Idealized molecular equation. Physical states, catalysts, reaction conditions and competing products are omitted; symbolic practice only."
+  },
+  {
+    "id": "R002",
+    "level": 1,
+    "kind": "Synthesis",
+    "l": [
+      "N2",
+      "H2"
+    ],
+    "r": [
+      "NH3"
+    ],
+    "counts": [
+      {
+        "N": 2
+      },
+      {
+        "H": 2
+      },
+      {
+        "N": 1,
+        "H": 3
+      }
+    ],
+    "elements": [
+      "H",
+      "N"
+    ],
+    "answer": [
+      1,
+      3,
+      2
+    ],
+    "note": "Idealized molecular equation. Physical states, catalysts, reaction conditions and competing products are omitted; symbolic practice only."
+  },
+  {
+    "id": "R003",
+    "level": 1,
+    "kind": "Synthesis",
+    "l": [
+      "Na",
+      "Cl2"
+    ],
+    "r": [
+      "NaCl"
+    ],
+    "counts": [
+      {
+        "Na": 1
+      },
+      {
+        "Cl": 2
+      },
+      {
+        "Na": 1,
+        "Cl": 1
+      }
+    ],
+    "elements": [
+      "Cl",
+      "Na"
+    ],
+    "answer": [
+      2,
+      1,
+      2
+    ],
+    "note": "Idealized molecular equation. Physical states, catalysts, reaction conditions and competing products are omitted; symbolic practice only."
+  },
+  {
+    "id": "R004",
+    "level": 1,
+    "kind": "Synthesis",
+    "l": [
+      "Mg",
+      "O2"
+    ],
+    "r": [
+      "MgO"
+    ],
+    "counts": [
+      {
+        "Mg": 1
+      },
+      {
+        "O": 2
+      },
+      {
+        "Mg": 1,
+        "O": 1
+      }
+    ],
+    "elements": [
+      "Mg",
+      "O"
+    ],
+    "answer": [
+      2,
+      1,
+      2
+    ],
+    "note": "Idealized molecular equation. Physical states, catalysts, reaction conditions and competing products are omitted; symbolic practice only."
+  },
+  {
+    "id": "R005",
+    "level": 1,
+    "kind": "Synthesis",
+    "l": [
+      "Al",
+      "O2"
+    ],
+    "r": [
+      "Al2O3"
+    ],
+    "counts": [
+      {
+        "Al": 1
+      },
+      {
+        "O": 2
+      },
+      {
+        "Al": 2,
+        "O": 3
+      }
+    ],
+    "elements": [
+      "Al",
+      "O"
+    ],
+    "answer": [
+      4,
+      3,
+      2
+    ],
+    "note": "Idealized molecular equation. Physical states, catalysts, reaction conditions and competing products are omitted; symbolic practice only."
+  },
+  {
+    "id": "R006",
+    "level": 1,
+    "kind": "Synthesis",
+    "l": [
+      "Fe",
+      "O2"
+    ],
+    "r": [
+      "Fe2O3"
+    ],
+    "counts": [
+      {
+        "Fe": 1
+      },
+      {
+        "O": 2
+      },
+      {
+        "Fe": 2,
+        "O": 3
+      }
+    ],
+    "elements": [
+      "Fe",
+      "O"
+    ],
+    "answer": [
+      4,
+      3,
+      2
+    ],
+    "note": "Idealized molecular equation. Physical states, catalysts, reaction conditions and competing products are omitted; symbolic practice only."
+  },
+  {
+    "id": "R007",
+    "level": 1,
+    "kind": "Synthesis",
+    "l": [
+      "Ca",
+      "O2"
+    ],
+    "r": [
+      "CaO"
+    ],
+    "counts": [
+      {
+        "Ca": 1
+      },
+      {
+        "O": 2
+      },
+      {
+        "Ca": 1,
+        "O": 1
+      }
+    ],
+    "elements": [
+      "Ca",
+      "O"
+    ],
+    "answer": [
+      2,
+      1,
+      2
+    ],
+    "note": "Idealized molecular equation. Physical states, catalysts, reaction conditions and competing products are omitted; symbolic practice only."
+  },
+  {
+    "id": "R008",
+    "level": 1,
+    "kind": "Synthesis",
+    "l": [
+      "H2",
+      "Cl2"
+    ],
+    "r": [
+      "HCl"
+    ],
+    "counts": [
+      {
+        "H": 2
+      },
+      {
+        "Cl": 2
+      },
+      {
+        "H": 1,
+        "Cl": 1
+      }
+    ],
+    "elements": [
+      "Cl",
+      "H"
+    ],
+    "answer": [
+      1,
+      1,
+      2
+    ],
+    "note": "Idealized molecular equation. Physical states, catalysts, reaction conditions and competing products are omitted; symbolic practice only."
+  },
+  {
+    "id": "R009",
+    "level": 1,
+    "kind": "Synthesis",
+    "l": [
+      "C",
+      "O2"
+    ],
+    "r": [
+      "CO2"
+    ],
+    "counts": [
+      {
+        "C": 1
+      },
+      {
+        "O": 2
+      },
+      {
+        "C": 1,
+        "O": 2
+      }
+    ],
+    "elements": [
+      "C",
+      "O"
+    ],
+    "answer": [
+      1,
+      1,
+      1
+    ],
+    "note": "Idealized molecular equation. Physical states, catalysts, reaction conditions and competing products are omitted; symbolic practice only. This is an already-balanced recognition exercise."
+  },
+  {
+    "id": "R010",
+    "level": 1,
+    "kind": "Synthesis",
+    "l": [
+      "S",
+      "O2"
+    ],
+    "r": [
+      "SO2"
+    ],
+    "counts": [
+      {
+        "S": 1
+      },
+      {
+        "O": 2
+      },
+      {
+        "S": 1,
+        "O": 2
+      }
+    ],
+    "elements": [
+      "O",
+      "S"
+    ],
+    "answer": [
+      1,
+      1,
+      1
+    ],
+    "note": "Idealized molecular equation. Physical states, catalysts, reaction conditions and competing products are omitted; symbolic practice only. This is an already-balanced recognition exercise."
+  },
+  {
+    "id": "R011",
+    "level": 1,
+    "kind": "Synthesis",
+    "l": [
+      "CO",
+      "O2"
+    ],
+    "r": [
+      "CO2"
+    ],
+    "counts": [
+      {
+        "C": 1,
+        "O": 1
+      },
+      {
+        "O": 2
+      },
+      {
+        "C": 1,
+        "O": 2
+      }
+    ],
+    "elements": [
+      "C",
+      "O"
+    ],
+    "answer": [
+      2,
+      1,
+      2
+    ],
+    "note": "Idealized molecular equation. Physical states, catalysts, reaction conditions and competing products are omitted; symbolic practice only."
+  },
+  {
+    "id": "R012",
+    "level": 1,
+    "kind": "Synthesis",
+    "l": [
+      "SO2",
+      "O2"
+    ],
+    "r": [
+      "SO3"
+    ],
+    "counts": [
+      {
+        "S": 1,
+        "O": 2
+      },
+      {
+        "O": 2
+      },
+      {
+        "S": 1,
+        "O": 3
+      }
+    ],
+    "elements": [
+      "O",
+      "S"
+    ],
+    "answer": [
+      2,
+      1,
+      2
+    ],
+    "note": "Idealized molecular equation. Physical states, catalysts, reaction conditions and competing products are omitted; symbolic practice only."
+  },
+  {
+    "id": "R013",
+    "level": 1,
+    "kind": "Synthesis",
+    "l": [
+      "P4",
+      "O2"
+    ],
+    "r": [
+      "P4O10"
+    ],
+    "counts": [
+      {
+        "P": 4
+      },
+      {
+        "O": 2
+      },
+      {
+        "P": 4,
+        "O": 10
+      }
+    ],
+    "elements": [
+      "O",
+      "P"
+    ],
+    "answer": [
+      1,
+      5,
+      1
+    ],
+    "note": "Idealized molecular equation. Physical states, catalysts, reaction conditions and competing products are omitted; symbolic practice only."
+  },
+  {
+    "id": "R014",
+    "level": 1,
+    "kind": "Synthesis",
+    "l": [
+      "H2",
+      "Br2"
+    ],
+    "r": [
+      "HBr"
+    ],
+    "counts": [
+      {
+        "H": 2
+      },
+      {
+        "Br": 2
+      },
+      {
+        "H": 1,
+        "Br": 1
+      }
+    ],
+    "elements": [
+      "Br",
+      "H"
+    ],
+    "answer": [
+      1,
+      1,
+      2
+    ],
+    "note": "Idealized molecular equation. Physical states, catalysts, reaction conditions and competing products are omitted; symbolic practice only."
+  },
+  {
+    "id": "R015",
+    "level": 1,
+    "kind": "Synthesis",
+    "l": [
+      "Li",
+      "N2"
+    ],
+    "r": [
+      "Li3N"
+    ],
+    "counts": [
+      {
+        "Li": 1
+      },
+      {
+        "N": 2
+      },
+      {
+        "Li": 3,
+        "N": 1
+      }
+    ],
+    "elements": [
+      "Li",
+      "N"
+    ],
+    "answer": [
+      6,
+      1,
+      2
+    ],
+    "note": "Idealized molecular equation. Physical states, catalysts, reaction conditions and competing products are omitted; symbolic practice only."
+  },
+  {
+    "id": "R016",
+    "level": 1,
+    "kind": "Synthesis",
+    "l": [
+      "Mg",
+      "N2"
+    ],
+    "r": [
+      "Mg3N2"
+    ],
+    "counts": [
+      {
+        "Mg": 1
+      },
+      {
+        "N": 2
+      },
+      {
+        "Mg": 3,
+        "N": 2
+      }
+    ],
+    "elements": [
+      "Mg",
+      "N"
+    ],
+    "answer": [
+      3,
+      1,
+      1
+    ],
+    "note": "Idealized molecular equation. Physical states, catalysts, reaction conditions and competing products are omitted; symbolic practice only."
+  },
+  {
+    "id": "R017",
+    "level": 1,
+    "kind": "Synthesis",
+    "l": [
+      "Al",
+      "Cl2"
+    ],
+    "r": [
+      "AlCl3"
+    ],
+    "counts": [
+      {
+        "Al": 1
+      },
+      {
+        "Cl": 2
+      },
+      {
+        "Al": 1,
+        "Cl": 3
+      }
+    ],
+    "elements": [
+      "Al",
+      "Cl"
+    ],
+    "answer": [
+      2,
+      3,
+      2
+    ],
+    "note": "Idealized molecular equation. Physical states, catalysts, reaction conditions and competing products are omitted; symbolic practice only."
+  },
+  {
+    "id": "R018",
+    "level": 1,
+    "kind": "Synthesis",
+    "l": [
+      "Fe",
+      "Cl2"
+    ],
+    "r": [
+      "FeCl3"
+    ],
+    "counts": [
+      {
+        "Fe": 1
+      },
+      {
+        "Cl": 2
+      },
+      {
+        "Fe": 1,
+        "Cl": 3
+      }
+    ],
+    "elements": [
+      "Cl",
+      "Fe"
+    ],
+    "answer": [
+      2,
+      3,
+      2
+    ],
+    "note": "Idealized molecular equation. Physical states, catalysts, reaction conditions and competing products are omitted; symbolic practice only."
+  },
+  {
+    "id": "R019",
+    "level": 1,
+    "kind": "Synthesis",
+    "l": [
+      "Cu",
+      "O2"
+    ],
+    "r": [
+      "CuO"
+    ],
+    "counts": [
+      {
+        "Cu": 1
+      },
+      {
+        "O": 2
+      },
+      {
+        "Cu": 1,
+        "O": 1
+      }
+    ],
+    "elements": [
+      "Cu",
+      "O"
+    ],
+    "answer": [
+      2,
+      1,
+      2
+    ],
+    "note": "Idealized molecular equation. Physical states, catalysts, reaction conditions and competing products are omitted; symbolic practice only."
+  },
+  {
+    "id": "R020",
+    "level": 1,
+    "kind": "Synthesis",
+    "l": [
+      "Zn",
+      "O2"
+    ],
+    "r": [
+      "ZnO"
+    ],
+    "counts": [
+      {
+        "Zn": 1
+      },
+      {
+        "O": 2
+      },
+      {
+        "Zn": 1,
+        "O": 1
+      }
+    ],
+    "elements": [
+      "O",
+      "Zn"
+    ],
+    "answer": [
+      2,
+      1,
+      2
+    ],
+    "note": "Idealized molecular equation. Physical states, catalysts, reaction conditions and competing products are omitted; symbolic practice only."
+  },
+  {
+    "id": "R021",
+    "level": 1,
+    "kind": "Synthesis",
+    "l": [
+      "Na",
+      "S"
+    ],
+    "r": [
+      "Na2S"
+    ],
+    "counts": [
+      {
+        "Na": 1
+      },
+      {
+        "S": 1
+      },
+      {
+        "Na": 2,
+        "S": 1
+      }
+    ],
+    "elements": [
+      "Na",
+      "S"
+    ],
+    "answer": [
+      2,
+      1,
+      1
+    ],
+    "note": "Idealized molecular equation. Physical states, catalysts, reaction conditions and competing products are omitted; symbolic practice only."
+  },
+  {
+    "id": "R022",
+    "level": 1,
+    "kind": "Synthesis",
+    "l": [
+      "Ca",
+      "Cl2"
+    ],
+    "r": [
+      "CaCl2"
+    ],
+    "counts": [
+      {
+        "Ca": 1
+      },
+      {
+        "Cl": 2
+      },
+      {
+        "Ca": 1,
+        "Cl": 2
+      }
+    ],
+    "elements": [
+      "Ca",
+      "Cl"
+    ],
+    "answer": [
+      1,
+      1,
+      1
+    ],
+    "note": "Idealized molecular equation. Physical states, catalysts, reaction conditions and competing products are omitted; symbolic practice only. This is an already-balanced recognition exercise."
+  },
+  {
+    "id": "R023",
+    "level": 1,
+    "kind": "Decomposition",
+    "l": [
+      "H2O"
+    ],
+    "r": [
+      "H2",
+      "O2"
+    ],
+    "counts": [
+      {
+        "H": 2,
+        "O": 1
+      },
+      {
+        "H": 2
+      },
+      {
+        "O": 2
+      }
+    ],
+    "elements": [
+      "H",
+      "O"
+    ],
+    "answer": [
+      2,
+      2,
+      1
+    ],
+    "note": "Idealized molecular equation. Physical states, catalysts, reaction conditions and competing products are omitted; symbolic practice only."
+  },
+  {
+    "id": "R024",
+    "level": 1,
+    "kind": "Decomposition",
+    "l": [
+      "H2O2"
+    ],
+    "r": [
+      "H2O",
+      "O2"
+    ],
+    "counts": [
+      {
+        "H": 2,
+        "O": 2
+      },
+      {
+        "H": 2,
+        "O": 1
+      },
+      {
+        "O": 2
+      }
+    ],
+    "elements": [
+      "H",
+      "O"
+    ],
+    "answer": [
+      2,
+      2,
+      1
+    ],
+    "note": "Idealized molecular equation. Physical states, catalysts, reaction conditions and competing products are omitted; symbolic practice only."
+  },
+  {
+    "id": "R025",
+    "level": 1,
+    "kind": "Decomposition",
+    "l": [
+      "KClO3"
+    ],
+    "r": [
+      "KCl",
+      "O2"
+    ],
+    "counts": [
+      {
+        "K": 1,
+        "Cl": 1,
+        "O": 3
+      },
+      {
+        "K": 1,
+        "Cl": 1
+      },
+      {
+        "O": 2
+      }
+    ],
+    "elements": [
+      "Cl",
+      "K",
+      "O"
+    ],
+    "answer": [
+      2,
+      2,
+      3
+    ],
+    "note": "Idealized molecular equation. Physical states, catalysts, reaction conditions and competing products are omitted; symbolic practice only."
+  },
+  {
+    "id": "R026",
+    "level": 1,
+    "kind": "Decomposition",
+    "l": [
+      "CaCO3"
+    ],
+    "r": [
+      "CaO",
+      "CO2"
+    ],
+    "counts": [
+      {
+        "Ca": 1,
+        "C": 1,
+        "O": 3
+      },
+      {
+        "Ca": 1,
+        "O": 1
+      },
+      {
+        "C": 1,
+        "O": 2
+      }
+    ],
+    "elements": [
+      "C",
+      "Ca",
+      "O"
+    ],
+    "answer": [
+      1,
+      1,
+      1
+    ],
+    "note": "Idealized molecular equation. Physical states, catalysts, reaction conditions and competing products are omitted; symbolic practice only. This is an already-balanced recognition exercise."
+  },
+  {
+    "id": "R027",
+    "level": 1,
+    "kind": "Decomposition",
+    "l": [
+      "HgO"
+    ],
+    "r": [
+      "Hg",
+      "O2"
+    ],
+    "counts": [
+      {
+        "Hg": 1,
+        "O": 1
+      },
+      {
+        "Hg": 1
+      },
+      {
+        "O": 2
+      }
+    ],
+    "elements": [
+      "Hg",
+      "O"
+    ],
+    "answer": [
+      2,
+      2,
+      1
+    ],
+    "note": "Idealized molecular equation. Physical states, catalysts, reaction conditions and competing products are omitted; symbolic practice only."
+  },
+  {
+    "id": "R028",
+    "level": 1,
+    "kind": "Decomposition",
+    "l": [
+      "Ag2O"
+    ],
+    "r": [
+      "Ag",
+      "O2"
+    ],
+    "counts": [
+      {
+        "Ag": 2,
+        "O": 1
+      },
+      {
+        "Ag": 1
+      },
+      {
+        "O": 2
+      }
+    ],
+    "elements": [
+      "Ag",
+      "O"
+    ],
+    "answer": [
+      2,
+      4,
+      1
+    ],
+    "note": "Idealized molecular equation. Physical states, catalysts, reaction conditions and competing products are omitted; symbolic practice only."
+  },
+  {
+    "id": "R029",
+    "level": 1,
+    "kind": "Decomposition",
+    "l": [
+      "NaHCO3"
+    ],
+    "r": [
+      "Na2CO3",
+      "CO2",
+      "H2O"
+    ],
+    "counts": [
+      {
+        "Na": 1,
+        "H": 1,
+        "C": 1,
+        "O": 3
+      },
+      {
+        "Na": 2,
+        "C": 1,
+        "O": 3
+      },
+      {
+        "C": 1,
+        "O": 2
+      },
+      {
+        "H": 2,
+        "O": 1
+      }
+    ],
+    "elements": [
+      "C",
+      "H",
+      "Na",
+      "O"
+    ],
+    "answer": [
+      2,
+      1,
+      1,
+      1
+    ],
+    "note": "Idealized molecular equation. Physical states, catalysts, reaction conditions and competing products are omitted; symbolic practice only."
+  },
+  {
+    "id": "R030",
+    "level": 1,
+    "kind": "Decomposition",
+    "l": [
+      "NH4Cl"
+    ],
+    "r": [
+      "NH3",
+      "HCl"
+    ],
+    "counts": [
+      {
+        "N": 1,
+        "H": 4,
+        "Cl": 1
+      },
+      {
+        "N": 1,
+        "H": 3
+      },
+      {
+        "H": 1,
+        "Cl": 1
+      }
+    ],
+    "elements": [
+      "Cl",
+      "H",
+      "N"
+    ],
+    "answer": [
+      1,
+      1,
+      1
+    ],
+    "note": "Idealized molecular equation. Physical states, catalysts, reaction conditions and competing products are omitted; symbolic practice only. This is an already-balanced recognition exercise."
+  },
+  {
+    "id": "R031",
+    "level": 1,
+    "kind": "Decomposition",
+    "l": [
+      "CuCO3"
+    ],
+    "r": [
+      "CuO",
+      "CO2"
+    ],
+    "counts": [
+      {
+        "Cu": 1,
+        "C": 1,
+        "O": 3
+      },
+      {
+        "Cu": 1,
+        "O": 1
+      },
+      {
+        "C": 1,
+        "O": 2
+      }
+    ],
+    "elements": [
+      "C",
+      "Cu",
+      "O"
+    ],
+    "answer": [
+      1,
+      1,
+      1
+    ],
+    "note": "Idealized molecular equation. Physical states, catalysts, reaction conditions and competing products are omitted; symbolic practice only. This is an already-balanced recognition exercise."
+  },
+  {
+    "id": "R032",
+    "level": 1,
+    "kind": "Decomposition",
+    "l": [
+      "MgCO3"
+    ],
+    "r": [
+      "MgO",
+      "CO2"
+    ],
+    "counts": [
+      {
+        "Mg": 1,
+        "C": 1,
+        "O": 3
+      },
+      {
+        "Mg": 1,
+        "O": 1
+      },
+      {
+        "C": 1,
+        "O": 2
+      }
+    ],
+    "elements": [
+      "C",
+      "Mg",
+      "O"
+    ],
+    "answer": [
+      1,
+      1,
+      1
+    ],
+    "note": "Idealized molecular equation. Physical states, catalysts, reaction conditions and competing products are omitted; symbolic practice only. This is an already-balanced recognition exercise."
+  },
+  {
+    "id": "R033",
+    "level": 2,
+    "kind": "Single replacement",
+    "l": [
+      "Zn",
+      "HCl"
+    ],
+    "r": [
+      "ZnCl2",
+      "H2"
+    ],
+    "counts": [
+      {
+        "Zn": 1
+      },
+      {
+        "H": 1,
+        "Cl": 1
+      },
+      {
+        "Zn": 1,
+        "Cl": 2
+      },
+      {
+        "H": 2
+      }
+    ],
+    "elements": [
+      "Cl",
+      "H",
+      "Zn"
+    ],
+    "answer": [
+      1,
+      2,
+      1,
+      1
+    ],
+    "note": "Idealized molecular equation. Physical states, catalysts, reaction conditions and competing products are omitted; symbolic practice only."
+  },
+  {
+    "id": "R034",
+    "level": 2,
+    "kind": "Single replacement",
+    "l": [
+      "Mg",
+      "HCl"
+    ],
+    "r": [
+      "MgCl2",
+      "H2"
+    ],
+    "counts": [
+      {
+        "Mg": 1
+      },
+      {
+        "H": 1,
+        "Cl": 1
+      },
+      {
+        "Mg": 1,
+        "Cl": 2
+      },
+      {
+        "H": 2
+      }
+    ],
+    "elements": [
+      "Cl",
+      "H",
+      "Mg"
+    ],
+    "answer": [
+      1,
+      2,
+      1,
+      1
+    ],
+    "note": "Idealized molecular equation. Physical states, catalysts, reaction conditions and competing products are omitted; symbolic practice only."
+  },
+  {
+    "id": "R035",
+    "level": 2,
+    "kind": "Single replacement",
+    "l": [
+      "Al",
+      "HCl"
+    ],
+    "r": [
+      "AlCl3",
+      "H2"
+    ],
+    "counts": [
+      {
+        "Al": 1
+      },
+      {
+        "H": 1,
+        "Cl": 1
+      },
+      {
+        "Al": 1,
+        "Cl": 3
+      },
+      {
+        "H": 2
+      }
+    ],
+    "elements": [
+      "Al",
+      "Cl",
+      "H"
+    ],
+    "answer": [
+      2,
+      6,
+      2,
+      3
+    ],
+    "note": "Idealized molecular equation. Physical states, catalysts, reaction conditions and competing products are omitted; symbolic practice only."
+  },
+  {
+    "id": "R036",
+    "level": 2,
+    "kind": "Single replacement",
+    "l": [
+      "Fe",
+      "HCl"
+    ],
+    "r": [
+      "FeCl2",
+      "H2"
+    ],
+    "counts": [
+      {
+        "Fe": 1
+      },
+      {
+        "H": 1,
+        "Cl": 1
+      },
+      {
+        "Fe": 1,
+        "Cl": 2
+      },
+      {
+        "H": 2
+      }
+    ],
+    "elements": [
+      "Cl",
+      "Fe",
+      "H"
+    ],
+    "answer": [
+      1,
+      2,
+      1,
+      1
+    ],
+    "note": "Idealized molecular equation. Physical states, catalysts, reaction conditions and competing products are omitted; symbolic practice only."
+  },
+  {
+    "id": "R037",
+    "level": 2,
+    "kind": "Single replacement",
+    "l": [
+      "Na",
+      "H2O"
+    ],
+    "r": [
+      "NaOH",
+      "H2"
+    ],
+    "counts": [
+      {
+        "Na": 1
+      },
+      {
+        "H": 2,
+        "O": 1
+      },
+      {
+        "Na": 1,
+        "O": 1,
+        "H": 1
+      },
+      {
+        "H": 2
+      }
+    ],
+    "elements": [
+      "H",
+      "Na",
+      "O"
+    ],
+    "answer": [
+      2,
+      2,
+      2,
+      1
+    ],
+    "note": "Idealized molecular equation. Physical states, catalysts, reaction conditions and competing products are omitted; symbolic practice only."
+  },
+  {
+    "id": "R038",
+    "level": 2,
+    "kind": "Single replacement",
+    "l": [
+      "K",
+      "H2O"
+    ],
+    "r": [
+      "KOH",
+      "H2"
+    ],
+    "counts": [
+      {
+        "K": 1
+      },
+      {
+        "H": 2,
+        "O": 1
+      },
+      {
+        "K": 1,
+        "O": 1,
+        "H": 1
+      },
+      {
+        "H": 2
+      }
+    ],
+    "elements": [
+      "H",
+      "K",
+      "O"
+    ],
+    "answer": [
+      2,
+      2,
+      2,
+      1
+    ],
+    "note": "Idealized molecular equation. Physical states, catalysts, reaction conditions and competing products are omitted; symbolic practice only."
+  },
+  {
+    "id": "R039",
+    "level": 2,
+    "kind": "Single replacement",
+    "l": [
+      "Ca",
+      "H2O"
+    ],
+    "r": [
+      "Ca(OH)2",
+      "H2"
+    ],
+    "counts": [
+      {
+        "Ca": 1
+      },
+      {
+        "H": 2,
+        "O": 1
+      },
+      {
+        "Ca": 1,
+        "O": 2,
+        "H": 2
+      },
+      {
+        "H": 2
+      }
+    ],
+    "elements": [
+      "Ca",
+      "H",
+      "O"
+    ],
+    "answer": [
+      1,
+      2,
+      1,
+      1
+    ],
+    "note": "Idealized molecular equation. Physical states, catalysts, reaction conditions and competing products are omitted; symbolic practice only."
+  },
+  {
+    "id": "R040",
+    "level": 2,
+    "kind": "Single replacement",
+    "l": [
+      "Li",
+      "H2O"
+    ],
+    "r": [
+      "LiOH",
+      "H2"
+    ],
+    "counts": [
+      {
+        "Li": 1
+      },
+      {
+        "H": 2,
+        "O": 1
+      },
+      {
+        "Li": 1,
+        "O": 1,
+        "H": 1
+      },
+      {
+        "H": 2
+      }
+    ],
+    "elements": [
+      "H",
+      "Li",
+      "O"
+    ],
+    "answer": [
+      2,
+      2,
+      2,
+      1
+    ],
+    "note": "Idealized molecular equation. Physical states, catalysts, reaction conditions and competing products are omitted; symbolic practice only."
+  },
+  {
+    "id": "R041",
+    "level": 2,
+    "kind": "Single replacement",
+    "l": [
+      "Zn",
+      "CuSO4"
+    ],
+    "r": [
+      "ZnSO4",
+      "Cu"
+    ],
+    "counts": [
+      {
+        "Zn": 1
+      },
+      {
+        "Cu": 1,
+        "S": 1,
+        "O": 4
+      },
+      {
+        "Zn": 1,
+        "S": 1,
+        "O": 4
+      },
+      {
+        "Cu": 1
+      }
+    ],
+    "elements": [
+      "Cu",
+      "O",
+      "S",
+      "Zn"
+    ],
+    "answer": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "note": "Idealized molecular equation. Physical states, catalysts, reaction conditions and competing products are omitted; symbolic practice only. This is an already-balanced recognition exercise."
+  },
+  {
+    "id": "R042",
+    "level": 2,
+    "kind": "Single replacement",
+    "l": [
+      "Fe",
+      "CuSO4"
+    ],
+    "r": [
+      "FeSO4",
+      "Cu"
+    ],
+    "counts": [
+      {
+        "Fe": 1
+      },
+      {
+        "Cu": 1,
+        "S": 1,
+        "O": 4
+      },
+      {
+        "Fe": 1,
+        "S": 1,
+        "O": 4
+      },
+      {
+        "Cu": 1
+      }
+    ],
+    "elements": [
+      "Cu",
+      "Fe",
+      "O",
+      "S"
+    ],
+    "answer": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "note": "Idealized molecular equation. Physical states, catalysts, reaction conditions and competing products are omitted; symbolic practice only. This is an already-balanced recognition exercise."
+  },
+  {
+    "id": "R043",
+    "level": 2,
+    "kind": "Single replacement",
+    "l": [
+      "Cu",
+      "AgNO3"
+    ],
+    "r": [
+      "Cu(NO3)2",
+      "Ag"
+    ],
+    "counts": [
+      {
+        "Cu": 1
+      },
+      {
+        "Ag": 1,
+        "N": 1,
+        "O": 3
+      },
+      {
+        "Cu": 1,
+        "N": 2,
+        "O": 6
+      },
+      {
+        "Ag": 1
+      }
+    ],
+    "elements": [
+      "Ag",
+      "Cu",
+      "N",
+      "O"
+    ],
+    "answer": [
+      1,
+      2,
+      1,
+      2
+    ],
+    "note": "Idealized molecular equation. Physical states, catalysts, reaction conditions and competing products are omitted; symbolic practice only."
+  },
+  {
+    "id": "R044",
+    "level": 2,
+    "kind": "Single replacement",
+    "l": [
+      "Al",
+      "CuCl2"
+    ],
+    "r": [
+      "AlCl3",
+      "Cu"
+    ],
+    "counts": [
+      {
+        "Al": 1
+      },
+      {
+        "Cu": 1,
+        "Cl": 2
+      },
+      {
+        "Al": 1,
+        "Cl": 3
+      },
+      {
+        "Cu": 1
+      }
+    ],
+    "elements": [
+      "Al",
+      "Cl",
+      "Cu"
+    ],
+    "answer": [
+      2,
+      3,
+      2,
+      3
+    ],
+    "note": "Idealized molecular equation. Physical states, catalysts, reaction conditions and competing products are omitted; symbolic practice only."
+  },
+  {
+    "id": "R045",
+    "level": 2,
+    "kind": "Single replacement",
+    "l": [
+      "Cl2",
+      "KBr"
+    ],
+    "r": [
+      "KCl",
+      "Br2"
+    ],
+    "counts": [
+      {
+        "Cl": 2
+      },
+      {
+        "K": 1,
+        "Br": 1
+      },
+      {
+        "K": 1,
+        "Cl": 1
+      },
+      {
+        "Br": 2
+      }
+    ],
+    "elements": [
+      "Br",
+      "Cl",
+      "K"
+    ],
+    "answer": [
+      1,
+      2,
+      2,
+      1
+    ],
+    "note": "Idealized molecular equation. Physical states, catalysts, reaction conditions and competing products are omitted; symbolic practice only."
+  },
+  {
+    "id": "R046",
+    "level": 2,
+    "kind": "Single replacement",
+    "l": [
+      "Br2",
+      "KI"
+    ],
+    "r": [
+      "KBr",
+      "I2"
+    ],
+    "counts": [
+      {
+        "Br": 2
+      },
+      {
+        "K": 1,
+        "I": 1
+      },
+      {
+        "K": 1,
+        "Br": 1
+      },
+      {
+        "I": 2
+      }
+    ],
+    "elements": [
+      "Br",
+      "I",
+      "K"
+    ],
+    "answer": [
+      1,
+      2,
+      2,
+      1
+    ],
+    "note": "Idealized molecular equation. Physical states, catalysts, reaction conditions and competing products are omitted; symbolic practice only."
+  },
+  {
+    "id": "R047",
+    "level": 2,
+    "kind": "Single replacement",
+    "l": [
+      "Cl2",
+      "NaI"
+    ],
+    "r": [
+      "NaCl",
+      "I2"
+    ],
+    "counts": [
+      {
+        "Cl": 2
+      },
+      {
+        "Na": 1,
+        "I": 1
+      },
+      {
+        "Na": 1,
+        "Cl": 1
+      },
+      {
+        "I": 2
+      }
+    ],
+    "elements": [
+      "Cl",
+      "I",
+      "Na"
+    ],
+    "answer": [
+      1,
+      2,
+      2,
+      1
+    ],
+    "note": "Idealized molecular equation. Physical states, catalysts, reaction conditions and competing products are omitted; symbolic practice only."
+  },
+  {
+    "id": "R048",
+    "level": 2,
+    "kind": "Neutralization",
+    "l": [
+      "HCl",
+      "NaOH"
+    ],
+    "r": [
+      "NaCl",
+      "H2O"
+    ],
+    "counts": [
+      {
+        "H": 1,
+        "Cl": 1
+      },
+      {
+        "Na": 1,
+        "O": 1,
+        "H": 1
+      },
+      {
+        "Na": 1,
+        "Cl": 1
+      },
+      {
+        "H": 2,
+        "O": 1
+      }
+    ],
+    "elements": [
+      "Cl",
+      "H",
+      "Na",
+      "O"
+    ],
+    "answer": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "note": "Idealized molecular equation. Physical states, catalysts, reaction conditions and competing products are omitted; symbolic practice only. This is an already-balanced recognition exercise."
+  },
+  {
+    "id": "R049",
+    "level": 2,
+    "kind": "Neutralization",
+    "l": [
+      "HCl",
+      "Ca(OH)2"
+    ],
+    "r": [
+      "CaCl2",
+      "H2O"
+    ],
+    "counts": [
+      {
+        "H": 1,
+        "Cl": 1
+      },
+      {
+        "Ca": 1,
+        "O": 2,
+        "H": 2
+      },
+      {
+        "Ca": 1,
+        "Cl": 2
+      },
+      {
+        "H": 2,
+        "O": 1
+      }
+    ],
+    "elements": [
+      "Ca",
+      "Cl",
+      "H",
+      "O"
+    ],
+    "answer": [
+      2,
+      1,
+      1,
+      2
+    ],
+    "note": "Idealized molecular equation. Physical states, catalysts, reaction conditions and competing products are omitted; symbolic practice only."
+  },
+  {
+    "id": "R050",
+    "level": 2,
+    "kind": "Neutralization",
+    "l": [
+      "H2SO4",
+      "NaOH"
+    ],
+    "r": [
+      "Na2SO4",
+      "H2O"
+    ],
+    "counts": [
+      {
+        "H": 2,
+        "S": 1,
+        "O": 4
+      },
+      {
+        "Na": 1,
+        "O": 1,
+        "H": 1
+      },
+      {
+        "Na": 2,
+        "S": 1,
+        "O": 4
+      },
+      {
+        "H": 2,
+        "O": 1
+      }
+    ],
+    "elements": [
+      "H",
+      "Na",
+      "O",
+      "S"
+    ],
+    "answer": [
+      1,
+      2,
+      1,
+      2
+    ],
+    "note": "Idealized molecular equation. Physical states, catalysts, reaction conditions and competing products are omitted; symbolic practice only."
+  },
+  {
+    "id": "R051",
+    "level": 2,
+    "kind": "Neutralization",
+    "l": [
+      "HNO3",
+      "KOH"
+    ],
+    "r": [
+      "KNO3",
+      "H2O"
+    ],
+    "counts": [
+      {
+        "H": 1,
+        "N": 1,
+        "O": 3
+      },
+      {
+        "K": 1,
+        "O": 1,
+        "H": 1
+      },
+      {
+        "K": 1,
+        "N": 1,
+        "O": 3
+      },
+      {
+        "H": 2,
+        "O": 1
+      }
+    ],
+    "elements": [
+      "H",
+      "K",
+      "N",
+      "O"
+    ],
+    "answer": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "note": "Idealized molecular equation. Physical states, catalysts, reaction conditions and competing products are omitted; symbolic practice only. This is an already-balanced recognition exercise."
+  },
+  {
+    "id": "R052",
+    "level": 2,
+    "kind": "Neutralization",
+    "l": [
+      "HNO3",
+      "Mg(OH)2"
+    ],
+    "r": [
+      "Mg(NO3)2",
+      "H2O"
+    ],
+    "counts": [
+      {
+        "H": 1,
+        "N": 1,
+        "O": 3
+      },
+      {
+        "Mg": 1,
+        "O": 2,
+        "H": 2
+      },
+      {
+        "Mg": 1,
+        "N": 2,
+        "O": 6
+      },
+      {
+        "H": 2,
+        "O": 1
+      }
+    ],
+    "elements": [
+      "H",
+      "Mg",
+      "N",
+      "O"
+    ],
+    "answer": [
+      2,
+      1,
+      1,
+      2
+    ],
+    "note": "Idealized molecular equation. Physical states, catalysts, reaction conditions and competing products are omitted; symbolic practice only."
+  },
+  {
+    "id": "R053",
+    "level": 2,
+    "kind": "Neutralization",
+    "l": [
+      "HBr",
+      "Ba(OH)2"
+    ],
+    "r": [
+      "BaBr2",
+      "H2O"
+    ],
+    "counts": [
+      {
+        "H": 1,
+        "Br": 1
+      },
+      {
+        "Ba": 1,
+        "O": 2,
+        "H": 2
+      },
+      {
+        "Ba": 1,
+        "Br": 2
+      },
+      {
+        "H": 2,
+        "O": 1
+      }
+    ],
+    "elements": [
+      "Ba",
+      "Br",
+      "H",
+      "O"
+    ],
+    "answer": [
+      2,
+      1,
+      1,
+      2
+    ],
+    "note": "Idealized molecular equation. Physical states, catalysts, reaction conditions and competing products are omitted; symbolic practice only."
+  },
+  {
+    "id": "R054",
+    "level": 2,
+    "kind": "Neutralization",
+    "l": [
+      "H2SO4",
+      "KOH"
+    ],
+    "r": [
+      "K2SO4",
+      "H2O"
+    ],
+    "counts": [
+      {
+        "H": 2,
+        "S": 1,
+        "O": 4
+      },
+      {
+        "K": 1,
+        "O": 1,
+        "H": 1
+      },
+      {
+        "K": 2,
+        "S": 1,
+        "O": 4
+      },
+      {
+        "H": 2,
+        "O": 1
+      }
+    ],
+    "elements": [
+      "H",
+      "K",
+      "O",
+      "S"
+    ],
+    "answer": [
+      1,
+      2,
+      1,
+      2
+    ],
+    "note": "Idealized molecular equation. Physical states, catalysts, reaction conditions and competing products are omitted; symbolic practice only."
+  },
+  {
+    "id": "R055",
+    "level": 2,
+    "kind": "Neutralization",
+    "l": [
+      "HCl",
+      "MgO"
+    ],
+    "r": [
+      "MgCl2",
+      "H2O"
+    ],
+    "counts": [
+      {
+        "H": 1,
+        "Cl": 1
+      },
+      {
+        "Mg": 1,
+        "O": 1
+      },
+      {
+        "Mg": 1,
+        "Cl": 2
+      },
+      {
+        "H": 2,
+        "O": 1
+      }
+    ],
+    "elements": [
+      "Cl",
+      "H",
+      "Mg",
+      "O"
+    ],
+    "answer": [
+      2,
+      1,
+      1,
+      1
+    ],
+    "note": "Idealized molecular equation. Physical states, catalysts, reaction conditions and competing products are omitted; symbolic practice only."
+  },
+  {
+    "id": "R056",
+    "level": 2,
+    "kind": "Neutralization",
+    "l": [
+      "HCl",
+      "CuO"
+    ],
+    "r": [
+      "CuCl2",
+      "H2O"
+    ],
+    "counts": [
+      {
+        "H": 1,
+        "Cl": 1
+      },
+      {
+        "Cu": 1,
+        "O": 1
+      },
+      {
+        "Cu": 1,
+        "Cl": 2
+      },
+      {
+        "H": 2,
+        "O": 1
+      }
+    ],
+    "elements": [
+      "Cl",
+      "Cu",
+      "H",
+      "O"
+    ],
+    "answer": [
+      2,
+      1,
+      1,
+      1
+    ],
+    "note": "Idealized molecular equation. Physical states, catalysts, reaction conditions and competing products are omitted; symbolic practice only."
+  },
+  {
+    "id": "R057",
+    "level": 2,
+    "kind": "Neutralization",
+    "l": [
+      "HNO3",
+      "CuO"
+    ],
+    "r": [
+      "Cu(NO3)2",
+      "H2O"
+    ],
+    "counts": [
+      {
+        "H": 1,
+        "N": 1,
+        "O": 3
+      },
+      {
+        "Cu": 1,
+        "O": 1
+      },
+      {
+        "Cu": 1,
+        "N": 2,
+        "O": 6
+      },
+      {
+        "H": 2,
+        "O": 1
+      }
+    ],
+    "elements": [
+      "Cu",
+      "H",
+      "N",
+      "O"
+    ],
+    "answer": [
+      2,
+      1,
+      1,
+      1
+    ],
+    "note": "Idealized molecular equation. Physical states, catalysts, reaction conditions and competing products are omitted; symbolic practice only."
+  },
+  {
+    "id": "R058",
+    "level": 2,
+    "kind": "Neutralization",
+    "l": [
+      "HCl",
+      "Al(OH)3"
+    ],
+    "r": [
+      "AlCl3",
+      "H2O"
+    ],
+    "counts": [
+      {
+        "H": 1,
+        "Cl": 1
+      },
+      {
+        "Al": 1,
+        "O": 3,
+        "H": 3
+      },
+      {
+        "Al": 1,
+        "Cl": 3
+      },
+      {
+        "H": 2,
+        "O": 1
+      }
+    ],
+    "elements": [
+      "Al",
+      "Cl",
+      "H",
+      "O"
+    ],
+    "answer": [
+      3,
+      1,
+      1,
+      3
+    ],
+    "note": "Idealized molecular equation. Physical states, catalysts, reaction conditions and competing products are omitted; symbolic practice only."
+  },
+  {
+    "id": "R059",
+    "level": 2,
+    "kind": "Neutralization",
+    "l": [
+      "H2SO4",
+      "CuO"
+    ],
+    "r": [
+      "CuSO4",
+      "H2O"
+    ],
+    "counts": [
+      {
+        "H": 2,
+        "S": 1,
+        "O": 4
+      },
+      {
+        "Cu": 1,
+        "O": 1
+      },
+      {
+        "Cu": 1,
+        "S": 1,
+        "O": 4
+      },
+      {
+        "H": 2,
+        "O": 1
+      }
+    ],
+    "elements": [
+      "Cu",
+      "H",
+      "O",
+      "S"
+    ],
+    "answer": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "note": "Idealized molecular equation. Physical states, catalysts, reaction conditions and competing products are omitted; symbolic practice only. This is an already-balanced recognition exercise."
+  },
+  {
+    "id": "R060",
+    "level": 2,
+    "kind": "Precipitation",
+    "l": [
+      "AgNO3",
+      "NaCl"
+    ],
+    "r": [
+      "AgCl",
+      "NaNO3"
+    ],
+    "counts": [
+      {
+        "Ag": 1,
+        "N": 1,
+        "O": 3
+      },
+      {
+        "Na": 1,
+        "Cl": 1
+      },
+      {
+        "Ag": 1,
+        "Cl": 1
+      },
+      {
+        "Na": 1,
+        "N": 1,
+        "O": 3
+      }
+    ],
+    "elements": [
+      "Ag",
+      "Cl",
+      "N",
+      "Na",
+      "O"
+    ],
+    "answer": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "note": "Idealized aqueous precipitation equation; for amphoteric hydroxides, no excess strong base is assumed. This is an already-balanced recognition exercise."
+  },
+  {
+    "id": "R061",
+    "level": 2,
+    "kind": "Precipitation",
+    "l": [
+      "BaCl2",
+      "Na2SO4"
+    ],
+    "r": [
+      "BaSO4",
+      "NaCl"
+    ],
+    "counts": [
+      {
+        "Ba": 1,
+        "Cl": 2
+      },
+      {
+        "Na": 2,
+        "S": 1,
+        "O": 4
+      },
+      {
+        "Ba": 1,
+        "S": 1,
+        "O": 4
+      },
+      {
+        "Na": 1,
+        "Cl": 1
+      }
+    ],
+    "elements": [
+      "Ba",
+      "Cl",
+      "Na",
+      "O",
+      "S"
+    ],
+    "answer": [
+      1,
+      1,
+      1,
+      2
+    ],
+    "note": "Idealized aqueous precipitation equation; for amphoteric hydroxides, no excess strong base is assumed."
+  },
+  {
+    "id": "R062",
+    "level": 2,
+    "kind": "Precipitation",
+    "l": [
+      "CaCl2",
+      "Na2CO3"
+    ],
+    "r": [
+      "CaCO3",
+      "NaCl"
+    ],
+    "counts": [
+      {
+        "Ca": 1,
+        "Cl": 2
+      },
+      {
+        "Na": 2,
+        "C": 1,
+        "O": 3
+      },
+      {
+        "Ca": 1,
+        "C": 1,
+        "O": 3
+      },
+      {
+        "Na": 1,
+        "Cl": 1
+      }
+    ],
+    "elements": [
+      "C",
+      "Ca",
+      "Cl",
+      "Na",
+      "O"
+    ],
+    "answer": [
+      1,
+      1,
+      1,
+      2
+    ],
+    "note": "Idealized aqueous precipitation equation; for amphoteric hydroxides, no excess strong base is assumed."
+  },
+  {
+    "id": "R063",
+    "level": 2,
+    "kind": "Precipitation",
+    "l": [
+      "Pb(NO3)2",
+      "KI"
+    ],
+    "r": [
+      "PbI2",
+      "KNO3"
+    ],
+    "counts": [
+      {
+        "Pb": 1,
+        "N": 2,
+        "O": 6
+      },
+      {
+        "K": 1,
+        "I": 1
+      },
+      {
+        "Pb": 1,
+        "I": 2
+      },
+      {
+        "K": 1,
+        "N": 1,
+        "O": 3
+      }
+    ],
+    "elements": [
+      "I",
+      "K",
+      "N",
+      "O",
+      "Pb"
+    ],
+    "answer": [
+      1,
+      2,
+      1,
+      2
+    ],
+    "note": "Idealized aqueous precipitation equation; for amphoteric hydroxides, no excess strong base is assumed."
+  },
+  {
+    "id": "R064",
+    "level": 2,
+    "kind": "Precipitation",
+    "l": [
+      "AgNO3",
+      "KBr"
+    ],
+    "r": [
+      "AgBr",
+      "KNO3"
+    ],
+    "counts": [
+      {
+        "Ag": 1,
+        "N": 1,
+        "O": 3
+      },
+      {
+        "K": 1,
+        "Br": 1
+      },
+      {
+        "Ag": 1,
+        "Br": 1
+      },
+      {
+        "K": 1,
+        "N": 1,
+        "O": 3
+      }
+    ],
+    "elements": [
+      "Ag",
+      "Br",
+      "K",
+      "N",
+      "O"
+    ],
+    "answer": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "note": "Idealized aqueous precipitation equation; for amphoteric hydroxides, no excess strong base is assumed. This is an already-balanced recognition exercise."
+  },
+  {
+    "id": "R065",
+    "level": 2,
+    "kind": "Precipitation",
+    "l": [
+      "AgNO3",
+      "KI"
+    ],
+    "r": [
+      "AgI",
+      "KNO3"
+    ],
+    "counts": [
+      {
+        "Ag": 1,
+        "N": 1,
+        "O": 3
+      },
+      {
+        "K": 1,
+        "I": 1
+      },
+      {
+        "Ag": 1,
+        "I": 1
+      },
+      {
+        "K": 1,
+        "N": 1,
+        "O": 3
+      }
+    ],
+    "elements": [
+      "Ag",
+      "I",
+      "K",
+      "N",
+      "O"
+    ],
+    "answer": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "note": "Idealized aqueous precipitation equation; for amphoteric hydroxides, no excess strong base is assumed. This is an already-balanced recognition exercise."
+  },
+  {
+    "id": "R066",
+    "level": 2,
+    "kind": "Precipitation",
+    "l": [
+      "CuSO4",
+      "NaOH"
+    ],
+    "r": [
+      "Cu(OH)2",
+      "Na2SO4"
+    ],
+    "counts": [
+      {
+        "Cu": 1,
+        "S": 1,
+        "O": 4
+      },
+      {
+        "Na": 1,
+        "O": 1,
+        "H": 1
+      },
+      {
+        "Cu": 1,
+        "O": 2,
+        "H": 2
+      },
+      {
+        "Na": 2,
+        "S": 1,
+        "O": 4
+      }
+    ],
+    "elements": [
+      "Cu",
+      "H",
+      "Na",
+      "O",
+      "S"
+    ],
+    "answer": [
+      1,
+      2,
+      1,
+      1
+    ],
+    "note": "Idealized aqueous precipitation equation; for amphoteric hydroxides, no excess strong base is assumed."
+  },
+  {
+    "id": "R067",
+    "level": 2,
+    "kind": "Precipitation",
+    "l": [
+      "FeCl3",
+      "NaOH"
+    ],
+    "r": [
+      "Fe(OH)3",
+      "NaCl"
+    ],
+    "counts": [
+      {
+        "Fe": 1,
+        "Cl": 3
+      },
+      {
+        "Na": 1,
+        "O": 1,
+        "H": 1
+      },
+      {
+        "Fe": 1,
+        "O": 3,
+        "H": 3
+      },
+      {
+        "Na": 1,
+        "Cl": 1
+      }
+    ],
+    "elements": [
+      "Cl",
+      "Fe",
+      "H",
+      "Na",
+      "O"
+    ],
+    "answer": [
+      1,
+      3,
+      1,
+      3
+    ],
+    "note": "Idealized aqueous precipitation equation; for amphoteric hydroxides, no excess strong base is assumed."
+  },
+  {
+    "id": "R068",
+    "level": 2,
+    "kind": "Precipitation",
+    "l": [
+      "MgCl2",
+      "NaOH"
+    ],
+    "r": [
+      "Mg(OH)2",
+      "NaCl"
+    ],
+    "counts": [
+      {
+        "Mg": 1,
+        "Cl": 2
+      },
+      {
+        "Na": 1,
+        "O": 1,
+        "H": 1
+      },
+      {
+        "Mg": 1,
+        "O": 2,
+        "H": 2
+      },
+      {
+        "Na": 1,
+        "Cl": 1
+      }
+    ],
+    "elements": [
+      "Cl",
+      "H",
+      "Mg",
+      "Na",
+      "O"
+    ],
+    "answer": [
+      1,
+      2,
+      1,
+      2
+    ],
+    "note": "Idealized aqueous precipitation equation; for amphoteric hydroxides, no excess strong base is assumed."
+  },
+  {
+    "id": "R069",
+    "level": 2,
+    "kind": "Precipitation",
+    "l": [
+      "ZnCl2",
+      "NaOH"
+    ],
+    "r": [
+      "Zn(OH)2",
+      "NaCl"
+    ],
+    "counts": [
+      {
+        "Zn": 1,
+        "Cl": 2
+      },
+      {
+        "Na": 1,
+        "O": 1,
+        "H": 1
+      },
+      {
+        "Zn": 1,
+        "O": 2,
+        "H": 2
+      },
+      {
+        "Na": 1,
+        "Cl": 1
+      }
+    ],
+    "elements": [
+      "Cl",
+      "H",
+      "Na",
+      "O",
+      "Zn"
+    ],
+    "answer": [
+      1,
+      2,
+      1,
+      2
+    ],
+    "note": "Idealized aqueous precipitation equation; for amphoteric hydroxides, no excess strong base is assumed."
+  },
+  {
+    "id": "R070",
+    "level": 2,
+    "kind": "Precipitation",
+    "l": [
+      "Ba(NO3)2",
+      "K2SO4"
+    ],
+    "r": [
+      "BaSO4",
+      "KNO3"
+    ],
+    "counts": [
+      {
+        "Ba": 1,
+        "N": 2,
+        "O": 6
+      },
+      {
+        "K": 2,
+        "S": 1,
+        "O": 4
+      },
+      {
+        "Ba": 1,
+        "S": 1,
+        "O": 4
+      },
+      {
+        "K": 1,
+        "N": 1,
+        "O": 3
+      }
+    ],
+    "elements": [
+      "Ba",
+      "K",
+      "N",
+      "O",
+      "S"
+    ],
+    "answer": [
+      1,
+      1,
+      1,
+      2
+    ],
+    "note": "Idealized aqueous precipitation equation; for amphoteric hydroxides, no excess strong base is assumed."
+  },
+  {
+    "id": "R071",
+    "level": 2,
+    "kind": "Precipitation",
+    "l": [
+      "Ca(NO3)2",
+      "K2CO3"
+    ],
+    "r": [
+      "CaCO3",
+      "KNO3"
+    ],
+    "counts": [
+      {
+        "Ca": 1,
+        "N": 2,
+        "O": 6
+      },
+      {
+        "K": 2,
+        "C": 1,
+        "O": 3
+      },
+      {
+        "Ca": 1,
+        "C": 1,
+        "O": 3
+      },
+      {
+        "K": 1,
+        "N": 1,
+        "O": 3
+      }
+    ],
+    "elements": [
+      "C",
+      "Ca",
+      "K",
+      "N",
+      "O"
+    ],
+    "answer": [
+      1,
+      1,
+      1,
+      2
+    ],
+    "note": "Idealized aqueous precipitation equation; for amphoteric hydroxides, no excess strong base is assumed."
+  },
+  {
+    "id": "R072",
+    "level": 2,
+    "kind": "Combustion",
+    "l": [
+      "CH4",
+      "O2"
+    ],
+    "r": [
+      "CO2",
+      "H2O"
+    ],
+    "counts": [
+      {
+        "C": 1,
+        "H": 4
+      },
+      {
+        "O": 2
+      },
+      {
+        "C": 1,
+        "O": 2
+      },
+      {
+        "H": 2,
+        "O": 1
+      }
+    ],
+    "elements": [
+      "C",
+      "H",
+      "O"
+    ],
+    "answer": [
+      1,
+      2,
+      1,
+      2
+    ],
+    "note": "Complete combustion model: carbon dioxide and water are the specified products. Symbolic practice only."
+  },
+  {
+    "id": "R073",
+    "level": 2,
+    "kind": "Combustion",
+    "l": [
+      "C2H6",
+      "O2"
+    ],
+    "r": [
+      "CO2",
+      "H2O"
+    ],
+    "counts": [
+      {
+        "C": 2,
+        "H": 6
+      },
+      {
+        "O": 2
+      },
+      {
+        "C": 1,
+        "O": 2
+      },
+      {
+        "H": 2,
+        "O": 1
+      }
+    ],
+    "elements": [
+      "C",
+      "H",
+      "O"
+    ],
+    "answer": [
+      2,
+      7,
+      4,
+      6
+    ],
+    "note": "Complete combustion model: carbon dioxide and water are the specified products. Symbolic practice only."
+  },
+  {
+    "id": "R074",
+    "level": 2,
+    "kind": "Combustion",
+    "l": [
+      "C3H8",
+      "O2"
+    ],
+    "r": [
+      "CO2",
+      "H2O"
+    ],
+    "counts": [
+      {
+        "C": 3,
+        "H": 8
+      },
+      {
+        "O": 2
+      },
+      {
+        "C": 1,
+        "O": 2
+      },
+      {
+        "H": 2,
+        "O": 1
+      }
+    ],
+    "elements": [
+      "C",
+      "H",
+      "O"
+    ],
+    "answer": [
+      1,
+      5,
+      3,
+      4
+    ],
+    "note": "Complete combustion model: carbon dioxide and water are the specified products. Symbolic practice only."
+  },
+  {
+    "id": "R075",
+    "level": 2,
+    "kind": "Combustion",
+    "l": [
+      "C4H10",
+      "O2"
+    ],
+    "r": [
+      "CO2",
+      "H2O"
+    ],
+    "counts": [
+      {
+        "C": 4,
+        "H": 10
+      },
+      {
+        "O": 2
+      },
+      {
+        "C": 1,
+        "O": 2
+      },
+      {
+        "H": 2,
+        "O": 1
+      }
+    ],
+    "elements": [
+      "C",
+      "H",
+      "O"
+    ],
+    "answer": [
+      2,
+      13,
+      8,
+      10
+    ],
+    "note": "Complete combustion model: carbon dioxide and water are the specified products. Symbolic practice only."
+  },
+  {
+    "id": "R076",
+    "level": 2,
+    "kind": "Combustion",
+    "l": [
+      "C2H4",
+      "O2"
+    ],
+    "r": [
+      "CO2",
+      "H2O"
+    ],
+    "counts": [
+      {
+        "C": 2,
+        "H": 4
+      },
+      {
+        "O": 2
+      },
+      {
+        "C": 1,
+        "O": 2
+      },
+      {
+        "H": 2,
+        "O": 1
+      }
+    ],
+    "elements": [
+      "C",
+      "H",
+      "O"
+    ],
+    "answer": [
+      1,
+      3,
+      2,
+      2
+    ],
+    "note": "Complete combustion model: carbon dioxide and water are the specified products. Symbolic practice only."
+  },
+  {
+    "id": "R077",
+    "level": 2,
+    "kind": "Combustion",
+    "l": [
+      "C2H2",
+      "O2"
+    ],
+    "r": [
+      "CO2",
+      "H2O"
+    ],
+    "counts": [
+      {
+        "C": 2,
+        "H": 2
+      },
+      {
+        "O": 2
+      },
+      {
+        "C": 1,
+        "O": 2
+      },
+      {
+        "H": 2,
+        "O": 1
+      }
+    ],
+    "elements": [
+      "C",
+      "H",
+      "O"
+    ],
+    "answer": [
+      2,
+      5,
+      4,
+      2
+    ],
+    "note": "Complete combustion model: carbon dioxide and water are the specified products. Symbolic practice only."
+  },
+  {
+    "id": "R078",
+    "level": 2,
+    "kind": "Combustion",
+    "l": [
+      "CH3OH",
+      "O2"
+    ],
+    "r": [
+      "CO2",
+      "H2O"
+    ],
+    "counts": [
+      {
+        "C": 1,
+        "H": 4,
+        "O": 1
+      },
+      {
+        "O": 2
+      },
+      {
+        "C": 1,
+        "O": 2
+      },
+      {
+        "H": 2,
+        "O": 1
+      }
+    ],
+    "elements": [
+      "C",
+      "H",
+      "O"
+    ],
+    "answer": [
+      2,
+      3,
+      2,
+      4
+    ],
+    "note": "Complete combustion model: carbon dioxide and water are the specified products. Symbolic practice only."
+  },
+  {
+    "id": "R079",
+    "level": 2,
+    "kind": "Combustion",
+    "l": [
+      "C2H5OH",
+      "O2"
+    ],
+    "r": [
+      "CO2",
+      "H2O"
+    ],
+    "counts": [
+      {
+        "C": 2,
+        "H": 6,
+        "O": 1
+      },
+      {
+        "O": 2
+      },
+      {
+        "C": 1,
+        "O": 2
+      },
+      {
+        "H": 2,
+        "O": 1
+      }
+    ],
+    "elements": [
+      "C",
+      "H",
+      "O"
+    ],
+    "answer": [
+      1,
+      3,
+      2,
+      3
+    ],
+    "note": "Complete combustion model: carbon dioxide and water are the specified products. Symbolic practice only."
+  },
+  {
+    "id": "R080",
+    "level": 3,
+    "kind": "Neutralization",
+    "l": [
+      "Ca(OH)2",
+      "H3PO4"
+    ],
+    "r": [
+      "Ca3(PO4)2",
+      "H2O"
+    ],
+    "counts": [
+      {
+        "Ca": 1,
+        "O": 2,
+        "H": 2
+      },
+      {
+        "H": 3,
+        "P": 1,
+        "O": 4
+      },
+      {
+        "Ca": 3,
+        "P": 2,
+        "O": 8
+      },
+      {
+        "H": 2,
+        "O": 1
+      }
+    ],
+    "elements": [
+      "Ca",
+      "H",
+      "O",
+      "P"
+    ],
+    "answer": [
+      3,
+      2,
+      1,
+      6
+    ],
+    "note": "Idealized molecular equation. Physical states, catalysts, reaction conditions and competing products are omitted; symbolic practice only."
+  },
+  {
+    "id": "R081",
+    "level": 3,
+    "kind": "Neutralization",
+    "l": [
+      "H3PO4",
+      "NaOH"
+    ],
+    "r": [
+      "Na3PO4",
+      "H2O"
+    ],
+    "counts": [
+      {
+        "H": 3,
+        "P": 1,
+        "O": 4
+      },
+      {
+        "Na": 1,
+        "O": 1,
+        "H": 1
+      },
+      {
+        "Na": 3,
+        "P": 1,
+        "O": 4
+      },
+      {
+        "H": 2,
+        "O": 1
+      }
+    ],
+    "elements": [
+      "H",
+      "Na",
+      "O",
+      "P"
+    ],
+    "answer": [
+      1,
+      3,
+      1,
+      3
+    ],
+    "note": "Idealized molecular equation. Physical states, catalysts, reaction conditions and competing products are omitted; symbolic practice only."
+  },
+  {
+    "id": "R082",
+    "level": 3,
+    "kind": "Neutralization",
+    "l": [
+      "H3PO4",
+      "KOH"
+    ],
+    "r": [
+      "K3PO4",
+      "H2O"
+    ],
+    "counts": [
+      {
+        "H": 3,
+        "P": 1,
+        "O": 4
+      },
+      {
+        "K": 1,
+        "O": 1,
+        "H": 1
+      },
+      {
+        "K": 3,
+        "P": 1,
+        "O": 4
+      },
+      {
+        "H": 2,
+        "O": 1
+      }
+    ],
+    "elements": [
+      "H",
+      "K",
+      "O",
+      "P"
+    ],
+    "answer": [
+      1,
+      3,
+      1,
+      3
+    ],
+    "note": "Idealized molecular equation. Physical states, catalysts, reaction conditions and competing products are omitted; symbolic practice only."
+  },
+  {
+    "id": "R083",
+    "level": 3,
+    "kind": "Neutralization",
+    "l": [
+      "Al(OH)3",
+      "H2SO4"
+    ],
+    "r": [
+      "Al2(SO4)3",
+      "H2O"
+    ],
+    "counts": [
+      {
+        "Al": 1,
+        "O": 3,
+        "H": 3
+      },
+      {
+        "H": 2,
+        "S": 1,
+        "O": 4
+      },
+      {
+        "Al": 2,
+        "S": 3,
+        "O": 12
+      },
+      {
+        "H": 2,
+        "O": 1
+      }
+    ],
+    "elements": [
+      "Al",
+      "H",
+      "O",
+      "S"
+    ],
+    "answer": [
+      2,
+      3,
+      1,
+      6
+    ],
+    "note": "Idealized molecular equation. Physical states, catalysts, reaction conditions and competing products are omitted; symbolic practice only."
+  },
+  {
+    "id": "R084",
+    "level": 3,
+    "kind": "Neutralization",
+    "l": [
+      "Fe(OH)3",
+      "H2SO4"
+    ],
+    "r": [
+      "Fe2(SO4)3",
+      "H2O"
+    ],
+    "counts": [
+      {
+        "Fe": 1,
+        "O": 3,
+        "H": 3
+      },
+      {
+        "H": 2,
+        "S": 1,
+        "O": 4
+      },
+      {
+        "Fe": 2,
+        "S": 3,
+        "O": 12
+      },
+      {
+        "H": 2,
+        "O": 1
+      }
+    ],
+    "elements": [
+      "Fe",
+      "H",
+      "O",
+      "S"
+    ],
+    "answer": [
+      2,
+      3,
+      1,
+      6
+    ],
+    "note": "Idealized molecular equation. Physical states, catalysts, reaction conditions and competing products are omitted; symbolic practice only."
+  },
+  {
+    "id": "R085",
+    "level": 3,
+    "kind": "Neutralization",
+    "l": [
+      "Al2O3",
+      "HNO3"
+    ],
+    "r": [
+      "Al(NO3)3",
+      "H2O"
+    ],
+    "counts": [
+      {
+        "Al": 2,
+        "O": 3
+      },
+      {
+        "H": 1,
+        "N": 1,
+        "O": 3
+      },
+      {
+        "Al": 1,
+        "N": 3,
+        "O": 9
+      },
+      {
+        "H": 2,
+        "O": 1
+      }
+    ],
+    "elements": [
+      "Al",
+      "H",
+      "N",
+      "O"
+    ],
+    "answer": [
+      1,
+      6,
+      2,
+      3
+    ],
+    "note": "Idealized molecular equation. Physical states, catalysts, reaction conditions and competing products are omitted; symbolic practice only."
+  },
+  {
+    "id": "R086",
+    "level": 3,
+    "kind": "Neutralization",
+    "l": [
+      "Fe2O3",
+      "HCl"
+    ],
+    "r": [
+      "FeCl3",
+      "H2O"
+    ],
+    "counts": [
+      {
+        "Fe": 2,
+        "O": 3
+      },
+      {
+        "H": 1,
+        "Cl": 1
+      },
+      {
+        "Fe": 1,
+        "Cl": 3
+      },
+      {
+        "H": 2,
+        "O": 1
+      }
+    ],
+    "elements": [
+      "Cl",
+      "Fe",
+      "H",
+      "O"
+    ],
+    "answer": [
+      1,
+      6,
+      2,
+      3
+    ],
+    "note": "Idealized molecular equation. Physical states, catalysts, reaction conditions and competing products are omitted; symbolic practice only."
+  },
+  {
+    "id": "R087",
+    "level": 3,
+    "kind": "Neutralization",
+    "l": [
+      "Al2O3",
+      "H2SO4"
+    ],
+    "r": [
+      "Al2(SO4)3",
+      "H2O"
+    ],
+    "counts": [
+      {
+        "Al": 2,
+        "O": 3
+      },
+      {
+        "H": 2,
+        "S": 1,
+        "O": 4
+      },
+      {
+        "Al": 2,
+        "S": 3,
+        "O": 12
+      },
+      {
+        "H": 2,
+        "O": 1
+      }
+    ],
+    "elements": [
+      "Al",
+      "H",
+      "O",
+      "S"
+    ],
+    "answer": [
+      1,
+      3,
+      1,
+      3
+    ],
+    "note": "Idealized molecular equation. Physical states, catalysts, reaction conditions and competing products are omitted; symbolic practice only."
+  },
+  {
+    "id": "R088",
+    "level": 3,
+    "kind": "Precipitation",
+    "l": [
+      "AlCl3",
+      "NaOH"
+    ],
+    "r": [
+      "Al(OH)3",
+      "NaCl"
+    ],
+    "counts": [
+      {
+        "Al": 1,
+        "Cl": 3
+      },
+      {
+        "Na": 1,
+        "O": 1,
+        "H": 1
+      },
+      {
+        "Al": 1,
+        "O": 3,
+        "H": 3
+      },
+      {
+        "Na": 1,
+        "Cl": 1
+      }
+    ],
+    "elements": [
+      "Al",
+      "Cl",
+      "H",
+      "Na",
+      "O"
+    ],
+    "answer": [
+      1,
+      3,
+      1,
+      3
+    ],
+    "note": "Idealized aqueous precipitation equation; for amphoteric hydroxides, no excess strong base is assumed."
+  },
+  {
+    "id": "R089",
+    "level": 3,
+    "kind": "Precipitation",
+    "l": [
+      "Fe2(SO4)3",
+      "KOH"
+    ],
+    "r": [
+      "Fe(OH)3",
+      "K2SO4"
+    ],
+    "counts": [
+      {
+        "Fe": 2,
+        "S": 3,
+        "O": 12
+      },
+      {
+        "K": 1,
+        "O": 1,
+        "H": 1
+      },
+      {
+        "Fe": 1,
+        "O": 3,
+        "H": 3
+      },
+      {
+        "K": 2,
+        "S": 1,
+        "O": 4
+      }
+    ],
+    "elements": [
+      "Fe",
+      "H",
+      "K",
+      "O",
+      "S"
+    ],
+    "answer": [
+      1,
+      6,
+      2,
+      3
+    ],
+    "note": "Idealized aqueous precipitation equation; for amphoteric hydroxides, no excess strong base is assumed."
+  },
+  {
+    "id": "R090",
+    "level": 3,
+    "kind": "Precipitation",
+    "l": [
+      "Al2(SO4)3",
+      "BaCl2"
+    ],
+    "r": [
+      "BaSO4",
+      "AlCl3"
+    ],
+    "counts": [
+      {
+        "Al": 2,
+        "S": 3,
+        "O": 12
+      },
+      {
+        "Ba": 1,
+        "Cl": 2
+      },
+      {
+        "Ba": 1,
+        "S": 1,
+        "O": 4
+      },
+      {
+        "Al": 1,
+        "Cl": 3
+      }
+    ],
+    "elements": [
+      "Al",
+      "Ba",
+      "Cl",
+      "O",
+      "S"
+    ],
+    "answer": [
+      1,
+      3,
+      3,
+      2
+    ],
+    "note": "Idealized aqueous precipitation equation; for amphoteric hydroxides, no excess strong base is assumed."
+  },
+  {
+    "id": "R091",
+    "level": 3,
+    "kind": "Precipitation",
+    "l": [
+      "CaCl2",
+      "Na3PO4"
+    ],
+    "r": [
+      "Ca3(PO4)2",
+      "NaCl"
+    ],
+    "counts": [
+      {
+        "Ca": 1,
+        "Cl": 2
+      },
+      {
+        "Na": 3,
+        "P": 1,
+        "O": 4
+      },
+      {
+        "Ca": 3,
+        "P": 2,
+        "O": 8
+      },
+      {
+        "Na": 1,
+        "Cl": 1
+      }
+    ],
+    "elements": [
+      "Ca",
+      "Cl",
+      "Na",
+      "O",
+      "P"
+    ],
+    "answer": [
+      3,
+      2,
+      1,
+      6
+    ],
+    "note": "Idealized aqueous precipitation equation; for amphoteric hydroxides, no excess strong base is assumed."
+  },
+  {
+    "id": "R092",
+    "level": 3,
+    "kind": "Precipitation",
+    "l": [
+      "MgCl2",
+      "Na3PO4"
+    ],
+    "r": [
+      "Mg3(PO4)2",
+      "NaCl"
+    ],
+    "counts": [
+      {
+        "Mg": 1,
+        "Cl": 2
+      },
+      {
+        "Na": 3,
+        "P": 1,
+        "O": 4
+      },
+      {
+        "Mg": 3,
+        "P": 2,
+        "O": 8
+      },
+      {
+        "Na": 1,
+        "Cl": 1
+      }
+    ],
+    "elements": [
+      "Cl",
+      "Mg",
+      "Na",
+      "O",
+      "P"
+    ],
+    "answer": [
+      3,
+      2,
+      1,
+      6
+    ],
+    "note": "Idealized aqueous precipitation equation; for amphoteric hydroxides, no excess strong base is assumed."
+  },
+  {
+    "id": "R093",
+    "level": 3,
+    "kind": "Precipitation",
+    "l": [
+      "AgNO3",
+      "Na3PO4"
+    ],
+    "r": [
+      "Ag3PO4",
+      "NaNO3"
+    ],
+    "counts": [
+      {
+        "Ag": 1,
+        "N": 1,
+        "O": 3
+      },
+      {
+        "Na": 3,
+        "P": 1,
+        "O": 4
+      },
+      {
+        "Ag": 3,
+        "P": 1,
+        "O": 4
+      },
+      {
+        "Na": 1,
+        "N": 1,
+        "O": 3
+      }
+    ],
+    "elements": [
+      "Ag",
+      "N",
+      "Na",
+      "O",
+      "P"
+    ],
+    "answer": [
+      3,
+      1,
+      1,
+      3
+    ],
+    "note": "Idealized aqueous precipitation equation; for amphoteric hydroxides, no excess strong base is assumed."
+  },
+  {
+    "id": "R094",
+    "level": 3,
+    "kind": "Precipitation",
+    "l": [
+      "Pb(NO3)2",
+      "Na2SO4"
+    ],
+    "r": [
+      "PbSO4",
+      "NaNO3"
+    ],
+    "counts": [
+      {
+        "Pb": 1,
+        "N": 2,
+        "O": 6
+      },
+      {
+        "Na": 2,
+        "S": 1,
+        "O": 4
+      },
+      {
+        "Pb": 1,
+        "S": 1,
+        "O": 4
+      },
+      {
+        "Na": 1,
+        "N": 1,
+        "O": 3
+      }
+    ],
+    "elements": [
+      "N",
+      "Na",
+      "O",
+      "Pb",
+      "S"
+    ],
+    "answer": [
+      1,
+      1,
+      1,
+      2
+    ],
+    "note": "Idealized aqueous precipitation equation; for amphoteric hydroxides, no excess strong base is assumed."
+  },
+  {
+    "id": "R095",
+    "level": 3,
+    "kind": "Precipitation",
+    "l": [
+      "Fe(NO3)3",
+      "KOH"
+    ],
+    "r": [
+      "Fe(OH)3",
+      "KNO3"
+    ],
+    "counts": [
+      {
+        "Fe": 1,
+        "N": 3,
+        "O": 9
+      },
+      {
+        "K": 1,
+        "O": 1,
+        "H": 1
+      },
+      {
+        "Fe": 1,
+        "O": 3,
+        "H": 3
+      },
+      {
+        "K": 1,
+        "N": 1,
+        "O": 3
+      }
+    ],
+    "elements": [
+      "Fe",
+      "H",
+      "K",
+      "N",
+      "O"
+    ],
+    "answer": [
+      1,
+      3,
+      1,
+      3
+    ],
+    "note": "Idealized aqueous precipitation equation; for amphoteric hydroxides, no excess strong base is assumed."
+  },
+  {
+    "id": "R096",
+    "level": 3,
+    "kind": "Gas evolution",
+    "l": [
+      "Na2CO3",
+      "HCl"
+    ],
+    "r": [
+      "NaCl",
+      "CO2",
+      "H2O"
+    ],
+    "counts": [
+      {
+        "Na": 2,
+        "C": 1,
+        "O": 3
+      },
+      {
+        "H": 1,
+        "Cl": 1
+      },
+      {
+        "Na": 1,
+        "Cl": 1
+      },
+      {
+        "C": 1,
+        "O": 2
+      },
+      {
+        "H": 2,
+        "O": 1
+      }
+    ],
+    "elements": [
+      "C",
+      "Cl",
+      "H",
+      "Na",
+      "O"
+    ],
+    "answer": [
+      1,
+      2,
+      2,
+      1,
+      1
+    ],
+    "note": "Idealized molecular equation. Physical states, catalysts, reaction conditions and competing products are omitted; symbolic practice only."
+  },
+  {
+    "id": "R097",
+    "level": 3,
+    "kind": "Gas evolution",
+    "l": [
+      "CaCO3",
+      "HCl"
+    ],
+    "r": [
+      "CaCl2",
+      "CO2",
+      "H2O"
+    ],
+    "counts": [
+      {
+        "Ca": 1,
+        "C": 1,
+        "O": 3
+      },
+      {
+        "H": 1,
+        "Cl": 1
+      },
+      {
+        "Ca": 1,
+        "Cl": 2
+      },
+      {
+        "C": 1,
+        "O": 2
+      },
+      {
+        "H": 2,
+        "O": 1
+      }
+    ],
+    "elements": [
+      "C",
+      "Ca",
+      "Cl",
+      "H",
+      "O"
+    ],
+    "answer": [
+      1,
+      2,
+      1,
+      1,
+      1
+    ],
+    "note": "Idealized molecular equation. Physical states, catalysts, reaction conditions and competing products are omitted; symbolic practice only."
+  },
+  {
+    "id": "R098",
+    "level": 3,
+    "kind": "Gas evolution",
+    "l": [
+      "NaHCO3",
+      "HCl"
+    ],
+    "r": [
+      "NaCl",
+      "CO2",
+      "H2O"
+    ],
+    "counts": [
+      {
+        "Na": 1,
+        "H": 1,
+        "C": 1,
+        "O": 3
+      },
+      {
+        "H": 1,
+        "Cl": 1
+      },
+      {
+        "Na": 1,
+        "Cl": 1
+      },
+      {
+        "C": 1,
+        "O": 2
+      },
+      {
+        "H": 2,
+        "O": 1
+      }
+    ],
+    "elements": [
+      "C",
+      "Cl",
+      "H",
+      "Na",
+      "O"
+    ],
+    "answer": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "note": "Idealized molecular equation. Physical states, catalysts, reaction conditions and competing products are omitted; symbolic practice only. This is an already-balanced recognition exercise."
+  },
+  {
+    "id": "R099",
+    "level": 3,
+    "kind": "Gas evolution",
+    "l": [
+      "K2CO3",
+      "HNO3"
+    ],
+    "r": [
+      "KNO3",
+      "CO2",
+      "H2O"
+    ],
+    "counts": [
+      {
+        "K": 2,
+        "C": 1,
+        "O": 3
+      },
+      {
+        "H": 1,
+        "N": 1,
+        "O": 3
+      },
+      {
+        "K": 1,
+        "N": 1,
+        "O": 3
+      },
+      {
+        "C": 1,
+        "O": 2
+      },
+      {
+        "H": 2,
+        "O": 1
+      }
+    ],
+    "elements": [
+      "C",
+      "H",
+      "K",
+      "N",
+      "O"
+    ],
+    "answer": [
+      1,
+      2,
+      2,
+      1,
+      1
+    ],
+    "note": "Idealized molecular equation. Physical states, catalysts, reaction conditions and competing products are omitted; symbolic practice only."
+  },
+  {
+    "id": "R100",
+    "level": 3,
+    "kind": "Gas evolution",
+    "l": [
+      "MgCO3",
+      "HNO3"
+    ],
+    "r": [
+      "Mg(NO3)2",
+      "CO2",
+      "H2O"
+    ],
+    "counts": [
+      {
+        "Mg": 1,
+        "C": 1,
+        "O": 3
+      },
+      {
+        "H": 1,
+        "N": 1,
+        "O": 3
+      },
+      {
+        "Mg": 1,
+        "N": 2,
+        "O": 6
+      },
+      {
+        "C": 1,
+        "O": 2
+      },
+      {
+        "H": 2,
+        "O": 1
+      }
+    ],
+    "elements": [
+      "C",
+      "H",
+      "Mg",
+      "N",
+      "O"
+    ],
+    "answer": [
+      1,
+      2,
+      1,
+      1,
+      1
+    ],
+    "note": "Idealized molecular equation. Physical states, catalysts, reaction conditions and competing products are omitted; symbolic practice only."
+  },
+  {
+    "id": "R101",
+    "level": 3,
+    "kind": "Gas evolution",
+    "l": [
+      "(NH4)2SO4",
+      "NaOH"
+    ],
+    "r": [
+      "Na2SO4",
+      "NH3",
+      "H2O"
+    ],
+    "counts": [
+      {
+        "N": 2,
+        "H": 8,
+        "S": 1,
+        "O": 4
+      },
+      {
+        "Na": 1,
+        "O": 1,
+        "H": 1
+      },
+      {
+        "Na": 2,
+        "S": 1,
+        "O": 4
+      },
+      {
+        "N": 1,
+        "H": 3
+      },
+      {
+        "H": 2,
+        "O": 1
+      }
+    ],
+    "elements": [
+      "H",
+      "N",
+      "Na",
+      "O",
+      "S"
+    ],
+    "answer": [
+      1,
+      2,
+      1,
+      2,
+      2
+    ],
+    "note": "Idealized molecular equation. Physical states, catalysts, reaction conditions and competing products are omitted; symbolic practice only."
+  },
+  {
+    "id": "R102",
+    "level": 3,
+    "kind": "Decomposition",
+    "l": [
+      "Cu(NO3)2"
+    ],
+    "r": [
+      "CuO",
+      "NO2",
+      "O2"
+    ],
+    "counts": [
+      {
+        "Cu": 1,
+        "N": 2,
+        "O": 6
+      },
+      {
+        "Cu": 1,
+        "O": 1
+      },
+      {
+        "N": 1,
+        "O": 2
+      },
+      {
+        "O": 2
+      }
+    ],
+    "elements": [
+      "Cu",
+      "N",
+      "O"
+    ],
+    "answer": [
+      2,
+      2,
+      4,
+      1
+    ],
+    "note": "Idealized molecular equation. Physical states, catalysts, reaction conditions and competing products are omitted; symbolic practice only."
+  },
+  {
+    "id": "R103",
+    "level": 3,
+    "kind": "Decomposition",
+    "l": [
+      "Pb(NO3)2"
+    ],
+    "r": [
+      "PbO",
+      "NO2",
+      "O2"
+    ],
+    "counts": [
+      {
+        "Pb": 1,
+        "N": 2,
+        "O": 6
+      },
+      {
+        "Pb": 1,
+        "O": 1
+      },
+      {
+        "N": 1,
+        "O": 2
+      },
+      {
+        "O": 2
+      }
+    ],
+    "elements": [
+      "N",
+      "O",
+      "Pb"
+    ],
+    "answer": [
+      2,
+      2,
+      4,
+      1
+    ],
+    "note": "Idealized molecular equation. Physical states, catalysts, reaction conditions and competing products are omitted; symbolic practice only."
+  },
+  {
+    "id": "R104",
+    "level": 3,
+    "kind": "Decomposition",
+    "l": [
+      "NaNO3"
+    ],
+    "r": [
+      "NaNO2",
+      "O2"
+    ],
+    "counts": [
+      {
+        "Na": 1,
+        "N": 1,
+        "O": 3
+      },
+      {
+        "Na": 1,
+        "N": 1,
+        "O": 2
+      },
+      {
+        "O": 2
+      }
+    ],
+    "elements": [
+      "N",
+      "Na",
+      "O"
+    ],
+    "answer": [
+      2,
+      2,
+      1
+    ],
+    "note": "Idealized molecular equation. Physical states, catalysts, reaction conditions and competing products are omitted; symbolic practice only."
+  },
+  {
+    "id": "R105",
+    "level": 3,
+    "kind": "Decomposition",
+    "l": [
+      "KNO3"
+    ],
+    "r": [
+      "KNO2",
+      "O2"
+    ],
+    "counts": [
+      {
+        "K": 1,
+        "N": 1,
+        "O": 3
+      },
+      {
+        "K": 1,
+        "N": 1,
+        "O": 2
+      },
+      {
+        "O": 2
+      }
+    ],
+    "elements": [
+      "K",
+      "N",
+      "O"
+    ],
+    "answer": [
+      2,
+      2,
+      1
+    ],
+    "note": "Idealized molecular equation. Physical states, catalysts, reaction conditions and competing products are omitted; symbolic practice only."
+  },
+  {
+    "id": "R106",
+    "level": 3,
+    "kind": "Decomposition",
+    "l": [
+      "Mg(NO3)2"
+    ],
+    "r": [
+      "MgO",
+      "NO2",
+      "O2"
+    ],
+    "counts": [
+      {
+        "Mg": 1,
+        "N": 2,
+        "O": 6
+      },
+      {
+        "Mg": 1,
+        "O": 1
+      },
+      {
+        "N": 1,
+        "O": 2
+      },
+      {
+        "O": 2
+      }
+    ],
+    "elements": [
+      "Mg",
+      "N",
+      "O"
+    ],
+    "answer": [
+      2,
+      2,
+      4,
+      1
+    ],
+    "note": "Idealized molecular equation. Physical states, catalysts, reaction conditions and competing products are omitted; symbolic practice only."
+  },
+  {
+    "id": "R107",
+    "level": 3,
+    "kind": "Decomposition",
+    "l": [
+      "Ca(OH)2"
+    ],
+    "r": [
+      "CaO",
+      "H2O"
+    ],
+    "counts": [
+      {
+        "Ca": 1,
+        "O": 2,
+        "H": 2
+      },
+      {
+        "Ca": 1,
+        "O": 1
+      },
+      {
+        "H": 2,
+        "O": 1
+      }
+    ],
+    "elements": [
+      "Ca",
+      "H",
+      "O"
+    ],
+    "answer": [
+      1,
+      1,
+      1
+    ],
+    "note": "Idealized molecular equation. Physical states, catalysts, reaction conditions and competing products are omitted; symbolic practice only. This is an already-balanced recognition exercise."
+  },
+  {
+    "id": "R108",
+    "level": 3,
+    "kind": "Decomposition",
+    "l": [
+      "Fe(OH)3"
+    ],
+    "r": [
+      "Fe2O3",
+      "H2O"
+    ],
+    "counts": [
+      {
+        "Fe": 1,
+        "O": 3,
+        "H": 3
+      },
+      {
+        "Fe": 2,
+        "O": 3
+      },
+      {
+        "H": 2,
+        "O": 1
+      }
+    ],
+    "elements": [
+      "Fe",
+      "H",
+      "O"
+    ],
+    "answer": [
+      2,
+      1,
+      3
+    ],
+    "note": "Idealized molecular equation. Physical states, catalysts, reaction conditions and competing products are omitted; symbolic practice only."
+  },
+  {
+    "id": "R109",
+    "level": 3,
+    "kind": "Combustion",
+    "l": [
+      "C5H12",
+      "O2"
+    ],
+    "r": [
+      "CO2",
+      "H2O"
+    ],
+    "counts": [
+      {
+        "C": 5,
+        "H": 12
+      },
+      {
+        "O": 2
+      },
+      {
+        "C": 1,
+        "O": 2
+      },
+      {
+        "H": 2,
+        "O": 1
+      }
+    ],
+    "elements": [
+      "C",
+      "H",
+      "O"
+    ],
+    "answer": [
+      1,
+      8,
+      5,
+      6
+    ],
+    "note": "Complete combustion model: carbon dioxide and water are the specified products. Symbolic practice only."
+  },
+  {
+    "id": "R110",
+    "level": 3,
+    "kind": "Combustion",
+    "l": [
+      "C6H14",
+      "O2"
+    ],
+    "r": [
+      "CO2",
+      "H2O"
+    ],
+    "counts": [
+      {
+        "C": 6,
+        "H": 14
+      },
+      {
+        "O": 2
+      },
+      {
+        "C": 1,
+        "O": 2
+      },
+      {
+        "H": 2,
+        "O": 1
+      }
+    ],
+    "elements": [
+      "C",
+      "H",
+      "O"
+    ],
+    "answer": [
+      2,
+      19,
+      12,
+      14
+    ],
+    "note": "Complete combustion model: carbon dioxide and water are the specified products. Symbolic practice only."
+  },
+  {
+    "id": "R111",
+    "level": 3,
+    "kind": "Combustion",
+    "l": [
+      "C7H16",
+      "O2"
+    ],
+    "r": [
+      "CO2",
+      "H2O"
+    ],
+    "counts": [
+      {
+        "C": 7,
+        "H": 16
+      },
+      {
+        "O": 2
+      },
+      {
+        "C": 1,
+        "O": 2
+      },
+      {
+        "H": 2,
+        "O": 1
+      }
+    ],
+    "elements": [
+      "C",
+      "H",
+      "O"
+    ],
+    "answer": [
+      1,
+      11,
+      7,
+      8
+    ],
+    "note": "Complete combustion model: carbon dioxide and water are the specified products. Symbolic practice only."
+  },
+  {
+    "id": "R112",
+    "level": 3,
+    "kind": "Combustion",
+    "l": [
+      "C8H18",
+      "O2"
+    ],
+    "r": [
+      "CO2",
+      "H2O"
+    ],
+    "counts": [
+      {
+        "C": 8,
+        "H": 18
+      },
+      {
+        "O": 2
+      },
+      {
+        "C": 1,
+        "O": 2
+      },
+      {
+        "H": 2,
+        "O": 1
+      }
+    ],
+    "elements": [
+      "C",
+      "H",
+      "O"
+    ],
+    "answer": [
+      2,
+      25,
+      16,
+      18
+    ],
+    "note": "Complete combustion model: carbon dioxide and water are the specified products. Symbolic practice only."
+  },
+  {
+    "id": "R113",
+    "level": 3,
+    "kind": "Combustion",
+    "l": [
+      "C6H6",
+      "O2"
+    ],
+    "r": [
+      "CO2",
+      "H2O"
+    ],
+    "counts": [
+      {
+        "C": 6,
+        "H": 6
+      },
+      {
+        "O": 2
+      },
+      {
+        "C": 1,
+        "O": 2
+      },
+      {
+        "H": 2,
+        "O": 1
+      }
+    ],
+    "elements": [
+      "C",
+      "H",
+      "O"
+    ],
+    "answer": [
+      2,
+      15,
+      12,
+      6
+    ],
+    "note": "Complete combustion model: carbon dioxide and water are the specified products. Symbolic practice only."
+  },
+  {
+    "id": "R114",
+    "level": 3,
+    "kind": "Combustion",
+    "l": [
+      "C7H8",
+      "O2"
+    ],
+    "r": [
+      "CO2",
+      "H2O"
+    ],
+    "counts": [
+      {
+        "C": 7,
+        "H": 8
+      },
+      {
+        "O": 2
+      },
+      {
+        "C": 1,
+        "O": 2
+      },
+      {
+        "H": 2,
+        "O": 1
+      }
+    ],
+    "elements": [
+      "C",
+      "H",
+      "O"
+    ],
+    "answer": [
+      1,
+      9,
+      7,
+      4
+    ],
+    "note": "Complete combustion model: carbon dioxide and water are the specified products. Symbolic practice only."
+  },
+  {
+    "id": "R115",
+    "level": 3,
+    "kind": "Combustion",
+    "l": [
+      "C3H6",
+      "O2"
+    ],
+    "r": [
+      "CO2",
+      "H2O"
+    ],
+    "counts": [
+      {
+        "C": 3,
+        "H": 6
+      },
+      {
+        "O": 2
+      },
+      {
+        "C": 1,
+        "O": 2
+      },
+      {
+        "H": 2,
+        "O": 1
+      }
+    ],
+    "elements": [
+      "C",
+      "H",
+      "O"
+    ],
+    "answer": [
+      2,
+      9,
+      6,
+      6
+    ],
+    "note": "Complete combustion model: carbon dioxide and water are the specified products. Symbolic practice only."
+  },
+  {
+    "id": "R116",
+    "level": 3,
+    "kind": "Combustion",
+    "l": [
+      "C4H8",
+      "O2"
+    ],
+    "r": [
+      "CO2",
+      "H2O"
+    ],
+    "counts": [
+      {
+        "C": 4,
+        "H": 8
+      },
+      {
+        "O": 2
+      },
+      {
+        "C": 1,
+        "O": 2
+      },
+      {
+        "H": 2,
+        "O": 1
+      }
+    ],
+    "elements": [
+      "C",
+      "H",
+      "O"
+    ],
+    "answer": [
+      1,
+      6,
+      4,
+      4
+    ],
+    "note": "Complete combustion model: carbon dioxide and water are the specified products. Symbolic practice only."
+  },
+  {
+    "id": "R117",
+    "level": 3,
+    "kind": "Combustion",
+    "l": [
+      "C3H8O",
+      "O2"
+    ],
+    "r": [
+      "CO2",
+      "H2O"
+    ],
+    "counts": [
+      {
+        "C": 3,
+        "H": 8,
+        "O": 1
+      },
+      {
+        "O": 2
+      },
+      {
+        "C": 1,
+        "O": 2
+      },
+      {
+        "H": 2,
+        "O": 1
+      }
+    ],
+    "elements": [
+      "C",
+      "H",
+      "O"
+    ],
+    "answer": [
+      2,
+      9,
+      6,
+      8
+    ],
+    "note": "Complete combustion model: carbon dioxide and water are the specified products. Symbolic practice only."
+  },
+  {
+    "id": "R118",
+    "level": 3,
+    "kind": "Combustion",
+    "l": [
+      "C4H10O",
+      "O2"
+    ],
+    "r": [
+      "CO2",
+      "H2O"
+    ],
+    "counts": [
+      {
+        "C": 4,
+        "H": 10,
+        "O": 1
+      },
+      {
+        "O": 2
+      },
+      {
+        "C": 1,
+        "O": 2
+      },
+      {
+        "H": 2,
+        "O": 1
+      }
+    ],
+    "elements": [
+      "C",
+      "H",
+      "O"
+    ],
+    "answer": [
+      1,
+      6,
+      4,
+      5
+    ],
+    "note": "Complete combustion model: carbon dioxide and water are the specified products. Symbolic practice only."
+  },
+  {
+    "id": "R119",
+    "level": 3,
+    "kind": "Combustion",
+    "l": [
+      "C6H12O6",
+      "O2"
+    ],
+    "r": [
+      "CO2",
+      "H2O"
+    ],
+    "counts": [
+      {
+        "C": 6,
+        "H": 12,
+        "O": 6
+      },
+      {
+        "O": 2
+      },
+      {
+        "C": 1,
+        "O": 2
+      },
+      {
+        "H": 2,
+        "O": 1
+      }
+    ],
+    "elements": [
+      "C",
+      "H",
+      "O"
+    ],
+    "answer": [
+      1,
+      6,
+      6,
+      6
+    ],
+    "note": "Complete combustion model: carbon dioxide and water are the specified products. Symbolic practice only."
+  },
+  {
+    "id": "R120",
+    "level": 4,
+    "kind": "Redox",
+    "l": [
+      "Fe2O3",
+      "CO"
+    ],
+    "r": [
+      "Fe",
+      "CO2"
+    ],
+    "counts": [
+      {
+        "Fe": 2,
+        "O": 3
+      },
+      {
+        "C": 1,
+        "O": 1
+      },
+      {
+        "Fe": 1
+      },
+      {
+        "C": 1,
+        "O": 2
+      }
+    ],
+    "elements": [
+      "C",
+      "Fe",
+      "O"
+    ],
+    "answer": [
+      1,
+      3,
+      2,
+      3
+    ],
+    "note": "Idealized molecular equation. Physical states, catalysts, reaction conditions and competing products are omitted; symbolic practice only."
+  },
+  {
+    "id": "R121",
+    "level": 4,
+    "kind": "Redox",
+    "l": [
+      "Fe3O4",
+      "CO"
+    ],
+    "r": [
+      "Fe",
+      "CO2"
+    ],
+    "counts": [
+      {
+        "Fe": 3,
+        "O": 4
+      },
+      {
+        "C": 1,
+        "O": 1
+      },
+      {
+        "Fe": 1
+      },
+      {
+        "C": 1,
+        "O": 2
+      }
+    ],
+    "elements": [
+      "C",
+      "Fe",
+      "O"
+    ],
+    "answer": [
+      1,
+      4,
+      3,
+      4
+    ],
+    "note": "Idealized molecular equation. Physical states, catalysts, reaction conditions and competing products are omitted; symbolic practice only."
+  },
+  {
+    "id": "R122",
+    "level": 4,
+    "kind": "Redox",
+    "l": [
+      "CuO",
+      "H2"
+    ],
+    "r": [
+      "Cu",
+      "H2O"
+    ],
+    "counts": [
+      {
+        "Cu": 1,
+        "O": 1
+      },
+      {
+        "H": 2
+      },
+      {
+        "Cu": 1
+      },
+      {
+        "H": 2,
+        "O": 1
+      }
+    ],
+    "elements": [
+      "Cu",
+      "H",
+      "O"
+    ],
+    "answer": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "note": "Idealized molecular equation. Physical states, catalysts, reaction conditions and competing products are omitted; symbolic practice only. This is an already-balanced recognition exercise."
+  },
+  {
+    "id": "R123",
+    "level": 4,
+    "kind": "Redox",
+    "l": [
+      "Fe2O3",
+      "Al"
+    ],
+    "r": [
+      "Al2O3",
+      "Fe"
+    ],
+    "counts": [
+      {
+        "Fe": 2,
+        "O": 3
+      },
+      {
+        "Al": 1
+      },
+      {
+        "Al": 2,
+        "O": 3
+      },
+      {
+        "Fe": 1
+      }
+    ],
+    "elements": [
+      "Al",
+      "Fe",
+      "O"
+    ],
+    "answer": [
+      1,
+      2,
+      1,
+      2
+    ],
+    "note": "Idealized molecular equation. Physical states, catalysts, reaction conditions and competing products are omitted; symbolic practice only."
+  },
+  {
+    "id": "R124",
+    "level": 4,
+    "kind": "Redox",
+    "l": [
+      "MnO2",
+      "Al"
+    ],
+    "r": [
+      "Al2O3",
+      "Mn"
+    ],
+    "counts": [
+      {
+        "Mn": 1,
+        "O": 2
+      },
+      {
+        "Al": 1
+      },
+      {
+        "Al": 2,
+        "O": 3
+      },
+      {
+        "Mn": 1
+      }
+    ],
+    "elements": [
+      "Al",
+      "Mn",
+      "O"
+    ],
+    "answer": [
+      3,
+      4,
+      2,
+      3
+    ],
+    "note": "Idealized molecular equation. Physical states, catalysts, reaction conditions and competing products are omitted; symbolic practice only."
+  },
+  {
+    "id": "R125",
+    "level": 4,
+    "kind": "Redox",
+    "l": [
+      "NH3",
+      "O2"
+    ],
+    "r": [
+      "NO",
+      "H2O"
+    ],
+    "counts": [
+      {
+        "N": 1,
+        "H": 3
+      },
+      {
+        "O": 2
+      },
+      {
+        "N": 1,
+        "O": 1
+      },
+      {
+        "H": 2,
+        "O": 1
+      }
+    ],
+    "elements": [
+      "H",
+      "N",
+      "O"
+    ],
+    "answer": [
+      4,
+      5,
+      4,
+      6
+    ],
+    "note": "The products of ammonia oxidation depend on conditions; balance the stated products only."
+  },
+  {
+    "id": "R126",
+    "level": 4,
+    "kind": "Redox",
+    "l": [
+      "NH3",
+      "O2"
+    ],
+    "r": [
+      "N2",
+      "H2O"
+    ],
+    "counts": [
+      {
+        "N": 1,
+        "H": 3
+      },
+      {
+        "O": 2
+      },
+      {
+        "N": 2
+      },
+      {
+        "H": 2,
+        "O": 1
+      }
+    ],
+    "elements": [
+      "H",
+      "N",
+      "O"
+    ],
+    "answer": [
+      4,
+      3,
+      2,
+      6
+    ],
+    "note": "The products of ammonia oxidation depend on conditions; balance the stated products only."
+  },
+  {
+    "id": "R127",
+    "level": 4,
+    "kind": "Redox",
+    "l": [
+      "NO",
+      "O2"
+    ],
+    "r": [
+      "NO2"
+    ],
+    "counts": [
+      {
+        "N": 1,
+        "O": 1
+      },
+      {
+        "O": 2
+      },
+      {
+        "N": 1,
+        "O": 2
+      }
+    ],
+    "elements": [
+      "N",
+      "O"
+    ],
+    "answer": [
+      2,
+      1,
+      2
+    ],
+    "note": "Idealized molecular equation. Physical states, catalysts, reaction conditions and competing products are omitted; symbolic practice only."
+  },
+  {
+    "id": "R128",
+    "level": 4,
+    "kind": "Redox",
+    "l": [
+      "NO2",
+      "H2O"
+    ],
+    "r": [
+      "HNO3",
+      "NO"
+    ],
+    "counts": [
+      {
+        "N": 1,
+        "O": 2
+      },
+      {
+        "H": 2,
+        "O": 1
+      },
+      {
+        "H": 1,
+        "N": 1,
+        "O": 3
+      },
+      {
+        "N": 1,
+        "O": 1
+      }
+    ],
+    "elements": [
+      "H",
+      "N",
+      "O"
+    ],
+    "answer": [
+      3,
+      1,
+      2,
+      1
+    ],
+    "note": "Idealized molecular equation. Physical states, catalysts, reaction conditions and competing products are omitted; symbolic practice only."
+  },
+  {
+    "id": "R129",
+    "level": 4,
+    "kind": "Redox",
+    "l": [
+      "Cu",
+      "HNO3"
+    ],
+    "r": [
+      "Cu(NO3)2",
+      "NO2",
+      "H2O"
+    ],
+    "counts": [
+      {
+        "Cu": 1
+      },
+      {
+        "H": 1,
+        "N": 1,
+        "O": 3
+      },
+      {
+        "Cu": 1,
+        "N": 2,
+        "O": 6
+      },
+      {
+        "N": 1,
+        "O": 2
+      },
+      {
+        "H": 2,
+        "O": 1
+      }
+    ],
+    "elements": [
+      "Cu",
+      "H",
+      "N",
+      "O"
+    ],
+    "answer": [
+      1,
+      4,
+      1,
+      2,
+      2
+    ],
+    "note": "Different nitric acid conditions can yield different nitrogen oxides; the products are fixed for this exercise."
+  },
+  {
+    "id": "R130",
+    "level": 4,
+    "kind": "Redox",
+    "l": [
+      "Cu",
+      "HNO3"
+    ],
+    "r": [
+      "Cu(NO3)2",
+      "NO",
+      "H2O"
+    ],
+    "counts": [
+      {
+        "Cu": 1
+      },
+      {
+        "H": 1,
+        "N": 1,
+        "O": 3
+      },
+      {
+        "Cu": 1,
+        "N": 2,
+        "O": 6
+      },
+      {
+        "N": 1,
+        "O": 1
+      },
+      {
+        "H": 2,
+        "O": 1
+      }
+    ],
+    "elements": [
+      "Cu",
+      "H",
+      "N",
+      "O"
+    ],
+    "answer": [
+      3,
+      8,
+      3,
+      2,
+      4
+    ],
+    "note": "Different nitric acid conditions can yield different nitrogen oxides; the products are fixed for this exercise."
+  },
+  {
+    "id": "R131",
+    "level": 4,
+    "kind": "Redox",
+    "l": [
+      "MnO2",
+      "HCl"
+    ],
+    "r": [
+      "MnCl2",
+      "Cl2",
+      "H2O"
+    ],
+    "counts": [
+      {
+        "Mn": 1,
+        "O": 2
+      },
+      {
+        "H": 1,
+        "Cl": 1
+      },
+      {
+        "Mn": 1,
+        "Cl": 2
+      },
+      {
+        "Cl": 2
+      },
+      {
+        "H": 2,
+        "O": 1
+      }
+    ],
+    "elements": [
+      "Cl",
+      "H",
+      "Mn",
+      "O"
+    ],
+    "answer": [
+      1,
+      4,
+      1,
+      1,
+      2
+    ],
+    "note": "Idealized molecular equation. Physical states, catalysts, reaction conditions and competing products are omitted; symbolic practice only."
+  },
+  {
+    "id": "R132",
+    "level": 4,
+    "kind": "Redox",
+    "l": [
+      "KMnO4",
+      "HCl"
+    ],
+    "r": [
+      "KCl",
+      "MnCl2",
+      "Cl2",
+      "H2O"
+    ],
+    "counts": [
+      {
+        "K": 1,
+        "Mn": 1,
+        "O": 4
+      },
+      {
+        "H": 1,
+        "Cl": 1
+      },
+      {
+        "K": 1,
+        "Cl": 1
+      },
+      {
+        "Mn": 1,
+        "Cl": 2
+      },
+      {
+        "Cl": 2
+      },
+      {
+        "H": 2,
+        "O": 1
+      }
+    ],
+    "elements": [
+      "Cl",
+      "H",
+      "K",
+      "Mn",
+      "O"
+    ],
+    "answer": [
+      2,
+      16,
+      2,
+      2,
+      5,
+      8
+    ],
+    "note": "Idealized molecular equation. Physical states, catalysts, reaction conditions and competing products are omitted; symbolic practice only."
+  },
+  {
+    "id": "R133",
+    "level": 4,
+    "kind": "Redox",
+    "l": [
+      "K2Cr2O7",
+      "HCl"
+    ],
+    "r": [
+      "KCl",
+      "CrCl3",
+      "Cl2",
+      "H2O"
+    ],
+    "counts": [
+      {
+        "K": 2,
+        "Cr": 2,
+        "O": 7
+      },
+      {
+        "H": 1,
+        "Cl": 1
+      },
+      {
+        "K": 1,
+        "Cl": 1
+      },
+      {
+        "Cr": 1,
+        "Cl": 3
+      },
+      {
+        "Cl": 2
+      },
+      {
+        "H": 2,
+        "O": 1
+      }
+    ],
+    "elements": [
+      "Cl",
+      "Cr",
+      "H",
+      "K",
+      "O"
+    ],
+    "answer": [
+      1,
+      14,
+      2,
+      2,
+      3,
+      7
+    ],
+    "note": "Idealized molecular equation. Physical states, catalysts, reaction conditions and competing products are omitted; symbolic practice only."
+  },
+  {
+    "id": "R134",
+    "level": 4,
+    "kind": "Combustion",
+    "l": [
+      "C9H20",
+      "O2"
+    ],
+    "r": [
+      "CO2",
+      "H2O"
+    ],
+    "counts": [
+      {
+        "C": 9,
+        "H": 20
+      },
+      {
+        "O": 2
+      },
+      {
+        "C": 1,
+        "O": 2
+      },
+      {
+        "H": 2,
+        "O": 1
+      }
+    ],
+    "elements": [
+      "C",
+      "H",
+      "O"
+    ],
+    "answer": [
+      1,
+      14,
+      9,
+      10
+    ],
+    "note": "Complete combustion model: carbon dioxide and water are the specified products. Symbolic practice only."
+  },
+  {
+    "id": "R135",
+    "level": 4,
+    "kind": "Combustion",
+    "l": [
+      "C10H22",
+      "O2"
+    ],
+    "r": [
+      "CO2",
+      "H2O"
+    ],
+    "counts": [
+      {
+        "C": 10,
+        "H": 22
+      },
+      {
+        "O": 2
+      },
+      {
+        "C": 1,
+        "O": 2
+      },
+      {
+        "H": 2,
+        "O": 1
+      }
+    ],
+    "elements": [
+      "C",
+      "H",
+      "O"
+    ],
+    "answer": [
+      2,
+      31,
+      20,
+      22
+    ],
+    "note": "Complete combustion model: carbon dioxide and water are the specified products. Symbolic practice only."
+  },
+  {
+    "id": "R136",
+    "level": 4,
+    "kind": "Combustion",
+    "l": [
+      "C12H22O11",
+      "O2"
+    ],
+    "r": [
+      "CO2",
+      "H2O"
+    ],
+    "counts": [
+      {
+        "C": 12,
+        "H": 22,
+        "O": 11
+      },
+      {
+        "O": 2
+      },
+      {
+        "C": 1,
+        "O": 2
+      },
+      {
+        "H": 2,
+        "O": 1
+      }
+    ],
+    "elements": [
+      "C",
+      "H",
+      "O"
+    ],
+    "answer": [
+      1,
+      12,
+      12,
+      11
+    ],
+    "note": "Complete combustion model: carbon dioxide and water are the specified products. Symbolic practice only."
+  },
+  {
+    "id": "R137",
+    "level": 4,
+    "kind": "Combustion",
+    "l": [
+      "C5H10O2",
+      "O2"
+    ],
+    "r": [
+      "CO2",
+      "H2O"
+    ],
+    "counts": [
+      {
+        "C": 5,
+        "H": 10,
+        "O": 2
+      },
+      {
+        "O": 2
+      },
+      {
+        "C": 1,
+        "O": 2
+      },
+      {
+        "H": 2,
+        "O": 1
+      }
+    ],
+    "elements": [
+      "C",
+      "H",
+      "O"
+    ],
+    "answer": [
+      2,
+      13,
+      10,
+      10
+    ],
+    "note": "Complete combustion model: carbon dioxide and water are the specified products. Symbolic practice only."
+  },
+  {
+    "id": "R138",
+    "level": 4,
+    "kind": "Combustion",
+    "l": [
+      "C8H10",
+      "O2"
+    ],
+    "r": [
+      "CO2",
+      "H2O"
+    ],
+    "counts": [
+      {
+        "C": 8,
+        "H": 10
+      },
+      {
+        "O": 2
+      },
+      {
+        "C": 1,
+        "O": 2
+      },
+      {
+        "H": 2,
+        "O": 1
+      }
+    ],
+    "elements": [
+      "C",
+      "H",
+      "O"
+    ],
+    "answer": [
+      2,
+      21,
+      16,
+      10
+    ],
+    "note": "Complete combustion model: carbon dioxide and water are the specified products. Symbolic practice only."
+  },
+  {
+    "id": "R139",
+    "level": 4,
+    "kind": "Combustion",
+    "l": [
+      "C10H8",
+      "O2"
+    ],
+    "r": [
+      "CO2",
+      "H2O"
+    ],
+    "counts": [
+      {
+        "C": 10,
+        "H": 8
+      },
+      {
+        "O": 2
+      },
+      {
+        "C": 1,
+        "O": 2
+      },
+      {
+        "H": 2,
+        "O": 1
+      }
+    ],
+    "elements": [
+      "C",
+      "H",
+      "O"
+    ],
+    "answer": [
+      1,
+      12,
+      10,
+      4
+    ],
+    "note": "Complete combustion model: carbon dioxide and water are the specified products. Symbolic practice only."
+  }
+]

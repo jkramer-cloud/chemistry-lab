@@ -1,0 +1,6647 @@
+[
+  {
+    "id": "ec0001",
+    "skill": "Oxidation numbers",
+    "level": 1,
+    "formula": "H₂O",
+    "prompt": "Find the oxidation number of O. The other element has oxidation number +1; overall charge +0.",
+    "answer": -2,
+    "out": "integer",
+    "hint": "The sum of all oxidation numbers equals the overall charge.",
+    "steps": "1x + 2(1) = 0; x = -2.",
+    "meta": [
+      1,
+      2,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "ec0002",
+    "skill": "Oxidation numbers",
+    "level": 1,
+    "formula": "CO₂",
+    "prompt": "Find the oxidation number of C. The other element has oxidation number -2; overall charge +0.",
+    "answer": 4,
+    "out": "integer",
+    "hint": "The sum of all oxidation numbers equals the overall charge.",
+    "steps": "1x + 2(-2) = 0; x = +4.",
+    "meta": [
+      1,
+      2,
+      -2,
+      0
+    ]
+  },
+  {
+    "id": "ec0003",
+    "skill": "Oxidation numbers",
+    "level": 1,
+    "formula": "NH₃",
+    "prompt": "Find the oxidation number of N. The other element has oxidation number +1; overall charge +0.",
+    "answer": -3,
+    "out": "integer",
+    "hint": "The sum of all oxidation numbers equals the overall charge.",
+    "steps": "1x + 3(1) = 0; x = -3.",
+    "meta": [
+      1,
+      3,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "ec0004",
+    "skill": "Oxidation numbers",
+    "level": 1,
+    "formula": "CH₄",
+    "prompt": "Find the oxidation number of C. The other element has oxidation number +1; overall charge +0.",
+    "answer": -4,
+    "out": "integer",
+    "hint": "The sum of all oxidation numbers equals the overall charge.",
+    "steps": "1x + 4(1) = 0; x = -4.",
+    "meta": [
+      1,
+      4,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "ec0005",
+    "skill": "Oxidation numbers",
+    "level": 1,
+    "formula": "SO₂",
+    "prompt": "Find the oxidation number of S. The other element has oxidation number -2; overall charge +0.",
+    "answer": 4,
+    "out": "integer",
+    "hint": "The sum of all oxidation numbers equals the overall charge.",
+    "steps": "1x + 2(-2) = 0; x = +4.",
+    "meta": [
+      1,
+      2,
+      -2,
+      0
+    ]
+  },
+  {
+    "id": "ec0006",
+    "skill": "Oxidation numbers",
+    "level": 1,
+    "formula": "SO₃",
+    "prompt": "Find the oxidation number of S. The other element has oxidation number -2; overall charge +0.",
+    "answer": 6,
+    "out": "integer",
+    "hint": "The sum of all oxidation numbers equals the overall charge.",
+    "steps": "1x + 3(-2) = 0; x = +6.",
+    "meta": [
+      1,
+      3,
+      -2,
+      0
+    ]
+  },
+  {
+    "id": "ec0007",
+    "skill": "Oxidation numbers",
+    "level": 1,
+    "formula": "NO",
+    "prompt": "Find the oxidation number of N. The other element has oxidation number -2; overall charge +0.",
+    "answer": 2,
+    "out": "integer",
+    "hint": "The sum of all oxidation numbers equals the overall charge.",
+    "steps": "1x + 1(-2) = 0; x = +2.",
+    "meta": [
+      1,
+      1,
+      -2,
+      0
+    ]
+  },
+  {
+    "id": "ec0008",
+    "skill": "Oxidation numbers",
+    "level": 1,
+    "formula": "NO₂",
+    "prompt": "Find the oxidation number of N. The other element has oxidation number -2; overall charge +0.",
+    "answer": 4,
+    "out": "integer",
+    "hint": "The sum of all oxidation numbers equals the overall charge.",
+    "steps": "1x + 2(-2) = 0; x = +4.",
+    "meta": [
+      1,
+      2,
+      -2,
+      0
+    ]
+  },
+  {
+    "id": "ec0009",
+    "skill": "Oxidation numbers",
+    "level": 1,
+    "formula": "N₂O₅",
+    "prompt": "Find the oxidation number of N. The other element has oxidation number -2; overall charge +0.",
+    "answer": 5,
+    "out": "integer",
+    "hint": "The sum of all oxidation numbers equals the overall charge.",
+    "steps": "2x + 5(-2) = 0; x = +5.",
+    "meta": [
+      2,
+      5,
+      -2,
+      0
+    ]
+  },
+  {
+    "id": "ec0010",
+    "skill": "Oxidation numbers",
+    "level": 1,
+    "formula": "Fe₂O₃",
+    "prompt": "Find the oxidation number of Fe. The other element has oxidation number -2; overall charge +0.",
+    "answer": 3,
+    "out": "integer",
+    "hint": "The sum of all oxidation numbers equals the overall charge.",
+    "steps": "2x + 3(-2) = 0; x = +3.",
+    "meta": [
+      2,
+      3,
+      -2,
+      0
+    ]
+  },
+  {
+    "id": "ec0011",
+    "skill": "Oxidation numbers",
+    "level": 1,
+    "formula": "FeO",
+    "prompt": "Find the oxidation number of Fe. The other element has oxidation number -2; overall charge +0.",
+    "answer": 2,
+    "out": "integer",
+    "hint": "The sum of all oxidation numbers equals the overall charge.",
+    "steps": "1x + 1(-2) = 0; x = +2.",
+    "meta": [
+      1,
+      1,
+      -2,
+      0
+    ]
+  },
+  {
+    "id": "ec0012",
+    "skill": "Oxidation numbers",
+    "level": 1,
+    "formula": "Cu₂O",
+    "prompt": "Find the oxidation number of Cu. The other element has oxidation number -2; overall charge +0.",
+    "answer": 1,
+    "out": "integer",
+    "hint": "The sum of all oxidation numbers equals the overall charge.",
+    "steps": "2x + 1(-2) = 0; x = +1.",
+    "meta": [
+      2,
+      1,
+      -2,
+      0
+    ]
+  },
+  {
+    "id": "ec0013",
+    "skill": "Oxidation numbers",
+    "level": 1,
+    "formula": "CuO",
+    "prompt": "Find the oxidation number of Cu. The other element has oxidation number -2; overall charge +0.",
+    "answer": 2,
+    "out": "integer",
+    "hint": "The sum of all oxidation numbers equals the overall charge.",
+    "steps": "1x + 1(-2) = 0; x = +2.",
+    "meta": [
+      1,
+      1,
+      -2,
+      0
+    ]
+  },
+  {
+    "id": "ec0014",
+    "skill": "Oxidation numbers",
+    "level": 1,
+    "formula": "MnO₂",
+    "prompt": "Find the oxidation number of Mn. The other element has oxidation number -2; overall charge +0.",
+    "answer": 4,
+    "out": "integer",
+    "hint": "The sum of all oxidation numbers equals the overall charge.",
+    "steps": "1x + 2(-2) = 0; x = +4.",
+    "meta": [
+      1,
+      2,
+      -2,
+      0
+    ]
+  },
+  {
+    "id": "ec0015",
+    "skill": "Oxidation numbers",
+    "level": 1,
+    "formula": "Cr₂O₃",
+    "prompt": "Find the oxidation number of Cr. The other element has oxidation number -2; overall charge +0.",
+    "answer": 3,
+    "out": "integer",
+    "hint": "The sum of all oxidation numbers equals the overall charge.",
+    "steps": "2x + 3(-2) = 0; x = +3.",
+    "meta": [
+      2,
+      3,
+      -2,
+      0
+    ]
+  },
+  {
+    "id": "ec0016",
+    "skill": "Oxidation numbers",
+    "level": 1,
+    "formula": "Cl₂O₇",
+    "prompt": "Find the oxidation number of Cl. The other element has oxidation number -2; overall charge +0.",
+    "answer": 7,
+    "out": "integer",
+    "hint": "The sum of all oxidation numbers equals the overall charge.",
+    "steps": "2x + 7(-2) = 0; x = +7.",
+    "meta": [
+      2,
+      7,
+      -2,
+      0
+    ]
+  },
+  {
+    "id": "ec0017",
+    "skill": "Oxidation numbers",
+    "level": 2,
+    "formula": "SO₄²⁻",
+    "prompt": "Find the oxidation number of S. The other element has oxidation number -2; overall charge -2.",
+    "answer": 6,
+    "out": "integer",
+    "hint": "The sum of all oxidation numbers equals the overall charge.",
+    "steps": "1x + 4(-2) = -2; x = +6.",
+    "meta": [
+      1,
+      4,
+      -2,
+      -2
+    ]
+  },
+  {
+    "id": "ec0018",
+    "skill": "Oxidation numbers",
+    "level": 2,
+    "formula": "SO₃²⁻",
+    "prompt": "Find the oxidation number of S. The other element has oxidation number -2; overall charge -2.",
+    "answer": 4,
+    "out": "integer",
+    "hint": "The sum of all oxidation numbers equals the overall charge.",
+    "steps": "1x + 3(-2) = -2; x = +4.",
+    "meta": [
+      1,
+      3,
+      -2,
+      -2
+    ]
+  },
+  {
+    "id": "ec0019",
+    "skill": "Oxidation numbers",
+    "level": 2,
+    "formula": "NO₃⁻",
+    "prompt": "Find the oxidation number of N. The other element has oxidation number -2; overall charge -1.",
+    "answer": 5,
+    "out": "integer",
+    "hint": "The sum of all oxidation numbers equals the overall charge.",
+    "steps": "1x + 3(-2) = -1; x = +5.",
+    "meta": [
+      1,
+      3,
+      -2,
+      -1
+    ]
+  },
+  {
+    "id": "ec0020",
+    "skill": "Oxidation numbers",
+    "level": 2,
+    "formula": "NO₂⁻",
+    "prompt": "Find the oxidation number of N. The other element has oxidation number -2; overall charge -1.",
+    "answer": 3,
+    "out": "integer",
+    "hint": "The sum of all oxidation numbers equals the overall charge.",
+    "steps": "1x + 2(-2) = -1; x = +3.",
+    "meta": [
+      1,
+      2,
+      -2,
+      -1
+    ]
+  },
+  {
+    "id": "ec0021",
+    "skill": "Oxidation numbers",
+    "level": 2,
+    "formula": "CO₃²⁻",
+    "prompt": "Find the oxidation number of C. The other element has oxidation number -2; overall charge -2.",
+    "answer": 4,
+    "out": "integer",
+    "hint": "The sum of all oxidation numbers equals the overall charge.",
+    "steps": "1x + 3(-2) = -2; x = +4.",
+    "meta": [
+      1,
+      3,
+      -2,
+      -2
+    ]
+  },
+  {
+    "id": "ec0022",
+    "skill": "Oxidation numbers",
+    "level": 2,
+    "formula": "PO₄³⁻",
+    "prompt": "Find the oxidation number of P. The other element has oxidation number -2; overall charge -3.",
+    "answer": 5,
+    "out": "integer",
+    "hint": "The sum of all oxidation numbers equals the overall charge.",
+    "steps": "1x + 4(-2) = -3; x = +5.",
+    "meta": [
+      1,
+      4,
+      -2,
+      -3
+    ]
+  },
+  {
+    "id": "ec0023",
+    "skill": "Oxidation numbers",
+    "level": 2,
+    "formula": "MnO₄⁻",
+    "prompt": "Find the oxidation number of Mn. The other element has oxidation number -2; overall charge -1.",
+    "answer": 7,
+    "out": "integer",
+    "hint": "The sum of all oxidation numbers equals the overall charge.",
+    "steps": "1x + 4(-2) = -1; x = +7.",
+    "meta": [
+      1,
+      4,
+      -2,
+      -1
+    ]
+  },
+  {
+    "id": "ec0024",
+    "skill": "Oxidation numbers",
+    "level": 2,
+    "formula": "Cr₂O₇²⁻",
+    "prompt": "Find the oxidation number of Cr. The other element has oxidation number -2; overall charge -2.",
+    "answer": 6,
+    "out": "integer",
+    "hint": "The sum of all oxidation numbers equals the overall charge.",
+    "steps": "2x + 7(-2) = -2; x = +6.",
+    "meta": [
+      2,
+      7,
+      -2,
+      -2
+    ]
+  },
+  {
+    "id": "ec0025",
+    "skill": "Oxidation numbers",
+    "level": 2,
+    "formula": "ClO⁻",
+    "prompt": "Find the oxidation number of Cl. The other element has oxidation number -2; overall charge -1.",
+    "answer": 1,
+    "out": "integer",
+    "hint": "The sum of all oxidation numbers equals the overall charge.",
+    "steps": "1x + 1(-2) = -1; x = +1.",
+    "meta": [
+      1,
+      1,
+      -2,
+      -1
+    ]
+  },
+  {
+    "id": "ec0026",
+    "skill": "Oxidation numbers",
+    "level": 2,
+    "formula": "ClO₂⁻",
+    "prompt": "Find the oxidation number of Cl. The other element has oxidation number -2; overall charge -1.",
+    "answer": 3,
+    "out": "integer",
+    "hint": "The sum of all oxidation numbers equals the overall charge.",
+    "steps": "1x + 2(-2) = -1; x = +3.",
+    "meta": [
+      1,
+      2,
+      -2,
+      -1
+    ]
+  },
+  {
+    "id": "ec0027",
+    "skill": "Oxidation numbers",
+    "level": 2,
+    "formula": "ClO₃⁻",
+    "prompt": "Find the oxidation number of Cl. The other element has oxidation number -2; overall charge -1.",
+    "answer": 5,
+    "out": "integer",
+    "hint": "The sum of all oxidation numbers equals the overall charge.",
+    "steps": "1x + 3(-2) = -1; x = +5.",
+    "meta": [
+      1,
+      3,
+      -2,
+      -1
+    ]
+  },
+  {
+    "id": "ec0028",
+    "skill": "Oxidation numbers",
+    "level": 2,
+    "formula": "ClO₄⁻",
+    "prompt": "Find the oxidation number of Cl. The other element has oxidation number -2; overall charge -1.",
+    "answer": 7,
+    "out": "integer",
+    "hint": "The sum of all oxidation numbers equals the overall charge.",
+    "steps": "1x + 4(-2) = -1; x = +7.",
+    "meta": [
+      1,
+      4,
+      -2,
+      -1
+    ]
+  },
+  {
+    "id": "ec0029",
+    "skill": "Oxidation numbers",
+    "level": 1,
+    "formula": "H₂O₂",
+    "prompt": "Find the oxidation number of O. The other element has oxidation number +1; overall charge +0.",
+    "answer": -1,
+    "out": "integer",
+    "hint": "The sum of all oxidation numbers equals the overall charge.",
+    "steps": "2x + 2(1) = 0; x = -1.",
+    "meta": [
+      2,
+      2,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "ec0030",
+    "skill": "Oxidation numbers",
+    "level": 2,
+    "formula": "NH₄⁺",
+    "prompt": "Find the oxidation number of N. The other element has oxidation number +1; overall charge +1.",
+    "answer": -3,
+    "out": "integer",
+    "hint": "The sum of all oxidation numbers equals the overall charge.",
+    "steps": "1x + 4(1) = 1; x = -3.",
+    "meta": [
+      1,
+      4,
+      1,
+      1
+    ]
+  },
+  {
+    "id": "ec0031",
+    "skill": "Oxidation numbers",
+    "level": 1,
+    "formula": "NaH",
+    "prompt": "Find the oxidation number of H. The other element has oxidation number +1; overall charge +0.",
+    "answer": -1,
+    "out": "integer",
+    "hint": "The sum of all oxidation numbers equals the overall charge.",
+    "steps": "1x + 1(1) = 0; x = -1.",
+    "meta": [
+      1,
+      1,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "ec0032",
+    "skill": "Oxidation numbers",
+    "level": 1,
+    "formula": "OF₂",
+    "prompt": "Find the oxidation number of O. The other element has oxidation number -1; overall charge +0.",
+    "answer": 2,
+    "out": "integer",
+    "hint": "The sum of all oxidation numbers equals the overall charge.",
+    "steps": "1x + 2(-1) = 0; x = +2.",
+    "meta": [
+      1,
+      2,
+      -1,
+      0
+    ]
+  },
+  {
+    "id": "ec0033",
+    "skill": "Cell voltage",
+    "level": 2,
+    "formula": "3Mg + 2Al³⁺ → 3Mg²⁺ + 2Al",
+    "prompt": "E°red(Mg²⁺/Mg) = -2.37 V; E°red(Al³⁺/Al) = -1.66 V. Calculate E°cell for the reaction as written.",
+    "answer": 0.71,
+    "out": "V",
+    "hint": "Subtract the anode reduction potential from the cathode reduction potential.",
+    "steps": "-1.66 − (-2.37) = 0.71 V.",
+    "meta": [
+      -2.37,
+      -1.66
+    ]
+  },
+  {
+    "id": "ec0034",
+    "skill": "Electrode roles",
+    "level": 1,
+    "formula": "3Mg + 2Al³⁺ → 3Mg²⁺ + 2Al",
+    "prompt": "Which metal is the anode? Enter its symbol.",
+    "answer": "Mg",
+    "out": "symbol",
+    "hint": "Oxidation loses electrons; reduction gains electrons.",
+    "steps": "Mg is oxidized at the anode.",
+    "meta": [
+      "Mg",
+      "Al"
+    ]
+  },
+  {
+    "id": "ec0035",
+    "skill": "Redox agents",
+    "level": 1,
+    "formula": "3Mg + 2Al³⁺ → 3Mg²⁺ + 2Al",
+    "prompt": "Which reactant is the oxidizing agent? Enter its element symbol (the ion of that element).",
+    "answer": "Al",
+    "out": "symbol",
+    "hint": "Oxidation loses electrons; reduction gains electrons.",
+    "steps": "Al³⁺ accepts electrons and is reduced.",
+    "meta": [
+      "Mg",
+      "Al"
+    ]
+  },
+  {
+    "id": "ec0036",
+    "skill": "Redox agents",
+    "level": 1,
+    "formula": "3Mg + 2Al³⁺ → 3Mg²⁺ + 2Al",
+    "prompt": "Which reactant is the reducing agent? Enter its element symbol.",
+    "answer": "Mg",
+    "out": "symbol",
+    "hint": "Oxidation loses electrons; reduction gains electrons.",
+    "steps": "Mg loses electrons and is oxidized.",
+    "meta": [
+      "Mg",
+      "Al"
+    ]
+  },
+  {
+    "id": "ec0037",
+    "skill": "Electron transfer",
+    "level": 2,
+    "formula": "3Mg + 2Al³⁺ → 3Mg²⁺ + 2Al",
+    "prompt": "How many moles of electrons transfer per mole of reaction as written?",
+    "answer": 6,
+    "out": "integer",
+    "hint": "Match the electrons lost and gained.",
+    "steps": "3 × 2 = 2 × 3 = 6 mol electrons.",
+    "meta": [
+      3,
+      2,
+      2,
+      3
+    ]
+  },
+  {
+    "id": "ec0038",
+    "skill": "Redox balancing",
+    "level": 2,
+    "formula": "□Mg + 2Al³⁺ → 3Mg²⁺ + 2Al",
+    "prompt": "Find the missing smallest whole-number coefficient (the other coefficients are fixed).",
+    "answer": 3,
+    "out": "integer",
+    "hint": "Conserve each element and total electric charge.",
+    "steps": "Balanced: 3Mg + 2Al³⁺ → 3Mg²⁺ + 2Al.",
+    "meta": [
+      [
+        3,
+        2,
+        3,
+        2
+      ],
+      0,
+      2,
+      3
+    ]
+  },
+  {
+    "id": "ec0039",
+    "skill": "Redox balancing",
+    "level": 2,
+    "formula": "3Mg + □Al³⁺ → 3Mg²⁺ + 2Al",
+    "prompt": "Find the missing smallest whole-number coefficient (the other coefficients are fixed).",
+    "answer": 2,
+    "out": "integer",
+    "hint": "Conserve each element and total electric charge.",
+    "steps": "Balanced: 3Mg + 2Al³⁺ → 3Mg²⁺ + 2Al.",
+    "meta": [
+      [
+        3,
+        2,
+        3,
+        2
+      ],
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "id": "ec0040",
+    "skill": "Reaction direction",
+    "level": 2,
+    "formula": "3Mg + 2Al³⁺ → 3Mg²⁺ + 2Al",
+    "prompt": "For the balanced reaction as written, E°cell = +0.71 V. Is the reaction spontaneous or nonspontaneous under standard conditions?",
+    "answer": "spontaneous",
+    "out": "text",
+    "hint": "A positive standard cell potential indicates a spontaneous reaction under standard conditions.",
+    "steps": "Positive E°cell means the reaction is spontaneous under standard conditions.",
+    "meta": [
+      0.7100000000000002
+    ]
+  },
+  {
+    "id": "ec0041",
+    "skill": "Cell voltage",
+    "level": 2,
+    "formula": "1Mg + 1Zn²⁺ → 1Mg²⁺ + 1Zn",
+    "prompt": "E°red(Mg²⁺/Mg) = -2.37 V; E°red(Zn²⁺/Zn) = -0.76 V. Calculate E°cell for the reaction as written.",
+    "answer": 1.61,
+    "out": "V",
+    "hint": "Subtract the anode reduction potential from the cathode reduction potential.",
+    "steps": "-0.76 − (-2.37) = 1.61 V.",
+    "meta": [
+      -2.37,
+      -0.76
+    ]
+  },
+  {
+    "id": "ec0042",
+    "skill": "Electrode roles",
+    "level": 1,
+    "formula": "1Mg + 1Zn²⁺ → 1Mg²⁺ + 1Zn",
+    "prompt": "Which metal is the anode? Enter its symbol.",
+    "answer": "Mg",
+    "out": "symbol",
+    "hint": "Oxidation loses electrons; reduction gains electrons.",
+    "steps": "Mg is oxidized at the anode.",
+    "meta": [
+      "Mg",
+      "Zn"
+    ]
+  },
+  {
+    "id": "ec0043",
+    "skill": "Redox agents",
+    "level": 1,
+    "formula": "1Mg + 1Zn²⁺ → 1Mg²⁺ + 1Zn",
+    "prompt": "Which reactant is the oxidizing agent? Enter its element symbol (the ion of that element).",
+    "answer": "Zn",
+    "out": "symbol",
+    "hint": "Oxidation loses electrons; reduction gains electrons.",
+    "steps": "Zn²⁺ accepts electrons and is reduced.",
+    "meta": [
+      "Mg",
+      "Zn"
+    ]
+  },
+  {
+    "id": "ec0044",
+    "skill": "Redox agents",
+    "level": 1,
+    "formula": "1Mg + 1Zn²⁺ → 1Mg²⁺ + 1Zn",
+    "prompt": "Which reactant is the reducing agent? Enter its element symbol.",
+    "answer": "Mg",
+    "out": "symbol",
+    "hint": "Oxidation loses electrons; reduction gains electrons.",
+    "steps": "Mg loses electrons and is oxidized.",
+    "meta": [
+      "Mg",
+      "Zn"
+    ]
+  },
+  {
+    "id": "ec0045",
+    "skill": "Electron transfer",
+    "level": 2,
+    "formula": "1Mg + 1Zn²⁺ → 1Mg²⁺ + 1Zn",
+    "prompt": "How many moles of electrons transfer per mole of reaction as written?",
+    "answer": 2,
+    "out": "integer",
+    "hint": "Match the electrons lost and gained.",
+    "steps": "1 × 2 = 1 × 2 = 2 mol electrons.",
+    "meta": [
+      1,
+      2,
+      1,
+      2
+    ]
+  },
+  {
+    "id": "ec0046",
+    "skill": "Redox balancing",
+    "level": 2,
+    "formula": "□Mg + 1Zn²⁺ → 1Mg²⁺ + 1Zn",
+    "prompt": "Find the missing smallest whole-number coefficient (the other coefficients are fixed).",
+    "answer": 1,
+    "out": "integer",
+    "hint": "Conserve each element and total electric charge.",
+    "steps": "Balanced: 1Mg + 1Zn²⁺ → 1Mg²⁺ + 1Zn.",
+    "meta": [
+      [
+        1,
+        1,
+        1,
+        1
+      ],
+      0,
+      2,
+      2
+    ]
+  },
+  {
+    "id": "ec0047",
+    "skill": "Redox balancing",
+    "level": 2,
+    "formula": "1Mg + □Zn²⁺ → 1Mg²⁺ + 1Zn",
+    "prompt": "Find the missing smallest whole-number coefficient (the other coefficients are fixed).",
+    "answer": 1,
+    "out": "integer",
+    "hint": "Conserve each element and total electric charge.",
+    "steps": "Balanced: 1Mg + 1Zn²⁺ → 1Mg²⁺ + 1Zn.",
+    "meta": [
+      [
+        1,
+        1,
+        1,
+        1
+      ],
+      1,
+      2,
+      2
+    ]
+  },
+  {
+    "id": "ec0048",
+    "skill": "Reaction direction",
+    "level": 2,
+    "formula": "1Zn + 1Mg²⁺ → 1Zn²⁺ + 1Mg",
+    "prompt": "For the balanced reaction as written, E°cell = -1.61 V. Is the reaction spontaneous or nonspontaneous under standard conditions?",
+    "answer": "nonspontaneous",
+    "out": "text",
+    "hint": "A positive standard cell potential indicates a spontaneous reaction under standard conditions.",
+    "steps": "Negative E°cell means the reaction is nonspontaneous under standard conditions.",
+    "meta": [
+      -1.61
+    ]
+  },
+  {
+    "id": "ec0049",
+    "skill": "Cell voltage",
+    "level": 2,
+    "formula": "1Mg + 1Fe²⁺ → 1Mg²⁺ + 1Fe",
+    "prompt": "E°red(Mg²⁺/Mg) = -2.37 V; E°red(Fe²⁺/Fe) = -0.44 V. Calculate E°cell for the reaction as written.",
+    "answer": 1.93,
+    "out": "V",
+    "hint": "Subtract the anode reduction potential from the cathode reduction potential.",
+    "steps": "-0.44 − (-2.37) = 1.93 V.",
+    "meta": [
+      -2.37,
+      -0.44
+    ]
+  },
+  {
+    "id": "ec0050",
+    "skill": "Electrode roles",
+    "level": 1,
+    "formula": "1Mg + 1Fe²⁺ → 1Mg²⁺ + 1Fe",
+    "prompt": "Which metal is the anode? Enter its symbol.",
+    "answer": "Mg",
+    "out": "symbol",
+    "hint": "Oxidation loses electrons; reduction gains electrons.",
+    "steps": "Mg is oxidized at the anode.",
+    "meta": [
+      "Mg",
+      "Fe"
+    ]
+  },
+  {
+    "id": "ec0051",
+    "skill": "Redox agents",
+    "level": 1,
+    "formula": "1Mg + 1Fe²⁺ → 1Mg²⁺ + 1Fe",
+    "prompt": "Which reactant is the oxidizing agent? Enter its element symbol (the ion of that element).",
+    "answer": "Fe",
+    "out": "symbol",
+    "hint": "Oxidation loses electrons; reduction gains electrons.",
+    "steps": "Fe²⁺ accepts electrons and is reduced.",
+    "meta": [
+      "Mg",
+      "Fe"
+    ]
+  },
+  {
+    "id": "ec0052",
+    "skill": "Redox agents",
+    "level": 1,
+    "formula": "1Mg + 1Fe²⁺ → 1Mg²⁺ + 1Fe",
+    "prompt": "Which reactant is the reducing agent? Enter its element symbol.",
+    "answer": "Mg",
+    "out": "symbol",
+    "hint": "Oxidation loses electrons; reduction gains electrons.",
+    "steps": "Mg loses electrons and is oxidized.",
+    "meta": [
+      "Mg",
+      "Fe"
+    ]
+  },
+  {
+    "id": "ec0053",
+    "skill": "Electron transfer",
+    "level": 2,
+    "formula": "1Mg + 1Fe²⁺ → 1Mg²⁺ + 1Fe",
+    "prompt": "How many moles of electrons transfer per mole of reaction as written?",
+    "answer": 2,
+    "out": "integer",
+    "hint": "Match the electrons lost and gained.",
+    "steps": "1 × 2 = 1 × 2 = 2 mol electrons.",
+    "meta": [
+      1,
+      2,
+      1,
+      2
+    ]
+  },
+  {
+    "id": "ec0054",
+    "skill": "Redox balancing",
+    "level": 2,
+    "formula": "□Mg + 1Fe²⁺ → 1Mg²⁺ + 1Fe",
+    "prompt": "Find the missing smallest whole-number coefficient (the other coefficients are fixed).",
+    "answer": 1,
+    "out": "integer",
+    "hint": "Conserve each element and total electric charge.",
+    "steps": "Balanced: 1Mg + 1Fe²⁺ → 1Mg²⁺ + 1Fe.",
+    "meta": [
+      [
+        1,
+        1,
+        1,
+        1
+      ],
+      0,
+      2,
+      2
+    ]
+  },
+  {
+    "id": "ec0055",
+    "skill": "Redox balancing",
+    "level": 2,
+    "formula": "1Mg + □Fe²⁺ → 1Mg²⁺ + 1Fe",
+    "prompt": "Find the missing smallest whole-number coefficient (the other coefficients are fixed).",
+    "answer": 1,
+    "out": "integer",
+    "hint": "Conserve each element and total electric charge.",
+    "steps": "Balanced: 1Mg + 1Fe²⁺ → 1Mg²⁺ + 1Fe.",
+    "meta": [
+      [
+        1,
+        1,
+        1,
+        1
+      ],
+      1,
+      2,
+      2
+    ]
+  },
+  {
+    "id": "ec0056",
+    "skill": "Reaction direction",
+    "level": 2,
+    "formula": "1Mg + 1Fe²⁺ → 1Mg²⁺ + 1Fe",
+    "prompt": "For the balanced reaction as written, E°cell = +1.93 V. Is the reaction spontaneous or nonspontaneous under standard conditions?",
+    "answer": "spontaneous",
+    "out": "text",
+    "hint": "A positive standard cell potential indicates a spontaneous reaction under standard conditions.",
+    "steps": "Positive E°cell means the reaction is spontaneous under standard conditions.",
+    "meta": [
+      1.9300000000000002
+    ]
+  },
+  {
+    "id": "ec0057",
+    "skill": "Cell voltage",
+    "level": 2,
+    "formula": "1Mg + 1Ni²⁺ → 1Mg²⁺ + 1Ni",
+    "prompt": "E°red(Mg²⁺/Mg) = -2.37 V; E°red(Ni²⁺/Ni) = -0.25 V. Calculate E°cell for the reaction as written.",
+    "answer": 2.12,
+    "out": "V",
+    "hint": "Subtract the anode reduction potential from the cathode reduction potential.",
+    "steps": "-0.25 − (-2.37) = 2.12 V.",
+    "meta": [
+      -2.37,
+      -0.25
+    ]
+  },
+  {
+    "id": "ec0058",
+    "skill": "Electrode roles",
+    "level": 1,
+    "formula": "1Mg + 1Ni²⁺ → 1Mg²⁺ + 1Ni",
+    "prompt": "Which metal is the anode? Enter its symbol.",
+    "answer": "Mg",
+    "out": "symbol",
+    "hint": "Oxidation loses electrons; reduction gains electrons.",
+    "steps": "Mg is oxidized at the anode.",
+    "meta": [
+      "Mg",
+      "Ni"
+    ]
+  },
+  {
+    "id": "ec0059",
+    "skill": "Redox agents",
+    "level": 1,
+    "formula": "1Mg + 1Ni²⁺ → 1Mg²⁺ + 1Ni",
+    "prompt": "Which reactant is the oxidizing agent? Enter its element symbol (the ion of that element).",
+    "answer": "Ni",
+    "out": "symbol",
+    "hint": "Oxidation loses electrons; reduction gains electrons.",
+    "steps": "Ni²⁺ accepts electrons and is reduced.",
+    "meta": [
+      "Mg",
+      "Ni"
+    ]
+  },
+  {
+    "id": "ec0060",
+    "skill": "Redox agents",
+    "level": 1,
+    "formula": "1Mg + 1Ni²⁺ → 1Mg²⁺ + 1Ni",
+    "prompt": "Which reactant is the reducing agent? Enter its element symbol.",
+    "answer": "Mg",
+    "out": "symbol",
+    "hint": "Oxidation loses electrons; reduction gains electrons.",
+    "steps": "Mg loses electrons and is oxidized.",
+    "meta": [
+      "Mg",
+      "Ni"
+    ]
+  },
+  {
+    "id": "ec0061",
+    "skill": "Electron transfer",
+    "level": 2,
+    "formula": "1Mg + 1Ni²⁺ → 1Mg²⁺ + 1Ni",
+    "prompt": "How many moles of electrons transfer per mole of reaction as written?",
+    "answer": 2,
+    "out": "integer",
+    "hint": "Match the electrons lost and gained.",
+    "steps": "1 × 2 = 1 × 2 = 2 mol electrons.",
+    "meta": [
+      1,
+      2,
+      1,
+      2
+    ]
+  },
+  {
+    "id": "ec0062",
+    "skill": "Redox balancing",
+    "level": 2,
+    "formula": "□Mg + 1Ni²⁺ → 1Mg²⁺ + 1Ni",
+    "prompt": "Find the missing smallest whole-number coefficient (the other coefficients are fixed).",
+    "answer": 1,
+    "out": "integer",
+    "hint": "Conserve each element and total electric charge.",
+    "steps": "Balanced: 1Mg + 1Ni²⁺ → 1Mg²⁺ + 1Ni.",
+    "meta": [
+      [
+        1,
+        1,
+        1,
+        1
+      ],
+      0,
+      2,
+      2
+    ]
+  },
+  {
+    "id": "ec0063",
+    "skill": "Redox balancing",
+    "level": 2,
+    "formula": "1Mg + □Ni²⁺ → 1Mg²⁺ + 1Ni",
+    "prompt": "Find the missing smallest whole-number coefficient (the other coefficients are fixed).",
+    "answer": 1,
+    "out": "integer",
+    "hint": "Conserve each element and total electric charge.",
+    "steps": "Balanced: 1Mg + 1Ni²⁺ → 1Mg²⁺ + 1Ni.",
+    "meta": [
+      [
+        1,
+        1,
+        1,
+        1
+      ],
+      1,
+      2,
+      2
+    ]
+  },
+  {
+    "id": "ec0064",
+    "skill": "Reaction direction",
+    "level": 2,
+    "formula": "1Ni + 1Mg²⁺ → 1Ni²⁺ + 1Mg",
+    "prompt": "For the balanced reaction as written, E°cell = -2.12 V. Is the reaction spontaneous or nonspontaneous under standard conditions?",
+    "answer": "nonspontaneous",
+    "out": "text",
+    "hint": "A positive standard cell potential indicates a spontaneous reaction under standard conditions.",
+    "steps": "Negative E°cell means the reaction is nonspontaneous under standard conditions.",
+    "meta": [
+      -2.12
+    ]
+  },
+  {
+    "id": "ec0065",
+    "skill": "Cell voltage",
+    "level": 2,
+    "formula": "1Mg + 1Cu²⁺ → 1Mg²⁺ + 1Cu",
+    "prompt": "E°red(Mg²⁺/Mg) = -2.37 V; E°red(Cu²⁺/Cu) = +0.34 V. Calculate E°cell for the reaction as written.",
+    "answer": 2.71,
+    "out": "V",
+    "hint": "Subtract the anode reduction potential from the cathode reduction potential.",
+    "steps": "+0.34 − (-2.37) = 2.71 V.",
+    "meta": [
+      -2.37,
+      0.34
+    ]
+  },
+  {
+    "id": "ec0066",
+    "skill": "Electrode roles",
+    "level": 1,
+    "formula": "1Mg + 1Cu²⁺ → 1Mg²⁺ + 1Cu",
+    "prompt": "Which metal is the anode? Enter its symbol.",
+    "answer": "Mg",
+    "out": "symbol",
+    "hint": "Oxidation loses electrons; reduction gains electrons.",
+    "steps": "Mg is oxidized at the anode.",
+    "meta": [
+      "Mg",
+      "Cu"
+    ]
+  },
+  {
+    "id": "ec0067",
+    "skill": "Redox agents",
+    "level": 1,
+    "formula": "1Mg + 1Cu²⁺ → 1Mg²⁺ + 1Cu",
+    "prompt": "Which reactant is the oxidizing agent? Enter its element symbol (the ion of that element).",
+    "answer": "Cu",
+    "out": "symbol",
+    "hint": "Oxidation loses electrons; reduction gains electrons.",
+    "steps": "Cu²⁺ accepts electrons and is reduced.",
+    "meta": [
+      "Mg",
+      "Cu"
+    ]
+  },
+  {
+    "id": "ec0068",
+    "skill": "Redox agents",
+    "level": 1,
+    "formula": "1Mg + 1Cu²⁺ → 1Mg²⁺ + 1Cu",
+    "prompt": "Which reactant is the reducing agent? Enter its element symbol.",
+    "answer": "Mg",
+    "out": "symbol",
+    "hint": "Oxidation loses electrons; reduction gains electrons.",
+    "steps": "Mg loses electrons and is oxidized.",
+    "meta": [
+      "Mg",
+      "Cu"
+    ]
+  },
+  {
+    "id": "ec0069",
+    "skill": "Electron transfer",
+    "level": 2,
+    "formula": "1Mg + 1Cu²⁺ → 1Mg²⁺ + 1Cu",
+    "prompt": "How many moles of electrons transfer per mole of reaction as written?",
+    "answer": 2,
+    "out": "integer",
+    "hint": "Match the electrons lost and gained.",
+    "steps": "1 × 2 = 1 × 2 = 2 mol electrons.",
+    "meta": [
+      1,
+      2,
+      1,
+      2
+    ]
+  },
+  {
+    "id": "ec0070",
+    "skill": "Redox balancing",
+    "level": 2,
+    "formula": "□Mg + 1Cu²⁺ → 1Mg²⁺ + 1Cu",
+    "prompt": "Find the missing smallest whole-number coefficient (the other coefficients are fixed).",
+    "answer": 1,
+    "out": "integer",
+    "hint": "Conserve each element and total electric charge.",
+    "steps": "Balanced: 1Mg + 1Cu²⁺ → 1Mg²⁺ + 1Cu.",
+    "meta": [
+      [
+        1,
+        1,
+        1,
+        1
+      ],
+      0,
+      2,
+      2
+    ]
+  },
+  {
+    "id": "ec0071",
+    "skill": "Redox balancing",
+    "level": 2,
+    "formula": "1Mg + □Cu²⁺ → 1Mg²⁺ + 1Cu",
+    "prompt": "Find the missing smallest whole-number coefficient (the other coefficients are fixed).",
+    "answer": 1,
+    "out": "integer",
+    "hint": "Conserve each element and total electric charge.",
+    "steps": "Balanced: 1Mg + 1Cu²⁺ → 1Mg²⁺ + 1Cu.",
+    "meta": [
+      [
+        1,
+        1,
+        1,
+        1
+      ],
+      1,
+      2,
+      2
+    ]
+  },
+  {
+    "id": "ec0072",
+    "skill": "Reaction direction",
+    "level": 2,
+    "formula": "1Mg + 1Cu²⁺ → 1Mg²⁺ + 1Cu",
+    "prompt": "For the balanced reaction as written, E°cell = +2.71 V. Is the reaction spontaneous or nonspontaneous under standard conditions?",
+    "answer": "spontaneous",
+    "out": "text",
+    "hint": "A positive standard cell potential indicates a spontaneous reaction under standard conditions.",
+    "steps": "Positive E°cell means the reaction is spontaneous under standard conditions.",
+    "meta": [
+      2.71
+    ]
+  },
+  {
+    "id": "ec0073",
+    "skill": "Cell voltage",
+    "level": 2,
+    "formula": "1Mg + 2Ag⁺ → 1Mg²⁺ + 2Ag",
+    "prompt": "E°red(Mg²⁺/Mg) = -2.37 V; E°red(Ag⁺/Ag) = +0.80 V. Calculate E°cell for the reaction as written.",
+    "answer": 3.17,
+    "out": "V",
+    "hint": "Subtract the anode reduction potential from the cathode reduction potential.",
+    "steps": "+0.80 − (-2.37) = 3.17 V.",
+    "meta": [
+      -2.37,
+      0.8
+    ]
+  },
+  {
+    "id": "ec0074",
+    "skill": "Electrode roles",
+    "level": 1,
+    "formula": "1Mg + 2Ag⁺ → 1Mg²⁺ + 2Ag",
+    "prompt": "Which metal is the anode? Enter its symbol.",
+    "answer": "Mg",
+    "out": "symbol",
+    "hint": "Oxidation loses electrons; reduction gains electrons.",
+    "steps": "Mg is oxidized at the anode.",
+    "meta": [
+      "Mg",
+      "Ag"
+    ]
+  },
+  {
+    "id": "ec0075",
+    "skill": "Redox agents",
+    "level": 1,
+    "formula": "1Mg + 2Ag⁺ → 1Mg²⁺ + 2Ag",
+    "prompt": "Which reactant is the oxidizing agent? Enter its element symbol (the ion of that element).",
+    "answer": "Ag",
+    "out": "symbol",
+    "hint": "Oxidation loses electrons; reduction gains electrons.",
+    "steps": "Ag⁺ accepts electrons and is reduced.",
+    "meta": [
+      "Mg",
+      "Ag"
+    ]
+  },
+  {
+    "id": "ec0076",
+    "skill": "Redox agents",
+    "level": 1,
+    "formula": "1Mg + 2Ag⁺ → 1Mg²⁺ + 2Ag",
+    "prompt": "Which reactant is the reducing agent? Enter its element symbol.",
+    "answer": "Mg",
+    "out": "symbol",
+    "hint": "Oxidation loses electrons; reduction gains electrons.",
+    "steps": "Mg loses electrons and is oxidized.",
+    "meta": [
+      "Mg",
+      "Ag"
+    ]
+  },
+  {
+    "id": "ec0077",
+    "skill": "Electron transfer",
+    "level": 2,
+    "formula": "1Mg + 2Ag⁺ → 1Mg²⁺ + 2Ag",
+    "prompt": "How many moles of electrons transfer per mole of reaction as written?",
+    "answer": 2,
+    "out": "integer",
+    "hint": "Match the electrons lost and gained.",
+    "steps": "1 × 2 = 2 × 1 = 2 mol electrons.",
+    "meta": [
+      1,
+      2,
+      2,
+      1
+    ]
+  },
+  {
+    "id": "ec0078",
+    "skill": "Redox balancing",
+    "level": 2,
+    "formula": "□Mg + 2Ag⁺ → 1Mg²⁺ + 2Ag",
+    "prompt": "Find the missing smallest whole-number coefficient (the other coefficients are fixed).",
+    "answer": 1,
+    "out": "integer",
+    "hint": "Conserve each element and total electric charge.",
+    "steps": "Balanced: 1Mg + 2Ag⁺ → 1Mg²⁺ + 2Ag.",
+    "meta": [
+      [
+        1,
+        2,
+        1,
+        2
+      ],
+      0,
+      2,
+      1
+    ]
+  },
+  {
+    "id": "ec0079",
+    "skill": "Redox balancing",
+    "level": 2,
+    "formula": "1Mg + □Ag⁺ → 1Mg²⁺ + 2Ag",
+    "prompt": "Find the missing smallest whole-number coefficient (the other coefficients are fixed).",
+    "answer": 2,
+    "out": "integer",
+    "hint": "Conserve each element and total electric charge.",
+    "steps": "Balanced: 1Mg + 2Ag⁺ → 1Mg²⁺ + 2Ag.",
+    "meta": [
+      [
+        1,
+        2,
+        1,
+        2
+      ],
+      1,
+      2,
+      1
+    ]
+  },
+  {
+    "id": "ec0080",
+    "skill": "Reaction direction",
+    "level": 2,
+    "formula": "2Ag + 1Mg²⁺ → 2Ag⁺ + 1Mg",
+    "prompt": "For the balanced reaction as written, E°cell = -3.17 V. Is the reaction spontaneous or nonspontaneous under standard conditions?",
+    "answer": "nonspontaneous",
+    "out": "text",
+    "hint": "A positive standard cell potential indicates a spontaneous reaction under standard conditions.",
+    "steps": "Negative E°cell means the reaction is nonspontaneous under standard conditions.",
+    "meta": [
+      -3.17
+    ]
+  },
+  {
+    "id": "ec0081",
+    "skill": "Cell voltage",
+    "level": 2,
+    "formula": "2Al + 3Zn²⁺ → 2Al³⁺ + 3Zn",
+    "prompt": "E°red(Al³⁺/Al) = -1.66 V; E°red(Zn²⁺/Zn) = -0.76 V. Calculate E°cell for the reaction as written.",
+    "answer": 0.9,
+    "out": "V",
+    "hint": "Subtract the anode reduction potential from the cathode reduction potential.",
+    "steps": "-0.76 − (-1.66) = 0.90 V.",
+    "meta": [
+      -1.66,
+      -0.76
+    ]
+  },
+  {
+    "id": "ec0082",
+    "skill": "Electrode roles",
+    "level": 1,
+    "formula": "2Al + 3Zn²⁺ → 2Al³⁺ + 3Zn",
+    "prompt": "Which metal is the anode? Enter its symbol.",
+    "answer": "Al",
+    "out": "symbol",
+    "hint": "Oxidation loses electrons; reduction gains electrons.",
+    "steps": "Al is oxidized at the anode.",
+    "meta": [
+      "Al",
+      "Zn"
+    ]
+  },
+  {
+    "id": "ec0083",
+    "skill": "Redox agents",
+    "level": 1,
+    "formula": "2Al + 3Zn²⁺ → 2Al³⁺ + 3Zn",
+    "prompt": "Which reactant is the oxidizing agent? Enter its element symbol (the ion of that element).",
+    "answer": "Zn",
+    "out": "symbol",
+    "hint": "Oxidation loses electrons; reduction gains electrons.",
+    "steps": "Zn²⁺ accepts electrons and is reduced.",
+    "meta": [
+      "Al",
+      "Zn"
+    ]
+  },
+  {
+    "id": "ec0084",
+    "skill": "Redox agents",
+    "level": 1,
+    "formula": "2Al + 3Zn²⁺ → 2Al³⁺ + 3Zn",
+    "prompt": "Which reactant is the reducing agent? Enter its element symbol.",
+    "answer": "Al",
+    "out": "symbol",
+    "hint": "Oxidation loses electrons; reduction gains electrons.",
+    "steps": "Al loses electrons and is oxidized.",
+    "meta": [
+      "Al",
+      "Zn"
+    ]
+  },
+  {
+    "id": "ec0085",
+    "skill": "Electron transfer",
+    "level": 2,
+    "formula": "2Al + 3Zn²⁺ → 2Al³⁺ + 3Zn",
+    "prompt": "How many moles of electrons transfer per mole of reaction as written?",
+    "answer": 6,
+    "out": "integer",
+    "hint": "Match the electrons lost and gained.",
+    "steps": "2 × 3 = 3 × 2 = 6 mol electrons.",
+    "meta": [
+      2,
+      3,
+      3,
+      2
+    ]
+  },
+  {
+    "id": "ec0086",
+    "skill": "Redox balancing",
+    "level": 2,
+    "formula": "□Al + 3Zn²⁺ → 2Al³⁺ + 3Zn",
+    "prompt": "Find the missing smallest whole-number coefficient (the other coefficients are fixed).",
+    "answer": 2,
+    "out": "integer",
+    "hint": "Conserve each element and total electric charge.",
+    "steps": "Balanced: 2Al + 3Zn²⁺ → 2Al³⁺ + 3Zn.",
+    "meta": [
+      [
+        2,
+        3,
+        2,
+        3
+      ],
+      0,
+      3,
+      2
+    ]
+  },
+  {
+    "id": "ec0087",
+    "skill": "Redox balancing",
+    "level": 2,
+    "formula": "2Al + □Zn²⁺ → 2Al³⁺ + 3Zn",
+    "prompt": "Find the missing smallest whole-number coefficient (the other coefficients are fixed).",
+    "answer": 3,
+    "out": "integer",
+    "hint": "Conserve each element and total electric charge.",
+    "steps": "Balanced: 2Al + 3Zn²⁺ → 2Al³⁺ + 3Zn.",
+    "meta": [
+      [
+        2,
+        3,
+        2,
+        3
+      ],
+      1,
+      3,
+      2
+    ]
+  },
+  {
+    "id": "ec0088",
+    "skill": "Reaction direction",
+    "level": 2,
+    "formula": "2Al + 3Zn²⁺ → 2Al³⁺ + 3Zn",
+    "prompt": "For the balanced reaction as written, E°cell = +0.90 V. Is the reaction spontaneous or nonspontaneous under standard conditions?",
+    "answer": "spontaneous",
+    "out": "text",
+    "hint": "A positive standard cell potential indicates a spontaneous reaction under standard conditions.",
+    "steps": "Positive E°cell means the reaction is spontaneous under standard conditions.",
+    "meta": [
+      0.8999999999999999
+    ]
+  },
+  {
+    "id": "ec0089",
+    "skill": "Cell voltage",
+    "level": 2,
+    "formula": "2Al + 3Fe²⁺ → 2Al³⁺ + 3Fe",
+    "prompt": "E°red(Al³⁺/Al) = -1.66 V; E°red(Fe²⁺/Fe) = -0.44 V. Calculate E°cell for the reaction as written.",
+    "answer": 1.22,
+    "out": "V",
+    "hint": "Subtract the anode reduction potential from the cathode reduction potential.",
+    "steps": "-0.44 − (-1.66) = 1.22 V.",
+    "meta": [
+      -1.66,
+      -0.44
+    ]
+  },
+  {
+    "id": "ec0090",
+    "skill": "Electrode roles",
+    "level": 1,
+    "formula": "2Al + 3Fe²⁺ → 2Al³⁺ + 3Fe",
+    "prompt": "Which metal is the anode? Enter its symbol.",
+    "answer": "Al",
+    "out": "symbol",
+    "hint": "Oxidation loses electrons; reduction gains electrons.",
+    "steps": "Al is oxidized at the anode.",
+    "meta": [
+      "Al",
+      "Fe"
+    ]
+  },
+  {
+    "id": "ec0091",
+    "skill": "Redox agents",
+    "level": 1,
+    "formula": "2Al + 3Fe²⁺ → 2Al³⁺ + 3Fe",
+    "prompt": "Which reactant is the oxidizing agent? Enter its element symbol (the ion of that element).",
+    "answer": "Fe",
+    "out": "symbol",
+    "hint": "Oxidation loses electrons; reduction gains electrons.",
+    "steps": "Fe²⁺ accepts electrons and is reduced.",
+    "meta": [
+      "Al",
+      "Fe"
+    ]
+  },
+  {
+    "id": "ec0092",
+    "skill": "Redox agents",
+    "level": 1,
+    "formula": "2Al + 3Fe²⁺ → 2Al³⁺ + 3Fe",
+    "prompt": "Which reactant is the reducing agent? Enter its element symbol.",
+    "answer": "Al",
+    "out": "symbol",
+    "hint": "Oxidation loses electrons; reduction gains electrons.",
+    "steps": "Al loses electrons and is oxidized.",
+    "meta": [
+      "Al",
+      "Fe"
+    ]
+  },
+  {
+    "id": "ec0093",
+    "skill": "Electron transfer",
+    "level": 2,
+    "formula": "2Al + 3Fe²⁺ → 2Al³⁺ + 3Fe",
+    "prompt": "How many moles of electrons transfer per mole of reaction as written?",
+    "answer": 6,
+    "out": "integer",
+    "hint": "Match the electrons lost and gained.",
+    "steps": "2 × 3 = 3 × 2 = 6 mol electrons.",
+    "meta": [
+      2,
+      3,
+      3,
+      2
+    ]
+  },
+  {
+    "id": "ec0094",
+    "skill": "Redox balancing",
+    "level": 2,
+    "formula": "□Al + 3Fe²⁺ → 2Al³⁺ + 3Fe",
+    "prompt": "Find the missing smallest whole-number coefficient (the other coefficients are fixed).",
+    "answer": 2,
+    "out": "integer",
+    "hint": "Conserve each element and total electric charge.",
+    "steps": "Balanced: 2Al + 3Fe²⁺ → 2Al³⁺ + 3Fe.",
+    "meta": [
+      [
+        2,
+        3,
+        2,
+        3
+      ],
+      0,
+      3,
+      2
+    ]
+  },
+  {
+    "id": "ec0095",
+    "skill": "Redox balancing",
+    "level": 2,
+    "formula": "2Al + □Fe²⁺ → 2Al³⁺ + 3Fe",
+    "prompt": "Find the missing smallest whole-number coefficient (the other coefficients are fixed).",
+    "answer": 3,
+    "out": "integer",
+    "hint": "Conserve each element and total electric charge.",
+    "steps": "Balanced: 2Al + 3Fe²⁺ → 2Al³⁺ + 3Fe.",
+    "meta": [
+      [
+        2,
+        3,
+        2,
+        3
+      ],
+      1,
+      3,
+      2
+    ]
+  },
+  {
+    "id": "ec0096",
+    "skill": "Reaction direction",
+    "level": 2,
+    "formula": "3Fe + 2Al³⁺ → 3Fe²⁺ + 2Al",
+    "prompt": "For the balanced reaction as written, E°cell = -1.22 V. Is the reaction spontaneous or nonspontaneous under standard conditions?",
+    "answer": "nonspontaneous",
+    "out": "text",
+    "hint": "A positive standard cell potential indicates a spontaneous reaction under standard conditions.",
+    "steps": "Negative E°cell means the reaction is nonspontaneous under standard conditions.",
+    "meta": [
+      -1.22
+    ]
+  },
+  {
+    "id": "ec0097",
+    "skill": "Cell voltage",
+    "level": 2,
+    "formula": "2Al + 3Ni²⁺ → 2Al³⁺ + 3Ni",
+    "prompt": "E°red(Al³⁺/Al) = -1.66 V; E°red(Ni²⁺/Ni) = -0.25 V. Calculate E°cell for the reaction as written.",
+    "answer": 1.41,
+    "out": "V",
+    "hint": "Subtract the anode reduction potential from the cathode reduction potential.",
+    "steps": "-0.25 − (-1.66) = 1.41 V.",
+    "meta": [
+      -1.66,
+      -0.25
+    ]
+  },
+  {
+    "id": "ec0098",
+    "skill": "Electrode roles",
+    "level": 1,
+    "formula": "2Al + 3Ni²⁺ → 2Al³⁺ + 3Ni",
+    "prompt": "Which metal is the anode? Enter its symbol.",
+    "answer": "Al",
+    "out": "symbol",
+    "hint": "Oxidation loses electrons; reduction gains electrons.",
+    "steps": "Al is oxidized at the anode.",
+    "meta": [
+      "Al",
+      "Ni"
+    ]
+  },
+  {
+    "id": "ec0099",
+    "skill": "Redox agents",
+    "level": 1,
+    "formula": "2Al + 3Ni²⁺ → 2Al³⁺ + 3Ni",
+    "prompt": "Which reactant is the oxidizing agent? Enter its element symbol (the ion of that element).",
+    "answer": "Ni",
+    "out": "symbol",
+    "hint": "Oxidation loses electrons; reduction gains electrons.",
+    "steps": "Ni²⁺ accepts electrons and is reduced.",
+    "meta": [
+      "Al",
+      "Ni"
+    ]
+  },
+  {
+    "id": "ec0100",
+    "skill": "Redox agents",
+    "level": 1,
+    "formula": "2Al + 3Ni²⁺ → 2Al³⁺ + 3Ni",
+    "prompt": "Which reactant is the reducing agent? Enter its element symbol.",
+    "answer": "Al",
+    "out": "symbol",
+    "hint": "Oxidation loses electrons; reduction gains electrons.",
+    "steps": "Al loses electrons and is oxidized.",
+    "meta": [
+      "Al",
+      "Ni"
+    ]
+  },
+  {
+    "id": "ec0101",
+    "skill": "Electron transfer",
+    "level": 2,
+    "formula": "2Al + 3Ni²⁺ → 2Al³⁺ + 3Ni",
+    "prompt": "How many moles of electrons transfer per mole of reaction as written?",
+    "answer": 6,
+    "out": "integer",
+    "hint": "Match the electrons lost and gained.",
+    "steps": "2 × 3 = 3 × 2 = 6 mol electrons.",
+    "meta": [
+      2,
+      3,
+      3,
+      2
+    ]
+  },
+  {
+    "id": "ec0102",
+    "skill": "Redox balancing",
+    "level": 2,
+    "formula": "□Al + 3Ni²⁺ → 2Al³⁺ + 3Ni",
+    "prompt": "Find the missing smallest whole-number coefficient (the other coefficients are fixed).",
+    "answer": 2,
+    "out": "integer",
+    "hint": "Conserve each element and total electric charge.",
+    "steps": "Balanced: 2Al + 3Ni²⁺ → 2Al³⁺ + 3Ni.",
+    "meta": [
+      [
+        2,
+        3,
+        2,
+        3
+      ],
+      0,
+      3,
+      2
+    ]
+  },
+  {
+    "id": "ec0103",
+    "skill": "Redox balancing",
+    "level": 2,
+    "formula": "2Al + □Ni²⁺ → 2Al³⁺ + 3Ni",
+    "prompt": "Find the missing smallest whole-number coefficient (the other coefficients are fixed).",
+    "answer": 3,
+    "out": "integer",
+    "hint": "Conserve each element and total electric charge.",
+    "steps": "Balanced: 2Al + 3Ni²⁺ → 2Al³⁺ + 3Ni.",
+    "meta": [
+      [
+        2,
+        3,
+        2,
+        3
+      ],
+      1,
+      3,
+      2
+    ]
+  },
+  {
+    "id": "ec0104",
+    "skill": "Reaction direction",
+    "level": 2,
+    "formula": "2Al + 3Ni²⁺ → 2Al³⁺ + 3Ni",
+    "prompt": "For the balanced reaction as written, E°cell = +1.41 V. Is the reaction spontaneous or nonspontaneous under standard conditions?",
+    "answer": "spontaneous",
+    "out": "text",
+    "hint": "A positive standard cell potential indicates a spontaneous reaction under standard conditions.",
+    "steps": "Positive E°cell means the reaction is spontaneous under standard conditions.",
+    "meta": [
+      1.41
+    ]
+  },
+  {
+    "id": "ec0105",
+    "skill": "Cell voltage",
+    "level": 2,
+    "formula": "2Al + 3Cu²⁺ → 2Al³⁺ + 3Cu",
+    "prompt": "E°red(Al³⁺/Al) = -1.66 V; E°red(Cu²⁺/Cu) = +0.34 V. Calculate E°cell for the reaction as written.",
+    "answer": 2.0,
+    "out": "V",
+    "hint": "Subtract the anode reduction potential from the cathode reduction potential.",
+    "steps": "+0.34 − (-1.66) = 2.00 V.",
+    "meta": [
+      -1.66,
+      0.34
+    ]
+  },
+  {
+    "id": "ec0106",
+    "skill": "Electrode roles",
+    "level": 1,
+    "formula": "2Al + 3Cu²⁺ → 2Al³⁺ + 3Cu",
+    "prompt": "Which metal is the anode? Enter its symbol.",
+    "answer": "Al",
+    "out": "symbol",
+    "hint": "Oxidation loses electrons; reduction gains electrons.",
+    "steps": "Al is oxidized at the anode.",
+    "meta": [
+      "Al",
+      "Cu"
+    ]
+  },
+  {
+    "id": "ec0107",
+    "skill": "Redox agents",
+    "level": 1,
+    "formula": "2Al + 3Cu²⁺ → 2Al³⁺ + 3Cu",
+    "prompt": "Which reactant is the oxidizing agent? Enter its element symbol (the ion of that element).",
+    "answer": "Cu",
+    "out": "symbol",
+    "hint": "Oxidation loses electrons; reduction gains electrons.",
+    "steps": "Cu²⁺ accepts electrons and is reduced.",
+    "meta": [
+      "Al",
+      "Cu"
+    ]
+  },
+  {
+    "id": "ec0108",
+    "skill": "Redox agents",
+    "level": 1,
+    "formula": "2Al + 3Cu²⁺ → 2Al³⁺ + 3Cu",
+    "prompt": "Which reactant is the reducing agent? Enter its element symbol.",
+    "answer": "Al",
+    "out": "symbol",
+    "hint": "Oxidation loses electrons; reduction gains electrons.",
+    "steps": "Al loses electrons and is oxidized.",
+    "meta": [
+      "Al",
+      "Cu"
+    ]
+  },
+  {
+    "id": "ec0109",
+    "skill": "Electron transfer",
+    "level": 2,
+    "formula": "2Al + 3Cu²⁺ → 2Al³⁺ + 3Cu",
+    "prompt": "How many moles of electrons transfer per mole of reaction as written?",
+    "answer": 6,
+    "out": "integer",
+    "hint": "Match the electrons lost and gained.",
+    "steps": "2 × 3 = 3 × 2 = 6 mol electrons.",
+    "meta": [
+      2,
+      3,
+      3,
+      2
+    ]
+  },
+  {
+    "id": "ec0110",
+    "skill": "Redox balancing",
+    "level": 2,
+    "formula": "□Al + 3Cu²⁺ → 2Al³⁺ + 3Cu",
+    "prompt": "Find the missing smallest whole-number coefficient (the other coefficients are fixed).",
+    "answer": 2,
+    "out": "integer",
+    "hint": "Conserve each element and total electric charge.",
+    "steps": "Balanced: 2Al + 3Cu²⁺ → 2Al³⁺ + 3Cu.",
+    "meta": [
+      [
+        2,
+        3,
+        2,
+        3
+      ],
+      0,
+      3,
+      2
+    ]
+  },
+  {
+    "id": "ec0111",
+    "skill": "Redox balancing",
+    "level": 2,
+    "formula": "2Al + □Cu²⁺ → 2Al³⁺ + 3Cu",
+    "prompt": "Find the missing smallest whole-number coefficient (the other coefficients are fixed).",
+    "answer": 3,
+    "out": "integer",
+    "hint": "Conserve each element and total electric charge.",
+    "steps": "Balanced: 2Al + 3Cu²⁺ → 2Al³⁺ + 3Cu.",
+    "meta": [
+      [
+        2,
+        3,
+        2,
+        3
+      ],
+      1,
+      3,
+      2
+    ]
+  },
+  {
+    "id": "ec0112",
+    "skill": "Reaction direction",
+    "level": 2,
+    "formula": "3Cu + 2Al³⁺ → 3Cu²⁺ + 2Al",
+    "prompt": "For the balanced reaction as written, E°cell = -2.00 V. Is the reaction spontaneous or nonspontaneous under standard conditions?",
+    "answer": "nonspontaneous",
+    "out": "text",
+    "hint": "A positive standard cell potential indicates a spontaneous reaction under standard conditions.",
+    "steps": "Negative E°cell means the reaction is nonspontaneous under standard conditions.",
+    "meta": [
+      -2.0
+    ]
+  },
+  {
+    "id": "ec0113",
+    "skill": "Cell voltage",
+    "level": 2,
+    "formula": "1Al + 3Ag⁺ → 1Al³⁺ + 3Ag",
+    "prompt": "E°red(Al³⁺/Al) = -1.66 V; E°red(Ag⁺/Ag) = +0.80 V. Calculate E°cell for the reaction as written.",
+    "answer": 2.46,
+    "out": "V",
+    "hint": "Subtract the anode reduction potential from the cathode reduction potential.",
+    "steps": "+0.80 − (-1.66) = 2.46 V.",
+    "meta": [
+      -1.66,
+      0.8
+    ]
+  },
+  {
+    "id": "ec0114",
+    "skill": "Electrode roles",
+    "level": 1,
+    "formula": "1Al + 3Ag⁺ → 1Al³⁺ + 3Ag",
+    "prompt": "Which metal is the anode? Enter its symbol.",
+    "answer": "Al",
+    "out": "symbol",
+    "hint": "Oxidation loses electrons; reduction gains electrons.",
+    "steps": "Al is oxidized at the anode.",
+    "meta": [
+      "Al",
+      "Ag"
+    ]
+  },
+  {
+    "id": "ec0115",
+    "skill": "Redox agents",
+    "level": 1,
+    "formula": "1Al + 3Ag⁺ → 1Al³⁺ + 3Ag",
+    "prompt": "Which reactant is the oxidizing agent? Enter its element symbol (the ion of that element).",
+    "answer": "Ag",
+    "out": "symbol",
+    "hint": "Oxidation loses electrons; reduction gains electrons.",
+    "steps": "Ag⁺ accepts electrons and is reduced.",
+    "meta": [
+      "Al",
+      "Ag"
+    ]
+  },
+  {
+    "id": "ec0116",
+    "skill": "Redox agents",
+    "level": 1,
+    "formula": "1Al + 3Ag⁺ → 1Al³⁺ + 3Ag",
+    "prompt": "Which reactant is the reducing agent? Enter its element symbol.",
+    "answer": "Al",
+    "out": "symbol",
+    "hint": "Oxidation loses electrons; reduction gains electrons.",
+    "steps": "Al loses electrons and is oxidized.",
+    "meta": [
+      "Al",
+      "Ag"
+    ]
+  },
+  {
+    "id": "ec0117",
+    "skill": "Electron transfer",
+    "level": 2,
+    "formula": "1Al + 3Ag⁺ → 1Al³⁺ + 3Ag",
+    "prompt": "How many moles of electrons transfer per mole of reaction as written?",
+    "answer": 3,
+    "out": "integer",
+    "hint": "Match the electrons lost and gained.",
+    "steps": "1 × 3 = 3 × 1 = 3 mol electrons.",
+    "meta": [
+      1,
+      3,
+      3,
+      1
+    ]
+  },
+  {
+    "id": "ec0118",
+    "skill": "Redox balancing",
+    "level": 2,
+    "formula": "□Al + 3Ag⁺ → 1Al³⁺ + 3Ag",
+    "prompt": "Find the missing smallest whole-number coefficient (the other coefficients are fixed).",
+    "answer": 1,
+    "out": "integer",
+    "hint": "Conserve each element and total electric charge.",
+    "steps": "Balanced: 1Al + 3Ag⁺ → 1Al³⁺ + 3Ag.",
+    "meta": [
+      [
+        1,
+        3,
+        1,
+        3
+      ],
+      0,
+      3,
+      1
+    ]
+  },
+  {
+    "id": "ec0119",
+    "skill": "Redox balancing",
+    "level": 2,
+    "formula": "1Al + □Ag⁺ → 1Al³⁺ + 3Ag",
+    "prompt": "Find the missing smallest whole-number coefficient (the other coefficients are fixed).",
+    "answer": 3,
+    "out": "integer",
+    "hint": "Conserve each element and total electric charge.",
+    "steps": "Balanced: 1Al + 3Ag⁺ → 1Al³⁺ + 3Ag.",
+    "meta": [
+      [
+        1,
+        3,
+        1,
+        3
+      ],
+      1,
+      3,
+      1
+    ]
+  },
+  {
+    "id": "ec0120",
+    "skill": "Reaction direction",
+    "level": 2,
+    "formula": "1Al + 3Ag⁺ → 1Al³⁺ + 3Ag",
+    "prompt": "For the balanced reaction as written, E°cell = +2.46 V. Is the reaction spontaneous or nonspontaneous under standard conditions?",
+    "answer": "spontaneous",
+    "out": "text",
+    "hint": "A positive standard cell potential indicates a spontaneous reaction under standard conditions.",
+    "steps": "Positive E°cell means the reaction is spontaneous under standard conditions.",
+    "meta": [
+      2.46
+    ]
+  },
+  {
+    "id": "ec0121",
+    "skill": "Cell voltage",
+    "level": 2,
+    "formula": "1Zn + 1Fe²⁺ → 1Zn²⁺ + 1Fe",
+    "prompt": "E°red(Zn²⁺/Zn) = -0.76 V; E°red(Fe²⁺/Fe) = -0.44 V. Calculate E°cell for the reaction as written.",
+    "answer": 0.32,
+    "out": "V",
+    "hint": "Subtract the anode reduction potential from the cathode reduction potential.",
+    "steps": "-0.44 − (-0.76) = 0.32 V.",
+    "meta": [
+      -0.76,
+      -0.44
+    ]
+  },
+  {
+    "id": "ec0122",
+    "skill": "Electrode roles",
+    "level": 1,
+    "formula": "1Zn + 1Fe²⁺ → 1Zn²⁺ + 1Fe",
+    "prompt": "Which metal is the anode? Enter its symbol.",
+    "answer": "Zn",
+    "out": "symbol",
+    "hint": "Oxidation loses electrons; reduction gains electrons.",
+    "steps": "Zn is oxidized at the anode.",
+    "meta": [
+      "Zn",
+      "Fe"
+    ]
+  },
+  {
+    "id": "ec0123",
+    "skill": "Redox agents",
+    "level": 1,
+    "formula": "1Zn + 1Fe²⁺ → 1Zn²⁺ + 1Fe",
+    "prompt": "Which reactant is the oxidizing agent? Enter its element symbol (the ion of that element).",
+    "answer": "Fe",
+    "out": "symbol",
+    "hint": "Oxidation loses electrons; reduction gains electrons.",
+    "steps": "Fe²⁺ accepts electrons and is reduced.",
+    "meta": [
+      "Zn",
+      "Fe"
+    ]
+  },
+  {
+    "id": "ec0124",
+    "skill": "Redox agents",
+    "level": 1,
+    "formula": "1Zn + 1Fe²⁺ → 1Zn²⁺ + 1Fe",
+    "prompt": "Which reactant is the reducing agent? Enter its element symbol.",
+    "answer": "Zn",
+    "out": "symbol",
+    "hint": "Oxidation loses electrons; reduction gains electrons.",
+    "steps": "Zn loses electrons and is oxidized.",
+    "meta": [
+      "Zn",
+      "Fe"
+    ]
+  },
+  {
+    "id": "ec0125",
+    "skill": "Electron transfer",
+    "level": 2,
+    "formula": "1Zn + 1Fe²⁺ → 1Zn²⁺ + 1Fe",
+    "prompt": "How many moles of electrons transfer per mole of reaction as written?",
+    "answer": 2,
+    "out": "integer",
+    "hint": "Match the electrons lost and gained.",
+    "steps": "1 × 2 = 1 × 2 = 2 mol electrons.",
+    "meta": [
+      1,
+      2,
+      1,
+      2
+    ]
+  },
+  {
+    "id": "ec0126",
+    "skill": "Redox balancing",
+    "level": 2,
+    "formula": "□Zn + 1Fe²⁺ → 1Zn²⁺ + 1Fe",
+    "prompt": "Find the missing smallest whole-number coefficient (the other coefficients are fixed).",
+    "answer": 1,
+    "out": "integer",
+    "hint": "Conserve each element and total electric charge.",
+    "steps": "Balanced: 1Zn + 1Fe²⁺ → 1Zn²⁺ + 1Fe.",
+    "meta": [
+      [
+        1,
+        1,
+        1,
+        1
+      ],
+      0,
+      2,
+      2
+    ]
+  },
+  {
+    "id": "ec0127",
+    "skill": "Redox balancing",
+    "level": 2,
+    "formula": "1Zn + □Fe²⁺ → 1Zn²⁺ + 1Fe",
+    "prompt": "Find the missing smallest whole-number coefficient (the other coefficients are fixed).",
+    "answer": 1,
+    "out": "integer",
+    "hint": "Conserve each element and total electric charge.",
+    "steps": "Balanced: 1Zn + 1Fe²⁺ → 1Zn²⁺ + 1Fe.",
+    "meta": [
+      [
+        1,
+        1,
+        1,
+        1
+      ],
+      1,
+      2,
+      2
+    ]
+  },
+  {
+    "id": "ec0128",
+    "skill": "Reaction direction",
+    "level": 2,
+    "formula": "1Zn + 1Fe²⁺ → 1Zn²⁺ + 1Fe",
+    "prompt": "For the balanced reaction as written, E°cell = +0.32 V. Is the reaction spontaneous or nonspontaneous under standard conditions?",
+    "answer": "spontaneous",
+    "out": "text",
+    "hint": "A positive standard cell potential indicates a spontaneous reaction under standard conditions.",
+    "steps": "Positive E°cell means the reaction is spontaneous under standard conditions.",
+    "meta": [
+      0.32
+    ]
+  },
+  {
+    "id": "ec0129",
+    "skill": "Cell voltage",
+    "level": 2,
+    "formula": "1Zn + 1Ni²⁺ → 1Zn²⁺ + 1Ni",
+    "prompt": "E°red(Zn²⁺/Zn) = -0.76 V; E°red(Ni²⁺/Ni) = -0.25 V. Calculate E°cell for the reaction as written.",
+    "answer": 0.51,
+    "out": "V",
+    "hint": "Subtract the anode reduction potential from the cathode reduction potential.",
+    "steps": "-0.25 − (-0.76) = 0.51 V.",
+    "meta": [
+      -0.76,
+      -0.25
+    ]
+  },
+  {
+    "id": "ec0130",
+    "skill": "Electrode roles",
+    "level": 1,
+    "formula": "1Zn + 1Ni²⁺ → 1Zn²⁺ + 1Ni",
+    "prompt": "Which metal is the anode? Enter its symbol.",
+    "answer": "Zn",
+    "out": "symbol",
+    "hint": "Oxidation loses electrons; reduction gains electrons.",
+    "steps": "Zn is oxidized at the anode.",
+    "meta": [
+      "Zn",
+      "Ni"
+    ]
+  },
+  {
+    "id": "ec0131",
+    "skill": "Redox agents",
+    "level": 1,
+    "formula": "1Zn + 1Ni²⁺ → 1Zn²⁺ + 1Ni",
+    "prompt": "Which reactant is the oxidizing agent? Enter its element symbol (the ion of that element).",
+    "answer": "Ni",
+    "out": "symbol",
+    "hint": "Oxidation loses electrons; reduction gains electrons.",
+    "steps": "Ni²⁺ accepts electrons and is reduced.",
+    "meta": [
+      "Zn",
+      "Ni"
+    ]
+  },
+  {
+    "id": "ec0132",
+    "skill": "Redox agents",
+    "level": 1,
+    "formula": "1Zn + 1Ni²⁺ → 1Zn²⁺ + 1Ni",
+    "prompt": "Which reactant is the reducing agent? Enter its element symbol.",
+    "answer": "Zn",
+    "out": "symbol",
+    "hint": "Oxidation loses electrons; reduction gains electrons.",
+    "steps": "Zn loses electrons and is oxidized.",
+    "meta": [
+      "Zn",
+      "Ni"
+    ]
+  },
+  {
+    "id": "ec0133",
+    "skill": "Electron transfer",
+    "level": 2,
+    "formula": "1Zn + 1Ni²⁺ → 1Zn²⁺ + 1Ni",
+    "prompt": "How many moles of electrons transfer per mole of reaction as written?",
+    "answer": 2,
+    "out": "integer",
+    "hint": "Match the electrons lost and gained.",
+    "steps": "1 × 2 = 1 × 2 = 2 mol electrons.",
+    "meta": [
+      1,
+      2,
+      1,
+      2
+    ]
+  },
+  {
+    "id": "ec0134",
+    "skill": "Redox balancing",
+    "level": 2,
+    "formula": "□Zn + 1Ni²⁺ → 1Zn²⁺ + 1Ni",
+    "prompt": "Find the missing smallest whole-number coefficient (the other coefficients are fixed).",
+    "answer": 1,
+    "out": "integer",
+    "hint": "Conserve each element and total electric charge.",
+    "steps": "Balanced: 1Zn + 1Ni²⁺ → 1Zn²⁺ + 1Ni.",
+    "meta": [
+      [
+        1,
+        1,
+        1,
+        1
+      ],
+      0,
+      2,
+      2
+    ]
+  },
+  {
+    "id": "ec0135",
+    "skill": "Redox balancing",
+    "level": 2,
+    "formula": "1Zn + □Ni²⁺ → 1Zn²⁺ + 1Ni",
+    "prompt": "Find the missing smallest whole-number coefficient (the other coefficients are fixed).",
+    "answer": 1,
+    "out": "integer",
+    "hint": "Conserve each element and total electric charge.",
+    "steps": "Balanced: 1Zn + 1Ni²⁺ → 1Zn²⁺ + 1Ni.",
+    "meta": [
+      [
+        1,
+        1,
+        1,
+        1
+      ],
+      1,
+      2,
+      2
+    ]
+  },
+  {
+    "id": "ec0136",
+    "skill": "Reaction direction",
+    "level": 2,
+    "formula": "1Ni + 1Zn²⁺ → 1Ni²⁺ + 1Zn",
+    "prompt": "For the balanced reaction as written, E°cell = -0.51 V. Is the reaction spontaneous or nonspontaneous under standard conditions?",
+    "answer": "nonspontaneous",
+    "out": "text",
+    "hint": "A positive standard cell potential indicates a spontaneous reaction under standard conditions.",
+    "steps": "Negative E°cell means the reaction is nonspontaneous under standard conditions.",
+    "meta": [
+      -0.51
+    ]
+  },
+  {
+    "id": "ec0137",
+    "skill": "Cell voltage",
+    "level": 2,
+    "formula": "1Zn + 1Cu²⁺ → 1Zn²⁺ + 1Cu",
+    "prompt": "E°red(Zn²⁺/Zn) = -0.76 V; E°red(Cu²⁺/Cu) = +0.34 V. Calculate E°cell for the reaction as written.",
+    "answer": 1.1,
+    "out": "V",
+    "hint": "Subtract the anode reduction potential from the cathode reduction potential.",
+    "steps": "+0.34 − (-0.76) = 1.10 V.",
+    "meta": [
+      -0.76,
+      0.34
+    ]
+  },
+  {
+    "id": "ec0138",
+    "skill": "Electrode roles",
+    "level": 1,
+    "formula": "1Zn + 1Cu²⁺ → 1Zn²⁺ + 1Cu",
+    "prompt": "Which metal is the anode? Enter its symbol.",
+    "answer": "Zn",
+    "out": "symbol",
+    "hint": "Oxidation loses electrons; reduction gains electrons.",
+    "steps": "Zn is oxidized at the anode.",
+    "meta": [
+      "Zn",
+      "Cu"
+    ]
+  },
+  {
+    "id": "ec0139",
+    "skill": "Redox agents",
+    "level": 1,
+    "formula": "1Zn + 1Cu²⁺ → 1Zn²⁺ + 1Cu",
+    "prompt": "Which reactant is the oxidizing agent? Enter its element symbol (the ion of that element).",
+    "answer": "Cu",
+    "out": "symbol",
+    "hint": "Oxidation loses electrons; reduction gains electrons.",
+    "steps": "Cu²⁺ accepts electrons and is reduced.",
+    "meta": [
+      "Zn",
+      "Cu"
+    ]
+  },
+  {
+    "id": "ec0140",
+    "skill": "Redox agents",
+    "level": 1,
+    "formula": "1Zn + 1Cu²⁺ → 1Zn²⁺ + 1Cu",
+    "prompt": "Which reactant is the reducing agent? Enter its element symbol.",
+    "answer": "Zn",
+    "out": "symbol",
+    "hint": "Oxidation loses electrons; reduction gains electrons.",
+    "steps": "Zn loses electrons and is oxidized.",
+    "meta": [
+      "Zn",
+      "Cu"
+    ]
+  },
+  {
+    "id": "ec0141",
+    "skill": "Electron transfer",
+    "level": 2,
+    "formula": "1Zn + 1Cu²⁺ → 1Zn²⁺ + 1Cu",
+    "prompt": "How many moles of electrons transfer per mole of reaction as written?",
+    "answer": 2,
+    "out": "integer",
+    "hint": "Match the electrons lost and gained.",
+    "steps": "1 × 2 = 1 × 2 = 2 mol electrons.",
+    "meta": [
+      1,
+      2,
+      1,
+      2
+    ]
+  },
+  {
+    "id": "ec0142",
+    "skill": "Redox balancing",
+    "level": 2,
+    "formula": "□Zn + 1Cu²⁺ → 1Zn²⁺ + 1Cu",
+    "prompt": "Find the missing smallest whole-number coefficient (the other coefficients are fixed).",
+    "answer": 1,
+    "out": "integer",
+    "hint": "Conserve each element and total electric charge.",
+    "steps": "Balanced: 1Zn + 1Cu²⁺ → 1Zn²⁺ + 1Cu.",
+    "meta": [
+      [
+        1,
+        1,
+        1,
+        1
+      ],
+      0,
+      2,
+      2
+    ]
+  },
+  {
+    "id": "ec0143",
+    "skill": "Redox balancing",
+    "level": 2,
+    "formula": "1Zn + □Cu²⁺ → 1Zn²⁺ + 1Cu",
+    "prompt": "Find the missing smallest whole-number coefficient (the other coefficients are fixed).",
+    "answer": 1,
+    "out": "integer",
+    "hint": "Conserve each element and total electric charge.",
+    "steps": "Balanced: 1Zn + 1Cu²⁺ → 1Zn²⁺ + 1Cu.",
+    "meta": [
+      [
+        1,
+        1,
+        1,
+        1
+      ],
+      1,
+      2,
+      2
+    ]
+  },
+  {
+    "id": "ec0144",
+    "skill": "Reaction direction",
+    "level": 2,
+    "formula": "1Zn + 1Cu²⁺ → 1Zn²⁺ + 1Cu",
+    "prompt": "For the balanced reaction as written, E°cell = +1.10 V. Is the reaction spontaneous or nonspontaneous under standard conditions?",
+    "answer": "spontaneous",
+    "out": "text",
+    "hint": "A positive standard cell potential indicates a spontaneous reaction under standard conditions.",
+    "steps": "Positive E°cell means the reaction is spontaneous under standard conditions.",
+    "meta": [
+      1.1
+    ]
+  },
+  {
+    "id": "ec0145",
+    "skill": "Cell voltage",
+    "level": 2,
+    "formula": "1Zn + 2Ag⁺ → 1Zn²⁺ + 2Ag",
+    "prompt": "E°red(Zn²⁺/Zn) = -0.76 V; E°red(Ag⁺/Ag) = +0.80 V. Calculate E°cell for the reaction as written.",
+    "answer": 1.56,
+    "out": "V",
+    "hint": "Subtract the anode reduction potential from the cathode reduction potential.",
+    "steps": "+0.80 − (-0.76) = 1.56 V.",
+    "meta": [
+      -0.76,
+      0.8
+    ]
+  },
+  {
+    "id": "ec0146",
+    "skill": "Electrode roles",
+    "level": 1,
+    "formula": "1Zn + 2Ag⁺ → 1Zn²⁺ + 2Ag",
+    "prompt": "Which metal is the anode? Enter its symbol.",
+    "answer": "Zn",
+    "out": "symbol",
+    "hint": "Oxidation loses electrons; reduction gains electrons.",
+    "steps": "Zn is oxidized at the anode.",
+    "meta": [
+      "Zn",
+      "Ag"
+    ]
+  },
+  {
+    "id": "ec0147",
+    "skill": "Redox agents",
+    "level": 1,
+    "formula": "1Zn + 2Ag⁺ → 1Zn²⁺ + 2Ag",
+    "prompt": "Which reactant is the oxidizing agent? Enter its element symbol (the ion of that element).",
+    "answer": "Ag",
+    "out": "symbol",
+    "hint": "Oxidation loses electrons; reduction gains electrons.",
+    "steps": "Ag⁺ accepts electrons and is reduced.",
+    "meta": [
+      "Zn",
+      "Ag"
+    ]
+  },
+  {
+    "id": "ec0148",
+    "skill": "Redox agents",
+    "level": 1,
+    "formula": "1Zn + 2Ag⁺ → 1Zn²⁺ + 2Ag",
+    "prompt": "Which reactant is the reducing agent? Enter its element symbol.",
+    "answer": "Zn",
+    "out": "symbol",
+    "hint": "Oxidation loses electrons; reduction gains electrons.",
+    "steps": "Zn loses electrons and is oxidized.",
+    "meta": [
+      "Zn",
+      "Ag"
+    ]
+  },
+  {
+    "id": "ec0149",
+    "skill": "Electron transfer",
+    "level": 2,
+    "formula": "1Zn + 2Ag⁺ → 1Zn²⁺ + 2Ag",
+    "prompt": "How many moles of electrons transfer per mole of reaction as written?",
+    "answer": 2,
+    "out": "integer",
+    "hint": "Match the electrons lost and gained.",
+    "steps": "1 × 2 = 2 × 1 = 2 mol electrons.",
+    "meta": [
+      1,
+      2,
+      2,
+      1
+    ]
+  },
+  {
+    "id": "ec0150",
+    "skill": "Redox balancing",
+    "level": 2,
+    "formula": "□Zn + 2Ag⁺ → 1Zn²⁺ + 2Ag",
+    "prompt": "Find the missing smallest whole-number coefficient (the other coefficients are fixed).",
+    "answer": 1,
+    "out": "integer",
+    "hint": "Conserve each element and total electric charge.",
+    "steps": "Balanced: 1Zn + 2Ag⁺ → 1Zn²⁺ + 2Ag.",
+    "meta": [
+      [
+        1,
+        2,
+        1,
+        2
+      ],
+      0,
+      2,
+      1
+    ]
+  },
+  {
+    "id": "ec0151",
+    "skill": "Redox balancing",
+    "level": 2,
+    "formula": "1Zn + □Ag⁺ → 1Zn²⁺ + 2Ag",
+    "prompt": "Find the missing smallest whole-number coefficient (the other coefficients are fixed).",
+    "answer": 2,
+    "out": "integer",
+    "hint": "Conserve each element and total electric charge.",
+    "steps": "Balanced: 1Zn + 2Ag⁺ → 1Zn²⁺ + 2Ag.",
+    "meta": [
+      [
+        1,
+        2,
+        1,
+        2
+      ],
+      1,
+      2,
+      1
+    ]
+  },
+  {
+    "id": "ec0152",
+    "skill": "Reaction direction",
+    "level": 2,
+    "formula": "2Ag + 1Zn²⁺ → 2Ag⁺ + 1Zn",
+    "prompt": "For the balanced reaction as written, E°cell = -1.56 V. Is the reaction spontaneous or nonspontaneous under standard conditions?",
+    "answer": "nonspontaneous",
+    "out": "text",
+    "hint": "A positive standard cell potential indicates a spontaneous reaction under standard conditions.",
+    "steps": "Negative E°cell means the reaction is nonspontaneous under standard conditions.",
+    "meta": [
+      -1.56
+    ]
+  },
+  {
+    "id": "ec0153",
+    "skill": "Cell voltage",
+    "level": 2,
+    "formula": "1Fe + 1Ni²⁺ → 1Fe²⁺ + 1Ni",
+    "prompt": "E°red(Fe²⁺/Fe) = -0.44 V; E°red(Ni²⁺/Ni) = -0.25 V. Calculate E°cell for the reaction as written.",
+    "answer": 0.19,
+    "out": "V",
+    "hint": "Subtract the anode reduction potential from the cathode reduction potential.",
+    "steps": "-0.25 − (-0.44) = 0.19 V.",
+    "meta": [
+      -0.44,
+      -0.25
+    ]
+  },
+  {
+    "id": "ec0154",
+    "skill": "Electrode roles",
+    "level": 1,
+    "formula": "1Fe + 1Ni²⁺ → 1Fe²⁺ + 1Ni",
+    "prompt": "Which metal is the anode? Enter its symbol.",
+    "answer": "Fe",
+    "out": "symbol",
+    "hint": "Oxidation loses electrons; reduction gains electrons.",
+    "steps": "Fe is oxidized at the anode.",
+    "meta": [
+      "Fe",
+      "Ni"
+    ]
+  },
+  {
+    "id": "ec0155",
+    "skill": "Redox agents",
+    "level": 1,
+    "formula": "1Fe + 1Ni²⁺ → 1Fe²⁺ + 1Ni",
+    "prompt": "Which reactant is the oxidizing agent? Enter its element symbol (the ion of that element).",
+    "answer": "Ni",
+    "out": "symbol",
+    "hint": "Oxidation loses electrons; reduction gains electrons.",
+    "steps": "Ni²⁺ accepts electrons and is reduced.",
+    "meta": [
+      "Fe",
+      "Ni"
+    ]
+  },
+  {
+    "id": "ec0156",
+    "skill": "Redox agents",
+    "level": 1,
+    "formula": "1Fe + 1Ni²⁺ → 1Fe²⁺ + 1Ni",
+    "prompt": "Which reactant is the reducing agent? Enter its element symbol.",
+    "answer": "Fe",
+    "out": "symbol",
+    "hint": "Oxidation loses electrons; reduction gains electrons.",
+    "steps": "Fe loses electrons and is oxidized.",
+    "meta": [
+      "Fe",
+      "Ni"
+    ]
+  },
+  {
+    "id": "ec0157",
+    "skill": "Electron transfer",
+    "level": 2,
+    "formula": "1Fe + 1Ni²⁺ → 1Fe²⁺ + 1Ni",
+    "prompt": "How many moles of electrons transfer per mole of reaction as written?",
+    "answer": 2,
+    "out": "integer",
+    "hint": "Match the electrons lost and gained.",
+    "steps": "1 × 2 = 1 × 2 = 2 mol electrons.",
+    "meta": [
+      1,
+      2,
+      1,
+      2
+    ]
+  },
+  {
+    "id": "ec0158",
+    "skill": "Redox balancing",
+    "level": 2,
+    "formula": "□Fe + 1Ni²⁺ → 1Fe²⁺ + 1Ni",
+    "prompt": "Find the missing smallest whole-number coefficient (the other coefficients are fixed).",
+    "answer": 1,
+    "out": "integer",
+    "hint": "Conserve each element and total electric charge.",
+    "steps": "Balanced: 1Fe + 1Ni²⁺ → 1Fe²⁺ + 1Ni.",
+    "meta": [
+      [
+        1,
+        1,
+        1,
+        1
+      ],
+      0,
+      2,
+      2
+    ]
+  },
+  {
+    "id": "ec0159",
+    "skill": "Redox balancing",
+    "level": 2,
+    "formula": "1Fe + □Ni²⁺ → 1Fe²⁺ + 1Ni",
+    "prompt": "Find the missing smallest whole-number coefficient (the other coefficients are fixed).",
+    "answer": 1,
+    "out": "integer",
+    "hint": "Conserve each element and total electric charge.",
+    "steps": "Balanced: 1Fe + 1Ni²⁺ → 1Fe²⁺ + 1Ni.",
+    "meta": [
+      [
+        1,
+        1,
+        1,
+        1
+      ],
+      1,
+      2,
+      2
+    ]
+  },
+  {
+    "id": "ec0160",
+    "skill": "Reaction direction",
+    "level": 2,
+    "formula": "1Fe + 1Ni²⁺ → 1Fe²⁺ + 1Ni",
+    "prompt": "For the balanced reaction as written, E°cell = +0.19 V. Is the reaction spontaneous or nonspontaneous under standard conditions?",
+    "answer": "spontaneous",
+    "out": "text",
+    "hint": "A positive standard cell potential indicates a spontaneous reaction under standard conditions.",
+    "steps": "Positive E°cell means the reaction is spontaneous under standard conditions.",
+    "meta": [
+      0.19
+    ]
+  },
+  {
+    "id": "ec0161",
+    "skill": "Cell voltage",
+    "level": 2,
+    "formula": "1Fe + 1Cu²⁺ → 1Fe²⁺ + 1Cu",
+    "prompt": "E°red(Fe²⁺/Fe) = -0.44 V; E°red(Cu²⁺/Cu) = +0.34 V. Calculate E°cell for the reaction as written.",
+    "answer": 0.78,
+    "out": "V",
+    "hint": "Subtract the anode reduction potential from the cathode reduction potential.",
+    "steps": "+0.34 − (-0.44) = 0.78 V.",
+    "meta": [
+      -0.44,
+      0.34
+    ]
+  },
+  {
+    "id": "ec0162",
+    "skill": "Electrode roles",
+    "level": 1,
+    "formula": "1Fe + 1Cu²⁺ → 1Fe²⁺ + 1Cu",
+    "prompt": "Which metal is the anode? Enter its symbol.",
+    "answer": "Fe",
+    "out": "symbol",
+    "hint": "Oxidation loses electrons; reduction gains electrons.",
+    "steps": "Fe is oxidized at the anode.",
+    "meta": [
+      "Fe",
+      "Cu"
+    ]
+  },
+  {
+    "id": "ec0163",
+    "skill": "Redox agents",
+    "level": 1,
+    "formula": "1Fe + 1Cu²⁺ → 1Fe²⁺ + 1Cu",
+    "prompt": "Which reactant is the oxidizing agent? Enter its element symbol (the ion of that element).",
+    "answer": "Cu",
+    "out": "symbol",
+    "hint": "Oxidation loses electrons; reduction gains electrons.",
+    "steps": "Cu²⁺ accepts electrons and is reduced.",
+    "meta": [
+      "Fe",
+      "Cu"
+    ]
+  },
+  {
+    "id": "ec0164",
+    "skill": "Redox agents",
+    "level": 1,
+    "formula": "1Fe + 1Cu²⁺ → 1Fe²⁺ + 1Cu",
+    "prompt": "Which reactant is the reducing agent? Enter its element symbol.",
+    "answer": "Fe",
+    "out": "symbol",
+    "hint": "Oxidation loses electrons; reduction gains electrons.",
+    "steps": "Fe loses electrons and is oxidized.",
+    "meta": [
+      "Fe",
+      "Cu"
+    ]
+  },
+  {
+    "id": "ec0165",
+    "skill": "Electron transfer",
+    "level": 2,
+    "formula": "1Fe + 1Cu²⁺ → 1Fe²⁺ + 1Cu",
+    "prompt": "How many moles of electrons transfer per mole of reaction as written?",
+    "answer": 2,
+    "out": "integer",
+    "hint": "Match the electrons lost and gained.",
+    "steps": "1 × 2 = 1 × 2 = 2 mol electrons.",
+    "meta": [
+      1,
+      2,
+      1,
+      2
+    ]
+  },
+  {
+    "id": "ec0166",
+    "skill": "Redox balancing",
+    "level": 2,
+    "formula": "□Fe + 1Cu²⁺ → 1Fe²⁺ + 1Cu",
+    "prompt": "Find the missing smallest whole-number coefficient (the other coefficients are fixed).",
+    "answer": 1,
+    "out": "integer",
+    "hint": "Conserve each element and total electric charge.",
+    "steps": "Balanced: 1Fe + 1Cu²⁺ → 1Fe²⁺ + 1Cu.",
+    "meta": [
+      [
+        1,
+        1,
+        1,
+        1
+      ],
+      0,
+      2,
+      2
+    ]
+  },
+  {
+    "id": "ec0167",
+    "skill": "Redox balancing",
+    "level": 2,
+    "formula": "1Fe + □Cu²⁺ → 1Fe²⁺ + 1Cu",
+    "prompt": "Find the missing smallest whole-number coefficient (the other coefficients are fixed).",
+    "answer": 1,
+    "out": "integer",
+    "hint": "Conserve each element and total electric charge.",
+    "steps": "Balanced: 1Fe + 1Cu²⁺ → 1Fe²⁺ + 1Cu.",
+    "meta": [
+      [
+        1,
+        1,
+        1,
+        1
+      ],
+      1,
+      2,
+      2
+    ]
+  },
+  {
+    "id": "ec0168",
+    "skill": "Reaction direction",
+    "level": 2,
+    "formula": "1Cu + 1Fe²⁺ → 1Cu²⁺ + 1Fe",
+    "prompt": "For the balanced reaction as written, E°cell = -0.78 V. Is the reaction spontaneous or nonspontaneous under standard conditions?",
+    "answer": "nonspontaneous",
+    "out": "text",
+    "hint": "A positive standard cell potential indicates a spontaneous reaction under standard conditions.",
+    "steps": "Negative E°cell means the reaction is nonspontaneous under standard conditions.",
+    "meta": [
+      -0.78
+    ]
+  },
+  {
+    "id": "ec0169",
+    "skill": "Cell voltage",
+    "level": 2,
+    "formula": "1Fe + 2Ag⁺ → 1Fe²⁺ + 2Ag",
+    "prompt": "E°red(Fe²⁺/Fe) = -0.44 V; E°red(Ag⁺/Ag) = +0.80 V. Calculate E°cell for the reaction as written.",
+    "answer": 1.24,
+    "out": "V",
+    "hint": "Subtract the anode reduction potential from the cathode reduction potential.",
+    "steps": "+0.80 − (-0.44) = 1.24 V.",
+    "meta": [
+      -0.44,
+      0.8
+    ]
+  },
+  {
+    "id": "ec0170",
+    "skill": "Electrode roles",
+    "level": 1,
+    "formula": "1Fe + 2Ag⁺ → 1Fe²⁺ + 2Ag",
+    "prompt": "Which metal is the anode? Enter its symbol.",
+    "answer": "Fe",
+    "out": "symbol",
+    "hint": "Oxidation loses electrons; reduction gains electrons.",
+    "steps": "Fe is oxidized at the anode.",
+    "meta": [
+      "Fe",
+      "Ag"
+    ]
+  },
+  {
+    "id": "ec0171",
+    "skill": "Redox agents",
+    "level": 1,
+    "formula": "1Fe + 2Ag⁺ → 1Fe²⁺ + 2Ag",
+    "prompt": "Which reactant is the oxidizing agent? Enter its element symbol (the ion of that element).",
+    "answer": "Ag",
+    "out": "symbol",
+    "hint": "Oxidation loses electrons; reduction gains electrons.",
+    "steps": "Ag⁺ accepts electrons and is reduced.",
+    "meta": [
+      "Fe",
+      "Ag"
+    ]
+  },
+  {
+    "id": "ec0172",
+    "skill": "Redox agents",
+    "level": 1,
+    "formula": "1Fe + 2Ag⁺ → 1Fe²⁺ + 2Ag",
+    "prompt": "Which reactant is the reducing agent? Enter its element symbol.",
+    "answer": "Fe",
+    "out": "symbol",
+    "hint": "Oxidation loses electrons; reduction gains electrons.",
+    "steps": "Fe loses electrons and is oxidized.",
+    "meta": [
+      "Fe",
+      "Ag"
+    ]
+  },
+  {
+    "id": "ec0173",
+    "skill": "Electron transfer",
+    "level": 2,
+    "formula": "1Fe + 2Ag⁺ → 1Fe²⁺ + 2Ag",
+    "prompt": "How many moles of electrons transfer per mole of reaction as written?",
+    "answer": 2,
+    "out": "integer",
+    "hint": "Match the electrons lost and gained.",
+    "steps": "1 × 2 = 2 × 1 = 2 mol electrons.",
+    "meta": [
+      1,
+      2,
+      2,
+      1
+    ]
+  },
+  {
+    "id": "ec0174",
+    "skill": "Redox balancing",
+    "level": 2,
+    "formula": "□Fe + 2Ag⁺ → 1Fe²⁺ + 2Ag",
+    "prompt": "Find the missing smallest whole-number coefficient (the other coefficients are fixed).",
+    "answer": 1,
+    "out": "integer",
+    "hint": "Conserve each element and total electric charge.",
+    "steps": "Balanced: 1Fe + 2Ag⁺ → 1Fe²⁺ + 2Ag.",
+    "meta": [
+      [
+        1,
+        2,
+        1,
+        2
+      ],
+      0,
+      2,
+      1
+    ]
+  },
+  {
+    "id": "ec0175",
+    "skill": "Redox balancing",
+    "level": 2,
+    "formula": "1Fe + □Ag⁺ → 1Fe²⁺ + 2Ag",
+    "prompt": "Find the missing smallest whole-number coefficient (the other coefficients are fixed).",
+    "answer": 2,
+    "out": "integer",
+    "hint": "Conserve each element and total electric charge.",
+    "steps": "Balanced: 1Fe + 2Ag⁺ → 1Fe²⁺ + 2Ag.",
+    "meta": [
+      [
+        1,
+        2,
+        1,
+        2
+      ],
+      1,
+      2,
+      1
+    ]
+  },
+  {
+    "id": "ec0176",
+    "skill": "Reaction direction",
+    "level": 2,
+    "formula": "1Fe + 2Ag⁺ → 1Fe²⁺ + 2Ag",
+    "prompt": "For the balanced reaction as written, E°cell = +1.24 V. Is the reaction spontaneous or nonspontaneous under standard conditions?",
+    "answer": "spontaneous",
+    "out": "text",
+    "hint": "A positive standard cell potential indicates a spontaneous reaction under standard conditions.",
+    "steps": "Positive E°cell means the reaction is spontaneous under standard conditions.",
+    "meta": [
+      1.24
+    ]
+  },
+  {
+    "id": "ec0177",
+    "skill": "Cell voltage",
+    "level": 2,
+    "formula": "1Ni + 1Cu²⁺ → 1Ni²⁺ + 1Cu",
+    "prompt": "E°red(Ni²⁺/Ni) = -0.25 V; E°red(Cu²⁺/Cu) = +0.34 V. Calculate E°cell for the reaction as written.",
+    "answer": 0.59,
+    "out": "V",
+    "hint": "Subtract the anode reduction potential from the cathode reduction potential.",
+    "steps": "+0.34 − (-0.25) = 0.59 V.",
+    "meta": [
+      -0.25,
+      0.34
+    ]
+  },
+  {
+    "id": "ec0178",
+    "skill": "Electrode roles",
+    "level": 1,
+    "formula": "1Ni + 1Cu²⁺ → 1Ni²⁺ + 1Cu",
+    "prompt": "Which metal is the anode? Enter its symbol.",
+    "answer": "Ni",
+    "out": "symbol",
+    "hint": "Oxidation loses electrons; reduction gains electrons.",
+    "steps": "Ni is oxidized at the anode.",
+    "meta": [
+      "Ni",
+      "Cu"
+    ]
+  },
+  {
+    "id": "ec0179",
+    "skill": "Redox agents",
+    "level": 1,
+    "formula": "1Ni + 1Cu²⁺ → 1Ni²⁺ + 1Cu",
+    "prompt": "Which reactant is the oxidizing agent? Enter its element symbol (the ion of that element).",
+    "answer": "Cu",
+    "out": "symbol",
+    "hint": "Oxidation loses electrons; reduction gains electrons.",
+    "steps": "Cu²⁺ accepts electrons and is reduced.",
+    "meta": [
+      "Ni",
+      "Cu"
+    ]
+  },
+  {
+    "id": "ec0180",
+    "skill": "Redox agents",
+    "level": 1,
+    "formula": "1Ni + 1Cu²⁺ → 1Ni²⁺ + 1Cu",
+    "prompt": "Which reactant is the reducing agent? Enter its element symbol.",
+    "answer": "Ni",
+    "out": "symbol",
+    "hint": "Oxidation loses electrons; reduction gains electrons.",
+    "steps": "Ni loses electrons and is oxidized.",
+    "meta": [
+      "Ni",
+      "Cu"
+    ]
+  },
+  {
+    "id": "ec0181",
+    "skill": "Electron transfer",
+    "level": 2,
+    "formula": "1Ni + 1Cu²⁺ → 1Ni²⁺ + 1Cu",
+    "prompt": "How many moles of electrons transfer per mole of reaction as written?",
+    "answer": 2,
+    "out": "integer",
+    "hint": "Match the electrons lost and gained.",
+    "steps": "1 × 2 = 1 × 2 = 2 mol electrons.",
+    "meta": [
+      1,
+      2,
+      1,
+      2
+    ]
+  },
+  {
+    "id": "ec0182",
+    "skill": "Redox balancing",
+    "level": 2,
+    "formula": "□Ni + 1Cu²⁺ → 1Ni²⁺ + 1Cu",
+    "prompt": "Find the missing smallest whole-number coefficient (the other coefficients are fixed).",
+    "answer": 1,
+    "out": "integer",
+    "hint": "Conserve each element and total electric charge.",
+    "steps": "Balanced: 1Ni + 1Cu²⁺ → 1Ni²⁺ + 1Cu.",
+    "meta": [
+      [
+        1,
+        1,
+        1,
+        1
+      ],
+      0,
+      2,
+      2
+    ]
+  },
+  {
+    "id": "ec0183",
+    "skill": "Redox balancing",
+    "level": 2,
+    "formula": "1Ni + □Cu²⁺ → 1Ni²⁺ + 1Cu",
+    "prompt": "Find the missing smallest whole-number coefficient (the other coefficients are fixed).",
+    "answer": 1,
+    "out": "integer",
+    "hint": "Conserve each element and total electric charge.",
+    "steps": "Balanced: 1Ni + 1Cu²⁺ → 1Ni²⁺ + 1Cu.",
+    "meta": [
+      [
+        1,
+        1,
+        1,
+        1
+      ],
+      1,
+      2,
+      2
+    ]
+  },
+  {
+    "id": "ec0184",
+    "skill": "Reaction direction",
+    "level": 2,
+    "formula": "1Ni + 1Cu²⁺ → 1Ni²⁺ + 1Cu",
+    "prompt": "For the balanced reaction as written, E°cell = +0.59 V. Is the reaction spontaneous or nonspontaneous under standard conditions?",
+    "answer": "spontaneous",
+    "out": "text",
+    "hint": "A positive standard cell potential indicates a spontaneous reaction under standard conditions.",
+    "steps": "Positive E°cell means the reaction is spontaneous under standard conditions.",
+    "meta": [
+      0.5900000000000001
+    ]
+  },
+  {
+    "id": "ec0185",
+    "skill": "Cell voltage",
+    "level": 2,
+    "formula": "1Ni + 2Ag⁺ → 1Ni²⁺ + 2Ag",
+    "prompt": "E°red(Ni²⁺/Ni) = -0.25 V; E°red(Ag⁺/Ag) = +0.80 V. Calculate E°cell for the reaction as written.",
+    "answer": 1.05,
+    "out": "V",
+    "hint": "Subtract the anode reduction potential from the cathode reduction potential.",
+    "steps": "+0.80 − (-0.25) = 1.05 V.",
+    "meta": [
+      -0.25,
+      0.8
+    ]
+  },
+  {
+    "id": "ec0186",
+    "skill": "Electrode roles",
+    "level": 1,
+    "formula": "1Ni + 2Ag⁺ → 1Ni²⁺ + 2Ag",
+    "prompt": "Which metal is the anode? Enter its symbol.",
+    "answer": "Ni",
+    "out": "symbol",
+    "hint": "Oxidation loses electrons; reduction gains electrons.",
+    "steps": "Ni is oxidized at the anode.",
+    "meta": [
+      "Ni",
+      "Ag"
+    ]
+  },
+  {
+    "id": "ec0187",
+    "skill": "Redox agents",
+    "level": 1,
+    "formula": "1Ni + 2Ag⁺ → 1Ni²⁺ + 2Ag",
+    "prompt": "Which reactant is the oxidizing agent? Enter its element symbol (the ion of that element).",
+    "answer": "Ag",
+    "out": "symbol",
+    "hint": "Oxidation loses electrons; reduction gains electrons.",
+    "steps": "Ag⁺ accepts electrons and is reduced.",
+    "meta": [
+      "Ni",
+      "Ag"
+    ]
+  },
+  {
+    "id": "ec0188",
+    "skill": "Redox agents",
+    "level": 1,
+    "formula": "1Ni + 2Ag⁺ → 1Ni²⁺ + 2Ag",
+    "prompt": "Which reactant is the reducing agent? Enter its element symbol.",
+    "answer": "Ni",
+    "out": "symbol",
+    "hint": "Oxidation loses electrons; reduction gains electrons.",
+    "steps": "Ni loses electrons and is oxidized.",
+    "meta": [
+      "Ni",
+      "Ag"
+    ]
+  },
+  {
+    "id": "ec0189",
+    "skill": "Electron transfer",
+    "level": 2,
+    "formula": "1Ni + 2Ag⁺ → 1Ni²⁺ + 2Ag",
+    "prompt": "How many moles of electrons transfer per mole of reaction as written?",
+    "answer": 2,
+    "out": "integer",
+    "hint": "Match the electrons lost and gained.",
+    "steps": "1 × 2 = 2 × 1 = 2 mol electrons.",
+    "meta": [
+      1,
+      2,
+      2,
+      1
+    ]
+  },
+  {
+    "id": "ec0190",
+    "skill": "Redox balancing",
+    "level": 2,
+    "formula": "□Ni + 2Ag⁺ → 1Ni²⁺ + 2Ag",
+    "prompt": "Find the missing smallest whole-number coefficient (the other coefficients are fixed).",
+    "answer": 1,
+    "out": "integer",
+    "hint": "Conserve each element and total electric charge.",
+    "steps": "Balanced: 1Ni + 2Ag⁺ → 1Ni²⁺ + 2Ag.",
+    "meta": [
+      [
+        1,
+        2,
+        1,
+        2
+      ],
+      0,
+      2,
+      1
+    ]
+  },
+  {
+    "id": "ec0191",
+    "skill": "Redox balancing",
+    "level": 2,
+    "formula": "1Ni + □Ag⁺ → 1Ni²⁺ + 2Ag",
+    "prompt": "Find the missing smallest whole-number coefficient (the other coefficients are fixed).",
+    "answer": 2,
+    "out": "integer",
+    "hint": "Conserve each element and total electric charge.",
+    "steps": "Balanced: 1Ni + 2Ag⁺ → 1Ni²⁺ + 2Ag.",
+    "meta": [
+      [
+        1,
+        2,
+        1,
+        2
+      ],
+      1,
+      2,
+      1
+    ]
+  },
+  {
+    "id": "ec0192",
+    "skill": "Reaction direction",
+    "level": 2,
+    "formula": "2Ag + 1Ni²⁺ → 2Ag⁺ + 1Ni",
+    "prompt": "For the balanced reaction as written, E°cell = -1.05 V. Is the reaction spontaneous or nonspontaneous under standard conditions?",
+    "answer": "nonspontaneous",
+    "out": "text",
+    "hint": "A positive standard cell potential indicates a spontaneous reaction under standard conditions.",
+    "steps": "Negative E°cell means the reaction is nonspontaneous under standard conditions.",
+    "meta": [
+      -1.05
+    ]
+  },
+  {
+    "id": "ec0193",
+    "skill": "Cell voltage",
+    "level": 2,
+    "formula": "1Cu + 2Ag⁺ → 1Cu²⁺ + 2Ag",
+    "prompt": "E°red(Cu²⁺/Cu) = +0.34 V; E°red(Ag⁺/Ag) = +0.80 V. Calculate E°cell for the reaction as written.",
+    "answer": 0.46,
+    "out": "V",
+    "hint": "Subtract the anode reduction potential from the cathode reduction potential.",
+    "steps": "+0.80 − (+0.34) = 0.46 V.",
+    "meta": [
+      0.34,
+      0.8
+    ]
+  },
+  {
+    "id": "ec0194",
+    "skill": "Electrode roles",
+    "level": 1,
+    "formula": "1Cu + 2Ag⁺ → 1Cu²⁺ + 2Ag",
+    "prompt": "Which metal is the anode? Enter its symbol.",
+    "answer": "Cu",
+    "out": "symbol",
+    "hint": "Oxidation loses electrons; reduction gains electrons.",
+    "steps": "Cu is oxidized at the anode.",
+    "meta": [
+      "Cu",
+      "Ag"
+    ]
+  },
+  {
+    "id": "ec0195",
+    "skill": "Redox agents",
+    "level": 1,
+    "formula": "1Cu + 2Ag⁺ → 1Cu²⁺ + 2Ag",
+    "prompt": "Which reactant is the oxidizing agent? Enter its element symbol (the ion of that element).",
+    "answer": "Ag",
+    "out": "symbol",
+    "hint": "Oxidation loses electrons; reduction gains electrons.",
+    "steps": "Ag⁺ accepts electrons and is reduced.",
+    "meta": [
+      "Cu",
+      "Ag"
+    ]
+  },
+  {
+    "id": "ec0196",
+    "skill": "Redox agents",
+    "level": 1,
+    "formula": "1Cu + 2Ag⁺ → 1Cu²⁺ + 2Ag",
+    "prompt": "Which reactant is the reducing agent? Enter its element symbol.",
+    "answer": "Cu",
+    "out": "symbol",
+    "hint": "Oxidation loses electrons; reduction gains electrons.",
+    "steps": "Cu loses electrons and is oxidized.",
+    "meta": [
+      "Cu",
+      "Ag"
+    ]
+  },
+  {
+    "id": "ec0197",
+    "skill": "Electron transfer",
+    "level": 2,
+    "formula": "1Cu + 2Ag⁺ → 1Cu²⁺ + 2Ag",
+    "prompt": "How many moles of electrons transfer per mole of reaction as written?",
+    "answer": 2,
+    "out": "integer",
+    "hint": "Match the electrons lost and gained.",
+    "steps": "1 × 2 = 2 × 1 = 2 mol electrons.",
+    "meta": [
+      1,
+      2,
+      2,
+      1
+    ]
+  },
+  {
+    "id": "ec0198",
+    "skill": "Redox balancing",
+    "level": 2,
+    "formula": "□Cu + 2Ag⁺ → 1Cu²⁺ + 2Ag",
+    "prompt": "Find the missing smallest whole-number coefficient (the other coefficients are fixed).",
+    "answer": 1,
+    "out": "integer",
+    "hint": "Conserve each element and total electric charge.",
+    "steps": "Balanced: 1Cu + 2Ag⁺ → 1Cu²⁺ + 2Ag.",
+    "meta": [
+      [
+        1,
+        2,
+        1,
+        2
+      ],
+      0,
+      2,
+      1
+    ]
+  },
+  {
+    "id": "ec0199",
+    "skill": "Redox balancing",
+    "level": 2,
+    "formula": "1Cu + □Ag⁺ → 1Cu²⁺ + 2Ag",
+    "prompt": "Find the missing smallest whole-number coefficient (the other coefficients are fixed).",
+    "answer": 2,
+    "out": "integer",
+    "hint": "Conserve each element and total electric charge.",
+    "steps": "Balanced: 1Cu + 2Ag⁺ → 1Cu²⁺ + 2Ag.",
+    "meta": [
+      [
+        1,
+        2,
+        1,
+        2
+      ],
+      1,
+      2,
+      1
+    ]
+  },
+  {
+    "id": "ec0200",
+    "skill": "Reaction direction",
+    "level": 2,
+    "formula": "1Cu + 2Ag⁺ → 1Cu²⁺ + 2Ag",
+    "prompt": "For the balanced reaction as written, E°cell = +0.46 V. Is the reaction spontaneous or nonspontaneous under standard conditions?",
+    "answer": "spontaneous",
+    "out": "text",
+    "hint": "A positive standard cell potential indicates a spontaneous reaction under standard conditions.",
+    "steps": "Positive E°cell means the reaction is spontaneous under standard conditions.",
+    "meta": [
+      0.46
+    ]
+  },
+  {
+    "id": "ec0201",
+    "skill": "Half reaction balancing",
+    "level": 3,
+    "formula": "□MnO₄⁻ + 8H⁺ + 5e⁻ → 1Mn²⁺ + 4H₂O",
+    "prompt": "Find the missing coefficient, conserving atoms and electric charge. All other coefficients are fixed.",
+    "answer": 1,
+    "out": "integer",
+    "hint": "Electrons carry charge −1. H₂O balances oxygen; H⁺ or OH⁻ balances hydrogen and charge.",
+    "steps": "1MnO₄⁻ + 8H⁺ + 5e⁻ → 1Mn²⁺ + 4H₂O",
+    "meta": [
+      [
+        "MnO₄⁻",
+        "H⁺",
+        "e⁻"
+      ],
+      [
+        "Mn²⁺",
+        "H₂O"
+      ],
+      [
+        1,
+        8,
+        5,
+        1,
+        4
+      ],
+      0
+    ]
+  },
+  {
+    "id": "ec0202",
+    "skill": "Half reaction balancing",
+    "level": 3,
+    "formula": "1MnO₄⁻ + □H⁺ + 5e⁻ → 1Mn²⁺ + 4H₂O",
+    "prompt": "Find the missing coefficient, conserving atoms and electric charge. All other coefficients are fixed.",
+    "answer": 8,
+    "out": "integer",
+    "hint": "Electrons carry charge −1. H₂O balances oxygen; H⁺ or OH⁻ balances hydrogen and charge.",
+    "steps": "1MnO₄⁻ + 8H⁺ + 5e⁻ → 1Mn²⁺ + 4H₂O",
+    "meta": [
+      [
+        "MnO₄⁻",
+        "H⁺",
+        "e⁻"
+      ],
+      [
+        "Mn²⁺",
+        "H₂O"
+      ],
+      [
+        1,
+        8,
+        5,
+        1,
+        4
+      ],
+      1
+    ]
+  },
+  {
+    "id": "ec0203",
+    "skill": "Half reaction balancing",
+    "level": 3,
+    "formula": "1MnO₄⁻ + 8H⁺ + □e⁻ → 1Mn²⁺ + 4H₂O",
+    "prompt": "Find the missing coefficient, conserving atoms and electric charge. All other coefficients are fixed.",
+    "answer": 5,
+    "out": "integer",
+    "hint": "Electrons carry charge −1. H₂O balances oxygen; H⁺ or OH⁻ balances hydrogen and charge.",
+    "steps": "1MnO₄⁻ + 8H⁺ + 5e⁻ → 1Mn²⁺ + 4H₂O",
+    "meta": [
+      [
+        "MnO₄⁻",
+        "H⁺",
+        "e⁻"
+      ],
+      [
+        "Mn²⁺",
+        "H₂O"
+      ],
+      [
+        1,
+        8,
+        5,
+        1,
+        4
+      ],
+      2
+    ]
+  },
+  {
+    "id": "ec0204",
+    "skill": "Half reaction balancing",
+    "level": 3,
+    "formula": "1MnO₄⁻ + 8H⁺ + 5e⁻ → □Mn²⁺ + 4H₂O",
+    "prompt": "Find the missing coefficient, conserving atoms and electric charge. All other coefficients are fixed.",
+    "answer": 1,
+    "out": "integer",
+    "hint": "Electrons carry charge −1. H₂O balances oxygen; H⁺ or OH⁻ balances hydrogen and charge.",
+    "steps": "1MnO₄⁻ + 8H⁺ + 5e⁻ → 1Mn²⁺ + 4H₂O",
+    "meta": [
+      [
+        "MnO₄⁻",
+        "H⁺",
+        "e⁻"
+      ],
+      [
+        "Mn²⁺",
+        "H₂O"
+      ],
+      [
+        1,
+        8,
+        5,
+        1,
+        4
+      ],
+      3
+    ]
+  },
+  {
+    "id": "ec0205",
+    "skill": "Half reaction balancing",
+    "level": 3,
+    "formula": "1MnO₄⁻ + 8H⁺ + 5e⁻ → 1Mn²⁺ + □H₂O",
+    "prompt": "Find the missing coefficient, conserving atoms and electric charge. All other coefficients are fixed.",
+    "answer": 4,
+    "out": "integer",
+    "hint": "Electrons carry charge −1. H₂O balances oxygen; H⁺ or OH⁻ balances hydrogen and charge.",
+    "steps": "1MnO₄⁻ + 8H⁺ + 5e⁻ → 1Mn²⁺ + 4H₂O",
+    "meta": [
+      [
+        "MnO₄⁻",
+        "H⁺",
+        "e⁻"
+      ],
+      [
+        "Mn²⁺",
+        "H₂O"
+      ],
+      [
+        1,
+        8,
+        5,
+        1,
+        4
+      ],
+      4
+    ]
+  },
+  {
+    "id": "ec0206",
+    "skill": "Half reaction balancing",
+    "level": 3,
+    "formula": "□Cr₂O₇²⁻ + 14H⁺ + 6e⁻ → 2Cr³⁺ + 7H₂O",
+    "prompt": "Find the missing coefficient, conserving atoms and electric charge. All other coefficients are fixed.",
+    "answer": 1,
+    "out": "integer",
+    "hint": "Electrons carry charge −1. H₂O balances oxygen; H⁺ or OH⁻ balances hydrogen and charge.",
+    "steps": "1Cr₂O₇²⁻ + 14H⁺ + 6e⁻ → 2Cr³⁺ + 7H₂O",
+    "meta": [
+      [
+        "Cr₂O₇²⁻",
+        "H⁺",
+        "e⁻"
+      ],
+      [
+        "Cr³⁺",
+        "H₂O"
+      ],
+      [
+        1,
+        14,
+        6,
+        2,
+        7
+      ],
+      0
+    ]
+  },
+  {
+    "id": "ec0207",
+    "skill": "Half reaction balancing",
+    "level": 3,
+    "formula": "1Cr₂O₇²⁻ + □H⁺ + 6e⁻ → 2Cr³⁺ + 7H₂O",
+    "prompt": "Find the missing coefficient, conserving atoms and electric charge. All other coefficients are fixed.",
+    "answer": 14,
+    "out": "integer",
+    "hint": "Electrons carry charge −1. H₂O balances oxygen; H⁺ or OH⁻ balances hydrogen and charge.",
+    "steps": "1Cr₂O₇²⁻ + 14H⁺ + 6e⁻ → 2Cr³⁺ + 7H₂O",
+    "meta": [
+      [
+        "Cr₂O₇²⁻",
+        "H⁺",
+        "e⁻"
+      ],
+      [
+        "Cr³⁺",
+        "H₂O"
+      ],
+      [
+        1,
+        14,
+        6,
+        2,
+        7
+      ],
+      1
+    ]
+  },
+  {
+    "id": "ec0208",
+    "skill": "Half reaction balancing",
+    "level": 3,
+    "formula": "1Cr₂O₇²⁻ + 14H⁺ + □e⁻ → 2Cr³⁺ + 7H₂O",
+    "prompt": "Find the missing coefficient, conserving atoms and electric charge. All other coefficients are fixed.",
+    "answer": 6,
+    "out": "integer",
+    "hint": "Electrons carry charge −1. H₂O balances oxygen; H⁺ or OH⁻ balances hydrogen and charge.",
+    "steps": "1Cr₂O₇²⁻ + 14H⁺ + 6e⁻ → 2Cr³⁺ + 7H₂O",
+    "meta": [
+      [
+        "Cr₂O₇²⁻",
+        "H⁺",
+        "e⁻"
+      ],
+      [
+        "Cr³⁺",
+        "H₂O"
+      ],
+      [
+        1,
+        14,
+        6,
+        2,
+        7
+      ],
+      2
+    ]
+  },
+  {
+    "id": "ec0209",
+    "skill": "Half reaction balancing",
+    "level": 3,
+    "formula": "1Cr₂O₇²⁻ + 14H⁺ + 6e⁻ → □Cr³⁺ + 7H₂O",
+    "prompt": "Find the missing coefficient, conserving atoms and electric charge. All other coefficients are fixed.",
+    "answer": 2,
+    "out": "integer",
+    "hint": "Electrons carry charge −1. H₂O balances oxygen; H⁺ or OH⁻ balances hydrogen and charge.",
+    "steps": "1Cr₂O₇²⁻ + 14H⁺ + 6e⁻ → 2Cr³⁺ + 7H₂O",
+    "meta": [
+      [
+        "Cr₂O₇²⁻",
+        "H⁺",
+        "e⁻"
+      ],
+      [
+        "Cr³⁺",
+        "H₂O"
+      ],
+      [
+        1,
+        14,
+        6,
+        2,
+        7
+      ],
+      3
+    ]
+  },
+  {
+    "id": "ec0210",
+    "skill": "Half reaction balancing",
+    "level": 3,
+    "formula": "1Cr₂O₇²⁻ + 14H⁺ + 6e⁻ → 2Cr³⁺ + □H₂O",
+    "prompt": "Find the missing coefficient, conserving atoms and electric charge. All other coefficients are fixed.",
+    "answer": 7,
+    "out": "integer",
+    "hint": "Electrons carry charge −1. H₂O balances oxygen; H⁺ or OH⁻ balances hydrogen and charge.",
+    "steps": "1Cr₂O₇²⁻ + 14H⁺ + 6e⁻ → 2Cr³⁺ + 7H₂O",
+    "meta": [
+      [
+        "Cr₂O₇²⁻",
+        "H⁺",
+        "e⁻"
+      ],
+      [
+        "Cr³⁺",
+        "H₂O"
+      ],
+      [
+        1,
+        14,
+        6,
+        2,
+        7
+      ],
+      4
+    ]
+  },
+  {
+    "id": "ec0211",
+    "skill": "Half reaction balancing",
+    "level": 3,
+    "formula": "□H₂O₂ + 2H⁺ + 2e⁻ → 2H₂O",
+    "prompt": "Find the missing coefficient, conserving atoms and electric charge. All other coefficients are fixed.",
+    "answer": 1,
+    "out": "integer",
+    "hint": "Electrons carry charge −1. H₂O balances oxygen; H⁺ or OH⁻ balances hydrogen and charge.",
+    "steps": "1H₂O₂ + 2H⁺ + 2e⁻ → 2H₂O",
+    "meta": [
+      [
+        "H₂O₂",
+        "H⁺",
+        "e⁻"
+      ],
+      [
+        "H₂O"
+      ],
+      [
+        1,
+        2,
+        2,
+        2
+      ],
+      0
+    ]
+  },
+  {
+    "id": "ec0212",
+    "skill": "Half reaction balancing",
+    "level": 3,
+    "formula": "1H₂O₂ + □H⁺ + 2e⁻ → 2H₂O",
+    "prompt": "Find the missing coefficient, conserving atoms and electric charge. All other coefficients are fixed.",
+    "answer": 2,
+    "out": "integer",
+    "hint": "Electrons carry charge −1. H₂O balances oxygen; H⁺ or OH⁻ balances hydrogen and charge.",
+    "steps": "1H₂O₂ + 2H⁺ + 2e⁻ → 2H₂O",
+    "meta": [
+      [
+        "H₂O₂",
+        "H⁺",
+        "e⁻"
+      ],
+      [
+        "H₂O"
+      ],
+      [
+        1,
+        2,
+        2,
+        2
+      ],
+      1
+    ]
+  },
+  {
+    "id": "ec0213",
+    "skill": "Half reaction balancing",
+    "level": 3,
+    "formula": "1H₂O₂ + 2H⁺ + □e⁻ → 2H₂O",
+    "prompt": "Find the missing coefficient, conserving atoms and electric charge. All other coefficients are fixed.",
+    "answer": 2,
+    "out": "integer",
+    "hint": "Electrons carry charge −1. H₂O balances oxygen; H⁺ or OH⁻ balances hydrogen and charge.",
+    "steps": "1H₂O₂ + 2H⁺ + 2e⁻ → 2H₂O",
+    "meta": [
+      [
+        "H₂O₂",
+        "H⁺",
+        "e⁻"
+      ],
+      [
+        "H₂O"
+      ],
+      [
+        1,
+        2,
+        2,
+        2
+      ],
+      2
+    ]
+  },
+  {
+    "id": "ec0214",
+    "skill": "Half reaction balancing",
+    "level": 3,
+    "formula": "1H₂O₂ + 2H⁺ + 2e⁻ → □H₂O",
+    "prompt": "Find the missing coefficient, conserving atoms and electric charge. All other coefficients are fixed.",
+    "answer": 2,
+    "out": "integer",
+    "hint": "Electrons carry charge −1. H₂O balances oxygen; H⁺ or OH⁻ balances hydrogen and charge.",
+    "steps": "1H₂O₂ + 2H⁺ + 2e⁻ → 2H₂O",
+    "meta": [
+      [
+        "H₂O₂",
+        "H⁺",
+        "e⁻"
+      ],
+      [
+        "H₂O"
+      ],
+      [
+        1,
+        2,
+        2,
+        2
+      ],
+      3
+    ]
+  },
+  {
+    "id": "ec0215",
+    "skill": "Half reaction balancing",
+    "level": 3,
+    "formula": "□O₂ + 4H⁺ + 4e⁻ → 2H₂O",
+    "prompt": "Find the missing coefficient, conserving atoms and electric charge. All other coefficients are fixed.",
+    "answer": 1,
+    "out": "integer",
+    "hint": "Electrons carry charge −1. H₂O balances oxygen; H⁺ or OH⁻ balances hydrogen and charge.",
+    "steps": "1O₂ + 4H⁺ + 4e⁻ → 2H₂O",
+    "meta": [
+      [
+        "O₂",
+        "H⁺",
+        "e⁻"
+      ],
+      [
+        "H₂O"
+      ],
+      [
+        1,
+        4,
+        4,
+        2
+      ],
+      0
+    ]
+  },
+  {
+    "id": "ec0216",
+    "skill": "Half reaction balancing",
+    "level": 3,
+    "formula": "1O₂ + □H⁺ + 4e⁻ → 2H₂O",
+    "prompt": "Find the missing coefficient, conserving atoms and electric charge. All other coefficients are fixed.",
+    "answer": 4,
+    "out": "integer",
+    "hint": "Electrons carry charge −1. H₂O balances oxygen; H⁺ or OH⁻ balances hydrogen and charge.",
+    "steps": "1O₂ + 4H⁺ + 4e⁻ → 2H₂O",
+    "meta": [
+      [
+        "O₂",
+        "H⁺",
+        "e⁻"
+      ],
+      [
+        "H₂O"
+      ],
+      [
+        1,
+        4,
+        4,
+        2
+      ],
+      1
+    ]
+  },
+  {
+    "id": "ec0217",
+    "skill": "Half reaction balancing",
+    "level": 3,
+    "formula": "1O₂ + 4H⁺ + □e⁻ → 2H₂O",
+    "prompt": "Find the missing coefficient, conserving atoms and electric charge. All other coefficients are fixed.",
+    "answer": 4,
+    "out": "integer",
+    "hint": "Electrons carry charge −1. H₂O balances oxygen; H⁺ or OH⁻ balances hydrogen and charge.",
+    "steps": "1O₂ + 4H⁺ + 4e⁻ → 2H₂O",
+    "meta": [
+      [
+        "O₂",
+        "H⁺",
+        "e⁻"
+      ],
+      [
+        "H₂O"
+      ],
+      [
+        1,
+        4,
+        4,
+        2
+      ],
+      2
+    ]
+  },
+  {
+    "id": "ec0218",
+    "skill": "Half reaction balancing",
+    "level": 3,
+    "formula": "1O₂ + 4H⁺ + 4e⁻ → □H₂O",
+    "prompt": "Find the missing coefficient, conserving atoms and electric charge. All other coefficients are fixed.",
+    "answer": 2,
+    "out": "integer",
+    "hint": "Electrons carry charge −1. H₂O balances oxygen; H⁺ or OH⁻ balances hydrogen and charge.",
+    "steps": "1O₂ + 4H⁺ + 4e⁻ → 2H₂O",
+    "meta": [
+      [
+        "O₂",
+        "H⁺",
+        "e⁻"
+      ],
+      [
+        "H₂O"
+      ],
+      [
+        1,
+        4,
+        4,
+        2
+      ],
+      3
+    ]
+  },
+  {
+    "id": "ec0219",
+    "skill": "Half reaction balancing",
+    "level": 3,
+    "formula": "□MnO₄⁻ + 2H₂O + 3e⁻ → 1MnO₂ + 4OH⁻",
+    "prompt": "Find the missing coefficient, conserving atoms and electric charge. All other coefficients are fixed.",
+    "answer": 1,
+    "out": "integer",
+    "hint": "Electrons carry charge −1. H₂O balances oxygen; H⁺ or OH⁻ balances hydrogen and charge.",
+    "steps": "1MnO₄⁻ + 2H₂O + 3e⁻ → 1MnO₂ + 4OH⁻",
+    "meta": [
+      [
+        "MnO₄⁻",
+        "H₂O",
+        "e⁻"
+      ],
+      [
+        "MnO₂",
+        "OH⁻"
+      ],
+      [
+        1,
+        2,
+        3,
+        1,
+        4
+      ],
+      0
+    ]
+  },
+  {
+    "id": "ec0220",
+    "skill": "Half reaction balancing",
+    "level": 3,
+    "formula": "1MnO₄⁻ + □H₂O + 3e⁻ → 1MnO₂ + 4OH⁻",
+    "prompt": "Find the missing coefficient, conserving atoms and electric charge. All other coefficients are fixed.",
+    "answer": 2,
+    "out": "integer",
+    "hint": "Electrons carry charge −1. H₂O balances oxygen; H⁺ or OH⁻ balances hydrogen and charge.",
+    "steps": "1MnO₄⁻ + 2H₂O + 3e⁻ → 1MnO₂ + 4OH⁻",
+    "meta": [
+      [
+        "MnO₄⁻",
+        "H₂O",
+        "e⁻"
+      ],
+      [
+        "MnO₂",
+        "OH⁻"
+      ],
+      [
+        1,
+        2,
+        3,
+        1,
+        4
+      ],
+      1
+    ]
+  },
+  {
+    "id": "ec0221",
+    "skill": "Half reaction balancing",
+    "level": 3,
+    "formula": "1MnO₄⁻ + 2H₂O + □e⁻ → 1MnO₂ + 4OH⁻",
+    "prompt": "Find the missing coefficient, conserving atoms and electric charge. All other coefficients are fixed.",
+    "answer": 3,
+    "out": "integer",
+    "hint": "Electrons carry charge −1. H₂O balances oxygen; H⁺ or OH⁻ balances hydrogen and charge.",
+    "steps": "1MnO₄⁻ + 2H₂O + 3e⁻ → 1MnO₂ + 4OH⁻",
+    "meta": [
+      [
+        "MnO₄⁻",
+        "H₂O",
+        "e⁻"
+      ],
+      [
+        "MnO₂",
+        "OH⁻"
+      ],
+      [
+        1,
+        2,
+        3,
+        1,
+        4
+      ],
+      2
+    ]
+  },
+  {
+    "id": "ec0222",
+    "skill": "Half reaction balancing",
+    "level": 3,
+    "formula": "1MnO₄⁻ + 2H₂O + 3e⁻ → □MnO₂ + 4OH⁻",
+    "prompt": "Find the missing coefficient, conserving atoms and electric charge. All other coefficients are fixed.",
+    "answer": 1,
+    "out": "integer",
+    "hint": "Electrons carry charge −1. H₂O balances oxygen; H⁺ or OH⁻ balances hydrogen and charge.",
+    "steps": "1MnO₄⁻ + 2H₂O + 3e⁻ → 1MnO₂ + 4OH⁻",
+    "meta": [
+      [
+        "MnO₄⁻",
+        "H₂O",
+        "e⁻"
+      ],
+      [
+        "MnO₂",
+        "OH⁻"
+      ],
+      [
+        1,
+        2,
+        3,
+        1,
+        4
+      ],
+      3
+    ]
+  },
+  {
+    "id": "ec0223",
+    "skill": "Half reaction balancing",
+    "level": 3,
+    "formula": "1MnO₄⁻ + 2H₂O + 3e⁻ → 1MnO₂ + □OH⁻",
+    "prompt": "Find the missing coefficient, conserving atoms and electric charge. All other coefficients are fixed.",
+    "answer": 4,
+    "out": "integer",
+    "hint": "Electrons carry charge −1. H₂O balances oxygen; H⁺ or OH⁻ balances hydrogen and charge.",
+    "steps": "1MnO₄⁻ + 2H₂O + 3e⁻ → 1MnO₂ + 4OH⁻",
+    "meta": [
+      [
+        "MnO₄⁻",
+        "H₂O",
+        "e⁻"
+      ],
+      [
+        "MnO₂",
+        "OH⁻"
+      ],
+      [
+        1,
+        2,
+        3,
+        1,
+        4
+      ],
+      4
+    ]
+  },
+  {
+    "id": "ec0224",
+    "skill": "Half reaction balancing",
+    "level": 3,
+    "formula": "□O₂ + 2H₂O + 4e⁻ → 4OH⁻",
+    "prompt": "Find the missing coefficient, conserving atoms and electric charge. All other coefficients are fixed.",
+    "answer": 1,
+    "out": "integer",
+    "hint": "Electrons carry charge −1. H₂O balances oxygen; H⁺ or OH⁻ balances hydrogen and charge.",
+    "steps": "1O₂ + 2H₂O + 4e⁻ → 4OH⁻",
+    "meta": [
+      [
+        "O₂",
+        "H₂O",
+        "e⁻"
+      ],
+      [
+        "OH⁻"
+      ],
+      [
+        1,
+        2,
+        4,
+        4
+      ],
+      0
+    ]
+  },
+  {
+    "id": "ec0225",
+    "skill": "Half reaction balancing",
+    "level": 3,
+    "formula": "1O₂ + □H₂O + 4e⁻ → 4OH⁻",
+    "prompt": "Find the missing coefficient, conserving atoms and electric charge. All other coefficients are fixed.",
+    "answer": 2,
+    "out": "integer",
+    "hint": "Electrons carry charge −1. H₂O balances oxygen; H⁺ or OH⁻ balances hydrogen and charge.",
+    "steps": "1O₂ + 2H₂O + 4e⁻ → 4OH⁻",
+    "meta": [
+      [
+        "O₂",
+        "H₂O",
+        "e⁻"
+      ],
+      [
+        "OH⁻"
+      ],
+      [
+        1,
+        2,
+        4,
+        4
+      ],
+      1
+    ]
+  },
+  {
+    "id": "ec0226",
+    "skill": "Half reaction balancing",
+    "level": 3,
+    "formula": "1O₂ + 2H₂O + □e⁻ → 4OH⁻",
+    "prompt": "Find the missing coefficient, conserving atoms and electric charge. All other coefficients are fixed.",
+    "answer": 4,
+    "out": "integer",
+    "hint": "Electrons carry charge −1. H₂O balances oxygen; H⁺ or OH⁻ balances hydrogen and charge.",
+    "steps": "1O₂ + 2H₂O + 4e⁻ → 4OH⁻",
+    "meta": [
+      [
+        "O₂",
+        "H₂O",
+        "e⁻"
+      ],
+      [
+        "OH⁻"
+      ],
+      [
+        1,
+        2,
+        4,
+        4
+      ],
+      2
+    ]
+  },
+  {
+    "id": "ec0227",
+    "skill": "Half reaction balancing",
+    "level": 3,
+    "formula": "1O₂ + 2H₂O + 4e⁻ → □OH⁻",
+    "prompt": "Find the missing coefficient, conserving atoms and electric charge. All other coefficients are fixed.",
+    "answer": 4,
+    "out": "integer",
+    "hint": "Electrons carry charge −1. H₂O balances oxygen; H⁺ or OH⁻ balances hydrogen and charge.",
+    "steps": "1O₂ + 2H₂O + 4e⁻ → 4OH⁻",
+    "meta": [
+      [
+        "O₂",
+        "H₂O",
+        "e⁻"
+      ],
+      [
+        "OH⁻"
+      ],
+      [
+        1,
+        2,
+        4,
+        4
+      ],
+      3
+    ]
+  },
+  {
+    "id": "ec0228",
+    "skill": "Half reaction balancing",
+    "level": 3,
+    "formula": "□Fe²⁺ → 1Fe³⁺ + 1e⁻",
+    "prompt": "Find the missing coefficient, conserving atoms and electric charge. All other coefficients are fixed.",
+    "answer": 1,
+    "out": "integer",
+    "hint": "Electrons carry charge −1. H₂O balances oxygen; H⁺ or OH⁻ balances hydrogen and charge.",
+    "steps": "1Fe²⁺ → 1Fe³⁺ + 1e⁻",
+    "meta": [
+      [
+        "Fe²⁺"
+      ],
+      [
+        "Fe³⁺",
+        "e⁻"
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      0
+    ]
+  },
+  {
+    "id": "ec0229",
+    "skill": "Half reaction balancing",
+    "level": 3,
+    "formula": "1Fe²⁺ → □Fe³⁺ + 1e⁻",
+    "prompt": "Find the missing coefficient, conserving atoms and electric charge. All other coefficients are fixed.",
+    "answer": 1,
+    "out": "integer",
+    "hint": "Electrons carry charge −1. H₂O balances oxygen; H⁺ or OH⁻ balances hydrogen and charge.",
+    "steps": "1Fe²⁺ → 1Fe³⁺ + 1e⁻",
+    "meta": [
+      [
+        "Fe²⁺"
+      ],
+      [
+        "Fe³⁺",
+        "e⁻"
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      1
+    ]
+  },
+  {
+    "id": "ec0230",
+    "skill": "Half reaction balancing",
+    "level": 3,
+    "formula": "1Fe²⁺ → 1Fe³⁺ + □e⁻",
+    "prompt": "Find the missing coefficient, conserving atoms and electric charge. All other coefficients are fixed.",
+    "answer": 1,
+    "out": "integer",
+    "hint": "Electrons carry charge −1. H₂O balances oxygen; H⁺ or OH⁻ balances hydrogen and charge.",
+    "steps": "1Fe²⁺ → 1Fe³⁺ + 1e⁻",
+    "meta": [
+      [
+        "Fe²⁺"
+      ],
+      [
+        "Fe³⁺",
+        "e⁻"
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      2
+    ]
+  },
+  {
+    "id": "ec0231",
+    "skill": "Half reaction balancing",
+    "level": 3,
+    "formula": "□I⁻ → 1I₂ + 2e⁻",
+    "prompt": "Find the missing coefficient, conserving atoms and electric charge. All other coefficients are fixed.",
+    "answer": 2,
+    "out": "integer",
+    "hint": "Electrons carry charge −1. H₂O balances oxygen; H⁺ or OH⁻ balances hydrogen and charge.",
+    "steps": "2I⁻ → 1I₂ + 2e⁻",
+    "meta": [
+      [
+        "I⁻"
+      ],
+      [
+        "I₂",
+        "e⁻"
+      ],
+      [
+        2,
+        1,
+        2
+      ],
+      0
+    ]
+  },
+  {
+    "id": "ec0232",
+    "skill": "Half reaction balancing",
+    "level": 3,
+    "formula": "2I⁻ → □I₂ + 2e⁻",
+    "prompt": "Find the missing coefficient, conserving atoms and electric charge. All other coefficients are fixed.",
+    "answer": 1,
+    "out": "integer",
+    "hint": "Electrons carry charge −1. H₂O balances oxygen; H⁺ or OH⁻ balances hydrogen and charge.",
+    "steps": "2I⁻ → 1I₂ + 2e⁻",
+    "meta": [
+      [
+        "I⁻"
+      ],
+      [
+        "I₂",
+        "e⁻"
+      ],
+      [
+        2,
+        1,
+        2
+      ],
+      1
+    ]
+  },
+  {
+    "id": "ec0233",
+    "skill": "Half reaction balancing",
+    "level": 3,
+    "formula": "2I⁻ → 1I₂ + □e⁻",
+    "prompt": "Find the missing coefficient, conserving atoms and electric charge. All other coefficients are fixed.",
+    "answer": 2,
+    "out": "integer",
+    "hint": "Electrons carry charge −1. H₂O balances oxygen; H⁺ or OH⁻ balances hydrogen and charge.",
+    "steps": "2I⁻ → 1I₂ + 2e⁻",
+    "meta": [
+      [
+        "I⁻"
+      ],
+      [
+        "I₂",
+        "e⁻"
+      ],
+      [
+        2,
+        1,
+        2
+      ],
+      2
+    ]
+  },
+  {
+    "id": "ec0234",
+    "skill": "Half reaction balancing",
+    "level": 3,
+    "formula": "□H₂O → 1O₂ + 4H⁺ + 4e⁻",
+    "prompt": "Find the missing coefficient, conserving atoms and electric charge. All other coefficients are fixed.",
+    "answer": 2,
+    "out": "integer",
+    "hint": "Electrons carry charge −1. H₂O balances oxygen; H⁺ or OH⁻ balances hydrogen and charge.",
+    "steps": "2H₂O → 1O₂ + 4H⁺ + 4e⁻",
+    "meta": [
+      [
+        "H₂O"
+      ],
+      [
+        "O₂",
+        "H⁺",
+        "e⁻"
+      ],
+      [
+        2,
+        1,
+        4,
+        4
+      ],
+      0
+    ]
+  },
+  {
+    "id": "ec0235",
+    "skill": "Half reaction balancing",
+    "level": 3,
+    "formula": "2H₂O → □O₂ + 4H⁺ + 4e⁻",
+    "prompt": "Find the missing coefficient, conserving atoms and electric charge. All other coefficients are fixed.",
+    "answer": 1,
+    "out": "integer",
+    "hint": "Electrons carry charge −1. H₂O balances oxygen; H⁺ or OH⁻ balances hydrogen and charge.",
+    "steps": "2H₂O → 1O₂ + 4H⁺ + 4e⁻",
+    "meta": [
+      [
+        "H₂O"
+      ],
+      [
+        "O₂",
+        "H⁺",
+        "e⁻"
+      ],
+      [
+        2,
+        1,
+        4,
+        4
+      ],
+      1
+    ]
+  },
+  {
+    "id": "ec0236",
+    "skill": "Half reaction balancing",
+    "level": 3,
+    "formula": "2H₂O → 1O₂ + □H⁺ + 4e⁻",
+    "prompt": "Find the missing coefficient, conserving atoms and electric charge. All other coefficients are fixed.",
+    "answer": 4,
+    "out": "integer",
+    "hint": "Electrons carry charge −1. H₂O balances oxygen; H⁺ or OH⁻ balances hydrogen and charge.",
+    "steps": "2H₂O → 1O₂ + 4H⁺ + 4e⁻",
+    "meta": [
+      [
+        "H₂O"
+      ],
+      [
+        "O₂",
+        "H⁺",
+        "e⁻"
+      ],
+      [
+        2,
+        1,
+        4,
+        4
+      ],
+      2
+    ]
+  },
+  {
+    "id": "ec0237",
+    "skill": "Half reaction balancing",
+    "level": 3,
+    "formula": "2H₂O → 1O₂ + 4H⁺ + □e⁻",
+    "prompt": "Find the missing coefficient, conserving atoms and electric charge. All other coefficients are fixed.",
+    "answer": 4,
+    "out": "integer",
+    "hint": "Electrons carry charge −1. H₂O balances oxygen; H⁺ or OH⁻ balances hydrogen and charge.",
+    "steps": "2H₂O → 1O₂ + 4H⁺ + 4e⁻",
+    "meta": [
+      [
+        "H₂O"
+      ],
+      [
+        "O₂",
+        "H⁺",
+        "e⁻"
+      ],
+      [
+        2,
+        1,
+        4,
+        4
+      ],
+      3
+    ]
+  },
+  {
+    "id": "ec0238",
+    "skill": "Electrolysis mass",
+    "level": 3,
+    "formula": "Cu²⁺ + 2e⁻ → Cu",
+    "prompt": "An ideal virtual cell transfers 0.5 A for 60 s with 100% current efficiency. Given M = 63.55 g/mol and F = 96485 C/mol, calculate deposited mass in grams.",
+    "answer": 0.009879774058143753,
+    "out": "g",
+    "hint": "Use Q = It, then divide by F and the electrons per metal ion; multiply by molar mass.",
+    "steps": "(0.5 × 60) / (96485 × 2) × 63.55 = 0.009879774 g.",
+    "meta": [
+      0.5,
+      60,
+      2,
+      63.55
+    ]
+  },
+  {
+    "id": "ec0239",
+    "skill": "Electrolysis mass",
+    "level": 3,
+    "formula": "Cu²⁺ + 2e⁻ → Cu",
+    "prompt": "An ideal virtual cell transfers 0.5 A for 120 s with 100% current efficiency. Given M = 63.55 g/mol and F = 96485 C/mol, calculate deposited mass in grams.",
+    "answer": 0.019759548116287506,
+    "out": "g",
+    "hint": "Use Q = It, then divide by F and the electrons per metal ion; multiply by molar mass.",
+    "steps": "(0.5 × 120) / (96485 × 2) × 63.55 = 0.01975955 g.",
+    "meta": [
+      0.5,
+      120,
+      2,
+      63.55
+    ]
+  },
+  {
+    "id": "ec0240",
+    "skill": "Electrolysis mass",
+    "level": 3,
+    "formula": "Cu²⁺ + 2e⁻ → Cu",
+    "prompt": "An ideal virtual cell transfers 0.5 A for 180 s with 100% current efficiency. Given M = 63.55 g/mol and F = 96485 C/mol, calculate deposited mass in grams.",
+    "answer": 0.029639322174431257,
+    "out": "g",
+    "hint": "Use Q = It, then divide by F and the electrons per metal ion; multiply by molar mass.",
+    "steps": "(0.5 × 180) / (96485 × 2) × 63.55 = 0.02963932 g.",
+    "meta": [
+      0.5,
+      180,
+      2,
+      63.55
+    ]
+  },
+  {
+    "id": "ec0241",
+    "skill": "Electrolysis mass",
+    "level": 3,
+    "formula": "Cu²⁺ + 2e⁻ → Cu",
+    "prompt": "An ideal virtual cell transfers 0.5 A for 240 s with 100% current efficiency. Given M = 63.55 g/mol and F = 96485 C/mol, calculate deposited mass in grams.",
+    "answer": 0.03951909623257501,
+    "out": "g",
+    "hint": "Use Q = It, then divide by F and the electrons per metal ion; multiply by molar mass.",
+    "steps": "(0.5 × 240) / (96485 × 2) × 63.55 = 0.0395191 g.",
+    "meta": [
+      0.5,
+      240,
+      2,
+      63.55
+    ]
+  },
+  {
+    "id": "ec0242",
+    "skill": "Electrolysis mass",
+    "level": 3,
+    "formula": "Cu²⁺ + 2e⁻ → Cu",
+    "prompt": "An ideal virtual cell transfers 0.5 A for 300 s with 100% current efficiency. Given M = 63.55 g/mol and F = 96485 C/mol, calculate deposited mass in grams.",
+    "answer": 0.04939887029071876,
+    "out": "g",
+    "hint": "Use Q = It, then divide by F and the electrons per metal ion; multiply by molar mass.",
+    "steps": "(0.5 × 300) / (96485 × 2) × 63.55 = 0.04939887 g.",
+    "meta": [
+      0.5,
+      300,
+      2,
+      63.55
+    ]
+  },
+  {
+    "id": "ec0243",
+    "skill": "Electrolysis mass",
+    "level": 3,
+    "formula": "Cu²⁺ + 2e⁻ → Cu",
+    "prompt": "An ideal virtual cell transfers 0.5 A for 600 s with 100% current efficiency. Given M = 63.55 g/mol and F = 96485 C/mol, calculate deposited mass in grams.",
+    "answer": 0.09879774058143752,
+    "out": "g",
+    "hint": "Use Q = It, then divide by F and the electrons per metal ion; multiply by molar mass.",
+    "steps": "(0.5 × 600) / (96485 × 2) × 63.55 = 0.09879774 g.",
+    "meta": [
+      0.5,
+      600,
+      2,
+      63.55
+    ]
+  },
+  {
+    "id": "ec0244",
+    "skill": "Electrolysis mass",
+    "level": 3,
+    "formula": "Cu²⁺ + 2e⁻ → Cu",
+    "prompt": "An ideal virtual cell transfers 1 A for 60 s with 100% current efficiency. Given M = 63.55 g/mol and F = 96485 C/mol, calculate deposited mass in grams.",
+    "answer": 0.019759548116287506,
+    "out": "g",
+    "hint": "Use Q = It, then divide by F and the electrons per metal ion; multiply by molar mass.",
+    "steps": "(1 × 60) / (96485 × 2) × 63.55 = 0.01975955 g.",
+    "meta": [
+      1,
+      60,
+      2,
+      63.55
+    ]
+  },
+  {
+    "id": "ec0245",
+    "skill": "Electrolysis mass",
+    "level": 3,
+    "formula": "Cu²⁺ + 2e⁻ → Cu",
+    "prompt": "An ideal virtual cell transfers 1 A for 120 s with 100% current efficiency. Given M = 63.55 g/mol and F = 96485 C/mol, calculate deposited mass in grams.",
+    "answer": 0.03951909623257501,
+    "out": "g",
+    "hint": "Use Q = It, then divide by F and the electrons per metal ion; multiply by molar mass.",
+    "steps": "(1 × 120) / (96485 × 2) × 63.55 = 0.0395191 g.",
+    "meta": [
+      1,
+      120,
+      2,
+      63.55
+    ]
+  },
+  {
+    "id": "ec0246",
+    "skill": "Electrolysis mass",
+    "level": 3,
+    "formula": "Cu²⁺ + 2e⁻ → Cu",
+    "prompt": "An ideal virtual cell transfers 1 A for 180 s with 100% current efficiency. Given M = 63.55 g/mol and F = 96485 C/mol, calculate deposited mass in grams.",
+    "answer": 0.059278644348862514,
+    "out": "g",
+    "hint": "Use Q = It, then divide by F and the electrons per metal ion; multiply by molar mass.",
+    "steps": "(1 × 180) / (96485 × 2) × 63.55 = 0.05927864 g.",
+    "meta": [
+      1,
+      180,
+      2,
+      63.55
+    ]
+  },
+  {
+    "id": "ec0247",
+    "skill": "Electrolysis mass",
+    "level": 3,
+    "formula": "Cu²⁺ + 2e⁻ → Cu",
+    "prompt": "An ideal virtual cell transfers 1 A for 240 s with 100% current efficiency. Given M = 63.55 g/mol and F = 96485 C/mol, calculate deposited mass in grams.",
+    "answer": 0.07903819246515002,
+    "out": "g",
+    "hint": "Use Q = It, then divide by F and the electrons per metal ion; multiply by molar mass.",
+    "steps": "(1 × 240) / (96485 × 2) × 63.55 = 0.07903819 g.",
+    "meta": [
+      1,
+      240,
+      2,
+      63.55
+    ]
+  },
+  {
+    "id": "ec0248",
+    "skill": "Electrolysis mass",
+    "level": 3,
+    "formula": "Cu²⁺ + 2e⁻ → Cu",
+    "prompt": "An ideal virtual cell transfers 1 A for 300 s with 100% current efficiency. Given M = 63.55 g/mol and F = 96485 C/mol, calculate deposited mass in grams.",
+    "answer": 0.09879774058143752,
+    "out": "g",
+    "hint": "Use Q = It, then divide by F and the electrons per metal ion; multiply by molar mass.",
+    "steps": "(1 × 300) / (96485 × 2) × 63.55 = 0.09879774 g.",
+    "meta": [
+      1,
+      300,
+      2,
+      63.55
+    ]
+  },
+  {
+    "id": "ec0249",
+    "skill": "Electrolysis mass",
+    "level": 3,
+    "formula": "Cu²⁺ + 2e⁻ → Cu",
+    "prompt": "An ideal virtual cell transfers 1 A for 600 s with 100% current efficiency. Given M = 63.55 g/mol and F = 96485 C/mol, calculate deposited mass in grams.",
+    "answer": 0.19759548116287504,
+    "out": "g",
+    "hint": "Use Q = It, then divide by F and the electrons per metal ion; multiply by molar mass.",
+    "steps": "(1 × 600) / (96485 × 2) × 63.55 = 0.1975955 g.",
+    "meta": [
+      1,
+      600,
+      2,
+      63.55
+    ]
+  },
+  {
+    "id": "ec0250",
+    "skill": "Electrolysis mass",
+    "level": 3,
+    "formula": "Cu²⁺ + 2e⁻ → Cu",
+    "prompt": "An ideal virtual cell transfers 1.5 A for 60 s with 100% current efficiency. Given M = 63.55 g/mol and F = 96485 C/mol, calculate deposited mass in grams.",
+    "answer": 0.029639322174431257,
+    "out": "g",
+    "hint": "Use Q = It, then divide by F and the electrons per metal ion; multiply by molar mass.",
+    "steps": "(1.5 × 60) / (96485 × 2) × 63.55 = 0.02963932 g.",
+    "meta": [
+      1.5,
+      60,
+      2,
+      63.55
+    ]
+  },
+  {
+    "id": "ec0251",
+    "skill": "Electrolysis mass",
+    "level": 3,
+    "formula": "Cu²⁺ + 2e⁻ → Cu",
+    "prompt": "An ideal virtual cell transfers 1.5 A for 120 s with 100% current efficiency. Given M = 63.55 g/mol and F = 96485 C/mol, calculate deposited mass in grams.",
+    "answer": 0.059278644348862514,
+    "out": "g",
+    "hint": "Use Q = It, then divide by F and the electrons per metal ion; multiply by molar mass.",
+    "steps": "(1.5 × 120) / (96485 × 2) × 63.55 = 0.05927864 g.",
+    "meta": [
+      1.5,
+      120,
+      2,
+      63.55
+    ]
+  },
+  {
+    "id": "ec0252",
+    "skill": "Electrolysis mass",
+    "level": 3,
+    "formula": "Cu²⁺ + 2e⁻ → Cu",
+    "prompt": "An ideal virtual cell transfers 1.5 A for 180 s with 100% current efficiency. Given M = 63.55 g/mol and F = 96485 C/mol, calculate deposited mass in grams.",
+    "answer": 0.08891796652329377,
+    "out": "g",
+    "hint": "Use Q = It, then divide by F and the electrons per metal ion; multiply by molar mass.",
+    "steps": "(1.5 × 180) / (96485 × 2) × 63.55 = 0.08891797 g.",
+    "meta": [
+      1.5,
+      180,
+      2,
+      63.55
+    ]
+  },
+  {
+    "id": "ec0253",
+    "skill": "Electrolysis mass",
+    "level": 3,
+    "formula": "Cu²⁺ + 2e⁻ → Cu",
+    "prompt": "An ideal virtual cell transfers 1.5 A for 240 s with 100% current efficiency. Given M = 63.55 g/mol and F = 96485 C/mol, calculate deposited mass in grams.",
+    "answer": 0.11855728869772503,
+    "out": "g",
+    "hint": "Use Q = It, then divide by F and the electrons per metal ion; multiply by molar mass.",
+    "steps": "(1.5 × 240) / (96485 × 2) × 63.55 = 0.1185573 g.",
+    "meta": [
+      1.5,
+      240,
+      2,
+      63.55
+    ]
+  },
+  {
+    "id": "ec0254",
+    "skill": "Electrolysis mass",
+    "level": 3,
+    "formula": "Cu²⁺ + 2e⁻ → Cu",
+    "prompt": "An ideal virtual cell transfers 1.5 A for 300 s with 100% current efficiency. Given M = 63.55 g/mol and F = 96485 C/mol, calculate deposited mass in grams.",
+    "answer": 0.1481966108721563,
+    "out": "g",
+    "hint": "Use Q = It, then divide by F and the electrons per metal ion; multiply by molar mass.",
+    "steps": "(1.5 × 300) / (96485 × 2) × 63.55 = 0.1481966 g.",
+    "meta": [
+      1.5,
+      300,
+      2,
+      63.55
+    ]
+  },
+  {
+    "id": "ec0255",
+    "skill": "Electrolysis mass",
+    "level": 3,
+    "formula": "Cu²⁺ + 2e⁻ → Cu",
+    "prompt": "An ideal virtual cell transfers 1.5 A for 600 s with 100% current efficiency. Given M = 63.55 g/mol and F = 96485 C/mol, calculate deposited mass in grams.",
+    "answer": 0.2963932217443126,
+    "out": "g",
+    "hint": "Use Q = It, then divide by F and the electrons per metal ion; multiply by molar mass.",
+    "steps": "(1.5 × 600) / (96485 × 2) × 63.55 = 0.2963932 g.",
+    "meta": [
+      1.5,
+      600,
+      2,
+      63.55
+    ]
+  },
+  {
+    "id": "ec0256",
+    "skill": "Electrolysis mass",
+    "level": 3,
+    "formula": "Cu²⁺ + 2e⁻ → Cu",
+    "prompt": "An ideal virtual cell transfers 2 A for 60 s with 100% current efficiency. Given M = 63.55 g/mol and F = 96485 C/mol, calculate deposited mass in grams.",
+    "answer": 0.03951909623257501,
+    "out": "g",
+    "hint": "Use Q = It, then divide by F and the electrons per metal ion; multiply by molar mass.",
+    "steps": "(2 × 60) / (96485 × 2) × 63.55 = 0.0395191 g.",
+    "meta": [
+      2,
+      60,
+      2,
+      63.55
+    ]
+  },
+  {
+    "id": "ec0257",
+    "skill": "Electrolysis mass",
+    "level": 3,
+    "formula": "Cu²⁺ + 2e⁻ → Cu",
+    "prompt": "An ideal virtual cell transfers 2 A for 120 s with 100% current efficiency. Given M = 63.55 g/mol and F = 96485 C/mol, calculate deposited mass in grams.",
+    "answer": 0.07903819246515002,
+    "out": "g",
+    "hint": "Use Q = It, then divide by F and the electrons per metal ion; multiply by molar mass.",
+    "steps": "(2 × 120) / (96485 × 2) × 63.55 = 0.07903819 g.",
+    "meta": [
+      2,
+      120,
+      2,
+      63.55
+    ]
+  },
+  {
+    "id": "ec0258",
+    "skill": "Electrolysis mass",
+    "level": 3,
+    "formula": "Cu²⁺ + 2e⁻ → Cu",
+    "prompt": "An ideal virtual cell transfers 2 A for 180 s with 100% current efficiency. Given M = 63.55 g/mol and F = 96485 C/mol, calculate deposited mass in grams.",
+    "answer": 0.11855728869772503,
+    "out": "g",
+    "hint": "Use Q = It, then divide by F and the electrons per metal ion; multiply by molar mass.",
+    "steps": "(2 × 180) / (96485 × 2) × 63.55 = 0.1185573 g.",
+    "meta": [
+      2,
+      180,
+      2,
+      63.55
+    ]
+  },
+  {
+    "id": "ec0259",
+    "skill": "Electrolysis mass",
+    "level": 3,
+    "formula": "Cu²⁺ + 2e⁻ → Cu",
+    "prompt": "An ideal virtual cell transfers 2 A for 240 s with 100% current efficiency. Given M = 63.55 g/mol and F = 96485 C/mol, calculate deposited mass in grams.",
+    "answer": 0.15807638493030005,
+    "out": "g",
+    "hint": "Use Q = It, then divide by F and the electrons per metal ion; multiply by molar mass.",
+    "steps": "(2 × 240) / (96485 × 2) × 63.55 = 0.1580764 g.",
+    "meta": [
+      2,
+      240,
+      2,
+      63.55
+    ]
+  },
+  {
+    "id": "ec0260",
+    "skill": "Electrolysis mass",
+    "level": 3,
+    "formula": "Cu²⁺ + 2e⁻ → Cu",
+    "prompt": "An ideal virtual cell transfers 2 A for 300 s with 100% current efficiency. Given M = 63.55 g/mol and F = 96485 C/mol, calculate deposited mass in grams.",
+    "answer": 0.19759548116287504,
+    "out": "g",
+    "hint": "Use Q = It, then divide by F and the electrons per metal ion; multiply by molar mass.",
+    "steps": "(2 × 300) / (96485 × 2) × 63.55 = 0.1975955 g.",
+    "meta": [
+      2,
+      300,
+      2,
+      63.55
+    ]
+  },
+  {
+    "id": "ec0261",
+    "skill": "Electrolysis mass",
+    "level": 3,
+    "formula": "Cu²⁺ + 2e⁻ → Cu",
+    "prompt": "An ideal virtual cell transfers 2 A for 600 s with 100% current efficiency. Given M = 63.55 g/mol and F = 96485 C/mol, calculate deposited mass in grams.",
+    "answer": 0.3951909623257501,
+    "out": "g",
+    "hint": "Use Q = It, then divide by F and the electrons per metal ion; multiply by molar mass.",
+    "steps": "(2 × 600) / (96485 × 2) × 63.55 = 0.395191 g.",
+    "meta": [
+      2,
+      600,
+      2,
+      63.55
+    ]
+  },
+  {
+    "id": "ec0262",
+    "skill": "Electrolysis mass",
+    "level": 3,
+    "formula": "Cu²⁺ + 2e⁻ → Cu",
+    "prompt": "An ideal virtual cell transfers 2.5 A for 60 s with 100% current efficiency. Given M = 63.55 g/mol and F = 96485 C/mol, calculate deposited mass in grams.",
+    "answer": 0.04939887029071876,
+    "out": "g",
+    "hint": "Use Q = It, then divide by F and the electrons per metal ion; multiply by molar mass.",
+    "steps": "(2.5 × 60) / (96485 × 2) × 63.55 = 0.04939887 g.",
+    "meta": [
+      2.5,
+      60,
+      2,
+      63.55
+    ]
+  },
+  {
+    "id": "ec0263",
+    "skill": "Electrolysis mass",
+    "level": 3,
+    "formula": "Cu²⁺ + 2e⁻ → Cu",
+    "prompt": "An ideal virtual cell transfers 2.5 A for 120 s with 100% current efficiency. Given M = 63.55 g/mol and F = 96485 C/mol, calculate deposited mass in grams.",
+    "answer": 0.09879774058143752,
+    "out": "g",
+    "hint": "Use Q = It, then divide by F and the electrons per metal ion; multiply by molar mass.",
+    "steps": "(2.5 × 120) / (96485 × 2) × 63.55 = 0.09879774 g.",
+    "meta": [
+      2.5,
+      120,
+      2,
+      63.55
+    ]
+  },
+  {
+    "id": "ec0264",
+    "skill": "Electrolysis mass",
+    "level": 3,
+    "formula": "Cu²⁺ + 2e⁻ → Cu",
+    "prompt": "An ideal virtual cell transfers 2.5 A for 180 s with 100% current efficiency. Given M = 63.55 g/mol and F = 96485 C/mol, calculate deposited mass in grams.",
+    "answer": 0.1481966108721563,
+    "out": "g",
+    "hint": "Use Q = It, then divide by F and the electrons per metal ion; multiply by molar mass.",
+    "steps": "(2.5 × 180) / (96485 × 2) × 63.55 = 0.1481966 g.",
+    "meta": [
+      2.5,
+      180,
+      2,
+      63.55
+    ]
+  },
+  {
+    "id": "ec0265",
+    "skill": "Electrolysis mass",
+    "level": 3,
+    "formula": "Cu²⁺ + 2e⁻ → Cu",
+    "prompt": "An ideal virtual cell transfers 2.5 A for 240 s with 100% current efficiency. Given M = 63.55 g/mol and F = 96485 C/mol, calculate deposited mass in grams.",
+    "answer": 0.19759548116287504,
+    "out": "g",
+    "hint": "Use Q = It, then divide by F and the electrons per metal ion; multiply by molar mass.",
+    "steps": "(2.5 × 240) / (96485 × 2) × 63.55 = 0.1975955 g.",
+    "meta": [
+      2.5,
+      240,
+      2,
+      63.55
+    ]
+  },
+  {
+    "id": "ec0266",
+    "skill": "Electrolysis mass",
+    "level": 3,
+    "formula": "Cu²⁺ + 2e⁻ → Cu",
+    "prompt": "An ideal virtual cell transfers 2.5 A for 300 s with 100% current efficiency. Given M = 63.55 g/mol and F = 96485 C/mol, calculate deposited mass in grams.",
+    "answer": 0.24699435145359383,
+    "out": "g",
+    "hint": "Use Q = It, then divide by F and the electrons per metal ion; multiply by molar mass.",
+    "steps": "(2.5 × 300) / (96485 × 2) × 63.55 = 0.2469944 g.",
+    "meta": [
+      2.5,
+      300,
+      2,
+      63.55
+    ]
+  },
+  {
+    "id": "ec0267",
+    "skill": "Electrolysis mass",
+    "level": 3,
+    "formula": "Cu²⁺ + 2e⁻ → Cu",
+    "prompt": "An ideal virtual cell transfers 2.5 A for 600 s with 100% current efficiency. Given M = 63.55 g/mol and F = 96485 C/mol, calculate deposited mass in grams.",
+    "answer": 0.49398870290718766,
+    "out": "g",
+    "hint": "Use Q = It, then divide by F and the electrons per metal ion; multiply by molar mass.",
+    "steps": "(2.5 × 600) / (96485 × 2) × 63.55 = 0.4939887 g.",
+    "meta": [
+      2.5,
+      600,
+      2,
+      63.55
+    ]
+  },
+  {
+    "id": "ec0268",
+    "skill": "Electrolysis mass",
+    "level": 3,
+    "formula": "Cu²⁺ + 2e⁻ → Cu",
+    "prompt": "An ideal virtual cell transfers 3 A for 60 s with 100% current efficiency. Given M = 63.55 g/mol and F = 96485 C/mol, calculate deposited mass in grams.",
+    "answer": 0.059278644348862514,
+    "out": "g",
+    "hint": "Use Q = It, then divide by F and the electrons per metal ion; multiply by molar mass.",
+    "steps": "(3 × 60) / (96485 × 2) × 63.55 = 0.05927864 g.",
+    "meta": [
+      3,
+      60,
+      2,
+      63.55
+    ]
+  },
+  {
+    "id": "ec0269",
+    "skill": "Electrolysis mass",
+    "level": 3,
+    "formula": "Cu²⁺ + 2e⁻ → Cu",
+    "prompt": "An ideal virtual cell transfers 3 A for 120 s with 100% current efficiency. Given M = 63.55 g/mol and F = 96485 C/mol, calculate deposited mass in grams.",
+    "answer": 0.11855728869772503,
+    "out": "g",
+    "hint": "Use Q = It, then divide by F and the electrons per metal ion; multiply by molar mass.",
+    "steps": "(3 × 120) / (96485 × 2) × 63.55 = 0.1185573 g.",
+    "meta": [
+      3,
+      120,
+      2,
+      63.55
+    ]
+  },
+  {
+    "id": "ec0270",
+    "skill": "Electrolysis mass",
+    "level": 3,
+    "formula": "Cu²⁺ + 2e⁻ → Cu",
+    "prompt": "An ideal virtual cell transfers 3 A for 180 s with 100% current efficiency. Given M = 63.55 g/mol and F = 96485 C/mol, calculate deposited mass in grams.",
+    "answer": 0.17783593304658754,
+    "out": "g",
+    "hint": "Use Q = It, then divide by F and the electrons per metal ion; multiply by molar mass.",
+    "steps": "(3 × 180) / (96485 × 2) × 63.55 = 0.1778359 g.",
+    "meta": [
+      3,
+      180,
+      2,
+      63.55
+    ]
+  },
+  {
+    "id": "ec0271",
+    "skill": "Electrolysis mass",
+    "level": 3,
+    "formula": "Cu²⁺ + 2e⁻ → Cu",
+    "prompt": "An ideal virtual cell transfers 3 A for 240 s with 100% current efficiency. Given M = 63.55 g/mol and F = 96485 C/mol, calculate deposited mass in grams.",
+    "answer": 0.23711457739545005,
+    "out": "g",
+    "hint": "Use Q = It, then divide by F and the electrons per metal ion; multiply by molar mass.",
+    "steps": "(3 × 240) / (96485 × 2) × 63.55 = 0.2371146 g.",
+    "meta": [
+      3,
+      240,
+      2,
+      63.55
+    ]
+  },
+  {
+    "id": "ec0272",
+    "skill": "Electrolysis mass",
+    "level": 3,
+    "formula": "Cu²⁺ + 2e⁻ → Cu",
+    "prompt": "An ideal virtual cell transfers 3 A for 300 s with 100% current efficiency. Given M = 63.55 g/mol and F = 96485 C/mol, calculate deposited mass in grams.",
+    "answer": 0.2963932217443126,
+    "out": "g",
+    "hint": "Use Q = It, then divide by F and the electrons per metal ion; multiply by molar mass.",
+    "steps": "(3 × 300) / (96485 × 2) × 63.55 = 0.2963932 g.",
+    "meta": [
+      3,
+      300,
+      2,
+      63.55
+    ]
+  },
+  {
+    "id": "ec0273",
+    "skill": "Electrolysis mass",
+    "level": 3,
+    "formula": "Cu²⁺ + 2e⁻ → Cu",
+    "prompt": "An ideal virtual cell transfers 3 A for 600 s with 100% current efficiency. Given M = 63.55 g/mol and F = 96485 C/mol, calculate deposited mass in grams.",
+    "answer": 0.5927864434886252,
+    "out": "g",
+    "hint": "Use Q = It, then divide by F and the electrons per metal ion; multiply by molar mass.",
+    "steps": "(3 × 600) / (96485 × 2) × 63.55 = 0.5927864 g.",
+    "meta": [
+      3,
+      600,
+      2,
+      63.55
+    ]
+  },
+  {
+    "id": "ec0274",
+    "skill": "Electrolysis mass",
+    "level": 3,
+    "formula": "Ag⁺ + 1e⁻ → Ag",
+    "prompt": "An ideal virtual cell transfers 0.5 A for 60 s with 100% current efficiency. Given M = 107.87 g/mol and F = 96485 C/mol, calculate deposited mass in grams.",
+    "answer": 0.03353992848629321,
+    "out": "g",
+    "hint": "Use Q = It, then divide by F and the electrons per metal ion; multiply by molar mass.",
+    "steps": "(0.5 × 60) / (96485 × 1) × 107.87 = 0.03353993 g.",
+    "meta": [
+      0.5,
+      60,
+      1,
+      107.87
+    ]
+  },
+  {
+    "id": "ec0275",
+    "skill": "Electrolysis mass",
+    "level": 3,
+    "formula": "Ag⁺ + 1e⁻ → Ag",
+    "prompt": "An ideal virtual cell transfers 0.5 A for 120 s with 100% current efficiency. Given M = 107.87 g/mol and F = 96485 C/mol, calculate deposited mass in grams.",
+    "answer": 0.06707985697258642,
+    "out": "g",
+    "hint": "Use Q = It, then divide by F and the electrons per metal ion; multiply by molar mass.",
+    "steps": "(0.5 × 120) / (96485 × 1) × 107.87 = 0.06707986 g.",
+    "meta": [
+      0.5,
+      120,
+      1,
+      107.87
+    ]
+  },
+  {
+    "id": "ec0276",
+    "skill": "Electrolysis mass",
+    "level": 3,
+    "formula": "Ag⁺ + 1e⁻ → Ag",
+    "prompt": "An ideal virtual cell transfers 0.5 A for 180 s with 100% current efficiency. Given M = 107.87 g/mol and F = 96485 C/mol, calculate deposited mass in grams.",
+    "answer": 0.10061978545887962,
+    "out": "g",
+    "hint": "Use Q = It, then divide by F and the electrons per metal ion; multiply by molar mass.",
+    "steps": "(0.5 × 180) / (96485 × 1) × 107.87 = 0.1006198 g.",
+    "meta": [
+      0.5,
+      180,
+      1,
+      107.87
+    ]
+  },
+  {
+    "id": "ec0277",
+    "skill": "Electrolysis mass",
+    "level": 3,
+    "formula": "Ag⁺ + 1e⁻ → Ag",
+    "prompt": "An ideal virtual cell transfers 0.5 A for 240 s with 100% current efficiency. Given M = 107.87 g/mol and F = 96485 C/mol, calculate deposited mass in grams.",
+    "answer": 0.13415971394517284,
+    "out": "g",
+    "hint": "Use Q = It, then divide by F and the electrons per metal ion; multiply by molar mass.",
+    "steps": "(0.5 × 240) / (96485 × 1) × 107.87 = 0.1341597 g.",
+    "meta": [
+      0.5,
+      240,
+      1,
+      107.87
+    ]
+  },
+  {
+    "id": "ec0278",
+    "skill": "Electrolysis mass",
+    "level": 3,
+    "formula": "Ag⁺ + 1e⁻ → Ag",
+    "prompt": "An ideal virtual cell transfers 0.5 A for 300 s with 100% current efficiency. Given M = 107.87 g/mol and F = 96485 C/mol, calculate deposited mass in grams.",
+    "answer": 0.16769964243146604,
+    "out": "g",
+    "hint": "Use Q = It, then divide by F and the electrons per metal ion; multiply by molar mass.",
+    "steps": "(0.5 × 300) / (96485 × 1) × 107.87 = 0.1676996 g.",
+    "meta": [
+      0.5,
+      300,
+      1,
+      107.87
+    ]
+  },
+  {
+    "id": "ec0279",
+    "skill": "Electrolysis mass",
+    "level": 3,
+    "formula": "Ag⁺ + 1e⁻ → Ag",
+    "prompt": "An ideal virtual cell transfers 0.5 A for 600 s with 100% current efficiency. Given M = 107.87 g/mol and F = 96485 C/mol, calculate deposited mass in grams.",
+    "answer": 0.3353992848629321,
+    "out": "g",
+    "hint": "Use Q = It, then divide by F and the electrons per metal ion; multiply by molar mass.",
+    "steps": "(0.5 × 600) / (96485 × 1) × 107.87 = 0.3353993 g.",
+    "meta": [
+      0.5,
+      600,
+      1,
+      107.87
+    ]
+  },
+  {
+    "id": "ec0280",
+    "skill": "Electrolysis mass",
+    "level": 3,
+    "formula": "Ag⁺ + 1e⁻ → Ag",
+    "prompt": "An ideal virtual cell transfers 1 A for 60 s with 100% current efficiency. Given M = 107.87 g/mol and F = 96485 C/mol, calculate deposited mass in grams.",
+    "answer": 0.06707985697258642,
+    "out": "g",
+    "hint": "Use Q = It, then divide by F and the electrons per metal ion; multiply by molar mass.",
+    "steps": "(1 × 60) / (96485 × 1) × 107.87 = 0.06707986 g.",
+    "meta": [
+      1,
+      60,
+      1,
+      107.87
+    ]
+  },
+  {
+    "id": "ec0281",
+    "skill": "Electrolysis mass",
+    "level": 3,
+    "formula": "Ag⁺ + 1e⁻ → Ag",
+    "prompt": "An ideal virtual cell transfers 1 A for 120 s with 100% current efficiency. Given M = 107.87 g/mol and F = 96485 C/mol, calculate deposited mass in grams.",
+    "answer": 0.13415971394517284,
+    "out": "g",
+    "hint": "Use Q = It, then divide by F and the electrons per metal ion; multiply by molar mass.",
+    "steps": "(1 × 120) / (96485 × 1) × 107.87 = 0.1341597 g.",
+    "meta": [
+      1,
+      120,
+      1,
+      107.87
+    ]
+  },
+  {
+    "id": "ec0282",
+    "skill": "Electrolysis mass",
+    "level": 3,
+    "formula": "Ag⁺ + 1e⁻ → Ag",
+    "prompt": "An ideal virtual cell transfers 1 A for 180 s with 100% current efficiency. Given M = 107.87 g/mol and F = 96485 C/mol, calculate deposited mass in grams.",
+    "answer": 0.20123957091775924,
+    "out": "g",
+    "hint": "Use Q = It, then divide by F and the electrons per metal ion; multiply by molar mass.",
+    "steps": "(1 × 180) / (96485 × 1) × 107.87 = 0.2012396 g.",
+    "meta": [
+      1,
+      180,
+      1,
+      107.87
+    ]
+  },
+  {
+    "id": "ec0283",
+    "skill": "Electrolysis mass",
+    "level": 3,
+    "formula": "Ag⁺ + 1e⁻ → Ag",
+    "prompt": "An ideal virtual cell transfers 1 A for 240 s with 100% current efficiency. Given M = 107.87 g/mol and F = 96485 C/mol, calculate deposited mass in grams.",
+    "answer": 0.2683194278903457,
+    "out": "g",
+    "hint": "Use Q = It, then divide by F and the electrons per metal ion; multiply by molar mass.",
+    "steps": "(1 × 240) / (96485 × 1) × 107.87 = 0.2683194 g.",
+    "meta": [
+      1,
+      240,
+      1,
+      107.87
+    ]
+  },
+  {
+    "id": "ec0284",
+    "skill": "Electrolysis mass",
+    "level": 3,
+    "formula": "Ag⁺ + 1e⁻ → Ag",
+    "prompt": "An ideal virtual cell transfers 1 A for 300 s with 100% current efficiency. Given M = 107.87 g/mol and F = 96485 C/mol, calculate deposited mass in grams.",
+    "answer": 0.3353992848629321,
+    "out": "g",
+    "hint": "Use Q = It, then divide by F and the electrons per metal ion; multiply by molar mass.",
+    "steps": "(1 × 300) / (96485 × 1) × 107.87 = 0.3353993 g.",
+    "meta": [
+      1,
+      300,
+      1,
+      107.87
+    ]
+  },
+  {
+    "id": "ec0285",
+    "skill": "Electrolysis mass",
+    "level": 3,
+    "formula": "Ag⁺ + 1e⁻ → Ag",
+    "prompt": "An ideal virtual cell transfers 1 A for 600 s with 100% current efficiency. Given M = 107.87 g/mol and F = 96485 C/mol, calculate deposited mass in grams.",
+    "answer": 0.6707985697258642,
+    "out": "g",
+    "hint": "Use Q = It, then divide by F and the electrons per metal ion; multiply by molar mass.",
+    "steps": "(1 × 600) / (96485 × 1) × 107.87 = 0.6707986 g.",
+    "meta": [
+      1,
+      600,
+      1,
+      107.87
+    ]
+  },
+  {
+    "id": "ec0286",
+    "skill": "Electrolysis mass",
+    "level": 3,
+    "formula": "Ag⁺ + 1e⁻ → Ag",
+    "prompt": "An ideal virtual cell transfers 1.5 A for 60 s with 100% current efficiency. Given M = 107.87 g/mol and F = 96485 C/mol, calculate deposited mass in grams.",
+    "answer": 0.10061978545887962,
+    "out": "g",
+    "hint": "Use Q = It, then divide by F and the electrons per metal ion; multiply by molar mass.",
+    "steps": "(1.5 × 60) / (96485 × 1) × 107.87 = 0.1006198 g.",
+    "meta": [
+      1.5,
+      60,
+      1,
+      107.87
+    ]
+  },
+  {
+    "id": "ec0287",
+    "skill": "Electrolysis mass",
+    "level": 3,
+    "formula": "Ag⁺ + 1e⁻ → Ag",
+    "prompt": "An ideal virtual cell transfers 1.5 A for 120 s with 100% current efficiency. Given M = 107.87 g/mol and F = 96485 C/mol, calculate deposited mass in grams.",
+    "answer": 0.20123957091775924,
+    "out": "g",
+    "hint": "Use Q = It, then divide by F and the electrons per metal ion; multiply by molar mass.",
+    "steps": "(1.5 × 120) / (96485 × 1) × 107.87 = 0.2012396 g.",
+    "meta": [
+      1.5,
+      120,
+      1,
+      107.87
+    ]
+  },
+  {
+    "id": "ec0288",
+    "skill": "Electrolysis mass",
+    "level": 3,
+    "formula": "Ag⁺ + 1e⁻ → Ag",
+    "prompt": "An ideal virtual cell transfers 1.5 A for 180 s with 100% current efficiency. Given M = 107.87 g/mol and F = 96485 C/mol, calculate deposited mass in grams.",
+    "answer": 0.30185935637663885,
+    "out": "g",
+    "hint": "Use Q = It, then divide by F and the electrons per metal ion; multiply by molar mass.",
+    "steps": "(1.5 × 180) / (96485 × 1) × 107.87 = 0.3018594 g.",
+    "meta": [
+      1.5,
+      180,
+      1,
+      107.87
+    ]
+  },
+  {
+    "id": "ec0289",
+    "skill": "Electrolysis mass",
+    "level": 3,
+    "formula": "Ag⁺ + 1e⁻ → Ag",
+    "prompt": "An ideal virtual cell transfers 1.5 A for 240 s with 100% current efficiency. Given M = 107.87 g/mol and F = 96485 C/mol, calculate deposited mass in grams.",
+    "answer": 0.4024791418355185,
+    "out": "g",
+    "hint": "Use Q = It, then divide by F and the electrons per metal ion; multiply by molar mass.",
+    "steps": "(1.5 × 240) / (96485 × 1) × 107.87 = 0.4024791 g.",
+    "meta": [
+      1.5,
+      240,
+      1,
+      107.87
+    ]
+  },
+  {
+    "id": "ec0290",
+    "skill": "Electrolysis mass",
+    "level": 3,
+    "formula": "Ag⁺ + 1e⁻ → Ag",
+    "prompt": "An ideal virtual cell transfers 1.5 A for 300 s with 100% current efficiency. Given M = 107.87 g/mol and F = 96485 C/mol, calculate deposited mass in grams.",
+    "answer": 0.5030989272943981,
+    "out": "g",
+    "hint": "Use Q = It, then divide by F and the electrons per metal ion; multiply by molar mass.",
+    "steps": "(1.5 × 300) / (96485 × 1) × 107.87 = 0.5030989 g.",
+    "meta": [
+      1.5,
+      300,
+      1,
+      107.87
+    ]
+  },
+  {
+    "id": "ec0291",
+    "skill": "Electrolysis mass",
+    "level": 3,
+    "formula": "Ag⁺ + 1e⁻ → Ag",
+    "prompt": "An ideal virtual cell transfers 1.5 A for 600 s with 100% current efficiency. Given M = 107.87 g/mol and F = 96485 C/mol, calculate deposited mass in grams.",
+    "answer": 1.0061978545887962,
+    "out": "g",
+    "hint": "Use Q = It, then divide by F and the electrons per metal ion; multiply by molar mass.",
+    "steps": "(1.5 × 600) / (96485 × 1) × 107.87 = 1.006198 g.",
+    "meta": [
+      1.5,
+      600,
+      1,
+      107.87
+    ]
+  },
+  {
+    "id": "ec0292",
+    "skill": "Electrolysis mass",
+    "level": 3,
+    "formula": "Ag⁺ + 1e⁻ → Ag",
+    "prompt": "An ideal virtual cell transfers 2 A for 60 s with 100% current efficiency. Given M = 107.87 g/mol and F = 96485 C/mol, calculate deposited mass in grams.",
+    "answer": 0.13415971394517284,
+    "out": "g",
+    "hint": "Use Q = It, then divide by F and the electrons per metal ion; multiply by molar mass.",
+    "steps": "(2 × 60) / (96485 × 1) × 107.87 = 0.1341597 g.",
+    "meta": [
+      2,
+      60,
+      1,
+      107.87
+    ]
+  },
+  {
+    "id": "ec0293",
+    "skill": "Electrolysis mass",
+    "level": 3,
+    "formula": "Ag⁺ + 1e⁻ → Ag",
+    "prompt": "An ideal virtual cell transfers 2 A for 120 s with 100% current efficiency. Given M = 107.87 g/mol and F = 96485 C/mol, calculate deposited mass in grams.",
+    "answer": 0.2683194278903457,
+    "out": "g",
+    "hint": "Use Q = It, then divide by F and the electrons per metal ion; multiply by molar mass.",
+    "steps": "(2 × 120) / (96485 × 1) × 107.87 = 0.2683194 g.",
+    "meta": [
+      2,
+      120,
+      1,
+      107.87
+    ]
+  },
+  {
+    "id": "ec0294",
+    "skill": "Electrolysis mass",
+    "level": 3,
+    "formula": "Ag⁺ + 1e⁻ → Ag",
+    "prompt": "An ideal virtual cell transfers 2 A for 180 s with 100% current efficiency. Given M = 107.87 g/mol and F = 96485 C/mol, calculate deposited mass in grams.",
+    "answer": 0.4024791418355185,
+    "out": "g",
+    "hint": "Use Q = It, then divide by F and the electrons per metal ion; multiply by molar mass.",
+    "steps": "(2 × 180) / (96485 × 1) × 107.87 = 0.4024791 g.",
+    "meta": [
+      2,
+      180,
+      1,
+      107.87
+    ]
+  },
+  {
+    "id": "ec0295",
+    "skill": "Electrolysis mass",
+    "level": 3,
+    "formula": "Ag⁺ + 1e⁻ → Ag",
+    "prompt": "An ideal virtual cell transfers 2 A for 240 s with 100% current efficiency. Given M = 107.87 g/mol and F = 96485 C/mol, calculate deposited mass in grams.",
+    "answer": 0.5366388557806914,
+    "out": "g",
+    "hint": "Use Q = It, then divide by F and the electrons per metal ion; multiply by molar mass.",
+    "steps": "(2 × 240) / (96485 × 1) × 107.87 = 0.5366389 g.",
+    "meta": [
+      2,
+      240,
+      1,
+      107.87
+    ]
+  },
+  {
+    "id": "ec0296",
+    "skill": "Electrolysis mass",
+    "level": 3,
+    "formula": "Ag⁺ + 1e⁻ → Ag",
+    "prompt": "An ideal virtual cell transfers 2 A for 300 s with 100% current efficiency. Given M = 107.87 g/mol and F = 96485 C/mol, calculate deposited mass in grams.",
+    "answer": 0.6707985697258642,
+    "out": "g",
+    "hint": "Use Q = It, then divide by F and the electrons per metal ion; multiply by molar mass.",
+    "steps": "(2 × 300) / (96485 × 1) × 107.87 = 0.6707986 g.",
+    "meta": [
+      2,
+      300,
+      1,
+      107.87
+    ]
+  },
+  {
+    "id": "ec0297",
+    "skill": "Electrolysis mass",
+    "level": 3,
+    "formula": "Ag⁺ + 1e⁻ → Ag",
+    "prompt": "An ideal virtual cell transfers 2 A for 600 s with 100% current efficiency. Given M = 107.87 g/mol and F = 96485 C/mol, calculate deposited mass in grams.",
+    "answer": 1.3415971394517283,
+    "out": "g",
+    "hint": "Use Q = It, then divide by F and the electrons per metal ion; multiply by molar mass.",
+    "steps": "(2 × 600) / (96485 × 1) × 107.87 = 1.341597 g.",
+    "meta": [
+      2,
+      600,
+      1,
+      107.87
+    ]
+  },
+  {
+    "id": "ec0298",
+    "skill": "Electrolysis mass",
+    "level": 3,
+    "formula": "Ag⁺ + 1e⁻ → Ag",
+    "prompt": "An ideal virtual cell transfers 2.5 A for 60 s with 100% current efficiency. Given M = 107.87 g/mol and F = 96485 C/mol, calculate deposited mass in grams.",
+    "answer": 0.16769964243146604,
+    "out": "g",
+    "hint": "Use Q = It, then divide by F and the electrons per metal ion; multiply by molar mass.",
+    "steps": "(2.5 × 60) / (96485 × 1) × 107.87 = 0.1676996 g.",
+    "meta": [
+      2.5,
+      60,
+      1,
+      107.87
+    ]
+  },
+  {
+    "id": "ec0299",
+    "skill": "Electrolysis mass",
+    "level": 3,
+    "formula": "Ag⁺ + 1e⁻ → Ag",
+    "prompt": "An ideal virtual cell transfers 2.5 A for 120 s with 100% current efficiency. Given M = 107.87 g/mol and F = 96485 C/mol, calculate deposited mass in grams.",
+    "answer": 0.3353992848629321,
+    "out": "g",
+    "hint": "Use Q = It, then divide by F and the electrons per metal ion; multiply by molar mass.",
+    "steps": "(2.5 × 120) / (96485 × 1) × 107.87 = 0.3353993 g.",
+    "meta": [
+      2.5,
+      120,
+      1,
+      107.87
+    ]
+  },
+  {
+    "id": "ec0300",
+    "skill": "Electrolysis mass",
+    "level": 3,
+    "formula": "Ag⁺ + 1e⁻ → Ag",
+    "prompt": "An ideal virtual cell transfers 2.5 A for 180 s with 100% current efficiency. Given M = 107.87 g/mol and F = 96485 C/mol, calculate deposited mass in grams.",
+    "answer": 0.5030989272943981,
+    "out": "g",
+    "hint": "Use Q = It, then divide by F and the electrons per metal ion; multiply by molar mass.",
+    "steps": "(2.5 × 180) / (96485 × 1) × 107.87 = 0.5030989 g.",
+    "meta": [
+      2.5,
+      180,
+      1,
+      107.87
+    ]
+  },
+  {
+    "id": "ec0301",
+    "skill": "Electrolysis mass",
+    "level": 3,
+    "formula": "Ag⁺ + 1e⁻ → Ag",
+    "prompt": "An ideal virtual cell transfers 2.5 A for 240 s with 100% current efficiency. Given M = 107.87 g/mol and F = 96485 C/mol, calculate deposited mass in grams.",
+    "answer": 0.6707985697258642,
+    "out": "g",
+    "hint": "Use Q = It, then divide by F and the electrons per metal ion; multiply by molar mass.",
+    "steps": "(2.5 × 240) / (96485 × 1) × 107.87 = 0.6707986 g.",
+    "meta": [
+      2.5,
+      240,
+      1,
+      107.87
+    ]
+  },
+  {
+    "id": "ec0302",
+    "skill": "Electrolysis mass",
+    "level": 3,
+    "formula": "Ag⁺ + 1e⁻ → Ag",
+    "prompt": "An ideal virtual cell transfers 2.5 A for 300 s with 100% current efficiency. Given M = 107.87 g/mol and F = 96485 C/mol, calculate deposited mass in grams.",
+    "answer": 0.8384982121573302,
+    "out": "g",
+    "hint": "Use Q = It, then divide by F and the electrons per metal ion; multiply by molar mass.",
+    "steps": "(2.5 × 300) / (96485 × 1) × 107.87 = 0.8384982 g.",
+    "meta": [
+      2.5,
+      300,
+      1,
+      107.87
+    ]
+  },
+  {
+    "id": "ec0303",
+    "skill": "Electrolysis mass",
+    "level": 3,
+    "formula": "Ag⁺ + 1e⁻ → Ag",
+    "prompt": "An ideal virtual cell transfers 2.5 A for 600 s with 100% current efficiency. Given M = 107.87 g/mol and F = 96485 C/mol, calculate deposited mass in grams.",
+    "answer": 1.6769964243146604,
+    "out": "g",
+    "hint": "Use Q = It, then divide by F and the electrons per metal ion; multiply by molar mass.",
+    "steps": "(2.5 × 600) / (96485 × 1) × 107.87 = 1.676996 g.",
+    "meta": [
+      2.5,
+      600,
+      1,
+      107.87
+    ]
+  },
+  {
+    "id": "ec0304",
+    "skill": "Electrolysis mass",
+    "level": 3,
+    "formula": "Ag⁺ + 1e⁻ → Ag",
+    "prompt": "An ideal virtual cell transfers 3 A for 60 s with 100% current efficiency. Given M = 107.87 g/mol and F = 96485 C/mol, calculate deposited mass in grams.",
+    "answer": 0.20123957091775924,
+    "out": "g",
+    "hint": "Use Q = It, then divide by F and the electrons per metal ion; multiply by molar mass.",
+    "steps": "(3 × 60) / (96485 × 1) × 107.87 = 0.2012396 g.",
+    "meta": [
+      3,
+      60,
+      1,
+      107.87
+    ]
+  },
+  {
+    "id": "ec0305",
+    "skill": "Electrolysis mass",
+    "level": 3,
+    "formula": "Ag⁺ + 1e⁻ → Ag",
+    "prompt": "An ideal virtual cell transfers 3 A for 120 s with 100% current efficiency. Given M = 107.87 g/mol and F = 96485 C/mol, calculate deposited mass in grams.",
+    "answer": 0.4024791418355185,
+    "out": "g",
+    "hint": "Use Q = It, then divide by F and the electrons per metal ion; multiply by molar mass.",
+    "steps": "(3 × 120) / (96485 × 1) × 107.87 = 0.4024791 g.",
+    "meta": [
+      3,
+      120,
+      1,
+      107.87
+    ]
+  },
+  {
+    "id": "ec0306",
+    "skill": "Electrolysis mass",
+    "level": 3,
+    "formula": "Ag⁺ + 1e⁻ → Ag",
+    "prompt": "An ideal virtual cell transfers 3 A for 180 s with 100% current efficiency. Given M = 107.87 g/mol and F = 96485 C/mol, calculate deposited mass in grams.",
+    "answer": 0.6037187127532777,
+    "out": "g",
+    "hint": "Use Q = It, then divide by F and the electrons per metal ion; multiply by molar mass.",
+    "steps": "(3 × 180) / (96485 × 1) × 107.87 = 0.6037187 g.",
+    "meta": [
+      3,
+      180,
+      1,
+      107.87
+    ]
+  },
+  {
+    "id": "ec0307",
+    "skill": "Electrolysis mass",
+    "level": 3,
+    "formula": "Ag⁺ + 1e⁻ → Ag",
+    "prompt": "An ideal virtual cell transfers 3 A for 240 s with 100% current efficiency. Given M = 107.87 g/mol and F = 96485 C/mol, calculate deposited mass in grams.",
+    "answer": 0.804958283671037,
+    "out": "g",
+    "hint": "Use Q = It, then divide by F and the electrons per metal ion; multiply by molar mass.",
+    "steps": "(3 × 240) / (96485 × 1) × 107.87 = 0.8049583 g.",
+    "meta": [
+      3,
+      240,
+      1,
+      107.87
+    ]
+  },
+  {
+    "id": "ec0308",
+    "skill": "Electrolysis mass",
+    "level": 3,
+    "formula": "Ag⁺ + 1e⁻ → Ag",
+    "prompt": "An ideal virtual cell transfers 3 A for 300 s with 100% current efficiency. Given M = 107.87 g/mol and F = 96485 C/mol, calculate deposited mass in grams.",
+    "answer": 1.0061978545887962,
+    "out": "g",
+    "hint": "Use Q = It, then divide by F and the electrons per metal ion; multiply by molar mass.",
+    "steps": "(3 × 300) / (96485 × 1) × 107.87 = 1.006198 g.",
+    "meta": [
+      3,
+      300,
+      1,
+      107.87
+    ]
+  },
+  {
+    "id": "ec0309",
+    "skill": "Electrolysis mass",
+    "level": 3,
+    "formula": "Ag⁺ + 1e⁻ → Ag",
+    "prompt": "An ideal virtual cell transfers 3 A for 600 s with 100% current efficiency. Given M = 107.87 g/mol and F = 96485 C/mol, calculate deposited mass in grams.",
+    "answer": 2.0123957091775924,
+    "out": "g",
+    "hint": "Use Q = It, then divide by F and the electrons per metal ion; multiply by molar mass.",
+    "steps": "(3 × 600) / (96485 × 1) × 107.87 = 2.012396 g.",
+    "meta": [
+      3,
+      600,
+      1,
+      107.87
+    ]
+  },
+  {
+    "id": "ec0310",
+    "skill": "Electrical charge",
+    "level": 1,
+    "formula": "Q = It",
+    "prompt": "Current is 0.25 A for 30 s. Find the charge transferred in coulombs.",
+    "answer": 7.5,
+    "out": "C",
+    "hint": "One ampere equals one coulomb per second.",
+    "steps": "0.25 × 30 = 7.5 C.",
+    "meta": [
+      0.25,
+      30
+    ]
+  },
+  {
+    "id": "ec0311",
+    "skill": "Faraday conversions",
+    "level": 2,
+    "formula": "n(e⁻) = Q/F",
+    "prompt": "Charge 7.5 C passes through an ideal cell. Given F = 96485 C/mol, calculate moles of electrons.",
+    "answer": 7.77322899932632e-05,
+    "out": "mol",
+    "hint": "Divide charge by the Faraday constant.",
+    "steps": "7.5 / 96485 = 7.773229e-05 mol.",
+    "meta": [
+      7.5
+    ]
+  },
+  {
+    "id": "ec0312",
+    "skill": "Electrical charge",
+    "level": 1,
+    "formula": "Q = It",
+    "prompt": "Current is 0.25 A for 60 s. Find the charge transferred in coulombs.",
+    "answer": 15.0,
+    "out": "C",
+    "hint": "One ampere equals one coulomb per second.",
+    "steps": "0.25 × 60 = 15 C.",
+    "meta": [
+      0.25,
+      60
+    ]
+  },
+  {
+    "id": "ec0313",
+    "skill": "Faraday conversions",
+    "level": 2,
+    "formula": "n(e⁻) = Q/F",
+    "prompt": "Charge 15 C passes through an ideal cell. Given F = 96485 C/mol, calculate moles of electrons.",
+    "answer": 0.0001554645799865264,
+    "out": "mol",
+    "hint": "Divide charge by the Faraday constant.",
+    "steps": "15 / 96485 = 0.0001554646 mol.",
+    "meta": [
+      15.0
+    ]
+  },
+  {
+    "id": "ec0314",
+    "skill": "Electrical charge",
+    "level": 1,
+    "formula": "Q = It",
+    "prompt": "Current is 0.25 A for 120 s. Find the charge transferred in coulombs.",
+    "answer": 30.0,
+    "out": "C",
+    "hint": "One ampere equals one coulomb per second.",
+    "steps": "0.25 × 120 = 30 C.",
+    "meta": [
+      0.25,
+      120
+    ]
+  },
+  {
+    "id": "ec0315",
+    "skill": "Faraday conversions",
+    "level": 2,
+    "formula": "n(e⁻) = Q/F",
+    "prompt": "Charge 30 C passes through an ideal cell. Given F = 96485 C/mol, calculate moles of electrons.",
+    "answer": 0.0003109291599730528,
+    "out": "mol",
+    "hint": "Divide charge by the Faraday constant.",
+    "steps": "30 / 96485 = 0.0003109292 mol.",
+    "meta": [
+      30.0
+    ]
+  },
+  {
+    "id": "ec0316",
+    "skill": "Electrical charge",
+    "level": 1,
+    "formula": "Q = It",
+    "prompt": "Current is 0.25 A for 180 s. Find the charge transferred in coulombs.",
+    "answer": 45.0,
+    "out": "C",
+    "hint": "One ampere equals one coulomb per second.",
+    "steps": "0.25 × 180 = 45 C.",
+    "meta": [
+      0.25,
+      180
+    ]
+  },
+  {
+    "id": "ec0317",
+    "skill": "Faraday conversions",
+    "level": 2,
+    "formula": "n(e⁻) = Q/F",
+    "prompt": "Charge 45 C passes through an ideal cell. Given F = 96485 C/mol, calculate moles of electrons.",
+    "answer": 0.0004663937399595792,
+    "out": "mol",
+    "hint": "Divide charge by the Faraday constant.",
+    "steps": "45 / 96485 = 0.0004663937 mol.",
+    "meta": [
+      45.0
+    ]
+  },
+  {
+    "id": "ec0318",
+    "skill": "Electrical charge",
+    "level": 1,
+    "formula": "Q = It",
+    "prompt": "Current is 0.25 A for 300 s. Find the charge transferred in coulombs.",
+    "answer": 75.0,
+    "out": "C",
+    "hint": "One ampere equals one coulomb per second.",
+    "steps": "0.25 × 300 = 75 C.",
+    "meta": [
+      0.25,
+      300
+    ]
+  },
+  {
+    "id": "ec0319",
+    "skill": "Faraday conversions",
+    "level": 2,
+    "formula": "n(e⁻) = Q/F",
+    "prompt": "Charge 75 C passes through an ideal cell. Given F = 96485 C/mol, calculate moles of electrons.",
+    "answer": 0.000777322899932632,
+    "out": "mol",
+    "hint": "Divide charge by the Faraday constant.",
+    "steps": "75 / 96485 = 0.0007773229 mol.",
+    "meta": [
+      75.0
+    ]
+  },
+  {
+    "id": "ec0320",
+    "skill": "Electrical charge",
+    "level": 1,
+    "formula": "Q = It",
+    "prompt": "Current is 0.25 A for 600 s. Find the charge transferred in coulombs.",
+    "answer": 150.0,
+    "out": "C",
+    "hint": "One ampere equals one coulomb per second.",
+    "steps": "0.25 × 600 = 150 C.",
+    "meta": [
+      0.25,
+      600
+    ]
+  },
+  {
+    "id": "ec0321",
+    "skill": "Faraday conversions",
+    "level": 2,
+    "formula": "n(e⁻) = Q/F",
+    "prompt": "Charge 150 C passes through an ideal cell. Given F = 96485 C/mol, calculate moles of electrons.",
+    "answer": 0.001554645799865264,
+    "out": "mol",
+    "hint": "Divide charge by the Faraday constant.",
+    "steps": "150 / 96485 = 0.001554646 mol.",
+    "meta": [
+      150.0
+    ]
+  },
+  {
+    "id": "ec0322",
+    "skill": "Electrical charge",
+    "level": 1,
+    "formula": "Q = It",
+    "prompt": "Current is 0.5 A for 30 s. Find the charge transferred in coulombs.",
+    "answer": 15.0,
+    "out": "C",
+    "hint": "One ampere equals one coulomb per second.",
+    "steps": "0.5 × 30 = 15 C.",
+    "meta": [
+      0.5,
+      30
+    ]
+  },
+  {
+    "id": "ec0323",
+    "skill": "Electrical charge",
+    "level": 1,
+    "formula": "Q = It",
+    "prompt": "Current is 0.5 A for 60 s. Find the charge transferred in coulombs.",
+    "answer": 30.0,
+    "out": "C",
+    "hint": "One ampere equals one coulomb per second.",
+    "steps": "0.5 × 60 = 30 C.",
+    "meta": [
+      0.5,
+      60
+    ]
+  },
+  {
+    "id": "ec0324",
+    "skill": "Electrical charge",
+    "level": 1,
+    "formula": "Q = It",
+    "prompt": "Current is 0.5 A for 120 s. Find the charge transferred in coulombs.",
+    "answer": 60.0,
+    "out": "C",
+    "hint": "One ampere equals one coulomb per second.",
+    "steps": "0.5 × 120 = 60 C.",
+    "meta": [
+      0.5,
+      120
+    ]
+  },
+  {
+    "id": "ec0325",
+    "skill": "Faraday conversions",
+    "level": 2,
+    "formula": "n(e⁻) = Q/F",
+    "prompt": "Charge 60 C passes through an ideal cell. Given F = 96485 C/mol, calculate moles of electrons.",
+    "answer": 0.0006218583199461056,
+    "out": "mol",
+    "hint": "Divide charge by the Faraday constant.",
+    "steps": "60 / 96485 = 0.0006218583 mol.",
+    "meta": [
+      60.0
+    ]
+  },
+  {
+    "id": "ec0326",
+    "skill": "Electrical charge",
+    "level": 1,
+    "formula": "Q = It",
+    "prompt": "Current is 0.5 A for 180 s. Find the charge transferred in coulombs.",
+    "answer": 90.0,
+    "out": "C",
+    "hint": "One ampere equals one coulomb per second.",
+    "steps": "0.5 × 180 = 90 C.",
+    "meta": [
+      0.5,
+      180
+    ]
+  },
+  {
+    "id": "ec0327",
+    "skill": "Faraday conversions",
+    "level": 2,
+    "formula": "n(e⁻) = Q/F",
+    "prompt": "Charge 90 C passes through an ideal cell. Given F = 96485 C/mol, calculate moles of electrons.",
+    "answer": 0.0009327874799191584,
+    "out": "mol",
+    "hint": "Divide charge by the Faraday constant.",
+    "steps": "90 / 96485 = 0.0009327875 mol.",
+    "meta": [
+      90.0
+    ]
+  },
+  {
+    "id": "ec0328",
+    "skill": "Electrical charge",
+    "level": 1,
+    "formula": "Q = It",
+    "prompt": "Current is 0.5 A for 300 s. Find the charge transferred in coulombs.",
+    "answer": 150.0,
+    "out": "C",
+    "hint": "One ampere equals one coulomb per second.",
+    "steps": "0.5 × 300 = 150 C.",
+    "meta": [
+      0.5,
+      300
+    ]
+  },
+  {
+    "id": "ec0329",
+    "skill": "Electrical charge",
+    "level": 1,
+    "formula": "Q = It",
+    "prompt": "Current is 0.5 A for 600 s. Find the charge transferred in coulombs.",
+    "answer": 300.0,
+    "out": "C",
+    "hint": "One ampere equals one coulomb per second.",
+    "steps": "0.5 × 600 = 300 C.",
+    "meta": [
+      0.5,
+      600
+    ]
+  },
+  {
+    "id": "ec0330",
+    "skill": "Faraday conversions",
+    "level": 2,
+    "formula": "n(e⁻) = Q/F",
+    "prompt": "Charge 300 C passes through an ideal cell. Given F = 96485 C/mol, calculate moles of electrons.",
+    "answer": 0.003109291599730528,
+    "out": "mol",
+    "hint": "Divide charge by the Faraday constant.",
+    "steps": "300 / 96485 = 0.003109292 mol.",
+    "meta": [
+      300.0
+    ]
+  },
+  {
+    "id": "ec0331",
+    "skill": "Electrical charge",
+    "level": 1,
+    "formula": "Q = It",
+    "prompt": "Current is 1 A for 30 s. Find the charge transferred in coulombs.",
+    "answer": 30,
+    "out": "C",
+    "hint": "One ampere equals one coulomb per second.",
+    "steps": "1 × 30 = 30 C.",
+    "meta": [
+      1,
+      30
+    ]
+  },
+  {
+    "id": "ec0332",
+    "skill": "Electrical charge",
+    "level": 1,
+    "formula": "Q = It",
+    "prompt": "Current is 1 A for 60 s. Find the charge transferred in coulombs.",
+    "answer": 60,
+    "out": "C",
+    "hint": "One ampere equals one coulomb per second.",
+    "steps": "1 × 60 = 60 C.",
+    "meta": [
+      1,
+      60
+    ]
+  },
+  {
+    "id": "ec0333",
+    "skill": "Electrical charge",
+    "level": 1,
+    "formula": "Q = It",
+    "prompt": "Current is 1 A for 120 s. Find the charge transferred in coulombs.",
+    "answer": 120,
+    "out": "C",
+    "hint": "One ampere equals one coulomb per second.",
+    "steps": "1 × 120 = 120 C.",
+    "meta": [
+      1,
+      120
+    ]
+  },
+  {
+    "id": "ec0334",
+    "skill": "Faraday conversions",
+    "level": 2,
+    "formula": "n(e⁻) = Q/F",
+    "prompt": "Charge 120 C passes through an ideal cell. Given F = 96485 C/mol, calculate moles of electrons.",
+    "answer": 0.0012437166398922112,
+    "out": "mol",
+    "hint": "Divide charge by the Faraday constant.",
+    "steps": "120 / 96485 = 0.001243717 mol.",
+    "meta": [
+      120
+    ]
+  },
+  {
+    "id": "ec0335",
+    "skill": "Electrical charge",
+    "level": 1,
+    "formula": "Q = It",
+    "prompt": "Current is 1 A for 180 s. Find the charge transferred in coulombs.",
+    "answer": 180,
+    "out": "C",
+    "hint": "One ampere equals one coulomb per second.",
+    "steps": "1 × 180 = 180 C.",
+    "meta": [
+      1,
+      180
+    ]
+  },
+  {
+    "id": "ec0336",
+    "skill": "Faraday conversions",
+    "level": 2,
+    "formula": "n(e⁻) = Q/F",
+    "prompt": "Charge 180 C passes through an ideal cell. Given F = 96485 C/mol, calculate moles of electrons.",
+    "answer": 0.0018655749598383167,
+    "out": "mol",
+    "hint": "Divide charge by the Faraday constant.",
+    "steps": "180 / 96485 = 0.001865575 mol.",
+    "meta": [
+      180
+    ]
+  },
+  {
+    "id": "ec0337",
+    "skill": "Electrical charge",
+    "level": 1,
+    "formula": "Q = It",
+    "prompt": "Current is 1 A for 300 s. Find the charge transferred in coulombs.",
+    "answer": 300,
+    "out": "C",
+    "hint": "One ampere equals one coulomb per second.",
+    "steps": "1 × 300 = 300 C.",
+    "meta": [
+      1,
+      300
+    ]
+  },
+  {
+    "id": "ec0338",
+    "skill": "Electrical charge",
+    "level": 1,
+    "formula": "Q = It",
+    "prompt": "Current is 1 A for 600 s. Find the charge transferred in coulombs.",
+    "answer": 600,
+    "out": "C",
+    "hint": "One ampere equals one coulomb per second.",
+    "steps": "1 × 600 = 600 C.",
+    "meta": [
+      1,
+      600
+    ]
+  },
+  {
+    "id": "ec0339",
+    "skill": "Faraday conversions",
+    "level": 2,
+    "formula": "n(e⁻) = Q/F",
+    "prompt": "Charge 600 C passes through an ideal cell. Given F = 96485 C/mol, calculate moles of electrons.",
+    "answer": 0.006218583199461056,
+    "out": "mol",
+    "hint": "Divide charge by the Faraday constant.",
+    "steps": "600 / 96485 = 0.006218583 mol.",
+    "meta": [
+      600
+    ]
+  },
+  {
+    "id": "ec0340",
+    "skill": "Electrical charge",
+    "level": 1,
+    "formula": "Q = It",
+    "prompt": "Current is 1.5 A for 30 s. Find the charge transferred in coulombs.",
+    "answer": 45.0,
+    "out": "C",
+    "hint": "One ampere equals one coulomb per second.",
+    "steps": "1.5 × 30 = 45 C.",
+    "meta": [
+      1.5,
+      30
+    ]
+  },
+  {
+    "id": "ec0341",
+    "skill": "Electrical charge",
+    "level": 1,
+    "formula": "Q = It",
+    "prompt": "Current is 1.5 A for 60 s. Find the charge transferred in coulombs.",
+    "answer": 90.0,
+    "out": "C",
+    "hint": "One ampere equals one coulomb per second.",
+    "steps": "1.5 × 60 = 90 C.",
+    "meta": [
+      1.5,
+      60
+    ]
+  },
+  {
+    "id": "ec0342",
+    "skill": "Electrical charge",
+    "level": 1,
+    "formula": "Q = It",
+    "prompt": "Current is 1.5 A for 120 s. Find the charge transferred in coulombs.",
+    "answer": 180.0,
+    "out": "C",
+    "hint": "One ampere equals one coulomb per second.",
+    "steps": "1.5 × 120 = 180 C.",
+    "meta": [
+      1.5,
+      120
+    ]
+  },
+  {
+    "id": "ec0343",
+    "skill": "Electrical charge",
+    "level": 1,
+    "formula": "Q = It",
+    "prompt": "Current is 1.5 A for 180 s. Find the charge transferred in coulombs.",
+    "answer": 270.0,
+    "out": "C",
+    "hint": "One ampere equals one coulomb per second.",
+    "steps": "1.5 × 180 = 270 C.",
+    "meta": [
+      1.5,
+      180
+    ]
+  },
+  {
+    "id": "ec0344",
+    "skill": "Faraday conversions",
+    "level": 2,
+    "formula": "n(e⁻) = Q/F",
+    "prompt": "Charge 270 C passes through an ideal cell. Given F = 96485 C/mol, calculate moles of electrons.",
+    "answer": 0.002798362439757475,
+    "out": "mol",
+    "hint": "Divide charge by the Faraday constant.",
+    "steps": "270 / 96485 = 0.002798362 mol.",
+    "meta": [
+      270.0
+    ]
+  },
+  {
+    "id": "ec0345",
+    "skill": "Electrical charge",
+    "level": 1,
+    "formula": "Q = It",
+    "prompt": "Current is 1.5 A for 300 s. Find the charge transferred in coulombs.",
+    "answer": 450.0,
+    "out": "C",
+    "hint": "One ampere equals one coulomb per second.",
+    "steps": "1.5 × 300 = 450 C.",
+    "meta": [
+      1.5,
+      300
+    ]
+  },
+  {
+    "id": "ec0346",
+    "skill": "Faraday conversions",
+    "level": 2,
+    "formula": "n(e⁻) = Q/F",
+    "prompt": "Charge 450 C passes through an ideal cell. Given F = 96485 C/mol, calculate moles of electrons.",
+    "answer": 0.004663937399595792,
+    "out": "mol",
+    "hint": "Divide charge by the Faraday constant.",
+    "steps": "450 / 96485 = 0.004663937 mol.",
+    "meta": [
+      450.0
+    ]
+  },
+  {
+    "id": "ec0347",
+    "skill": "Electrical charge",
+    "level": 1,
+    "formula": "Q = It",
+    "prompt": "Current is 1.5 A for 600 s. Find the charge transferred in coulombs.",
+    "answer": 900.0,
+    "out": "C",
+    "hint": "One ampere equals one coulomb per second.",
+    "steps": "1.5 × 600 = 900 C.",
+    "meta": [
+      1.5,
+      600
+    ]
+  },
+  {
+    "id": "ec0348",
+    "skill": "Faraday conversions",
+    "level": 2,
+    "formula": "n(e⁻) = Q/F",
+    "prompt": "Charge 900 C passes through an ideal cell. Given F = 96485 C/mol, calculate moles of electrons.",
+    "answer": 0.009327874799191584,
+    "out": "mol",
+    "hint": "Divide charge by the Faraday constant.",
+    "steps": "900 / 96485 = 0.009327875 mol.",
+    "meta": [
+      900.0
+    ]
+  },
+  {
+    "id": "ec0349",
+    "skill": "Electrical charge",
+    "level": 1,
+    "formula": "Q = It",
+    "prompt": "Current is 2 A for 30 s. Find the charge transferred in coulombs.",
+    "answer": 60,
+    "out": "C",
+    "hint": "One ampere equals one coulomb per second.",
+    "steps": "2 × 30 = 60 C.",
+    "meta": [
+      2,
+      30
+    ]
+  },
+  {
+    "id": "ec0350",
+    "skill": "Electrical charge",
+    "level": 1,
+    "formula": "Q = It",
+    "prompt": "Current is 2 A for 60 s. Find the charge transferred in coulombs.",
+    "answer": 120,
+    "out": "C",
+    "hint": "One ampere equals one coulomb per second.",
+    "steps": "2 × 60 = 120 C.",
+    "meta": [
+      2,
+      60
+    ]
+  },
+  {
+    "id": "ec0351",
+    "skill": "Electrical charge",
+    "level": 1,
+    "formula": "Q = It",
+    "prompt": "Current is 2 A for 120 s. Find the charge transferred in coulombs.",
+    "answer": 240,
+    "out": "C",
+    "hint": "One ampere equals one coulomb per second.",
+    "steps": "2 × 120 = 240 C.",
+    "meta": [
+      2,
+      120
+    ]
+  },
+  {
+    "id": "ec0352",
+    "skill": "Faraday conversions",
+    "level": 2,
+    "formula": "n(e⁻) = Q/F",
+    "prompt": "Charge 240 C passes through an ideal cell. Given F = 96485 C/mol, calculate moles of electrons.",
+    "answer": 0.0024874332797844225,
+    "out": "mol",
+    "hint": "Divide charge by the Faraday constant.",
+    "steps": "240 / 96485 = 0.002487433 mol.",
+    "meta": [
+      240
+    ]
+  },
+  {
+    "id": "ec0353",
+    "skill": "Electrical charge",
+    "level": 1,
+    "formula": "Q = It",
+    "prompt": "Current is 2 A for 180 s. Find the charge transferred in coulombs.",
+    "answer": 360,
+    "out": "C",
+    "hint": "One ampere equals one coulomb per second.",
+    "steps": "2 × 180 = 360 C.",
+    "meta": [
+      2,
+      180
+    ]
+  },
+  {
+    "id": "ec0354",
+    "skill": "Faraday conversions",
+    "level": 2,
+    "formula": "n(e⁻) = Q/F",
+    "prompt": "Charge 360 C passes through an ideal cell. Given F = 96485 C/mol, calculate moles of electrons.",
+    "answer": 0.0037311499196766335,
+    "out": "mol",
+    "hint": "Divide charge by the Faraday constant.",
+    "steps": "360 / 96485 = 0.00373115 mol.",
+    "meta": [
+      360
+    ]
+  },
+  {
+    "id": "ec0355",
+    "skill": "Electrical charge",
+    "level": 1,
+    "formula": "Q = It",
+    "prompt": "Current is 2 A for 300 s. Find the charge transferred in coulombs.",
+    "answer": 600,
+    "out": "C",
+    "hint": "One ampere equals one coulomb per second.",
+    "steps": "2 × 300 = 600 C.",
+    "meta": [
+      2,
+      300
+    ]
+  },
+  {
+    "id": "ec0356",
+    "skill": "Electrical charge",
+    "level": 1,
+    "formula": "Q = It",
+    "prompt": "Current is 2 A for 600 s. Find the charge transferred in coulombs.",
+    "answer": 1200,
+    "out": "C",
+    "hint": "One ampere equals one coulomb per second.",
+    "steps": "2 × 600 = 1200 C.",
+    "meta": [
+      2,
+      600
+    ]
+  },
+  {
+    "id": "ec0357",
+    "skill": "Faraday conversions",
+    "level": 2,
+    "formula": "n(e⁻) = Q/F",
+    "prompt": "Charge 1200 C passes through an ideal cell. Given F = 96485 C/mol, calculate moles of electrons.",
+    "answer": 0.012437166398922112,
+    "out": "mol",
+    "hint": "Divide charge by the Faraday constant.",
+    "steps": "1200 / 96485 = 0.01243717 mol.",
+    "meta": [
+      1200
+    ]
+  },
+  {
+    "id": "ec0358",
+    "skill": "Electrical charge",
+    "level": 1,
+    "formula": "Q = It",
+    "prompt": "Current is 3 A for 30 s. Find the charge transferred in coulombs.",
+    "answer": 90,
+    "out": "C",
+    "hint": "One ampere equals one coulomb per second.",
+    "steps": "3 × 30 = 90 C.",
+    "meta": [
+      3,
+      30
+    ]
+  },
+  {
+    "id": "ec0359",
+    "skill": "Electrical charge",
+    "level": 1,
+    "formula": "Q = It",
+    "prompt": "Current is 3 A for 60 s. Find the charge transferred in coulombs.",
+    "answer": 180,
+    "out": "C",
+    "hint": "One ampere equals one coulomb per second.",
+    "steps": "3 × 60 = 180 C.",
+    "meta": [
+      3,
+      60
+    ]
+  },
+  {
+    "id": "ec0360",
+    "skill": "Electrical charge",
+    "level": 1,
+    "formula": "Q = It",
+    "prompt": "Current is 3 A for 120 s. Find the charge transferred in coulombs.",
+    "answer": 360,
+    "out": "C",
+    "hint": "One ampere equals one coulomb per second.",
+    "steps": "3 × 120 = 360 C.",
+    "meta": [
+      3,
+      120
+    ]
+  },
+  {
+    "id": "ec0361",
+    "skill": "Electrical charge",
+    "level": 1,
+    "formula": "Q = It",
+    "prompt": "Current is 3 A for 180 s. Find the charge transferred in coulombs.",
+    "answer": 540,
+    "out": "C",
+    "hint": "One ampere equals one coulomb per second.",
+    "steps": "3 × 180 = 540 C.",
+    "meta": [
+      3,
+      180
+    ]
+  },
+  {
+    "id": "ec0362",
+    "skill": "Faraday conversions",
+    "level": 2,
+    "formula": "n(e⁻) = Q/F",
+    "prompt": "Charge 540 C passes through an ideal cell. Given F = 96485 C/mol, calculate moles of electrons.",
+    "answer": 0.00559672487951495,
+    "out": "mol",
+    "hint": "Divide charge by the Faraday constant.",
+    "steps": "540 / 96485 = 0.005596725 mol.",
+    "meta": [
+      540
+    ]
+  },
+  {
+    "id": "ec0363",
+    "skill": "Electrical charge",
+    "level": 1,
+    "formula": "Q = It",
+    "prompt": "Current is 3 A for 300 s. Find the charge transferred in coulombs.",
+    "answer": 900,
+    "out": "C",
+    "hint": "One ampere equals one coulomb per second.",
+    "steps": "3 × 300 = 900 C.",
+    "meta": [
+      3,
+      300
+    ]
+  },
+  {
+    "id": "ec0364",
+    "skill": "Electrical charge",
+    "level": 1,
+    "formula": "Q = It",
+    "prompt": "Current is 3 A for 600 s. Find the charge transferred in coulombs.",
+    "answer": 1800,
+    "out": "C",
+    "hint": "One ampere equals one coulomb per second.",
+    "steps": "3 × 600 = 1800 C.",
+    "meta": [
+      3,
+      600
+    ]
+  },
+  {
+    "id": "ec0365",
+    "skill": "Faraday conversions",
+    "level": 2,
+    "formula": "n(e⁻) = Q/F",
+    "prompt": "Charge 1800 C passes through an ideal cell. Given F = 96485 C/mol, calculate moles of electrons.",
+    "answer": 0.01865574959838317,
+    "out": "mol",
+    "hint": "Divide charge by the Faraday constant.",
+    "steps": "1800 / 96485 = 0.01865575 mol.",
+    "meta": [
+      1800
+    ]
+  },
+  {
+    "id": "ec0366",
+    "skill": "Cell concepts",
+    "level": 1,
+    "formula": "Electrochemistry",
+    "prompt": "At which electrode does oxidation occur?",
+    "answer": "anode",
+    "out": "text",
+    "hint": "Recall electron flow and the definitions of oxidation and reduction.",
+    "steps": "Oxidation occurs at the anode in both cell types.",
+    "meta": []
+  },
+  {
+    "id": "ec0367",
+    "skill": "Cell concepts",
+    "level": 1,
+    "formula": "Electrochemistry",
+    "prompt": "At which electrode does reduction occur?",
+    "answer": "cathode",
+    "out": "text",
+    "hint": "Recall electron flow and the definitions of oxidation and reduction.",
+    "steps": "Reduction occurs at the cathode in both cell types.",
+    "meta": []
+  },
+  {
+    "id": "ec0368",
+    "skill": "Cell concepts",
+    "level": 1,
+    "formula": "Electrochemistry",
+    "prompt": "In a galvanic cell, is the anode positive or negative?",
+    "answer": "negative",
+    "out": "text",
+    "hint": "Recall electron flow and the definitions of oxidation and reduction.",
+    "steps": "The galvanic anode supplies electrons to the external circuit.",
+    "meta": []
+  },
+  {
+    "id": "ec0369",
+    "skill": "Cell concepts",
+    "level": 1,
+    "formula": "Electrochemistry",
+    "prompt": "In an electrolytic cell, is the anode positive or negative?",
+    "answer": "positive",
+    "out": "text",
+    "hint": "Recall electron flow and the definitions of oxidation and reduction.",
+    "steps": "The external power source draws electrons from the anode.",
+    "meta": []
+  },
+  {
+    "id": "ec0370",
+    "skill": "Cell concepts",
+    "level": 1,
+    "formula": "Electrochemistry",
+    "prompt": "Does an oxidizing agent gain or lose electrons?",
+    "answer": "gain",
+    "out": "text",
+    "hint": "Recall electron flow and the definitions of oxidation and reduction.",
+    "steps": "An oxidizing agent accepts electrons and is reduced.",
+    "meta": []
+  },
+  {
+    "id": "ec0371",
+    "skill": "Cell concepts",
+    "level": 1,
+    "formula": "Electrochemistry",
+    "prompt": "Does a reducing agent gain or lose electrons?",
+    "answer": "lose",
+    "out": "text",
+    "hint": "Recall electron flow and the definitions of oxidation and reduction.",
+    "steps": "A reducing agent donates electrons and is oxidized.",
+    "meta": []
+  },
+  {
+    "id": "ec0372",
+    "skill": "Cell concepts",
+    "level": 1,
+    "formula": "Electrochemistry",
+    "prompt": "In a galvanic cell, do electrons move through the external wire or the salt bridge? Enter wire or bridge.",
+    "answer": "wire",
+    "out": "text",
+    "hint": "Recall electron flow and the definitions of oxidation and reduction.",
+    "steps": "Electrons travel through the external circuit; ions carry charge through the bridge.",
+    "meta": []
+  },
+  {
+    "id": "ec0373",
+    "skill": "Cell concepts",
+    "level": 1,
+    "formula": "Electrochemistry",
+    "prompt": "In a galvanic cell, do salt bridge anions migrate toward the anode or cathode?",
+    "answer": "anode",
+    "out": "text",
+    "hint": "Recall electron flow and the definitions of oxidation and reduction.",
+    "steps": "Anions compensate for positive charge produced at the anode.",
+    "meta": []
+  },
+  {
+    "id": "ec0374",
+    "skill": "Cell concepts",
+    "level": 1,
+    "formula": "Electrochemistry",
+    "prompt": "In a galvanic cell, do salt bridge cations migrate toward the anode or cathode?",
+    "answer": "cathode",
+    "out": "text",
+    "hint": "Recall electron flow and the definitions of oxidation and reduction.",
+    "steps": "Cations compensate for cation consumption at the cathode.",
+    "meta": []
+  },
+  {
+    "id": "ec0375",
+    "skill": "Cell concepts",
+    "level": 1,
+    "formula": "Electrochemistry",
+    "prompt": "Is the oxidation number of an atom in its elemental form zero or one? Enter 0 or 1.",
+    "answer": 0,
+    "out": "integer",
+    "hint": "Recall electron flow and the definitions of oxidation and reduction.",
+    "steps": "Elements in their uncombined elemental form have oxidation number zero.",
+    "meta": []
+  },
+  {
+    "id": "ec0376",
+    "skill": "Cell concepts",
+    "level": 1,
+    "formula": "Electrochemistry",
+    "prompt": "Does doubling every coefficient in a balanced redox equation double the standard cell potential? Enter yes or no.",
+    "answer": "no",
+    "out": "text",
+    "hint": "Recall electron flow and the definitions of oxidation and reduction.",
+    "steps": "Potential is intensive; multiplying a reaction does not multiply its voltage.",
+    "meta": []
+  },
+  {
+    "id": "ec0377",
+    "skill": "Cell concepts",
+    "level": 1,
+    "formula": "Electrochemistry",
+    "prompt": "Does a positive standard cell voltage imply a positive or negative standard Gibbs energy change?",
+    "answer": "negative",
+    "out": "text",
+    "hint": "Recall electron flow and the definitions of oxidation and reduction.",
+    "steps": "ΔG° = −nFE°.",
+    "meta": []
+  },
+  {
+    "id": "ec0378",
+    "skill": "Cell concepts",
+    "level": 1,
+    "formula": "Electrochemistry",
+    "prompt": "Does an electrolytic cell consume or produce electrical energy?",
+    "answer": "consume",
+    "out": "text",
+    "hint": "Recall electron flow and the definitions of oxidation and reduction.",
+    "steps": "An external source supplies electrical energy to drive the reaction.",
+    "meta": []
+  },
+  {
+    "id": "ec0379",
+    "skill": "Cell concepts",
+    "level": 1,
+    "formula": "Electrochemistry",
+    "prompt": "A battery powering a load converts chemical energy into electrical energy. Is it operating as a galvanic or electrolytic cell?",
+    "answer": "galvanic",
+    "out": "text",
+    "hint": "Recall electron flow and the definitions of oxidation and reduction.",
+    "steps": "A spontaneous redox reaction provides electrical energy.",
+    "meta": []
+  }
+]

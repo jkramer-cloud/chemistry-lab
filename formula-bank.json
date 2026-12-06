@@ -1,0 +1,12331 @@
+[
+  {
+    "id": "F001",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "Ag",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Ag": 1
+    },
+    "total": 1
+  },
+  {
+    "id": "F002",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "Ag2O",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Ag": 2,
+      "O": 1
+    },
+    "total": 3
+  },
+  {
+    "id": "F003",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "Ag3PO4",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Ag": 3,
+      "P": 1,
+      "O": 4
+    },
+    "total": 8
+  },
+  {
+    "id": "F004",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "AgBr",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Ag": 1,
+      "Br": 1
+    },
+    "total": 2
+  },
+  {
+    "id": "F005",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "AgCl",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Ag": 1,
+      "Cl": 1
+    },
+    "total": 2
+  },
+  {
+    "id": "F006",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "AgI",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Ag": 1,
+      "I": 1
+    },
+    "total": 2
+  },
+  {
+    "id": "F007",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "AgNO3",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Ag": 1,
+      "N": 1,
+      "O": 3
+    },
+    "total": 5
+  },
+  {
+    "id": "F008",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "Al",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Al": 1
+    },
+    "total": 1
+  },
+  {
+    "id": "F009",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "Al2O3",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Al": 2,
+      "O": 3
+    },
+    "total": 5
+  },
+  {
+    "id": "F010",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "AlCl3",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Al": 1,
+      "Cl": 3
+    },
+    "total": 4
+  },
+  {
+    "id": "F011",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "BaBr2",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Ba": 1,
+      "Br": 2
+    },
+    "total": 3
+  },
+  {
+    "id": "F012",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "BaCl2",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Ba": 1,
+      "Cl": 2
+    },
+    "total": 3
+  },
+  {
+    "id": "F013",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "BaSO4",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Ba": 1,
+      "S": 1,
+      "O": 4
+    },
+    "total": 6
+  },
+  {
+    "id": "F014",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "Br2",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Br": 2
+    },
+    "total": 2
+  },
+  {
+    "id": "F015",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "C",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "C": 1
+    },
+    "total": 1
+  },
+  {
+    "id": "F016",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "C2H2",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "C": 2,
+      "H": 2
+    },
+    "total": 4
+  },
+  {
+    "id": "F017",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "C2H4",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "C": 2,
+      "H": 4
+    },
+    "total": 6
+  },
+  {
+    "id": "F018",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "C2H6",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "C": 2,
+      "H": 6
+    },
+    "total": 8
+  },
+  {
+    "id": "F019",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "CH3OH",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "C": 1,
+      "H": 4,
+      "O": 1
+    },
+    "total": 6
+  },
+  {
+    "id": "F020",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "CH4",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "C": 1,
+      "H": 4
+    },
+    "total": 5
+  },
+  {
+    "id": "F021",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "CO",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "C": 1,
+      "O": 1
+    },
+    "total": 2
+  },
+  {
+    "id": "F022",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "CO2",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "C": 1,
+      "O": 2
+    },
+    "total": 3
+  },
+  {
+    "id": "F023",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "Ca",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Ca": 1
+    },
+    "total": 1
+  },
+  {
+    "id": "F024",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "CaCO3",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Ca": 1,
+      "C": 1,
+      "O": 3
+    },
+    "total": 5
+  },
+  {
+    "id": "F025",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "CaCl2",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Ca": 1,
+      "Cl": 2
+    },
+    "total": 3
+  },
+  {
+    "id": "F026",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "CaO",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Ca": 1,
+      "O": 1
+    },
+    "total": 2
+  },
+  {
+    "id": "F027",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "Cl2",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Cl": 2
+    },
+    "total": 2
+  },
+  {
+    "id": "F028",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "CrCl3",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Cr": 1,
+      "Cl": 3
+    },
+    "total": 4
+  },
+  {
+    "id": "F029",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "Cu",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Cu": 1
+    },
+    "total": 1
+  },
+  {
+    "id": "F030",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "CuCO3",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Cu": 1,
+      "C": 1,
+      "O": 3
+    },
+    "total": 5
+  },
+  {
+    "id": "F031",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "CuCl2",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Cu": 1,
+      "Cl": 2
+    },
+    "total": 3
+  },
+  {
+    "id": "F032",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "CuO",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Cu": 1,
+      "O": 1
+    },
+    "total": 2
+  },
+  {
+    "id": "F033",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "CuSO4",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Cu": 1,
+      "S": 1,
+      "O": 4
+    },
+    "total": 6
+  },
+  {
+    "id": "F034",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "Fe",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Fe": 1
+    },
+    "total": 1
+  },
+  {
+    "id": "F035",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "Fe2O3",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Fe": 2,
+      "O": 3
+    },
+    "total": 5
+  },
+  {
+    "id": "F036",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "Fe3O4",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Fe": 3,
+      "O": 4
+    },
+    "total": 7
+  },
+  {
+    "id": "F037",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "FeCl2",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Fe": 1,
+      "Cl": 2
+    },
+    "total": 3
+  },
+  {
+    "id": "F038",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "FeCl3",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Fe": 1,
+      "Cl": 3
+    },
+    "total": 4
+  },
+  {
+    "id": "F039",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "FeSO4",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Fe": 1,
+      "S": 1,
+      "O": 4
+    },
+    "total": 6
+  },
+  {
+    "id": "F040",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "H2",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "H": 2
+    },
+    "total": 2
+  },
+  {
+    "id": "F041",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "H2O",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "H": 2,
+      "O": 1
+    },
+    "total": 3
+  },
+  {
+    "id": "F042",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "H2O2",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "H": 2,
+      "O": 2
+    },
+    "total": 4
+  },
+  {
+    "id": "F043",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "H2SO4",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "H": 2,
+      "S": 1,
+      "O": 4
+    },
+    "total": 7
+  },
+  {
+    "id": "F044",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "H3PO4",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "H": 3,
+      "P": 1,
+      "O": 4
+    },
+    "total": 8
+  },
+  {
+    "id": "F045",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "HBr",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "H": 1,
+      "Br": 1
+    },
+    "total": 2
+  },
+  {
+    "id": "F046",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "HCl",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "H": 1,
+      "Cl": 1
+    },
+    "total": 2
+  },
+  {
+    "id": "F047",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "HNO3",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "H": 1,
+      "N": 1,
+      "O": 3
+    },
+    "total": 5
+  },
+  {
+    "id": "F048",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "Hg",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Hg": 1
+    },
+    "total": 1
+  },
+  {
+    "id": "F049",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "HgO",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Hg": 1,
+      "O": 1
+    },
+    "total": 2
+  },
+  {
+    "id": "F050",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "I2",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "I": 2
+    },
+    "total": 2
+  },
+  {
+    "id": "F051",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "K",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "K": 1
+    },
+    "total": 1
+  },
+  {
+    "id": "F052",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "K2CO3",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "K": 2,
+      "C": 1,
+      "O": 3
+    },
+    "total": 6
+  },
+  {
+    "id": "F053",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "K2SO4",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "K": 2,
+      "S": 1,
+      "O": 4
+    },
+    "total": 7
+  },
+  {
+    "id": "F054",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "K3PO4",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "K": 3,
+      "P": 1,
+      "O": 4
+    },
+    "total": 8
+  },
+  {
+    "id": "F055",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "KBr",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "K": 1,
+      "Br": 1
+    },
+    "total": 2
+  },
+  {
+    "id": "F056",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "KCl",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "K": 1,
+      "Cl": 1
+    },
+    "total": 2
+  },
+  {
+    "id": "F057",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "KClO3",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "K": 1,
+      "Cl": 1,
+      "O": 3
+    },
+    "total": 5
+  },
+  {
+    "id": "F058",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "KI",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "K": 1,
+      "I": 1
+    },
+    "total": 2
+  },
+  {
+    "id": "F059",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "KMnO4",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "K": 1,
+      "Mn": 1,
+      "O": 4
+    },
+    "total": 6
+  },
+  {
+    "id": "F060",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "KNO2",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "K": 1,
+      "N": 1,
+      "O": 2
+    },
+    "total": 4
+  },
+  {
+    "id": "F061",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "KNO3",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "K": 1,
+      "N": 1,
+      "O": 3
+    },
+    "total": 5
+  },
+  {
+    "id": "F062",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "KOH",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "K": 1,
+      "O": 1,
+      "H": 1
+    },
+    "total": 3
+  },
+  {
+    "id": "F063",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "Li",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Li": 1
+    },
+    "total": 1
+  },
+  {
+    "id": "F064",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "Li3N",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Li": 3,
+      "N": 1
+    },
+    "total": 4
+  },
+  {
+    "id": "F065",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "LiOH",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Li": 1,
+      "O": 1,
+      "H": 1
+    },
+    "total": 3
+  },
+  {
+    "id": "F066",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "Mg",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Mg": 1
+    },
+    "total": 1
+  },
+  {
+    "id": "F067",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "Mg3N2",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Mg": 3,
+      "N": 2
+    },
+    "total": 5
+  },
+  {
+    "id": "F068",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "MgCO3",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Mg": 1,
+      "C": 1,
+      "O": 3
+    },
+    "total": 5
+  },
+  {
+    "id": "F069",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "MgCl2",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Mg": 1,
+      "Cl": 2
+    },
+    "total": 3
+  },
+  {
+    "id": "F070",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "MgO",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Mg": 1,
+      "O": 1
+    },
+    "total": 2
+  },
+  {
+    "id": "F071",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "Mn",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Mn": 1
+    },
+    "total": 1
+  },
+  {
+    "id": "F072",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "MnCl2",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Mn": 1,
+      "Cl": 2
+    },
+    "total": 3
+  },
+  {
+    "id": "F073",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "MnO2",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Mn": 1,
+      "O": 2
+    },
+    "total": 3
+  },
+  {
+    "id": "F074",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "N2",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "N": 2
+    },
+    "total": 2
+  },
+  {
+    "id": "F075",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "NH3",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "N": 1,
+      "H": 3
+    },
+    "total": 4
+  },
+  {
+    "id": "F076",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "NH4Cl",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "N": 1,
+      "H": 4,
+      "Cl": 1
+    },
+    "total": 6
+  },
+  {
+    "id": "F077",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "NO",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "N": 1,
+      "O": 1
+    },
+    "total": 2
+  },
+  {
+    "id": "F078",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "NO2",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "N": 1,
+      "O": 2
+    },
+    "total": 3
+  },
+  {
+    "id": "F079",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "Na",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Na": 1
+    },
+    "total": 1
+  },
+  {
+    "id": "F080",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "Na2CO3",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Na": 2,
+      "C": 1,
+      "O": 3
+    },
+    "total": 6
+  },
+  {
+    "id": "F081",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "Na2S",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Na": 2,
+      "S": 1
+    },
+    "total": 3
+  },
+  {
+    "id": "F082",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "Na2SO4",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Na": 2,
+      "S": 1,
+      "O": 4
+    },
+    "total": 7
+  },
+  {
+    "id": "F083",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "Na3PO4",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Na": 3,
+      "P": 1,
+      "O": 4
+    },
+    "total": 8
+  },
+  {
+    "id": "F084",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "NaCl",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Na": 1,
+      "Cl": 1
+    },
+    "total": 2
+  },
+  {
+    "id": "F085",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "NaHCO3",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Na": 1,
+      "H": 1,
+      "C": 1,
+      "O": 3
+    },
+    "total": 6
+  },
+  {
+    "id": "F086",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "NaI",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Na": 1,
+      "I": 1
+    },
+    "total": 2
+  },
+  {
+    "id": "F087",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "NaNO2",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Na": 1,
+      "N": 1,
+      "O": 2
+    },
+    "total": 4
+  },
+  {
+    "id": "F088",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "NaNO3",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Na": 1,
+      "N": 1,
+      "O": 3
+    },
+    "total": 5
+  },
+  {
+    "id": "F089",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "NaOH",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Na": 1,
+      "O": 1,
+      "H": 1
+    },
+    "total": 3
+  },
+  {
+    "id": "F090",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "O2",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "O": 2
+    },
+    "total": 2
+  },
+  {
+    "id": "F091",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "P4",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "P": 4
+    },
+    "total": 4
+  },
+  {
+    "id": "F092",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "PbI2",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Pb": 1,
+      "I": 2
+    },
+    "total": 3
+  },
+  {
+    "id": "F093",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "PbO",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Pb": 1,
+      "O": 1
+    },
+    "total": 2
+  },
+  {
+    "id": "F094",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "PbSO4",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Pb": 1,
+      "S": 1,
+      "O": 4
+    },
+    "total": 6
+  },
+  {
+    "id": "F095",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "S",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "S": 1
+    },
+    "total": 1
+  },
+  {
+    "id": "F096",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "SO2",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "S": 1,
+      "O": 2
+    },
+    "total": 3
+  },
+  {
+    "id": "F097",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "SO3",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "S": 1,
+      "O": 3
+    },
+    "total": 4
+  },
+  {
+    "id": "F098",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "Zn",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Zn": 1
+    },
+    "total": 1
+  },
+  {
+    "id": "F099",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "ZnCl2",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Zn": 1,
+      "Cl": 2
+    },
+    "total": 3
+  },
+  {
+    "id": "F100",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "ZnO",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Zn": 1,
+      "O": 1
+    },
+    "total": 2
+  },
+  {
+    "id": "F101",
+    "level": 1,
+    "skill": "Subscripts",
+    "terms": [
+      {
+        "formula": "ZnSO4",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Zn": 1,
+      "S": 1,
+      "O": 4
+    },
+    "total": 6
+  },
+  {
+    "id": "F102",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "Ag2O",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Ag": 4,
+      "O": 2
+    },
+    "total": 6
+  },
+  {
+    "id": "F103",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "Ag2O",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Ag": 6,
+      "O": 3
+    },
+    "total": 9
+  },
+  {
+    "id": "F104",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "Ag2O",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "Ag": 8,
+      "O": 4
+    },
+    "total": 12
+  },
+  {
+    "id": "F105",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "Ag3PO4",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Ag": 6,
+      "P": 2,
+      "O": 8
+    },
+    "total": 16
+  },
+  {
+    "id": "F106",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "Ag3PO4",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Ag": 9,
+      "P": 3,
+      "O": 12
+    },
+    "total": 24
+  },
+  {
+    "id": "F107",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "Ag3PO4",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "Ag": 12,
+      "P": 4,
+      "O": 16
+    },
+    "total": 32
+  },
+  {
+    "id": "F108",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "AgBr",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Ag": 2,
+      "Br": 2
+    },
+    "total": 4
+  },
+  {
+    "id": "F109",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "AgBr",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Ag": 3,
+      "Br": 3
+    },
+    "total": 6
+  },
+  {
+    "id": "F110",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "AgBr",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "Ag": 4,
+      "Br": 4
+    },
+    "total": 8
+  },
+  {
+    "id": "F111",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "AgCl",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Ag": 2,
+      "Cl": 2
+    },
+    "total": 4
+  },
+  {
+    "id": "F112",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "AgCl",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Ag": 3,
+      "Cl": 3
+    },
+    "total": 6
+  },
+  {
+    "id": "F113",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "AgCl",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "Ag": 4,
+      "Cl": 4
+    },
+    "total": 8
+  },
+  {
+    "id": "F114",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "AgI",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Ag": 2,
+      "I": 2
+    },
+    "total": 4
+  },
+  {
+    "id": "F115",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "AgI",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Ag": 3,
+      "I": 3
+    },
+    "total": 6
+  },
+  {
+    "id": "F116",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "AgI",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "Ag": 4,
+      "I": 4
+    },
+    "total": 8
+  },
+  {
+    "id": "F117",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "AgNO3",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Ag": 2,
+      "N": 2,
+      "O": 6
+    },
+    "total": 10
+  },
+  {
+    "id": "F118",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "AgNO3",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Ag": 3,
+      "N": 3,
+      "O": 9
+    },
+    "total": 15
+  },
+  {
+    "id": "F119",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "AgNO3",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "Ag": 4,
+      "N": 4,
+      "O": 12
+    },
+    "total": 20
+  },
+  {
+    "id": "F120",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "Al2O3",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Al": 4,
+      "O": 6
+    },
+    "total": 10
+  },
+  {
+    "id": "F121",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "Al2O3",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Al": 6,
+      "O": 9
+    },
+    "total": 15
+  },
+  {
+    "id": "F122",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "Al2O3",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "Al": 8,
+      "O": 12
+    },
+    "total": 20
+  },
+  {
+    "id": "F123",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "AlCl3",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Al": 2,
+      "Cl": 6
+    },
+    "total": 8
+  },
+  {
+    "id": "F124",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "AlCl3",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Al": 3,
+      "Cl": 9
+    },
+    "total": 12
+  },
+  {
+    "id": "F125",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "AlCl3",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "Al": 4,
+      "Cl": 12
+    },
+    "total": 16
+  },
+  {
+    "id": "F126",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "BaBr2",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Ba": 2,
+      "Br": 4
+    },
+    "total": 6
+  },
+  {
+    "id": "F127",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "BaBr2",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Ba": 3,
+      "Br": 6
+    },
+    "total": 9
+  },
+  {
+    "id": "F128",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "BaBr2",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "Ba": 4,
+      "Br": 8
+    },
+    "total": 12
+  },
+  {
+    "id": "F129",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "BaCl2",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Ba": 2,
+      "Cl": 4
+    },
+    "total": 6
+  },
+  {
+    "id": "F130",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "BaCl2",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Ba": 3,
+      "Cl": 6
+    },
+    "total": 9
+  },
+  {
+    "id": "F131",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "BaCl2",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "Ba": 4,
+      "Cl": 8
+    },
+    "total": 12
+  },
+  {
+    "id": "F132",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "BaSO4",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Ba": 2,
+      "S": 2,
+      "O": 8
+    },
+    "total": 12
+  },
+  {
+    "id": "F133",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "BaSO4",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Ba": 3,
+      "S": 3,
+      "O": 12
+    },
+    "total": 18
+  },
+  {
+    "id": "F134",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "BaSO4",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "Ba": 4,
+      "S": 4,
+      "O": 16
+    },
+    "total": 24
+  },
+  {
+    "id": "F135",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "Br2",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Br": 4
+    },
+    "total": 4
+  },
+  {
+    "id": "F136",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "Br2",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Br": 6
+    },
+    "total": 6
+  },
+  {
+    "id": "F137",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "Br2",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "Br": 8
+    },
+    "total": 8
+  },
+  {
+    "id": "F138",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "C2H2",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "C": 4,
+      "H": 4
+    },
+    "total": 8
+  },
+  {
+    "id": "F139",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "C2H2",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "C": 6,
+      "H": 6
+    },
+    "total": 12
+  },
+  {
+    "id": "F140",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "C2H2",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "C": 8,
+      "H": 8
+    },
+    "total": 16
+  },
+  {
+    "id": "F141",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "C2H4",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "C": 4,
+      "H": 8
+    },
+    "total": 12
+  },
+  {
+    "id": "F142",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "C2H4",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "C": 6,
+      "H": 12
+    },
+    "total": 18
+  },
+  {
+    "id": "F143",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "C2H4",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "C": 8,
+      "H": 16
+    },
+    "total": 24
+  },
+  {
+    "id": "F144",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "C2H5OH",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "C": 4,
+      "H": 12,
+      "O": 2
+    },
+    "total": 18
+  },
+  {
+    "id": "F145",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "C2H5OH",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "C": 6,
+      "H": 18,
+      "O": 3
+    },
+    "total": 27
+  },
+  {
+    "id": "F146",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "C2H5OH",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "C": 8,
+      "H": 24,
+      "O": 4
+    },
+    "total": 36
+  },
+  {
+    "id": "F147",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "C2H6",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "C": 4,
+      "H": 12
+    },
+    "total": 16
+  },
+  {
+    "id": "F148",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "C2H6",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "C": 6,
+      "H": 18
+    },
+    "total": 24
+  },
+  {
+    "id": "F149",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "C2H6",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "C": 8,
+      "H": 24
+    },
+    "total": 32
+  },
+  {
+    "id": "F150",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "C3H6",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "C": 6,
+      "H": 12
+    },
+    "total": 18
+  },
+  {
+    "id": "F151",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "C3H6",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "C": 9,
+      "H": 18
+    },
+    "total": 27
+  },
+  {
+    "id": "F152",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "C3H6",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "C": 12,
+      "H": 24
+    },
+    "total": 36
+  },
+  {
+    "id": "F153",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "C3H8",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "C": 6,
+      "H": 16
+    },
+    "total": 22
+  },
+  {
+    "id": "F154",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "C3H8",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "C": 9,
+      "H": 24
+    },
+    "total": 33
+  },
+  {
+    "id": "F155",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "C3H8",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "C": 12,
+      "H": 32
+    },
+    "total": 44
+  },
+  {
+    "id": "F156",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "C3H8O",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "C": 6,
+      "H": 16,
+      "O": 2
+    },
+    "total": 24
+  },
+  {
+    "id": "F157",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "C3H8O",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "C": 9,
+      "H": 24,
+      "O": 3
+    },
+    "total": 36
+  },
+  {
+    "id": "F158",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "C3H8O",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "C": 12,
+      "H": 32,
+      "O": 4
+    },
+    "total": 48
+  },
+  {
+    "id": "F159",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "C4H10",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "C": 8,
+      "H": 20
+    },
+    "total": 28
+  },
+  {
+    "id": "F160",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "C4H10",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "C": 12,
+      "H": 30
+    },
+    "total": 42
+  },
+  {
+    "id": "F161",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "C4H10",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "C": 16,
+      "H": 40
+    },
+    "total": 56
+  },
+  {
+    "id": "F162",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "C4H10O",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "C": 8,
+      "H": 20,
+      "O": 2
+    },
+    "total": 30
+  },
+  {
+    "id": "F163",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "C4H10O",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "C": 12,
+      "H": 30,
+      "O": 3
+    },
+    "total": 45
+  },
+  {
+    "id": "F164",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "C4H10O",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "C": 16,
+      "H": 40,
+      "O": 4
+    },
+    "total": 60
+  },
+  {
+    "id": "F165",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "C4H8",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "C": 8,
+      "H": 16
+    },
+    "total": 24
+  },
+  {
+    "id": "F166",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "C4H8",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "C": 12,
+      "H": 24
+    },
+    "total": 36
+  },
+  {
+    "id": "F167",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "C4H8",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "C": 16,
+      "H": 32
+    },
+    "total": 48
+  },
+  {
+    "id": "F168",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "C6H6",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "C": 12,
+      "H": 12
+    },
+    "total": 24
+  },
+  {
+    "id": "F169",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "C6H6",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "C": 18,
+      "H": 18
+    },
+    "total": 36
+  },
+  {
+    "id": "F170",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "C6H6",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "C": 24,
+      "H": 24
+    },
+    "total": 48
+  },
+  {
+    "id": "F171",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "C7H8",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "C": 14,
+      "H": 16
+    },
+    "total": 30
+  },
+  {
+    "id": "F172",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "C7H8",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "C": 21,
+      "H": 24
+    },
+    "total": 45
+  },
+  {
+    "id": "F173",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "C7H8",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "C": 28,
+      "H": 32
+    },
+    "total": 60
+  },
+  {
+    "id": "F174",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "CH3OH",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "C": 2,
+      "H": 8,
+      "O": 2
+    },
+    "total": 12
+  },
+  {
+    "id": "F175",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "CH3OH",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "C": 3,
+      "H": 12,
+      "O": 3
+    },
+    "total": 18
+  },
+  {
+    "id": "F176",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "CH3OH",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "C": 4,
+      "H": 16,
+      "O": 4
+    },
+    "total": 24
+  },
+  {
+    "id": "F177",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "CH4",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "C": 2,
+      "H": 8
+    },
+    "total": 10
+  },
+  {
+    "id": "F178",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "CH4",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "C": 3,
+      "H": 12
+    },
+    "total": 15
+  },
+  {
+    "id": "F179",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "CH4",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "C": 4,
+      "H": 16
+    },
+    "total": 20
+  },
+  {
+    "id": "F180",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "CO",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "C": 2,
+      "O": 2
+    },
+    "total": 4
+  },
+  {
+    "id": "F181",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "CO",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "C": 3,
+      "O": 3
+    },
+    "total": 6
+  },
+  {
+    "id": "F182",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "CO",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "C": 4,
+      "O": 4
+    },
+    "total": 8
+  },
+  {
+    "id": "F183",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "CO2",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "C": 2,
+      "O": 4
+    },
+    "total": 6
+  },
+  {
+    "id": "F184",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "CO2",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "C": 3,
+      "O": 6
+    },
+    "total": 9
+  },
+  {
+    "id": "F185",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "CO2",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "C": 4,
+      "O": 8
+    },
+    "total": 12
+  },
+  {
+    "id": "F186",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "CaCO3",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Ca": 2,
+      "C": 2,
+      "O": 6
+    },
+    "total": 10
+  },
+  {
+    "id": "F187",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "CaCO3",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Ca": 3,
+      "C": 3,
+      "O": 9
+    },
+    "total": 15
+  },
+  {
+    "id": "F188",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "CaCO3",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "Ca": 4,
+      "C": 4,
+      "O": 12
+    },
+    "total": 20
+  },
+  {
+    "id": "F189",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "CaCl2",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Ca": 2,
+      "Cl": 4
+    },
+    "total": 6
+  },
+  {
+    "id": "F190",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "CaCl2",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Ca": 3,
+      "Cl": 6
+    },
+    "total": 9
+  },
+  {
+    "id": "F191",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "CaCl2",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "Ca": 4,
+      "Cl": 8
+    },
+    "total": 12
+  },
+  {
+    "id": "F192",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "CaO",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Ca": 2,
+      "O": 2
+    },
+    "total": 4
+  },
+  {
+    "id": "F193",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "CaO",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Ca": 3,
+      "O": 3
+    },
+    "total": 6
+  },
+  {
+    "id": "F194",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "CaO",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "Ca": 4,
+      "O": 4
+    },
+    "total": 8
+  },
+  {
+    "id": "F195",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "Cl2",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Cl": 4
+    },
+    "total": 4
+  },
+  {
+    "id": "F196",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "Cl2",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Cl": 6
+    },
+    "total": 6
+  },
+  {
+    "id": "F197",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "Cl2",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "Cl": 8
+    },
+    "total": 8
+  },
+  {
+    "id": "F198",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "CrCl3",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Cr": 2,
+      "Cl": 6
+    },
+    "total": 8
+  },
+  {
+    "id": "F199",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "CrCl3",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Cr": 3,
+      "Cl": 9
+    },
+    "total": 12
+  },
+  {
+    "id": "F200",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "CrCl3",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "Cr": 4,
+      "Cl": 12
+    },
+    "total": 16
+  },
+  {
+    "id": "F201",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "CuCO3",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Cu": 2,
+      "C": 2,
+      "O": 6
+    },
+    "total": 10
+  },
+  {
+    "id": "F202",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "CuCO3",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Cu": 3,
+      "C": 3,
+      "O": 9
+    },
+    "total": 15
+  },
+  {
+    "id": "F203",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "CuCO3",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "Cu": 4,
+      "C": 4,
+      "O": 12
+    },
+    "total": 20
+  },
+  {
+    "id": "F204",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "CuCl2",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Cu": 2,
+      "Cl": 4
+    },
+    "total": 6
+  },
+  {
+    "id": "F205",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "CuCl2",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Cu": 3,
+      "Cl": 6
+    },
+    "total": 9
+  },
+  {
+    "id": "F206",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "CuCl2",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "Cu": 4,
+      "Cl": 8
+    },
+    "total": 12
+  },
+  {
+    "id": "F207",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "CuO",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Cu": 2,
+      "O": 2
+    },
+    "total": 4
+  },
+  {
+    "id": "F208",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "CuO",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Cu": 3,
+      "O": 3
+    },
+    "total": 6
+  },
+  {
+    "id": "F209",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "CuO",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "Cu": 4,
+      "O": 4
+    },
+    "total": 8
+  },
+  {
+    "id": "F210",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "CuSO4",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Cu": 2,
+      "S": 2,
+      "O": 8
+    },
+    "total": 12
+  },
+  {
+    "id": "F211",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "CuSO4",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Cu": 3,
+      "S": 3,
+      "O": 12
+    },
+    "total": 18
+  },
+  {
+    "id": "F212",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "CuSO4",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "Cu": 4,
+      "S": 4,
+      "O": 16
+    },
+    "total": 24
+  },
+  {
+    "id": "F213",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "Fe2O3",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Fe": 4,
+      "O": 6
+    },
+    "total": 10
+  },
+  {
+    "id": "F214",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "Fe2O3",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Fe": 6,
+      "O": 9
+    },
+    "total": 15
+  },
+  {
+    "id": "F215",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "Fe2O3",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "Fe": 8,
+      "O": 12
+    },
+    "total": 20
+  },
+  {
+    "id": "F216",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "Fe3O4",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Fe": 6,
+      "O": 8
+    },
+    "total": 14
+  },
+  {
+    "id": "F217",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "Fe3O4",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Fe": 9,
+      "O": 12
+    },
+    "total": 21
+  },
+  {
+    "id": "F218",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "Fe3O4",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "Fe": 12,
+      "O": 16
+    },
+    "total": 28
+  },
+  {
+    "id": "F219",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "FeCl2",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Fe": 2,
+      "Cl": 4
+    },
+    "total": 6
+  },
+  {
+    "id": "F220",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "FeCl2",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Fe": 3,
+      "Cl": 6
+    },
+    "total": 9
+  },
+  {
+    "id": "F221",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "FeCl2",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "Fe": 4,
+      "Cl": 8
+    },
+    "total": 12
+  },
+  {
+    "id": "F222",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "FeCl3",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Fe": 2,
+      "Cl": 6
+    },
+    "total": 8
+  },
+  {
+    "id": "F223",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "FeCl3",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Fe": 3,
+      "Cl": 9
+    },
+    "total": 12
+  },
+  {
+    "id": "F224",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "FeCl3",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "Fe": 4,
+      "Cl": 12
+    },
+    "total": 16
+  },
+  {
+    "id": "F225",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "FeSO4",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Fe": 2,
+      "S": 2,
+      "O": 8
+    },
+    "total": 12
+  },
+  {
+    "id": "F226",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "FeSO4",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Fe": 3,
+      "S": 3,
+      "O": 12
+    },
+    "total": 18
+  },
+  {
+    "id": "F227",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "FeSO4",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "Fe": 4,
+      "S": 4,
+      "O": 16
+    },
+    "total": 24
+  },
+  {
+    "id": "F228",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "H2",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "H": 4
+    },
+    "total": 4
+  },
+  {
+    "id": "F229",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "H2",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "H": 6
+    },
+    "total": 6
+  },
+  {
+    "id": "F230",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "H2",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "H": 8
+    },
+    "total": 8
+  },
+  {
+    "id": "F231",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "H2O",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "H": 4,
+      "O": 2
+    },
+    "total": 6
+  },
+  {
+    "id": "F232",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "H2O",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "H": 6,
+      "O": 3
+    },
+    "total": 9
+  },
+  {
+    "id": "F233",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "H2O",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "H": 8,
+      "O": 4
+    },
+    "total": 12
+  },
+  {
+    "id": "F234",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "H2O2",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "H": 4,
+      "O": 4
+    },
+    "total": 8
+  },
+  {
+    "id": "F235",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "H2O2",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "H": 6,
+      "O": 6
+    },
+    "total": 12
+  },
+  {
+    "id": "F236",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "H2O2",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "H": 8,
+      "O": 8
+    },
+    "total": 16
+  },
+  {
+    "id": "F237",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "H2SO4",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "H": 4,
+      "S": 2,
+      "O": 8
+    },
+    "total": 14
+  },
+  {
+    "id": "F238",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "H2SO4",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "H": 6,
+      "S": 3,
+      "O": 12
+    },
+    "total": 21
+  },
+  {
+    "id": "F239",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "H2SO4",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "H": 8,
+      "S": 4,
+      "O": 16
+    },
+    "total": 28
+  },
+  {
+    "id": "F240",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "H3PO4",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "H": 6,
+      "P": 2,
+      "O": 8
+    },
+    "total": 16
+  },
+  {
+    "id": "F241",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "H3PO4",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "H": 9,
+      "P": 3,
+      "O": 12
+    },
+    "total": 24
+  },
+  {
+    "id": "F242",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "H3PO4",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "H": 12,
+      "P": 4,
+      "O": 16
+    },
+    "total": 32
+  },
+  {
+    "id": "F243",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "HBr",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "H": 2,
+      "Br": 2
+    },
+    "total": 4
+  },
+  {
+    "id": "F244",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "HBr",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "H": 3,
+      "Br": 3
+    },
+    "total": 6
+  },
+  {
+    "id": "F245",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "HBr",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "H": 4,
+      "Br": 4
+    },
+    "total": 8
+  },
+  {
+    "id": "F246",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "HCl",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "H": 2,
+      "Cl": 2
+    },
+    "total": 4
+  },
+  {
+    "id": "F247",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "HCl",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "H": 3,
+      "Cl": 3
+    },
+    "total": 6
+  },
+  {
+    "id": "F248",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "HCl",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "H": 4,
+      "Cl": 4
+    },
+    "total": 8
+  },
+  {
+    "id": "F249",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "HNO3",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "H": 2,
+      "N": 2,
+      "O": 6
+    },
+    "total": 10
+  },
+  {
+    "id": "F250",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "HNO3",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "H": 3,
+      "N": 3,
+      "O": 9
+    },
+    "total": 15
+  },
+  {
+    "id": "F251",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "HNO3",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "H": 4,
+      "N": 4,
+      "O": 12
+    },
+    "total": 20
+  },
+  {
+    "id": "F252",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "HgO",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Hg": 2,
+      "O": 2
+    },
+    "total": 4
+  },
+  {
+    "id": "F253",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "HgO",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Hg": 3,
+      "O": 3
+    },
+    "total": 6
+  },
+  {
+    "id": "F254",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "HgO",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "Hg": 4,
+      "O": 4
+    },
+    "total": 8
+  },
+  {
+    "id": "F255",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "I2",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "I": 4
+    },
+    "total": 4
+  },
+  {
+    "id": "F256",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "I2",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "I": 6
+    },
+    "total": 6
+  },
+  {
+    "id": "F257",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "I2",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "I": 8
+    },
+    "total": 8
+  },
+  {
+    "id": "F258",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "K2CO3",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "K": 4,
+      "C": 2,
+      "O": 6
+    },
+    "total": 12
+  },
+  {
+    "id": "F259",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "K2CO3",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "K": 6,
+      "C": 3,
+      "O": 9
+    },
+    "total": 18
+  },
+  {
+    "id": "F260",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "K2CO3",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "K": 8,
+      "C": 4,
+      "O": 12
+    },
+    "total": 24
+  },
+  {
+    "id": "F261",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "K2Cr2O7",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "K": 4,
+      "Cr": 4,
+      "O": 14
+    },
+    "total": 22
+  },
+  {
+    "id": "F262",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "K2Cr2O7",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "K": 6,
+      "Cr": 6,
+      "O": 21
+    },
+    "total": 33
+  },
+  {
+    "id": "F263",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "K2Cr2O7",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "K": 8,
+      "Cr": 8,
+      "O": 28
+    },
+    "total": 44
+  },
+  {
+    "id": "F264",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "K2SO4",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "K": 4,
+      "S": 2,
+      "O": 8
+    },
+    "total": 14
+  },
+  {
+    "id": "F265",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "K2SO4",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "K": 6,
+      "S": 3,
+      "O": 12
+    },
+    "total": 21
+  },
+  {
+    "id": "F266",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "K2SO4",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "K": 8,
+      "S": 4,
+      "O": 16
+    },
+    "total": 28
+  },
+  {
+    "id": "F267",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "K3PO4",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "K": 6,
+      "P": 2,
+      "O": 8
+    },
+    "total": 16
+  },
+  {
+    "id": "F268",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "K3PO4",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "K": 9,
+      "P": 3,
+      "O": 12
+    },
+    "total": 24
+  },
+  {
+    "id": "F269",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "K3PO4",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "K": 12,
+      "P": 4,
+      "O": 16
+    },
+    "total": 32
+  },
+  {
+    "id": "F270",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "KBr",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "K": 2,
+      "Br": 2
+    },
+    "total": 4
+  },
+  {
+    "id": "F271",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "KBr",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "K": 3,
+      "Br": 3
+    },
+    "total": 6
+  },
+  {
+    "id": "F272",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "KBr",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "K": 4,
+      "Br": 4
+    },
+    "total": 8
+  },
+  {
+    "id": "F273",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "KCl",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "K": 2,
+      "Cl": 2
+    },
+    "total": 4
+  },
+  {
+    "id": "F274",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "KCl",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "K": 3,
+      "Cl": 3
+    },
+    "total": 6
+  },
+  {
+    "id": "F275",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "KCl",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "K": 4,
+      "Cl": 4
+    },
+    "total": 8
+  },
+  {
+    "id": "F276",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "KClO3",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "K": 2,
+      "Cl": 2,
+      "O": 6
+    },
+    "total": 10
+  },
+  {
+    "id": "F277",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "KClO3",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "K": 3,
+      "Cl": 3,
+      "O": 9
+    },
+    "total": 15
+  },
+  {
+    "id": "F278",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "KClO3",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "K": 4,
+      "Cl": 4,
+      "O": 12
+    },
+    "total": 20
+  },
+  {
+    "id": "F279",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "KI",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "K": 2,
+      "I": 2
+    },
+    "total": 4
+  },
+  {
+    "id": "F280",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "KI",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "K": 3,
+      "I": 3
+    },
+    "total": 6
+  },
+  {
+    "id": "F281",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "KI",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "K": 4,
+      "I": 4
+    },
+    "total": 8
+  },
+  {
+    "id": "F282",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "KMnO4",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "K": 2,
+      "Mn": 2,
+      "O": 8
+    },
+    "total": 12
+  },
+  {
+    "id": "F283",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "KMnO4",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "K": 3,
+      "Mn": 3,
+      "O": 12
+    },
+    "total": 18
+  },
+  {
+    "id": "F284",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "KMnO4",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "K": 4,
+      "Mn": 4,
+      "O": 16
+    },
+    "total": 24
+  },
+  {
+    "id": "F285",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "KNO2",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "K": 2,
+      "N": 2,
+      "O": 4
+    },
+    "total": 8
+  },
+  {
+    "id": "F286",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "KNO2",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "K": 3,
+      "N": 3,
+      "O": 6
+    },
+    "total": 12
+  },
+  {
+    "id": "F287",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "KNO2",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "K": 4,
+      "N": 4,
+      "O": 8
+    },
+    "total": 16
+  },
+  {
+    "id": "F288",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "KNO3",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "K": 2,
+      "N": 2,
+      "O": 6
+    },
+    "total": 10
+  },
+  {
+    "id": "F289",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "KNO3",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "K": 3,
+      "N": 3,
+      "O": 9
+    },
+    "total": 15
+  },
+  {
+    "id": "F290",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "KNO3",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "K": 4,
+      "N": 4,
+      "O": 12
+    },
+    "total": 20
+  },
+  {
+    "id": "F291",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "KOH",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "K": 2,
+      "O": 2,
+      "H": 2
+    },
+    "total": 6
+  },
+  {
+    "id": "F292",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "KOH",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "K": 3,
+      "O": 3,
+      "H": 3
+    },
+    "total": 9
+  },
+  {
+    "id": "F293",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "KOH",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "K": 4,
+      "O": 4,
+      "H": 4
+    },
+    "total": 12
+  },
+  {
+    "id": "F294",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "Li3N",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Li": 6,
+      "N": 2
+    },
+    "total": 8
+  },
+  {
+    "id": "F295",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "Li3N",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Li": 9,
+      "N": 3
+    },
+    "total": 12
+  },
+  {
+    "id": "F296",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "Li3N",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "Li": 12,
+      "N": 4
+    },
+    "total": 16
+  },
+  {
+    "id": "F297",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "LiOH",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Li": 2,
+      "O": 2,
+      "H": 2
+    },
+    "total": 6
+  },
+  {
+    "id": "F298",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "LiOH",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Li": 3,
+      "O": 3,
+      "H": 3
+    },
+    "total": 9
+  },
+  {
+    "id": "F299",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "LiOH",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "Li": 4,
+      "O": 4,
+      "H": 4
+    },
+    "total": 12
+  },
+  {
+    "id": "F300",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "Mg3N2",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Mg": 6,
+      "N": 4
+    },
+    "total": 10
+  },
+  {
+    "id": "F301",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "Mg3N2",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Mg": 9,
+      "N": 6
+    },
+    "total": 15
+  },
+  {
+    "id": "F302",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "Mg3N2",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "Mg": 12,
+      "N": 8
+    },
+    "total": 20
+  },
+  {
+    "id": "F303",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "MgCO3",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Mg": 2,
+      "C": 2,
+      "O": 6
+    },
+    "total": 10
+  },
+  {
+    "id": "F304",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "MgCO3",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Mg": 3,
+      "C": 3,
+      "O": 9
+    },
+    "total": 15
+  },
+  {
+    "id": "F305",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "MgCO3",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "Mg": 4,
+      "C": 4,
+      "O": 12
+    },
+    "total": 20
+  },
+  {
+    "id": "F306",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "MgCl2",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Mg": 2,
+      "Cl": 4
+    },
+    "total": 6
+  },
+  {
+    "id": "F307",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "MgCl2",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Mg": 3,
+      "Cl": 6
+    },
+    "total": 9
+  },
+  {
+    "id": "F308",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "MgCl2",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "Mg": 4,
+      "Cl": 8
+    },
+    "total": 12
+  },
+  {
+    "id": "F309",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "MgO",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Mg": 2,
+      "O": 2
+    },
+    "total": 4
+  },
+  {
+    "id": "F310",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "MgO",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Mg": 3,
+      "O": 3
+    },
+    "total": 6
+  },
+  {
+    "id": "F311",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "MgO",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "Mg": 4,
+      "O": 4
+    },
+    "total": 8
+  },
+  {
+    "id": "F312",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "MnCl2",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Mn": 2,
+      "Cl": 4
+    },
+    "total": 6
+  },
+  {
+    "id": "F313",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "MnCl2",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Mn": 3,
+      "Cl": 6
+    },
+    "total": 9
+  },
+  {
+    "id": "F314",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "MnCl2",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "Mn": 4,
+      "Cl": 8
+    },
+    "total": 12
+  },
+  {
+    "id": "F315",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "MnO2",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Mn": 2,
+      "O": 4
+    },
+    "total": 6
+  },
+  {
+    "id": "F316",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "MnO2",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Mn": 3,
+      "O": 6
+    },
+    "total": 9
+  },
+  {
+    "id": "F317",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "MnO2",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "Mn": 4,
+      "O": 8
+    },
+    "total": 12
+  },
+  {
+    "id": "F318",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "N2",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "N": 4
+    },
+    "total": 4
+  },
+  {
+    "id": "F319",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "N2",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "N": 6
+    },
+    "total": 6
+  },
+  {
+    "id": "F320",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "N2",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "N": 8
+    },
+    "total": 8
+  },
+  {
+    "id": "F321",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "NH3",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "N": 2,
+      "H": 6
+    },
+    "total": 8
+  },
+  {
+    "id": "F322",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "NH3",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "N": 3,
+      "H": 9
+    },
+    "total": 12
+  },
+  {
+    "id": "F323",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "NH3",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "N": 4,
+      "H": 12
+    },
+    "total": 16
+  },
+  {
+    "id": "F324",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "NH4Cl",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "N": 2,
+      "H": 8,
+      "Cl": 2
+    },
+    "total": 12
+  },
+  {
+    "id": "F325",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "NH4Cl",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "N": 3,
+      "H": 12,
+      "Cl": 3
+    },
+    "total": 18
+  },
+  {
+    "id": "F326",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "NH4Cl",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "N": 4,
+      "H": 16,
+      "Cl": 4
+    },
+    "total": 24
+  },
+  {
+    "id": "F327",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "NO",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "N": 2,
+      "O": 2
+    },
+    "total": 4
+  },
+  {
+    "id": "F328",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "NO",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "N": 3,
+      "O": 3
+    },
+    "total": 6
+  },
+  {
+    "id": "F329",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "NO",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "N": 4,
+      "O": 4
+    },
+    "total": 8
+  },
+  {
+    "id": "F330",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "NO2",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "N": 2,
+      "O": 4
+    },
+    "total": 6
+  },
+  {
+    "id": "F331",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "NO2",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "N": 3,
+      "O": 6
+    },
+    "total": 9
+  },
+  {
+    "id": "F332",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "NO2",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "N": 4,
+      "O": 8
+    },
+    "total": 12
+  },
+  {
+    "id": "F333",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "Na2CO3",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Na": 4,
+      "C": 2,
+      "O": 6
+    },
+    "total": 12
+  },
+  {
+    "id": "F334",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "Na2CO3",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Na": 6,
+      "C": 3,
+      "O": 9
+    },
+    "total": 18
+  },
+  {
+    "id": "F335",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "Na2CO3",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "Na": 8,
+      "C": 4,
+      "O": 12
+    },
+    "total": 24
+  },
+  {
+    "id": "F336",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "Na2S",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Na": 4,
+      "S": 2
+    },
+    "total": 6
+  },
+  {
+    "id": "F337",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "Na2S",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Na": 6,
+      "S": 3
+    },
+    "total": 9
+  },
+  {
+    "id": "F338",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "Na2S",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "Na": 8,
+      "S": 4
+    },
+    "total": 12
+  },
+  {
+    "id": "F339",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "Na2SO4",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Na": 4,
+      "S": 2,
+      "O": 8
+    },
+    "total": 14
+  },
+  {
+    "id": "F340",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "Na2SO4",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Na": 6,
+      "S": 3,
+      "O": 12
+    },
+    "total": 21
+  },
+  {
+    "id": "F341",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "Na2SO4",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "Na": 8,
+      "S": 4,
+      "O": 16
+    },
+    "total": 28
+  },
+  {
+    "id": "F342",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "Na3PO4",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Na": 6,
+      "P": 2,
+      "O": 8
+    },
+    "total": 16
+  },
+  {
+    "id": "F343",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "Na3PO4",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Na": 9,
+      "P": 3,
+      "O": 12
+    },
+    "total": 24
+  },
+  {
+    "id": "F344",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "Na3PO4",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "Na": 12,
+      "P": 4,
+      "O": 16
+    },
+    "total": 32
+  },
+  {
+    "id": "F345",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "NaCl",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Na": 2,
+      "Cl": 2
+    },
+    "total": 4
+  },
+  {
+    "id": "F346",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "NaCl",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Na": 3,
+      "Cl": 3
+    },
+    "total": 6
+  },
+  {
+    "id": "F347",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "NaCl",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "Na": 4,
+      "Cl": 4
+    },
+    "total": 8
+  },
+  {
+    "id": "F348",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "NaHCO3",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Na": 2,
+      "H": 2,
+      "C": 2,
+      "O": 6
+    },
+    "total": 12
+  },
+  {
+    "id": "F349",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "NaHCO3",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Na": 3,
+      "H": 3,
+      "C": 3,
+      "O": 9
+    },
+    "total": 18
+  },
+  {
+    "id": "F350",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "NaHCO3",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "Na": 4,
+      "H": 4,
+      "C": 4,
+      "O": 12
+    },
+    "total": 24
+  },
+  {
+    "id": "F351",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "NaI",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Na": 2,
+      "I": 2
+    },
+    "total": 4
+  },
+  {
+    "id": "F352",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "NaI",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Na": 3,
+      "I": 3
+    },
+    "total": 6
+  },
+  {
+    "id": "F353",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "NaI",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "Na": 4,
+      "I": 4
+    },
+    "total": 8
+  },
+  {
+    "id": "F354",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "NaNO2",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Na": 2,
+      "N": 2,
+      "O": 4
+    },
+    "total": 8
+  },
+  {
+    "id": "F355",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "NaNO2",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Na": 3,
+      "N": 3,
+      "O": 6
+    },
+    "total": 12
+  },
+  {
+    "id": "F356",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "NaNO2",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "Na": 4,
+      "N": 4,
+      "O": 8
+    },
+    "total": 16
+  },
+  {
+    "id": "F357",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "NaNO3",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Na": 2,
+      "N": 2,
+      "O": 6
+    },
+    "total": 10
+  },
+  {
+    "id": "F358",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "NaNO3",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Na": 3,
+      "N": 3,
+      "O": 9
+    },
+    "total": 15
+  },
+  {
+    "id": "F359",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "NaNO3",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "Na": 4,
+      "N": 4,
+      "O": 12
+    },
+    "total": 20
+  },
+  {
+    "id": "F360",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "NaOH",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Na": 2,
+      "O": 2,
+      "H": 2
+    },
+    "total": 6
+  },
+  {
+    "id": "F361",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "NaOH",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Na": 3,
+      "O": 3,
+      "H": 3
+    },
+    "total": 9
+  },
+  {
+    "id": "F362",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "NaOH",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "Na": 4,
+      "O": 4,
+      "H": 4
+    },
+    "total": 12
+  },
+  {
+    "id": "F363",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "O2",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "O": 4
+    },
+    "total": 4
+  },
+  {
+    "id": "F364",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "O2",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "O": 6
+    },
+    "total": 6
+  },
+  {
+    "id": "F365",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "O2",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "O": 8
+    },
+    "total": 8
+  },
+  {
+    "id": "F366",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "P4",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "P": 8
+    },
+    "total": 8
+  },
+  {
+    "id": "F367",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "P4",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "P": 12
+    },
+    "total": 12
+  },
+  {
+    "id": "F368",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "P4",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "P": 16
+    },
+    "total": 16
+  },
+  {
+    "id": "F369",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "P4O10",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "P": 8,
+      "O": 20
+    },
+    "total": 28
+  },
+  {
+    "id": "F370",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "P4O10",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "P": 12,
+      "O": 30
+    },
+    "total": 42
+  },
+  {
+    "id": "F371",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "P4O10",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "P": 16,
+      "O": 40
+    },
+    "total": 56
+  },
+  {
+    "id": "F372",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "PbI2",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Pb": 2,
+      "I": 4
+    },
+    "total": 6
+  },
+  {
+    "id": "F373",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "PbI2",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Pb": 3,
+      "I": 6
+    },
+    "total": 9
+  },
+  {
+    "id": "F374",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "PbI2",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "Pb": 4,
+      "I": 8
+    },
+    "total": 12
+  },
+  {
+    "id": "F375",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "PbO",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Pb": 2,
+      "O": 2
+    },
+    "total": 4
+  },
+  {
+    "id": "F376",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "PbO",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Pb": 3,
+      "O": 3
+    },
+    "total": 6
+  },
+  {
+    "id": "F377",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "PbO",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "Pb": 4,
+      "O": 4
+    },
+    "total": 8
+  },
+  {
+    "id": "F378",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "PbSO4",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Pb": 2,
+      "S": 2,
+      "O": 8
+    },
+    "total": 12
+  },
+  {
+    "id": "F379",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "PbSO4",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Pb": 3,
+      "S": 3,
+      "O": 12
+    },
+    "total": 18
+  },
+  {
+    "id": "F380",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "PbSO4",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "Pb": 4,
+      "S": 4,
+      "O": 16
+    },
+    "total": 24
+  },
+  {
+    "id": "F381",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "SO2",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "S": 2,
+      "O": 4
+    },
+    "total": 6
+  },
+  {
+    "id": "F382",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "SO2",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "S": 3,
+      "O": 6
+    },
+    "total": 9
+  },
+  {
+    "id": "F383",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "SO2",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "S": 4,
+      "O": 8
+    },
+    "total": 12
+  },
+  {
+    "id": "F384",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "SO3",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "S": 2,
+      "O": 6
+    },
+    "total": 8
+  },
+  {
+    "id": "F385",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "SO3",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "S": 3,
+      "O": 9
+    },
+    "total": 12
+  },
+  {
+    "id": "F386",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "SO3",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "S": 4,
+      "O": 12
+    },
+    "total": 16
+  },
+  {
+    "id": "F387",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "ZnCl2",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Zn": 2,
+      "Cl": 4
+    },
+    "total": 6
+  },
+  {
+    "id": "F388",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "ZnCl2",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Zn": 3,
+      "Cl": 6
+    },
+    "total": 9
+  },
+  {
+    "id": "F389",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "ZnCl2",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "Zn": 4,
+      "Cl": 8
+    },
+    "total": 12
+  },
+  {
+    "id": "F390",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "ZnO",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Zn": 2,
+      "O": 2
+    },
+    "total": 4
+  },
+  {
+    "id": "F391",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "ZnO",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Zn": 3,
+      "O": 3
+    },
+    "total": 6
+  },
+  {
+    "id": "F392",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "ZnO",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "Zn": 4,
+      "O": 4
+    },
+    "total": 8
+  },
+  {
+    "id": "F393",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "ZnSO4",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Zn": 2,
+      "S": 2,
+      "O": 8
+    },
+    "total": 12
+  },
+  {
+    "id": "F394",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "ZnSO4",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Zn": 3,
+      "S": 3,
+      "O": 12
+    },
+    "total": 18
+  },
+  {
+    "id": "F395",
+    "level": 2,
+    "skill": "Coefficients",
+    "terms": [
+      {
+        "formula": "ZnSO4",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "Zn": 4,
+      "S": 4,
+      "O": 16
+    },
+    "total": 24
+  },
+  {
+    "id": "F396",
+    "level": 3,
+    "skill": "Parentheses",
+    "terms": [
+      {
+        "formula": "(NH4)2SO4",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "N": 2,
+      "H": 8,
+      "S": 1,
+      "O": 4
+    },
+    "total": 15
+  },
+  {
+    "id": "F397",
+    "level": 3,
+    "skill": "Parentheses",
+    "terms": [
+      {
+        "formula": "(NH4)2SO4",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "N": 4,
+      "H": 16,
+      "S": 2,
+      "O": 8
+    },
+    "total": 30
+  },
+  {
+    "id": "F398",
+    "level": 3,
+    "skill": "Parentheses",
+    "terms": [
+      {
+        "formula": "(NH4)2SO4",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "N": 6,
+      "H": 24,
+      "S": 3,
+      "O": 12
+    },
+    "total": 45
+  },
+  {
+    "id": "F399",
+    "level": 3,
+    "skill": "Parentheses",
+    "terms": [
+      {
+        "formula": "Al(NO3)3",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Al": 1,
+      "N": 3,
+      "O": 9
+    },
+    "total": 13
+  },
+  {
+    "id": "F400",
+    "level": 3,
+    "skill": "Parentheses",
+    "terms": [
+      {
+        "formula": "Al(NO3)3",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Al": 2,
+      "N": 6,
+      "O": 18
+    },
+    "total": 26
+  },
+  {
+    "id": "F401",
+    "level": 3,
+    "skill": "Parentheses",
+    "terms": [
+      {
+        "formula": "Al(NO3)3",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Al": 3,
+      "N": 9,
+      "O": 27
+    },
+    "total": 39
+  },
+  {
+    "id": "F402",
+    "level": 3,
+    "skill": "Parentheses",
+    "terms": [
+      {
+        "formula": "Al(OH)3",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Al": 1,
+      "O": 3,
+      "H": 3
+    },
+    "total": 7
+  },
+  {
+    "id": "F403",
+    "level": 3,
+    "skill": "Parentheses",
+    "terms": [
+      {
+        "formula": "Al(OH)3",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Al": 2,
+      "O": 6,
+      "H": 6
+    },
+    "total": 14
+  },
+  {
+    "id": "F404",
+    "level": 3,
+    "skill": "Parentheses",
+    "terms": [
+      {
+        "formula": "Al(OH)3",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Al": 3,
+      "O": 9,
+      "H": 9
+    },
+    "total": 21
+  },
+  {
+    "id": "F405",
+    "level": 3,
+    "skill": "Parentheses",
+    "terms": [
+      {
+        "formula": "Al2(SO4)3",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Al": 2,
+      "S": 3,
+      "O": 12
+    },
+    "total": 17
+  },
+  {
+    "id": "F406",
+    "level": 3,
+    "skill": "Parentheses",
+    "terms": [
+      {
+        "formula": "Al2(SO4)3",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Al": 4,
+      "S": 6,
+      "O": 24
+    },
+    "total": 34
+  },
+  {
+    "id": "F407",
+    "level": 3,
+    "skill": "Parentheses",
+    "terms": [
+      {
+        "formula": "Al2(SO4)3",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Al": 6,
+      "S": 9,
+      "O": 36
+    },
+    "total": 51
+  },
+  {
+    "id": "F408",
+    "level": 3,
+    "skill": "Parentheses",
+    "terms": [
+      {
+        "formula": "Ba(NO3)2",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Ba": 1,
+      "N": 2,
+      "O": 6
+    },
+    "total": 9
+  },
+  {
+    "id": "F409",
+    "level": 3,
+    "skill": "Parentheses",
+    "terms": [
+      {
+        "formula": "Ba(NO3)2",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Ba": 2,
+      "N": 4,
+      "O": 12
+    },
+    "total": 18
+  },
+  {
+    "id": "F410",
+    "level": 3,
+    "skill": "Parentheses",
+    "terms": [
+      {
+        "formula": "Ba(NO3)2",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Ba": 3,
+      "N": 6,
+      "O": 18
+    },
+    "total": 27
+  },
+  {
+    "id": "F411",
+    "level": 3,
+    "skill": "Parentheses",
+    "terms": [
+      {
+        "formula": "Ba(OH)2",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Ba": 1,
+      "O": 2,
+      "H": 2
+    },
+    "total": 5
+  },
+  {
+    "id": "F412",
+    "level": 3,
+    "skill": "Parentheses",
+    "terms": [
+      {
+        "formula": "Ba(OH)2",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Ba": 2,
+      "O": 4,
+      "H": 4
+    },
+    "total": 10
+  },
+  {
+    "id": "F413",
+    "level": 3,
+    "skill": "Parentheses",
+    "terms": [
+      {
+        "formula": "Ba(OH)2",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Ba": 3,
+      "O": 6,
+      "H": 6
+    },
+    "total": 15
+  },
+  {
+    "id": "F414",
+    "level": 3,
+    "skill": "Parentheses",
+    "terms": [
+      {
+        "formula": "Ca(NO3)2",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Ca": 1,
+      "N": 2,
+      "O": 6
+    },
+    "total": 9
+  },
+  {
+    "id": "F415",
+    "level": 3,
+    "skill": "Parentheses",
+    "terms": [
+      {
+        "formula": "Ca(NO3)2",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Ca": 2,
+      "N": 4,
+      "O": 12
+    },
+    "total": 18
+  },
+  {
+    "id": "F416",
+    "level": 3,
+    "skill": "Parentheses",
+    "terms": [
+      {
+        "formula": "Ca(NO3)2",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Ca": 3,
+      "N": 6,
+      "O": 18
+    },
+    "total": 27
+  },
+  {
+    "id": "F417",
+    "level": 3,
+    "skill": "Parentheses",
+    "terms": [
+      {
+        "formula": "Ca(OH)2",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Ca": 1,
+      "O": 2,
+      "H": 2
+    },
+    "total": 5
+  },
+  {
+    "id": "F418",
+    "level": 3,
+    "skill": "Parentheses",
+    "terms": [
+      {
+        "formula": "Ca(OH)2",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Ca": 2,
+      "O": 4,
+      "H": 4
+    },
+    "total": 10
+  },
+  {
+    "id": "F419",
+    "level": 3,
+    "skill": "Parentheses",
+    "terms": [
+      {
+        "formula": "Ca(OH)2",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Ca": 3,
+      "O": 6,
+      "H": 6
+    },
+    "total": 15
+  },
+  {
+    "id": "F420",
+    "level": 3,
+    "skill": "Parentheses",
+    "terms": [
+      {
+        "formula": "Ca3(PO4)2",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Ca": 3,
+      "P": 2,
+      "O": 8
+    },
+    "total": 13
+  },
+  {
+    "id": "F421",
+    "level": 3,
+    "skill": "Parentheses",
+    "terms": [
+      {
+        "formula": "Ca3(PO4)2",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Ca": 6,
+      "P": 4,
+      "O": 16
+    },
+    "total": 26
+  },
+  {
+    "id": "F422",
+    "level": 3,
+    "skill": "Parentheses",
+    "terms": [
+      {
+        "formula": "Ca3(PO4)2",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Ca": 9,
+      "P": 6,
+      "O": 24
+    },
+    "total": 39
+  },
+  {
+    "id": "F423",
+    "level": 3,
+    "skill": "Parentheses",
+    "terms": [
+      {
+        "formula": "Cu(NO3)2",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Cu": 1,
+      "N": 2,
+      "O": 6
+    },
+    "total": 9
+  },
+  {
+    "id": "F424",
+    "level": 3,
+    "skill": "Parentheses",
+    "terms": [
+      {
+        "formula": "Cu(NO3)2",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Cu": 2,
+      "N": 4,
+      "O": 12
+    },
+    "total": 18
+  },
+  {
+    "id": "F425",
+    "level": 3,
+    "skill": "Parentheses",
+    "terms": [
+      {
+        "formula": "Cu(NO3)2",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Cu": 3,
+      "N": 6,
+      "O": 18
+    },
+    "total": 27
+  },
+  {
+    "id": "F426",
+    "level": 3,
+    "skill": "Parentheses",
+    "terms": [
+      {
+        "formula": "Cu(OH)2",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Cu": 1,
+      "O": 2,
+      "H": 2
+    },
+    "total": 5
+  },
+  {
+    "id": "F427",
+    "level": 3,
+    "skill": "Parentheses",
+    "terms": [
+      {
+        "formula": "Cu(OH)2",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Cu": 2,
+      "O": 4,
+      "H": 4
+    },
+    "total": 10
+  },
+  {
+    "id": "F428",
+    "level": 3,
+    "skill": "Parentheses",
+    "terms": [
+      {
+        "formula": "Cu(OH)2",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Cu": 3,
+      "O": 6,
+      "H": 6
+    },
+    "total": 15
+  },
+  {
+    "id": "F429",
+    "level": 3,
+    "skill": "Parentheses",
+    "terms": [
+      {
+        "formula": "Fe(NO3)3",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Fe": 1,
+      "N": 3,
+      "O": 9
+    },
+    "total": 13
+  },
+  {
+    "id": "F430",
+    "level": 3,
+    "skill": "Parentheses",
+    "terms": [
+      {
+        "formula": "Fe(NO3)3",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Fe": 2,
+      "N": 6,
+      "O": 18
+    },
+    "total": 26
+  },
+  {
+    "id": "F431",
+    "level": 3,
+    "skill": "Parentheses",
+    "terms": [
+      {
+        "formula": "Fe(NO3)3",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Fe": 3,
+      "N": 9,
+      "O": 27
+    },
+    "total": 39
+  },
+  {
+    "id": "F432",
+    "level": 3,
+    "skill": "Parentheses",
+    "terms": [
+      {
+        "formula": "Fe(OH)3",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Fe": 1,
+      "O": 3,
+      "H": 3
+    },
+    "total": 7
+  },
+  {
+    "id": "F433",
+    "level": 3,
+    "skill": "Parentheses",
+    "terms": [
+      {
+        "formula": "Fe(OH)3",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Fe": 2,
+      "O": 6,
+      "H": 6
+    },
+    "total": 14
+  },
+  {
+    "id": "F434",
+    "level": 3,
+    "skill": "Parentheses",
+    "terms": [
+      {
+        "formula": "Fe(OH)3",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Fe": 3,
+      "O": 9,
+      "H": 9
+    },
+    "total": 21
+  },
+  {
+    "id": "F435",
+    "level": 3,
+    "skill": "Parentheses",
+    "terms": [
+      {
+        "formula": "Fe2(SO4)3",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Fe": 2,
+      "S": 3,
+      "O": 12
+    },
+    "total": 17
+  },
+  {
+    "id": "F436",
+    "level": 3,
+    "skill": "Parentheses",
+    "terms": [
+      {
+        "formula": "Fe2(SO4)3",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Fe": 4,
+      "S": 6,
+      "O": 24
+    },
+    "total": 34
+  },
+  {
+    "id": "F437",
+    "level": 3,
+    "skill": "Parentheses",
+    "terms": [
+      {
+        "formula": "Fe2(SO4)3",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Fe": 6,
+      "S": 9,
+      "O": 36
+    },
+    "total": 51
+  },
+  {
+    "id": "F438",
+    "level": 3,
+    "skill": "Parentheses",
+    "terms": [
+      {
+        "formula": "Mg(NO3)2",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Mg": 1,
+      "N": 2,
+      "O": 6
+    },
+    "total": 9
+  },
+  {
+    "id": "F439",
+    "level": 3,
+    "skill": "Parentheses",
+    "terms": [
+      {
+        "formula": "Mg(NO3)2",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Mg": 2,
+      "N": 4,
+      "O": 12
+    },
+    "total": 18
+  },
+  {
+    "id": "F440",
+    "level": 3,
+    "skill": "Parentheses",
+    "terms": [
+      {
+        "formula": "Mg(NO3)2",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Mg": 3,
+      "N": 6,
+      "O": 18
+    },
+    "total": 27
+  },
+  {
+    "id": "F441",
+    "level": 3,
+    "skill": "Parentheses",
+    "terms": [
+      {
+        "formula": "Mg(OH)2",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Mg": 1,
+      "O": 2,
+      "H": 2
+    },
+    "total": 5
+  },
+  {
+    "id": "F442",
+    "level": 3,
+    "skill": "Parentheses",
+    "terms": [
+      {
+        "formula": "Mg(OH)2",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Mg": 2,
+      "O": 4,
+      "H": 4
+    },
+    "total": 10
+  },
+  {
+    "id": "F443",
+    "level": 3,
+    "skill": "Parentheses",
+    "terms": [
+      {
+        "formula": "Mg(OH)2",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Mg": 3,
+      "O": 6,
+      "H": 6
+    },
+    "total": 15
+  },
+  {
+    "id": "F444",
+    "level": 3,
+    "skill": "Parentheses",
+    "terms": [
+      {
+        "formula": "Mg3(PO4)2",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Mg": 3,
+      "P": 2,
+      "O": 8
+    },
+    "total": 13
+  },
+  {
+    "id": "F445",
+    "level": 3,
+    "skill": "Parentheses",
+    "terms": [
+      {
+        "formula": "Mg3(PO4)2",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Mg": 6,
+      "P": 4,
+      "O": 16
+    },
+    "total": 26
+  },
+  {
+    "id": "F446",
+    "level": 3,
+    "skill": "Parentheses",
+    "terms": [
+      {
+        "formula": "Mg3(PO4)2",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Mg": 9,
+      "P": 6,
+      "O": 24
+    },
+    "total": 39
+  },
+  {
+    "id": "F447",
+    "level": 3,
+    "skill": "Parentheses",
+    "terms": [
+      {
+        "formula": "Pb(NO3)2",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Pb": 1,
+      "N": 2,
+      "O": 6
+    },
+    "total": 9
+  },
+  {
+    "id": "F448",
+    "level": 3,
+    "skill": "Parentheses",
+    "terms": [
+      {
+        "formula": "Pb(NO3)2",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Pb": 2,
+      "N": 4,
+      "O": 12
+    },
+    "total": 18
+  },
+  {
+    "id": "F449",
+    "level": 3,
+    "skill": "Parentheses",
+    "terms": [
+      {
+        "formula": "Pb(NO3)2",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Pb": 3,
+      "N": 6,
+      "O": 18
+    },
+    "total": 27
+  },
+  {
+    "id": "F450",
+    "level": 3,
+    "skill": "Parentheses",
+    "terms": [
+      {
+        "formula": "Zn(OH)2",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Zn": 1,
+      "O": 2,
+      "H": 2
+    },
+    "total": 5
+  },
+  {
+    "id": "F451",
+    "level": 3,
+    "skill": "Parentheses",
+    "terms": [
+      {
+        "formula": "Zn(OH)2",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Zn": 2,
+      "O": 4,
+      "H": 4
+    },
+    "total": 10
+  },
+  {
+    "id": "F452",
+    "level": 3,
+    "skill": "Parentheses",
+    "terms": [
+      {
+        "formula": "Zn(OH)2",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Zn": 3,
+      "O": 6,
+      "H": 6
+    },
+    "total": 15
+  },
+  {
+    "id": "F453",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "(NH4)2SO4",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "N": 2,
+      "H": 8,
+      "S": 1,
+      "O": 4
+    },
+    "total": 15,
+    "group": {
+      "formula": "NH4",
+      "perUnit": 2,
+      "count": 2
+    }
+  },
+  {
+    "id": "F454",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "(NH4)2SO4",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "N": 4,
+      "H": 16,
+      "S": 2,
+      "O": 8
+    },
+    "total": 30,
+    "group": {
+      "formula": "NH4",
+      "perUnit": 2,
+      "count": 4
+    }
+  },
+  {
+    "id": "F455",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "(NH4)2SO4",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "N": 6,
+      "H": 24,
+      "S": 3,
+      "O": 12
+    },
+    "total": 45,
+    "group": {
+      "formula": "NH4",
+      "perUnit": 2,
+      "count": 6
+    }
+  },
+  {
+    "id": "F456",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "Ag3PO4",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Ag": 3,
+      "P": 1,
+      "O": 4
+    },
+    "total": 8,
+    "group": {
+      "formula": "PO4",
+      "perUnit": 1,
+      "count": 1
+    }
+  },
+  {
+    "id": "F457",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "Ag3PO4",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Ag": 6,
+      "P": 2,
+      "O": 8
+    },
+    "total": 16,
+    "group": {
+      "formula": "PO4",
+      "perUnit": 1,
+      "count": 2
+    }
+  },
+  {
+    "id": "F458",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "Ag3PO4",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Ag": 9,
+      "P": 3,
+      "O": 12
+    },
+    "total": 24,
+    "group": {
+      "formula": "PO4",
+      "perUnit": 1,
+      "count": 3
+    }
+  },
+  {
+    "id": "F459",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "AgNO3",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Ag": 1,
+      "N": 1,
+      "O": 3
+    },
+    "total": 5,
+    "group": {
+      "formula": "NO3",
+      "perUnit": 1,
+      "count": 1
+    }
+  },
+  {
+    "id": "F460",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "AgNO3",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Ag": 2,
+      "N": 2,
+      "O": 6
+    },
+    "total": 10,
+    "group": {
+      "formula": "NO3",
+      "perUnit": 1,
+      "count": 2
+    }
+  },
+  {
+    "id": "F461",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "AgNO3",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Ag": 3,
+      "N": 3,
+      "O": 9
+    },
+    "total": 15,
+    "group": {
+      "formula": "NO3",
+      "perUnit": 1,
+      "count": 3
+    }
+  },
+  {
+    "id": "F462",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "Al(NO3)3",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Al": 1,
+      "N": 3,
+      "O": 9
+    },
+    "total": 13,
+    "group": {
+      "formula": "NO3",
+      "perUnit": 3,
+      "count": 3
+    }
+  },
+  {
+    "id": "F463",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "Al(NO3)3",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Al": 2,
+      "N": 6,
+      "O": 18
+    },
+    "total": 26,
+    "group": {
+      "formula": "NO3",
+      "perUnit": 3,
+      "count": 6
+    }
+  },
+  {
+    "id": "F464",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "Al(NO3)3",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Al": 3,
+      "N": 9,
+      "O": 27
+    },
+    "total": 39,
+    "group": {
+      "formula": "NO3",
+      "perUnit": 3,
+      "count": 9
+    }
+  },
+  {
+    "id": "F465",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "Al(OH)3",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Al": 1,
+      "O": 3,
+      "H": 3
+    },
+    "total": 7,
+    "group": {
+      "formula": "OH",
+      "perUnit": 3,
+      "count": 3
+    }
+  },
+  {
+    "id": "F466",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "Al(OH)3",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Al": 2,
+      "O": 6,
+      "H": 6
+    },
+    "total": 14,
+    "group": {
+      "formula": "OH",
+      "perUnit": 3,
+      "count": 6
+    }
+  },
+  {
+    "id": "F467",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "Al(OH)3",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Al": 3,
+      "O": 9,
+      "H": 9
+    },
+    "total": 21,
+    "group": {
+      "formula": "OH",
+      "perUnit": 3,
+      "count": 9
+    }
+  },
+  {
+    "id": "F468",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "Al2(SO4)3",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Al": 2,
+      "S": 3,
+      "O": 12
+    },
+    "total": 17,
+    "group": {
+      "formula": "SO4",
+      "perUnit": 3,
+      "count": 3
+    }
+  },
+  {
+    "id": "F469",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "Al2(SO4)3",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Al": 4,
+      "S": 6,
+      "O": 24
+    },
+    "total": 34,
+    "group": {
+      "formula": "SO4",
+      "perUnit": 3,
+      "count": 6
+    }
+  },
+  {
+    "id": "F470",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "Al2(SO4)3",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Al": 6,
+      "S": 9,
+      "O": 36
+    },
+    "total": 51,
+    "group": {
+      "formula": "SO4",
+      "perUnit": 3,
+      "count": 9
+    }
+  },
+  {
+    "id": "F471",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "Ba(NO3)2",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Ba": 1,
+      "N": 2,
+      "O": 6
+    },
+    "total": 9,
+    "group": {
+      "formula": "NO3",
+      "perUnit": 2,
+      "count": 2
+    }
+  },
+  {
+    "id": "F472",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "Ba(NO3)2",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Ba": 2,
+      "N": 4,
+      "O": 12
+    },
+    "total": 18,
+    "group": {
+      "formula": "NO3",
+      "perUnit": 2,
+      "count": 4
+    }
+  },
+  {
+    "id": "F473",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "Ba(NO3)2",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Ba": 3,
+      "N": 6,
+      "O": 18
+    },
+    "total": 27,
+    "group": {
+      "formula": "NO3",
+      "perUnit": 2,
+      "count": 6
+    }
+  },
+  {
+    "id": "F474",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "Ba(OH)2",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Ba": 1,
+      "O": 2,
+      "H": 2
+    },
+    "total": 5,
+    "group": {
+      "formula": "OH",
+      "perUnit": 2,
+      "count": 2
+    }
+  },
+  {
+    "id": "F475",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "Ba(OH)2",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Ba": 2,
+      "O": 4,
+      "H": 4
+    },
+    "total": 10,
+    "group": {
+      "formula": "OH",
+      "perUnit": 2,
+      "count": 4
+    }
+  },
+  {
+    "id": "F476",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "Ba(OH)2",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Ba": 3,
+      "O": 6,
+      "H": 6
+    },
+    "total": 15,
+    "group": {
+      "formula": "OH",
+      "perUnit": 2,
+      "count": 6
+    }
+  },
+  {
+    "id": "F477",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "BaSO4",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Ba": 1,
+      "S": 1,
+      "O": 4
+    },
+    "total": 6,
+    "group": {
+      "formula": "SO4",
+      "perUnit": 1,
+      "count": 1
+    }
+  },
+  {
+    "id": "F478",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "BaSO4",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Ba": 2,
+      "S": 2,
+      "O": 8
+    },
+    "total": 12,
+    "group": {
+      "formula": "SO4",
+      "perUnit": 1,
+      "count": 2
+    }
+  },
+  {
+    "id": "F479",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "BaSO4",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Ba": 3,
+      "S": 3,
+      "O": 12
+    },
+    "total": 18,
+    "group": {
+      "formula": "SO4",
+      "perUnit": 1,
+      "count": 3
+    }
+  },
+  {
+    "id": "F480",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "Ca(NO3)2",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Ca": 1,
+      "N": 2,
+      "O": 6
+    },
+    "total": 9,
+    "group": {
+      "formula": "NO3",
+      "perUnit": 2,
+      "count": 2
+    }
+  },
+  {
+    "id": "F481",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "Ca(NO3)2",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Ca": 2,
+      "N": 4,
+      "O": 12
+    },
+    "total": 18,
+    "group": {
+      "formula": "NO3",
+      "perUnit": 2,
+      "count": 4
+    }
+  },
+  {
+    "id": "F482",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "Ca(NO3)2",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Ca": 3,
+      "N": 6,
+      "O": 18
+    },
+    "total": 27,
+    "group": {
+      "formula": "NO3",
+      "perUnit": 2,
+      "count": 6
+    }
+  },
+  {
+    "id": "F483",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "Ca(OH)2",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Ca": 1,
+      "O": 2,
+      "H": 2
+    },
+    "total": 5,
+    "group": {
+      "formula": "OH",
+      "perUnit": 2,
+      "count": 2
+    }
+  },
+  {
+    "id": "F484",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "Ca(OH)2",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Ca": 2,
+      "O": 4,
+      "H": 4
+    },
+    "total": 10,
+    "group": {
+      "formula": "OH",
+      "perUnit": 2,
+      "count": 4
+    }
+  },
+  {
+    "id": "F485",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "Ca(OH)2",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Ca": 3,
+      "O": 6,
+      "H": 6
+    },
+    "total": 15,
+    "group": {
+      "formula": "OH",
+      "perUnit": 2,
+      "count": 6
+    }
+  },
+  {
+    "id": "F486",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "Ca3(PO4)2",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Ca": 3,
+      "P": 2,
+      "O": 8
+    },
+    "total": 13,
+    "group": {
+      "formula": "PO4",
+      "perUnit": 2,
+      "count": 2
+    }
+  },
+  {
+    "id": "F487",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "Ca3(PO4)2",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Ca": 6,
+      "P": 4,
+      "O": 16
+    },
+    "total": 26,
+    "group": {
+      "formula": "PO4",
+      "perUnit": 2,
+      "count": 4
+    }
+  },
+  {
+    "id": "F488",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "Ca3(PO4)2",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Ca": 9,
+      "P": 6,
+      "O": 24
+    },
+    "total": 39,
+    "group": {
+      "formula": "PO4",
+      "perUnit": 2,
+      "count": 6
+    }
+  },
+  {
+    "id": "F489",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "CaCO3",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Ca": 1,
+      "C": 1,
+      "O": 3
+    },
+    "total": 5,
+    "group": {
+      "formula": "CO3",
+      "perUnit": 1,
+      "count": 1
+    }
+  },
+  {
+    "id": "F490",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "CaCO3",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Ca": 2,
+      "C": 2,
+      "O": 6
+    },
+    "total": 10,
+    "group": {
+      "formula": "CO3",
+      "perUnit": 1,
+      "count": 2
+    }
+  },
+  {
+    "id": "F491",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "CaCO3",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Ca": 3,
+      "C": 3,
+      "O": 9
+    },
+    "total": 15,
+    "group": {
+      "formula": "CO3",
+      "perUnit": 1,
+      "count": 3
+    }
+  },
+  {
+    "id": "F492",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "Cu(NO3)2",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Cu": 1,
+      "N": 2,
+      "O": 6
+    },
+    "total": 9,
+    "group": {
+      "formula": "NO3",
+      "perUnit": 2,
+      "count": 2
+    }
+  },
+  {
+    "id": "F493",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "Cu(NO3)2",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Cu": 2,
+      "N": 4,
+      "O": 12
+    },
+    "total": 18,
+    "group": {
+      "formula": "NO3",
+      "perUnit": 2,
+      "count": 4
+    }
+  },
+  {
+    "id": "F494",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "Cu(NO3)2",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Cu": 3,
+      "N": 6,
+      "O": 18
+    },
+    "total": 27,
+    "group": {
+      "formula": "NO3",
+      "perUnit": 2,
+      "count": 6
+    }
+  },
+  {
+    "id": "F495",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "Cu(OH)2",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Cu": 1,
+      "O": 2,
+      "H": 2
+    },
+    "total": 5,
+    "group": {
+      "formula": "OH",
+      "perUnit": 2,
+      "count": 2
+    }
+  },
+  {
+    "id": "F496",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "Cu(OH)2",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Cu": 2,
+      "O": 4,
+      "H": 4
+    },
+    "total": 10,
+    "group": {
+      "formula": "OH",
+      "perUnit": 2,
+      "count": 4
+    }
+  },
+  {
+    "id": "F497",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "Cu(OH)2",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Cu": 3,
+      "O": 6,
+      "H": 6
+    },
+    "total": 15,
+    "group": {
+      "formula": "OH",
+      "perUnit": 2,
+      "count": 6
+    }
+  },
+  {
+    "id": "F498",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "CuCO3",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Cu": 1,
+      "C": 1,
+      "O": 3
+    },
+    "total": 5,
+    "group": {
+      "formula": "CO3",
+      "perUnit": 1,
+      "count": 1
+    }
+  },
+  {
+    "id": "F499",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "CuCO3",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Cu": 2,
+      "C": 2,
+      "O": 6
+    },
+    "total": 10,
+    "group": {
+      "formula": "CO3",
+      "perUnit": 1,
+      "count": 2
+    }
+  },
+  {
+    "id": "F500",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "CuCO3",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Cu": 3,
+      "C": 3,
+      "O": 9
+    },
+    "total": 15,
+    "group": {
+      "formula": "CO3",
+      "perUnit": 1,
+      "count": 3
+    }
+  },
+  {
+    "id": "F501",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "CuSO4",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Cu": 1,
+      "S": 1,
+      "O": 4
+    },
+    "total": 6,
+    "group": {
+      "formula": "SO4",
+      "perUnit": 1,
+      "count": 1
+    }
+  },
+  {
+    "id": "F502",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "CuSO4",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Cu": 2,
+      "S": 2,
+      "O": 8
+    },
+    "total": 12,
+    "group": {
+      "formula": "SO4",
+      "perUnit": 1,
+      "count": 2
+    }
+  },
+  {
+    "id": "F503",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "CuSO4",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Cu": 3,
+      "S": 3,
+      "O": 12
+    },
+    "total": 18,
+    "group": {
+      "formula": "SO4",
+      "perUnit": 1,
+      "count": 3
+    }
+  },
+  {
+    "id": "F504",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "Fe(NO3)3",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Fe": 1,
+      "N": 3,
+      "O": 9
+    },
+    "total": 13,
+    "group": {
+      "formula": "NO3",
+      "perUnit": 3,
+      "count": 3
+    }
+  },
+  {
+    "id": "F505",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "Fe(NO3)3",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Fe": 2,
+      "N": 6,
+      "O": 18
+    },
+    "total": 26,
+    "group": {
+      "formula": "NO3",
+      "perUnit": 3,
+      "count": 6
+    }
+  },
+  {
+    "id": "F506",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "Fe(NO3)3",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Fe": 3,
+      "N": 9,
+      "O": 27
+    },
+    "total": 39,
+    "group": {
+      "formula": "NO3",
+      "perUnit": 3,
+      "count": 9
+    }
+  },
+  {
+    "id": "F507",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "Fe(OH)3",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Fe": 1,
+      "O": 3,
+      "H": 3
+    },
+    "total": 7,
+    "group": {
+      "formula": "OH",
+      "perUnit": 3,
+      "count": 3
+    }
+  },
+  {
+    "id": "F508",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "Fe(OH)3",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Fe": 2,
+      "O": 6,
+      "H": 6
+    },
+    "total": 14,
+    "group": {
+      "formula": "OH",
+      "perUnit": 3,
+      "count": 6
+    }
+  },
+  {
+    "id": "F509",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "Fe(OH)3",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Fe": 3,
+      "O": 9,
+      "H": 9
+    },
+    "total": 21,
+    "group": {
+      "formula": "OH",
+      "perUnit": 3,
+      "count": 9
+    }
+  },
+  {
+    "id": "F510",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "Fe2(SO4)3",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Fe": 2,
+      "S": 3,
+      "O": 12
+    },
+    "total": 17,
+    "group": {
+      "formula": "SO4",
+      "perUnit": 3,
+      "count": 3
+    }
+  },
+  {
+    "id": "F511",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "Fe2(SO4)3",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Fe": 4,
+      "S": 6,
+      "O": 24
+    },
+    "total": 34,
+    "group": {
+      "formula": "SO4",
+      "perUnit": 3,
+      "count": 6
+    }
+  },
+  {
+    "id": "F512",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "Fe2(SO4)3",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Fe": 6,
+      "S": 9,
+      "O": 36
+    },
+    "total": 51,
+    "group": {
+      "formula": "SO4",
+      "perUnit": 3,
+      "count": 9
+    }
+  },
+  {
+    "id": "F513",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "FeSO4",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Fe": 1,
+      "S": 1,
+      "O": 4
+    },
+    "total": 6,
+    "group": {
+      "formula": "SO4",
+      "perUnit": 1,
+      "count": 1
+    }
+  },
+  {
+    "id": "F514",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "FeSO4",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Fe": 2,
+      "S": 2,
+      "O": 8
+    },
+    "total": 12,
+    "group": {
+      "formula": "SO4",
+      "perUnit": 1,
+      "count": 2
+    }
+  },
+  {
+    "id": "F515",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "FeSO4",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Fe": 3,
+      "S": 3,
+      "O": 12
+    },
+    "total": 18,
+    "group": {
+      "formula": "SO4",
+      "perUnit": 1,
+      "count": 3
+    }
+  },
+  {
+    "id": "F516",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "K2CO3",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "K": 2,
+      "C": 1,
+      "O": 3
+    },
+    "total": 6,
+    "group": {
+      "formula": "CO3",
+      "perUnit": 1,
+      "count": 1
+    }
+  },
+  {
+    "id": "F517",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "K2CO3",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "K": 4,
+      "C": 2,
+      "O": 6
+    },
+    "total": 12,
+    "group": {
+      "formula": "CO3",
+      "perUnit": 1,
+      "count": 2
+    }
+  },
+  {
+    "id": "F518",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "K2CO3",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "K": 6,
+      "C": 3,
+      "O": 9
+    },
+    "total": 18,
+    "group": {
+      "formula": "CO3",
+      "perUnit": 1,
+      "count": 3
+    }
+  },
+  {
+    "id": "F519",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "K2SO4",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "K": 2,
+      "S": 1,
+      "O": 4
+    },
+    "total": 7,
+    "group": {
+      "formula": "SO4",
+      "perUnit": 1,
+      "count": 1
+    }
+  },
+  {
+    "id": "F520",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "K2SO4",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "K": 4,
+      "S": 2,
+      "O": 8
+    },
+    "total": 14,
+    "group": {
+      "formula": "SO4",
+      "perUnit": 1,
+      "count": 2
+    }
+  },
+  {
+    "id": "F521",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "K2SO4",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "K": 6,
+      "S": 3,
+      "O": 12
+    },
+    "total": 21,
+    "group": {
+      "formula": "SO4",
+      "perUnit": 1,
+      "count": 3
+    }
+  },
+  {
+    "id": "F522",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "K3PO4",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "K": 3,
+      "P": 1,
+      "O": 4
+    },
+    "total": 8,
+    "group": {
+      "formula": "PO4",
+      "perUnit": 1,
+      "count": 1
+    }
+  },
+  {
+    "id": "F523",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "K3PO4",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "K": 6,
+      "P": 2,
+      "O": 8
+    },
+    "total": 16,
+    "group": {
+      "formula": "PO4",
+      "perUnit": 1,
+      "count": 2
+    }
+  },
+  {
+    "id": "F524",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "K3PO4",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "K": 9,
+      "P": 3,
+      "O": 12
+    },
+    "total": 24,
+    "group": {
+      "formula": "PO4",
+      "perUnit": 1,
+      "count": 3
+    }
+  },
+  {
+    "id": "F525",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "Mg(NO3)2",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Mg": 1,
+      "N": 2,
+      "O": 6
+    },
+    "total": 9,
+    "group": {
+      "formula": "NO3",
+      "perUnit": 2,
+      "count": 2
+    }
+  },
+  {
+    "id": "F526",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "Mg(NO3)2",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Mg": 2,
+      "N": 4,
+      "O": 12
+    },
+    "total": 18,
+    "group": {
+      "formula": "NO3",
+      "perUnit": 2,
+      "count": 4
+    }
+  },
+  {
+    "id": "F527",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "Mg(NO3)2",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Mg": 3,
+      "N": 6,
+      "O": 18
+    },
+    "total": 27,
+    "group": {
+      "formula": "NO3",
+      "perUnit": 2,
+      "count": 6
+    }
+  },
+  {
+    "id": "F528",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "Mg(OH)2",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Mg": 1,
+      "O": 2,
+      "H": 2
+    },
+    "total": 5,
+    "group": {
+      "formula": "OH",
+      "perUnit": 2,
+      "count": 2
+    }
+  },
+  {
+    "id": "F529",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "Mg(OH)2",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Mg": 2,
+      "O": 4,
+      "H": 4
+    },
+    "total": 10,
+    "group": {
+      "formula": "OH",
+      "perUnit": 2,
+      "count": 4
+    }
+  },
+  {
+    "id": "F530",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "Mg(OH)2",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Mg": 3,
+      "O": 6,
+      "H": 6
+    },
+    "total": 15,
+    "group": {
+      "formula": "OH",
+      "perUnit": 2,
+      "count": 6
+    }
+  },
+  {
+    "id": "F531",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "Mg3(PO4)2",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Mg": 3,
+      "P": 2,
+      "O": 8
+    },
+    "total": 13,
+    "group": {
+      "formula": "PO4",
+      "perUnit": 2,
+      "count": 2
+    }
+  },
+  {
+    "id": "F532",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "Mg3(PO4)2",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Mg": 6,
+      "P": 4,
+      "O": 16
+    },
+    "total": 26,
+    "group": {
+      "formula": "PO4",
+      "perUnit": 2,
+      "count": 4
+    }
+  },
+  {
+    "id": "F533",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "Mg3(PO4)2",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Mg": 9,
+      "P": 6,
+      "O": 24
+    },
+    "total": 39,
+    "group": {
+      "formula": "PO4",
+      "perUnit": 2,
+      "count": 6
+    }
+  },
+  {
+    "id": "F534",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "MgCO3",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Mg": 1,
+      "C": 1,
+      "O": 3
+    },
+    "total": 5,
+    "group": {
+      "formula": "CO3",
+      "perUnit": 1,
+      "count": 1
+    }
+  },
+  {
+    "id": "F535",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "MgCO3",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Mg": 2,
+      "C": 2,
+      "O": 6
+    },
+    "total": 10,
+    "group": {
+      "formula": "CO3",
+      "perUnit": 1,
+      "count": 2
+    }
+  },
+  {
+    "id": "F536",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "MgCO3",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Mg": 3,
+      "C": 3,
+      "O": 9
+    },
+    "total": 15,
+    "group": {
+      "formula": "CO3",
+      "perUnit": 1,
+      "count": 3
+    }
+  },
+  {
+    "id": "F537",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "Na2CO3",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Na": 2,
+      "C": 1,
+      "O": 3
+    },
+    "total": 6,
+    "group": {
+      "formula": "CO3",
+      "perUnit": 1,
+      "count": 1
+    }
+  },
+  {
+    "id": "F538",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "Na2CO3",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Na": 4,
+      "C": 2,
+      "O": 6
+    },
+    "total": 12,
+    "group": {
+      "formula": "CO3",
+      "perUnit": 1,
+      "count": 2
+    }
+  },
+  {
+    "id": "F539",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "Na2CO3",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Na": 6,
+      "C": 3,
+      "O": 9
+    },
+    "total": 18,
+    "group": {
+      "formula": "CO3",
+      "perUnit": 1,
+      "count": 3
+    }
+  },
+  {
+    "id": "F540",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "Na2SO4",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Na": 2,
+      "S": 1,
+      "O": 4
+    },
+    "total": 7,
+    "group": {
+      "formula": "SO4",
+      "perUnit": 1,
+      "count": 1
+    }
+  },
+  {
+    "id": "F541",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "Na2SO4",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Na": 4,
+      "S": 2,
+      "O": 8
+    },
+    "total": 14,
+    "group": {
+      "formula": "SO4",
+      "perUnit": 1,
+      "count": 2
+    }
+  },
+  {
+    "id": "F542",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "Na2SO4",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Na": 6,
+      "S": 3,
+      "O": 12
+    },
+    "total": 21,
+    "group": {
+      "formula": "SO4",
+      "perUnit": 1,
+      "count": 3
+    }
+  },
+  {
+    "id": "F543",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "Na3PO4",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Na": 3,
+      "P": 1,
+      "O": 4
+    },
+    "total": 8,
+    "group": {
+      "formula": "PO4",
+      "perUnit": 1,
+      "count": 1
+    }
+  },
+  {
+    "id": "F544",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "Na3PO4",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Na": 6,
+      "P": 2,
+      "O": 8
+    },
+    "total": 16,
+    "group": {
+      "formula": "PO4",
+      "perUnit": 1,
+      "count": 2
+    }
+  },
+  {
+    "id": "F545",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "Na3PO4",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Na": 9,
+      "P": 3,
+      "O": 12
+    },
+    "total": 24,
+    "group": {
+      "formula": "PO4",
+      "perUnit": 1,
+      "count": 3
+    }
+  },
+  {
+    "id": "F546",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "NaNO3",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Na": 1,
+      "N": 1,
+      "O": 3
+    },
+    "total": 5,
+    "group": {
+      "formula": "NO3",
+      "perUnit": 1,
+      "count": 1
+    }
+  },
+  {
+    "id": "F547",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "NaNO3",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Na": 2,
+      "N": 2,
+      "O": 6
+    },
+    "total": 10,
+    "group": {
+      "formula": "NO3",
+      "perUnit": 1,
+      "count": 2
+    }
+  },
+  {
+    "id": "F548",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "NaNO3",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Na": 3,
+      "N": 3,
+      "O": 9
+    },
+    "total": 15,
+    "group": {
+      "formula": "NO3",
+      "perUnit": 1,
+      "count": 3
+    }
+  },
+  {
+    "id": "F549",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "Pb(NO3)2",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Pb": 1,
+      "N": 2,
+      "O": 6
+    },
+    "total": 9,
+    "group": {
+      "formula": "NO3",
+      "perUnit": 2,
+      "count": 2
+    }
+  },
+  {
+    "id": "F550",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "Pb(NO3)2",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Pb": 2,
+      "N": 4,
+      "O": 12
+    },
+    "total": 18,
+    "group": {
+      "formula": "NO3",
+      "perUnit": 2,
+      "count": 4
+    }
+  },
+  {
+    "id": "F551",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "Pb(NO3)2",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Pb": 3,
+      "N": 6,
+      "O": 18
+    },
+    "total": 27,
+    "group": {
+      "formula": "NO3",
+      "perUnit": 2,
+      "count": 6
+    }
+  },
+  {
+    "id": "F552",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "PbSO4",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Pb": 1,
+      "S": 1,
+      "O": 4
+    },
+    "total": 6,
+    "group": {
+      "formula": "SO4",
+      "perUnit": 1,
+      "count": 1
+    }
+  },
+  {
+    "id": "F553",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "PbSO4",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Pb": 2,
+      "S": 2,
+      "O": 8
+    },
+    "total": 12,
+    "group": {
+      "formula": "SO4",
+      "perUnit": 1,
+      "count": 2
+    }
+  },
+  {
+    "id": "F554",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "PbSO4",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Pb": 3,
+      "S": 3,
+      "O": 12
+    },
+    "total": 18,
+    "group": {
+      "formula": "SO4",
+      "perUnit": 1,
+      "count": 3
+    }
+  },
+  {
+    "id": "F555",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "Zn(OH)2",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Zn": 1,
+      "O": 2,
+      "H": 2
+    },
+    "total": 5,
+    "group": {
+      "formula": "OH",
+      "perUnit": 2,
+      "count": 2
+    }
+  },
+  {
+    "id": "F556",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "Zn(OH)2",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Zn": 2,
+      "O": 4,
+      "H": 4
+    },
+    "total": 10,
+    "group": {
+      "formula": "OH",
+      "perUnit": 2,
+      "count": 4
+    }
+  },
+  {
+    "id": "F557",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "Zn(OH)2",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Zn": 3,
+      "O": 6,
+      "H": 6
+    },
+    "total": 15,
+    "group": {
+      "formula": "OH",
+      "perUnit": 2,
+      "count": 6
+    }
+  },
+  {
+    "id": "F558",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "ZnSO4",
+        "coefficient": 1
+      }
+    ],
+    "counts": {
+      "Zn": 1,
+      "S": 1,
+      "O": 4
+    },
+    "total": 6,
+    "group": {
+      "formula": "SO4",
+      "perUnit": 1,
+      "count": 1
+    }
+  },
+  {
+    "id": "F559",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "ZnSO4",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Zn": 2,
+      "S": 2,
+      "O": 8
+    },
+    "total": 12,
+    "group": {
+      "formula": "SO4",
+      "perUnit": 1,
+      "count": 2
+    }
+  },
+  {
+    "id": "F560",
+    "level": 3,
+    "skill": "Polyatomic groups",
+    "terms": [
+      {
+        "formula": "ZnSO4",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Zn": 3,
+      "S": 3,
+      "O": 12
+    },
+    "total": 18,
+    "group": {
+      "formula": "SO4",
+      "perUnit": 1,
+      "count": 3
+    }
+  },
+  {
+    "id": "F561",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "H2O",
+        "coefficient": 1
+      },
+      {
+        "formula": "CO2",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "H": 2,
+      "O": 5,
+      "C": 2
+    },
+    "total": 9
+  },
+  {
+    "id": "F562",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "H2O",
+        "coefficient": 2
+      },
+      {
+        "formula": "CO2",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "H": 4,
+      "O": 8,
+      "C": 3
+    },
+    "total": 15
+  },
+  {
+    "id": "F563",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "H2O",
+        "coefficient": 3
+      },
+      {
+        "formula": "CO2",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "H": 6,
+      "O": 7,
+      "C": 2
+    },
+    "total": 15
+  },
+  {
+    "id": "F564",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "H2O",
+        "coefficient": 2
+      },
+      {
+        "formula": "CO2",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "H": 4,
+      "O": 10,
+      "C": 4
+    },
+    "total": 18
+  },
+  {
+    "id": "F565",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "O2",
+        "coefficient": 1
+      },
+      {
+        "formula": "N2",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "O": 2,
+      "N": 4
+    },
+    "total": 6
+  },
+  {
+    "id": "F566",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "O2",
+        "coefficient": 2
+      },
+      {
+        "formula": "N2",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "O": 4,
+      "N": 6
+    },
+    "total": 10
+  },
+  {
+    "id": "F567",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "O2",
+        "coefficient": 3
+      },
+      {
+        "formula": "N2",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "O": 6,
+      "N": 4
+    },
+    "total": 10
+  },
+  {
+    "id": "F568",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "O2",
+        "coefficient": 2
+      },
+      {
+        "formula": "N2",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "O": 4,
+      "N": 8
+    },
+    "total": 12
+  },
+  {
+    "id": "F569",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "NaCl",
+        "coefficient": 1
+      },
+      {
+        "formula": "H2O",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Na": 1,
+      "Cl": 1,
+      "H": 4,
+      "O": 2
+    },
+    "total": 8
+  },
+  {
+    "id": "F570",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "NaCl",
+        "coefficient": 2
+      },
+      {
+        "formula": "H2O",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Na": 2,
+      "Cl": 2,
+      "H": 6,
+      "O": 3
+    },
+    "total": 13
+  },
+  {
+    "id": "F571",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "NaCl",
+        "coefficient": 3
+      },
+      {
+        "formula": "H2O",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Na": 3,
+      "Cl": 3,
+      "H": 4,
+      "O": 2
+    },
+    "total": 12
+  },
+  {
+    "id": "F572",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "NaCl",
+        "coefficient": 2
+      },
+      {
+        "formula": "H2O",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "Na": 2,
+      "Cl": 2,
+      "H": 8,
+      "O": 4
+    },
+    "total": 16
+  },
+  {
+    "id": "F573",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "NH3",
+        "coefficient": 1
+      },
+      {
+        "formula": "H2O",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "N": 1,
+      "H": 7,
+      "O": 2
+    },
+    "total": 10
+  },
+  {
+    "id": "F574",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "NH3",
+        "coefficient": 2
+      },
+      {
+        "formula": "H2O",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "N": 2,
+      "H": 12,
+      "O": 3
+    },
+    "total": 17
+  },
+  {
+    "id": "F575",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "NH3",
+        "coefficient": 3
+      },
+      {
+        "formula": "H2O",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "N": 3,
+      "H": 13,
+      "O": 2
+    },
+    "total": 18
+  },
+  {
+    "id": "F576",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "NH3",
+        "coefficient": 2
+      },
+      {
+        "formula": "H2O",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "N": 2,
+      "H": 14,
+      "O": 4
+    },
+    "total": 20
+  },
+  {
+    "id": "F577",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "CH4",
+        "coefficient": 1
+      },
+      {
+        "formula": "O2",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "C": 1,
+      "H": 4,
+      "O": 4
+    },
+    "total": 9
+  },
+  {
+    "id": "F578",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "CH4",
+        "coefficient": 2
+      },
+      {
+        "formula": "O2",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "C": 2,
+      "H": 8,
+      "O": 6
+    },
+    "total": 16
+  },
+  {
+    "id": "F579",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "CH4",
+        "coefficient": 3
+      },
+      {
+        "formula": "O2",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "C": 3,
+      "H": 12,
+      "O": 4
+    },
+    "total": 19
+  },
+  {
+    "id": "F580",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "CH4",
+        "coefficient": 2
+      },
+      {
+        "formula": "O2",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "C": 2,
+      "H": 8,
+      "O": 8
+    },
+    "total": 18
+  },
+  {
+    "id": "F581",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "CO2",
+        "coefficient": 1
+      },
+      {
+        "formula": "O2",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "C": 1,
+      "O": 6
+    },
+    "total": 7
+  },
+  {
+    "id": "F582",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "CO2",
+        "coefficient": 2
+      },
+      {
+        "formula": "O2",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "C": 2,
+      "O": 10
+    },
+    "total": 12
+  },
+  {
+    "id": "F583",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "CO2",
+        "coefficient": 3
+      },
+      {
+        "formula": "O2",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "C": 3,
+      "O": 10
+    },
+    "total": 13
+  },
+  {
+    "id": "F584",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "CO2",
+        "coefficient": 2
+      },
+      {
+        "formula": "O2",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "C": 2,
+      "O": 12
+    },
+    "total": 14
+  },
+  {
+    "id": "F585",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "MgO",
+        "coefficient": 1
+      },
+      {
+        "formula": "MgCl2",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Mg": 3,
+      "O": 1,
+      "Cl": 4
+    },
+    "total": 8
+  },
+  {
+    "id": "F586",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "MgO",
+        "coefficient": 2
+      },
+      {
+        "formula": "MgCl2",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Mg": 5,
+      "O": 2,
+      "Cl": 6
+    },
+    "total": 13
+  },
+  {
+    "id": "F587",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "MgO",
+        "coefficient": 3
+      },
+      {
+        "formula": "MgCl2",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Mg": 5,
+      "O": 3,
+      "Cl": 4
+    },
+    "total": 12
+  },
+  {
+    "id": "F588",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "MgO",
+        "coefficient": 2
+      },
+      {
+        "formula": "MgCl2",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "Mg": 6,
+      "O": 2,
+      "Cl": 8
+    },
+    "total": 16
+  },
+  {
+    "id": "F589",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "CaCO3",
+        "coefficient": 1
+      },
+      {
+        "formula": "CO2",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Ca": 1,
+      "C": 3,
+      "O": 7
+    },
+    "total": 11
+  },
+  {
+    "id": "F590",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "CaCO3",
+        "coefficient": 2
+      },
+      {
+        "formula": "CO2",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Ca": 2,
+      "C": 5,
+      "O": 12
+    },
+    "total": 19
+  },
+  {
+    "id": "F591",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "CaCO3",
+        "coefficient": 3
+      },
+      {
+        "formula": "CO2",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Ca": 3,
+      "C": 5,
+      "O": 13
+    },
+    "total": 21
+  },
+  {
+    "id": "F592",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "CaCO3",
+        "coefficient": 2
+      },
+      {
+        "formula": "CO2",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "Ca": 2,
+      "C": 6,
+      "O": 14
+    },
+    "total": 22
+  },
+  {
+    "id": "F593",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "Na2CO3",
+        "coefficient": 1
+      },
+      {
+        "formula": "NaCl",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Na": 4,
+      "C": 1,
+      "O": 3,
+      "Cl": 2
+    },
+    "total": 10
+  },
+  {
+    "id": "F594",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "Na2CO3",
+        "coefficient": 2
+      },
+      {
+        "formula": "NaCl",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Na": 7,
+      "C": 2,
+      "O": 6,
+      "Cl": 3
+    },
+    "total": 18
+  },
+  {
+    "id": "F595",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "Na2CO3",
+        "coefficient": 3
+      },
+      {
+        "formula": "NaCl",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Na": 8,
+      "C": 3,
+      "O": 9,
+      "Cl": 2
+    },
+    "total": 22
+  },
+  {
+    "id": "F596",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "Na2CO3",
+        "coefficient": 2
+      },
+      {
+        "formula": "NaCl",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "Na": 8,
+      "C": 2,
+      "O": 6,
+      "Cl": 4
+    },
+    "total": 20
+  },
+  {
+    "id": "F597",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "Al2O3",
+        "coefficient": 1
+      },
+      {
+        "formula": "Fe2O3",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Al": 2,
+      "O": 9,
+      "Fe": 4
+    },
+    "total": 15
+  },
+  {
+    "id": "F598",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "Al2O3",
+        "coefficient": 2
+      },
+      {
+        "formula": "Fe2O3",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Al": 4,
+      "O": 15,
+      "Fe": 6
+    },
+    "total": 25
+  },
+  {
+    "id": "F599",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "Al2O3",
+        "coefficient": 3
+      },
+      {
+        "formula": "Fe2O3",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Al": 6,
+      "O": 15,
+      "Fe": 4
+    },
+    "total": 25
+  },
+  {
+    "id": "F600",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "Al2O3",
+        "coefficient": 2
+      },
+      {
+        "formula": "Fe2O3",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "Al": 4,
+      "O": 18,
+      "Fe": 8
+    },
+    "total": 30
+  },
+  {
+    "id": "F601",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "Ca(OH)2",
+        "coefficient": 1
+      },
+      {
+        "formula": "H2O",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Ca": 1,
+      "O": 4,
+      "H": 6
+    },
+    "total": 11
+  },
+  {
+    "id": "F602",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "Ca(OH)2",
+        "coefficient": 2
+      },
+      {
+        "formula": "H2O",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Ca": 2,
+      "O": 7,
+      "H": 10
+    },
+    "total": 19
+  },
+  {
+    "id": "F603",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "Ca(OH)2",
+        "coefficient": 3
+      },
+      {
+        "formula": "H2O",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Ca": 3,
+      "O": 8,
+      "H": 10
+    },
+    "total": 21
+  },
+  {
+    "id": "F604",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "Ca(OH)2",
+        "coefficient": 2
+      },
+      {
+        "formula": "H2O",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "Ca": 2,
+      "O": 8,
+      "H": 12
+    },
+    "total": 22
+  },
+  {
+    "id": "F605",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "Ca3(PO4)2",
+        "coefficient": 1
+      },
+      {
+        "formula": "CaCO3",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Ca": 5,
+      "P": 2,
+      "O": 14,
+      "C": 2
+    },
+    "total": 23
+  },
+  {
+    "id": "F606",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "Ca3(PO4)2",
+        "coefficient": 2
+      },
+      {
+        "formula": "CaCO3",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Ca": 9,
+      "P": 4,
+      "O": 25,
+      "C": 3
+    },
+    "total": 41
+  },
+  {
+    "id": "F607",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "Ca3(PO4)2",
+        "coefficient": 3
+      },
+      {
+        "formula": "CaCO3",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Ca": 11,
+      "P": 6,
+      "O": 30,
+      "C": 2
+    },
+    "total": 49
+  },
+  {
+    "id": "F608",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "Ca3(PO4)2",
+        "coefficient": 2
+      },
+      {
+        "formula": "CaCO3",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "Ca": 10,
+      "P": 4,
+      "O": 28,
+      "C": 4
+    },
+    "total": 46
+  },
+  {
+    "id": "F609",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "Al2(SO4)3",
+        "coefficient": 1
+      },
+      {
+        "formula": "BaSO4",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Al": 2,
+      "S": 5,
+      "O": 20,
+      "Ba": 2
+    },
+    "total": 29
+  },
+  {
+    "id": "F610",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "Al2(SO4)3",
+        "coefficient": 2
+      },
+      {
+        "formula": "BaSO4",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Al": 4,
+      "S": 9,
+      "O": 36,
+      "Ba": 3
+    },
+    "total": 52
+  },
+  {
+    "id": "F611",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "Al2(SO4)3",
+        "coefficient": 3
+      },
+      {
+        "formula": "BaSO4",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Al": 6,
+      "S": 11,
+      "O": 44,
+      "Ba": 2
+    },
+    "total": 63
+  },
+  {
+    "id": "F612",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "Al2(SO4)3",
+        "coefficient": 2
+      },
+      {
+        "formula": "BaSO4",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "Al": 4,
+      "S": 10,
+      "O": 40,
+      "Ba": 4
+    },
+    "total": 58
+  },
+  {
+    "id": "F613",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "Fe(NO3)3",
+        "coefficient": 1
+      },
+      {
+        "formula": "NaNO3",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Fe": 1,
+      "N": 5,
+      "O": 15,
+      "Na": 2
+    },
+    "total": 23
+  },
+  {
+    "id": "F614",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "Fe(NO3)3",
+        "coefficient": 2
+      },
+      {
+        "formula": "NaNO3",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Fe": 2,
+      "N": 9,
+      "O": 27,
+      "Na": 3
+    },
+    "total": 41
+  },
+  {
+    "id": "F615",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "Fe(NO3)3",
+        "coefficient": 3
+      },
+      {
+        "formula": "NaNO3",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Fe": 3,
+      "N": 11,
+      "O": 33,
+      "Na": 2
+    },
+    "total": 49
+  },
+  {
+    "id": "F616",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "Fe(NO3)3",
+        "coefficient": 2
+      },
+      {
+        "formula": "NaNO3",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "Fe": 2,
+      "N": 10,
+      "O": 30,
+      "Na": 4
+    },
+    "total": 46
+  },
+  {
+    "id": "F617",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "Mg(OH)2",
+        "coefficient": 1
+      },
+      {
+        "formula": "MgO",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Mg": 3,
+      "O": 4,
+      "H": 2
+    },
+    "total": 9
+  },
+  {
+    "id": "F618",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "Mg(OH)2",
+        "coefficient": 2
+      },
+      {
+        "formula": "MgO",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Mg": 5,
+      "O": 7,
+      "H": 4
+    },
+    "total": 16
+  },
+  {
+    "id": "F619",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "Mg(OH)2",
+        "coefficient": 3
+      },
+      {
+        "formula": "MgO",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Mg": 5,
+      "O": 8,
+      "H": 6
+    },
+    "total": 19
+  },
+  {
+    "id": "F620",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "Mg(OH)2",
+        "coefficient": 2
+      },
+      {
+        "formula": "MgO",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "Mg": 6,
+      "O": 8,
+      "H": 4
+    },
+    "total": 18
+  },
+  {
+    "id": "F621",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "C6H12O6",
+        "coefficient": 1
+      },
+      {
+        "formula": "H2O",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "C": 6,
+      "H": 16,
+      "O": 8
+    },
+    "total": 30
+  },
+  {
+    "id": "F622",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "C6H12O6",
+        "coefficient": 2
+      },
+      {
+        "formula": "H2O",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "C": 12,
+      "H": 30,
+      "O": 15
+    },
+    "total": 57
+  },
+  {
+    "id": "F623",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "C6H12O6",
+        "coefficient": 3
+      },
+      {
+        "formula": "H2O",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "C": 18,
+      "H": 40,
+      "O": 20
+    },
+    "total": 78
+  },
+  {
+    "id": "F624",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "C6H12O6",
+        "coefficient": 2
+      },
+      {
+        "formula": "H2O",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "C": 12,
+      "H": 32,
+      "O": 16
+    },
+    "total": 60
+  },
+  {
+    "id": "F625",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "K2Cr2O7",
+        "coefficient": 1
+      },
+      {
+        "formula": "K2SO4",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "K": 6,
+      "Cr": 2,
+      "O": 15,
+      "S": 2
+    },
+    "total": 25
+  },
+  {
+    "id": "F626",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "K2Cr2O7",
+        "coefficient": 2
+      },
+      {
+        "formula": "K2SO4",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "K": 10,
+      "Cr": 4,
+      "O": 26,
+      "S": 3
+    },
+    "total": 43
+  },
+  {
+    "id": "F627",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "K2Cr2O7",
+        "coefficient": 3
+      },
+      {
+        "formula": "K2SO4",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "K": 10,
+      "Cr": 6,
+      "O": 29,
+      "S": 2
+    },
+    "total": 47
+  },
+  {
+    "id": "F628",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "K2Cr2O7",
+        "coefficient": 2
+      },
+      {
+        "formula": "K2SO4",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "K": 12,
+      "Cr": 4,
+      "O": 30,
+      "S": 4
+    },
+    "total": 50
+  },
+  {
+    "id": "F629",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "NH4Cl",
+        "coefficient": 1
+      },
+      {
+        "formula": "(NH4)2SO4",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "N": 5,
+      "H": 20,
+      "Cl": 1,
+      "S": 2,
+      "O": 8
+    },
+    "total": 36
+  },
+  {
+    "id": "F630",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "NH4Cl",
+        "coefficient": 2
+      },
+      {
+        "formula": "(NH4)2SO4",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "N": 8,
+      "H": 32,
+      "Cl": 2,
+      "S": 3,
+      "O": 12
+    },
+    "total": 57
+  },
+  {
+    "id": "F631",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "NH4Cl",
+        "coefficient": 3
+      },
+      {
+        "formula": "(NH4)2SO4",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "N": 7,
+      "H": 28,
+      "Cl": 3,
+      "S": 2,
+      "O": 8
+    },
+    "total": 48
+  },
+  {
+    "id": "F632",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "NH4Cl",
+        "coefficient": 2
+      },
+      {
+        "formula": "(NH4)2SO4",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "N": 10,
+      "H": 40,
+      "Cl": 2,
+      "S": 4,
+      "O": 16
+    },
+    "total": 72
+  },
+  {
+    "id": "F633",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "CuSO4",
+        "coefficient": 1
+      },
+      {
+        "formula": "CuO",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Cu": 3,
+      "S": 1,
+      "O": 6
+    },
+    "total": 10
+  },
+  {
+    "id": "F634",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "CuSO4",
+        "coefficient": 2
+      },
+      {
+        "formula": "CuO",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Cu": 5,
+      "S": 2,
+      "O": 11
+    },
+    "total": 18
+  },
+  {
+    "id": "F635",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "CuSO4",
+        "coefficient": 3
+      },
+      {
+        "formula": "CuO",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Cu": 5,
+      "S": 3,
+      "O": 14
+    },
+    "total": 22
+  },
+  {
+    "id": "F636",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "CuSO4",
+        "coefficient": 2
+      },
+      {
+        "formula": "CuO",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "Cu": 6,
+      "S": 2,
+      "O": 12
+    },
+    "total": 20
+  },
+  {
+    "id": "F637",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "Al(OH)3",
+        "coefficient": 1
+      },
+      {
+        "formula": "Al2O3",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Al": 5,
+      "O": 9,
+      "H": 3
+    },
+    "total": 17
+  },
+  {
+    "id": "F638",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "Al(OH)3",
+        "coefficient": 2
+      },
+      {
+        "formula": "Al2O3",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Al": 8,
+      "O": 15,
+      "H": 6
+    },
+    "total": 29
+  },
+  {
+    "id": "F639",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "Al(OH)3",
+        "coefficient": 3
+      },
+      {
+        "formula": "Al2O3",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Al": 7,
+      "O": 15,
+      "H": 9
+    },
+    "total": 31
+  },
+  {
+    "id": "F640",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "Al(OH)3",
+        "coefficient": 2
+      },
+      {
+        "formula": "Al2O3",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "Al": 10,
+      "O": 18,
+      "H": 6
+    },
+    "total": 34
+  },
+  {
+    "id": "F641",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "NaHCO3",
+        "coefficient": 1
+      },
+      {
+        "formula": "Na2CO3",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Na": 5,
+      "H": 1,
+      "C": 3,
+      "O": 9
+    },
+    "total": 18
+  },
+  {
+    "id": "F642",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "NaHCO3",
+        "coefficient": 2
+      },
+      {
+        "formula": "Na2CO3",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Na": 8,
+      "H": 2,
+      "C": 5,
+      "O": 15
+    },
+    "total": 30
+  },
+  {
+    "id": "F643",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "NaHCO3",
+        "coefficient": 3
+      },
+      {
+        "formula": "Na2CO3",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Na": 7,
+      "H": 3,
+      "C": 5,
+      "O": 15
+    },
+    "total": 30
+  },
+  {
+    "id": "F644",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "NaHCO3",
+        "coefficient": 2
+      },
+      {
+        "formula": "Na2CO3",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "Na": 10,
+      "H": 2,
+      "C": 6,
+      "O": 18
+    },
+    "total": 36
+  },
+  {
+    "id": "F645",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "KNO3",
+        "coefficient": 1
+      },
+      {
+        "formula": "KCl",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "K": 3,
+      "N": 1,
+      "O": 3,
+      "Cl": 2
+    },
+    "total": 9
+  },
+  {
+    "id": "F646",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "KNO3",
+        "coefficient": 2
+      },
+      {
+        "formula": "KCl",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "K": 5,
+      "N": 2,
+      "O": 6,
+      "Cl": 3
+    },
+    "total": 16
+  },
+  {
+    "id": "F647",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "KNO3",
+        "coefficient": 3
+      },
+      {
+        "formula": "KCl",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "K": 5,
+      "N": 3,
+      "O": 9,
+      "Cl": 2
+    },
+    "total": 19
+  },
+  {
+    "id": "F648",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "KNO3",
+        "coefficient": 2
+      },
+      {
+        "formula": "KCl",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "K": 6,
+      "N": 2,
+      "O": 6,
+      "Cl": 4
+    },
+    "total": 18
+  },
+  {
+    "id": "F649",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "C12H22O11",
+        "coefficient": 1
+      },
+      {
+        "formula": "C6H12O6",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "C": 24,
+      "H": 46,
+      "O": 23
+    },
+    "total": 93
+  },
+  {
+    "id": "F650",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "C12H22O11",
+        "coefficient": 2
+      },
+      {
+        "formula": "C6H12O6",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "C": 42,
+      "H": 80,
+      "O": 40
+    },
+    "total": 162
+  },
+  {
+    "id": "F651",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "C12H22O11",
+        "coefficient": 3
+      },
+      {
+        "formula": "C6H12O6",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "C": 48,
+      "H": 90,
+      "O": 45
+    },
+    "total": 183
+  },
+  {
+    "id": "F652",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "C12H22O11",
+        "coefficient": 2
+      },
+      {
+        "formula": "C6H12O6",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "C": 48,
+      "H": 92,
+      "O": 46
+    },
+    "total": 186
+  },
+  {
+    "id": "F653",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "Fe3O4",
+        "coefficient": 1
+      },
+      {
+        "formula": "Fe2O3",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Fe": 7,
+      "O": 10
+    },
+    "total": 17
+  },
+  {
+    "id": "F654",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "Fe3O4",
+        "coefficient": 2
+      },
+      {
+        "formula": "Fe2O3",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Fe": 12,
+      "O": 17
+    },
+    "total": 29
+  },
+  {
+    "id": "F655",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "Fe3O4",
+        "coefficient": 3
+      },
+      {
+        "formula": "Fe2O3",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Fe": 13,
+      "O": 18
+    },
+    "total": 31
+  },
+  {
+    "id": "F656",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "Fe3O4",
+        "coefficient": 2
+      },
+      {
+        "formula": "Fe2O3",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "Fe": 14,
+      "O": 20
+    },
+    "total": 34
+  },
+  {
+    "id": "F657",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "Mg3(PO4)2",
+        "coefficient": 1
+      },
+      {
+        "formula": "Ca3(PO4)2",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Mg": 3,
+      "P": 6,
+      "O": 24,
+      "Ca": 6
+    },
+    "total": 39
+  },
+  {
+    "id": "F658",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "Mg3(PO4)2",
+        "coefficient": 2
+      },
+      {
+        "formula": "Ca3(PO4)2",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Mg": 6,
+      "P": 10,
+      "O": 40,
+      "Ca": 9
+    },
+    "total": 65
+  },
+  {
+    "id": "F659",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "Mg3(PO4)2",
+        "coefficient": 3
+      },
+      {
+        "formula": "Ca3(PO4)2",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Mg": 9,
+      "P": 10,
+      "O": 40,
+      "Ca": 6
+    },
+    "total": 65
+  },
+  {
+    "id": "F660",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "Mg3(PO4)2",
+        "coefficient": 2
+      },
+      {
+        "formula": "Ca3(PO4)2",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "Mg": 6,
+      "P": 12,
+      "O": 48,
+      "Ca": 12
+    },
+    "total": 78
+  },
+  {
+    "id": "F661",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "Ba(NO3)2",
+        "coefficient": 1
+      },
+      {
+        "formula": "Al(NO3)3",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Ba": 1,
+      "N": 8,
+      "O": 24,
+      "Al": 2
+    },
+    "total": 35
+  },
+  {
+    "id": "F662",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "Ba(NO3)2",
+        "coefficient": 2
+      },
+      {
+        "formula": "Al(NO3)3",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Ba": 2,
+      "N": 13,
+      "O": 39,
+      "Al": 3
+    },
+    "total": 57
+  },
+  {
+    "id": "F663",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "Ba(NO3)2",
+        "coefficient": 3
+      },
+      {
+        "formula": "Al(NO3)3",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Ba": 3,
+      "N": 12,
+      "O": 36,
+      "Al": 2
+    },
+    "total": 53
+  },
+  {
+    "id": "F664",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "Ba(NO3)2",
+        "coefficient": 2
+      },
+      {
+        "formula": "Al(NO3)3",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "Ba": 2,
+      "N": 16,
+      "O": 48,
+      "Al": 4
+    },
+    "total": 70
+  },
+  {
+    "id": "F665",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "H2SO4",
+        "coefficient": 1
+      },
+      {
+        "formula": "H2O",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "H": 6,
+      "S": 1,
+      "O": 6
+    },
+    "total": 13
+  },
+  {
+    "id": "F666",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "H2SO4",
+        "coefficient": 2
+      },
+      {
+        "formula": "H2O",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "H": 10,
+      "S": 2,
+      "O": 11
+    },
+    "total": 23
+  },
+  {
+    "id": "F667",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "H2SO4",
+        "coefficient": 3
+      },
+      {
+        "formula": "H2O",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "H": 10,
+      "S": 3,
+      "O": 14
+    },
+    "total": 27
+  },
+  {
+    "id": "F668",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "H2SO4",
+        "coefficient": 2
+      },
+      {
+        "formula": "H2O",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "H": 12,
+      "S": 2,
+      "O": 12
+    },
+    "total": 26
+  },
+  {
+    "id": "F669",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "P4O10",
+        "coefficient": 1
+      },
+      {
+        "formula": "H2O",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "P": 4,
+      "O": 12,
+      "H": 4
+    },
+    "total": 20
+  },
+  {
+    "id": "F670",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "P4O10",
+        "coefficient": 2
+      },
+      {
+        "formula": "H2O",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "P": 8,
+      "O": 23,
+      "H": 6
+    },
+    "total": 37
+  },
+  {
+    "id": "F671",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "P4O10",
+        "coefficient": 3
+      },
+      {
+        "formula": "H2O",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "P": 12,
+      "O": 32,
+      "H": 4
+    },
+    "total": 48
+  },
+  {
+    "id": "F672",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "P4O10",
+        "coefficient": 2
+      },
+      {
+        "formula": "H2O",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "P": 8,
+      "O": 24,
+      "H": 8
+    },
+    "total": 40
+  },
+  {
+    "id": "F673",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "C2H5OH",
+        "coefficient": 1
+      },
+      {
+        "formula": "CO2",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "C": 4,
+      "H": 6,
+      "O": 5
+    },
+    "total": 15
+  },
+  {
+    "id": "F674",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "C2H5OH",
+        "coefficient": 2
+      },
+      {
+        "formula": "CO2",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "C": 7,
+      "H": 12,
+      "O": 8
+    },
+    "total": 27
+  },
+  {
+    "id": "F675",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "C2H5OH",
+        "coefficient": 3
+      },
+      {
+        "formula": "CO2",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "C": 8,
+      "H": 18,
+      "O": 7
+    },
+    "total": 33
+  },
+  {
+    "id": "F676",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "C2H5OH",
+        "coefficient": 2
+      },
+      {
+        "formula": "CO2",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "C": 8,
+      "H": 12,
+      "O": 10
+    },
+    "total": 30
+  },
+  {
+    "id": "F677",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "Zn(OH)2",
+        "coefficient": 1
+      },
+      {
+        "formula": "ZnSO4",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Zn": 3,
+      "O": 10,
+      "H": 2,
+      "S": 2
+    },
+    "total": 17
+  },
+  {
+    "id": "F678",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "Zn(OH)2",
+        "coefficient": 2
+      },
+      {
+        "formula": "ZnSO4",
+        "coefficient": 3
+      }
+    ],
+    "counts": {
+      "Zn": 5,
+      "O": 16,
+      "H": 4,
+      "S": 3
+    },
+    "total": 28
+  },
+  {
+    "id": "F679",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "Zn(OH)2",
+        "coefficient": 3
+      },
+      {
+        "formula": "ZnSO4",
+        "coefficient": 2
+      }
+    ],
+    "counts": {
+      "Zn": 5,
+      "O": 14,
+      "H": 6,
+      "S": 2
+    },
+    "total": 27
+  },
+  {
+    "id": "F680",
+    "level": 4,
+    "skill": "Combined formulas",
+    "terms": [
+      {
+        "formula": "Zn(OH)2",
+        "coefficient": 2
+      },
+      {
+        "formula": "ZnSO4",
+        "coefficient": 4
+      }
+    ],
+    "counts": {
+      "Zn": 6,
+      "O": 20,
+      "H": 4,
+      "S": 4
+    },
+    "total": 34
+  }
+]

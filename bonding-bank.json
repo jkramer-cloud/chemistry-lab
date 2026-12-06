@@ -1,0 +1,4191 @@
+[
+  {
+    "id": "BO001",
+    "skill": "Valence electrons",
+    "level": 1,
+    "kind": "dots",
+    "prompt": "Build the Lewis symbol for neutral H.",
+    "answer": {
+      "dots": 1
+    },
+    "hint": "Use the main-group column; helium has two. Place one dot on each side before pairing; helium is shown as one pair.",
+    "explanation": "H has 1 valence electrons.",
+    "symbol": "H"
+  },
+  {
+    "id": "BO002",
+    "skill": "Valence electrons",
+    "level": 1,
+    "kind": "dots",
+    "prompt": "Build the Lewis symbol for neutral He.",
+    "answer": {
+      "dots": 2
+    },
+    "hint": "Use the main-group column; helium has two. Place one dot on each side before pairing; helium is shown as one pair.",
+    "explanation": "He has 2 valence electron.",
+    "symbol": "He"
+  },
+  {
+    "id": "BO003",
+    "skill": "Valence electrons",
+    "level": 1,
+    "kind": "dots",
+    "prompt": "Build the Lewis symbol for neutral Li.",
+    "answer": {
+      "dots": 1
+    },
+    "hint": "Use the main-group column; helium has two. Place one dot on each side before pairing; helium is shown as one pair.",
+    "explanation": "Li has 1 valence electrons.",
+    "symbol": "Li"
+  },
+  {
+    "id": "BO004",
+    "skill": "Valence electrons",
+    "level": 1,
+    "kind": "dots",
+    "prompt": "Build the Lewis symbol for neutral Be.",
+    "answer": {
+      "dots": 2
+    },
+    "hint": "Use the main-group column; helium has two. Place one dot on each side before pairing; helium is shown as one pair.",
+    "explanation": "Be has 2 valence electron.",
+    "symbol": "Be"
+  },
+  {
+    "id": "BO005",
+    "skill": "Valence electrons",
+    "level": 1,
+    "kind": "dots",
+    "prompt": "Build the Lewis symbol for neutral B.",
+    "answer": {
+      "dots": 3
+    },
+    "hint": "Use the main-group column; helium has two. Place one dot on each side before pairing; helium is shown as one pair.",
+    "explanation": "B has 3 valence electron.",
+    "symbol": "B"
+  },
+  {
+    "id": "BO006",
+    "skill": "Valence electrons",
+    "level": 1,
+    "kind": "dots",
+    "prompt": "Build the Lewis symbol for neutral C.",
+    "answer": {
+      "dots": 4
+    },
+    "hint": "Use the main-group column; helium has two. Place one dot on each side before pairing; helium is shown as one pair.",
+    "explanation": "C has 4 valence electron.",
+    "symbol": "C"
+  },
+  {
+    "id": "BO007",
+    "skill": "Valence electrons",
+    "level": 1,
+    "kind": "dots",
+    "prompt": "Build the Lewis symbol for neutral N.",
+    "answer": {
+      "dots": 5
+    },
+    "hint": "Use the main-group column; helium has two. Place one dot on each side before pairing; helium is shown as one pair.",
+    "explanation": "N has 5 valence electron.",
+    "symbol": "N"
+  },
+  {
+    "id": "BO008",
+    "skill": "Valence electrons",
+    "level": 1,
+    "kind": "dots",
+    "prompt": "Build the Lewis symbol for neutral O.",
+    "answer": {
+      "dots": 6
+    },
+    "hint": "Use the main-group column; helium has two. Place one dot on each side before pairing; helium is shown as one pair.",
+    "explanation": "O has 6 valence electron.",
+    "symbol": "O"
+  },
+  {
+    "id": "BO009",
+    "skill": "Valence electrons",
+    "level": 1,
+    "kind": "dots",
+    "prompt": "Build the Lewis symbol for neutral F.",
+    "answer": {
+      "dots": 7
+    },
+    "hint": "Use the main-group column; helium has two. Place one dot on each side before pairing; helium is shown as one pair.",
+    "explanation": "F has 7 valence electron.",
+    "symbol": "F"
+  },
+  {
+    "id": "BO010",
+    "skill": "Valence electrons",
+    "level": 1,
+    "kind": "dots",
+    "prompt": "Build the Lewis symbol for neutral Ne.",
+    "answer": {
+      "dots": 8
+    },
+    "hint": "Use the main-group column; helium has two. Place one dot on each side before pairing; helium is shown as one pair.",
+    "explanation": "Ne has 8 valence electron.",
+    "symbol": "Ne"
+  },
+  {
+    "id": "BO011",
+    "skill": "Valence electrons",
+    "level": 1,
+    "kind": "dots",
+    "prompt": "Build the Lewis symbol for neutral Na.",
+    "answer": {
+      "dots": 1
+    },
+    "hint": "Use the main-group column; helium has two. Place one dot on each side before pairing; helium is shown as one pair.",
+    "explanation": "Na has 1 valence electrons.",
+    "symbol": "Na"
+  },
+  {
+    "id": "BO012",
+    "skill": "Valence electrons",
+    "level": 1,
+    "kind": "dots",
+    "prompt": "Build the Lewis symbol for neutral Mg.",
+    "answer": {
+      "dots": 2
+    },
+    "hint": "Use the main-group column; helium has two. Place one dot on each side before pairing; helium is shown as one pair.",
+    "explanation": "Mg has 2 valence electron.",
+    "symbol": "Mg"
+  },
+  {
+    "id": "BO013",
+    "skill": "Valence electrons",
+    "level": 1,
+    "kind": "dots",
+    "prompt": "Build the Lewis symbol for neutral Al.",
+    "answer": {
+      "dots": 3
+    },
+    "hint": "Use the main-group column; helium has two. Place one dot on each side before pairing; helium is shown as one pair.",
+    "explanation": "Al has 3 valence electron.",
+    "symbol": "Al"
+  },
+  {
+    "id": "BO014",
+    "skill": "Valence electrons",
+    "level": 1,
+    "kind": "dots",
+    "prompt": "Build the Lewis symbol for neutral Si.",
+    "answer": {
+      "dots": 4
+    },
+    "hint": "Use the main-group column; helium has two. Place one dot on each side before pairing; helium is shown as one pair.",
+    "explanation": "Si has 4 valence electron.",
+    "symbol": "Si"
+  },
+  {
+    "id": "BO015",
+    "skill": "Valence electrons",
+    "level": 1,
+    "kind": "dots",
+    "prompt": "Build the Lewis symbol for neutral P.",
+    "answer": {
+      "dots": 5
+    },
+    "hint": "Use the main-group column; helium has two. Place one dot on each side before pairing; helium is shown as one pair.",
+    "explanation": "P has 5 valence electron.",
+    "symbol": "P"
+  },
+  {
+    "id": "BO016",
+    "skill": "Valence electrons",
+    "level": 1,
+    "kind": "dots",
+    "prompt": "Build the Lewis symbol for neutral S.",
+    "answer": {
+      "dots": 6
+    },
+    "hint": "Use the main-group column; helium has two. Place one dot on each side before pairing; helium is shown as one pair.",
+    "explanation": "S has 6 valence electron.",
+    "symbol": "S"
+  },
+  {
+    "id": "BO017",
+    "skill": "Valence electrons",
+    "level": 1,
+    "kind": "dots",
+    "prompt": "Build the Lewis symbol for neutral Cl.",
+    "answer": {
+      "dots": 7
+    },
+    "hint": "Use the main-group column; helium has two. Place one dot on each side before pairing; helium is shown as one pair.",
+    "explanation": "Cl has 7 valence electron.",
+    "symbol": "Cl"
+  },
+  {
+    "id": "BO018",
+    "skill": "Valence electrons",
+    "level": 1,
+    "kind": "dots",
+    "prompt": "Build the Lewis symbol for neutral Ar.",
+    "answer": {
+      "dots": 8
+    },
+    "hint": "Use the main-group column; helium has two. Place one dot on each side before pairing; helium is shown as one pair.",
+    "explanation": "Ar has 8 valence electron.",
+    "symbol": "Ar"
+  },
+  {
+    "id": "BO019",
+    "skill": "Valence electrons",
+    "level": 1,
+    "kind": "dots",
+    "prompt": "Build the Lewis symbol for neutral K.",
+    "answer": {
+      "dots": 1
+    },
+    "hint": "Use the main-group column; helium has two. Place one dot on each side before pairing; helium is shown as one pair.",
+    "explanation": "K has 1 valence electrons.",
+    "symbol": "K"
+  },
+  {
+    "id": "BO020",
+    "skill": "Valence electrons",
+    "level": 1,
+    "kind": "dots",
+    "prompt": "Build the Lewis symbol for neutral Ca.",
+    "answer": {
+      "dots": 2
+    },
+    "hint": "Use the main-group column; helium has two. Place one dot on each side before pairing; helium is shown as one pair.",
+    "explanation": "Ca has 2 valence electron.",
+    "symbol": "Ca"
+  },
+  {
+    "id": "BO021",
+    "skill": "Valence electrons",
+    "level": 2,
+    "kind": "dots",
+    "prompt": "Build the Lewis symbol for neutral Br.",
+    "answer": {
+      "dots": 7
+    },
+    "hint": "Use the main-group column; helium has two. Place one dot on each side before pairing; helium is shown as one pair.",
+    "explanation": "Br has 7 valence electron.",
+    "symbol": "Br"
+  },
+  {
+    "id": "BO022",
+    "skill": "Valence electrons",
+    "level": 2,
+    "kind": "dots",
+    "prompt": "Build the Lewis symbol for neutral I.",
+    "answer": {
+      "dots": 7
+    },
+    "hint": "Use the main-group column; helium has two. Place one dot on each side before pairing; helium is shown as one pair.",
+    "explanation": "I has 7 valence electron.",
+    "symbol": "I"
+  },
+  {
+    "id": "BO023",
+    "skill": "Valence electrons",
+    "level": 2,
+    "kind": "dots",
+    "prompt": "Build the Lewis symbol for neutral Se.",
+    "answer": {
+      "dots": 6
+    },
+    "hint": "Use the main-group column; helium has two. Place one dot on each side before pairing; helium is shown as one pair.",
+    "explanation": "Se has 6 valence electron.",
+    "symbol": "Se"
+  },
+  {
+    "id": "BO024",
+    "skill": "Valence electrons",
+    "level": 2,
+    "kind": "dots",
+    "prompt": "Build the Lewis symbol for neutral Kr.",
+    "answer": {
+      "dots": 8
+    },
+    "hint": "Use the main-group column; helium has two. Place one dot on each side before pairing; helium is shown as one pair.",
+    "explanation": "Kr has 8 valence electron.",
+    "symbol": "Kr"
+  },
+  {
+    "id": "BO025",
+    "skill": "Valence electrons",
+    "level": 2,
+    "kind": "dots",
+    "prompt": "Build the Lewis symbol for neutral Rb.",
+    "answer": {
+      "dots": 1
+    },
+    "hint": "Use the main-group column; helium has two. Place one dot on each side before pairing; helium is shown as one pair.",
+    "explanation": "Rb has 1 valence electrons.",
+    "symbol": "Rb"
+  },
+  {
+    "id": "BO026",
+    "skill": "Valence electrons",
+    "level": 2,
+    "kind": "dots",
+    "prompt": "Build the Lewis symbol for neutral Sr.",
+    "answer": {
+      "dots": 2
+    },
+    "hint": "Use the main-group column; helium has two. Place one dot on each side before pairing; helium is shown as one pair.",
+    "explanation": "Sr has 2 valence electron.",
+    "symbol": "Sr"
+  },
+  {
+    "id": "BO027",
+    "skill": "Valence electrons",
+    "level": 2,
+    "kind": "dots",
+    "prompt": "Build the Lewis symbol for neutral Cs.",
+    "answer": {
+      "dots": 1
+    },
+    "hint": "Use the main-group column; helium has two. Place one dot on each side before pairing; helium is shown as one pair.",
+    "explanation": "Cs has 1 valence electrons.",
+    "symbol": "Cs"
+  },
+  {
+    "id": "BO028",
+    "skill": "Valence electrons",
+    "level": 2,
+    "kind": "dots",
+    "prompt": "Build the Lewis symbol for neutral Ba.",
+    "answer": {
+      "dots": 2
+    },
+    "hint": "Use the main-group column; helium has two. Place one dot on each side before pairing; helium is shown as one pair.",
+    "explanation": "Ba has 2 valence electron.",
+    "symbol": "Ba"
+  },
+  {
+    "id": "BO029",
+    "skill": "Valence electrons",
+    "level": 2,
+    "kind": "dots",
+    "prompt": "Build the Lewis symbol for neutral Xe.",
+    "answer": {
+      "dots": 8
+    },
+    "hint": "Use the main-group column; helium has two. Place one dot on each side before pairing; helium is shown as one pair.",
+    "explanation": "Xe has 8 valence electron.",
+    "symbol": "Xe"
+  },
+  {
+    "id": "BO030",
+    "skill": "Ionic ratios",
+    "level": 1,
+    "kind": "ratio",
+    "prompt": "Build the smallest neutral formula unit from Li (+1) and F (-1).",
+    "answer": {
+      "cation": 1,
+      "anion": 1
+    },
+    "hint": "Total positive and negative charge must cancel. Reduce the ratio to the smallest integers.",
+    "explanation": "LiF: 1 × (+1) + 1 × (-1) = 0.",
+    "cation": "Li",
+    "anion": "F",
+    "positive": 1,
+    "negative": -1,
+    "formula": "LiF"
+  },
+  {
+    "id": "BO031",
+    "skill": "Electron transfer",
+    "level": 1,
+    "kind": "transfer",
+    "prompt": "In the idealized ionic model for LiF, show the total electrons lost and gained per formula unit.",
+    "answer": {
+      "lost": 1,
+      "gained": 1
+    },
+    "hint": "Multiply each ion charge magnitude by its count in the formula unit.",
+    "explanation": "1 Li atoms lose 1 electrons in total; 1 F atoms gain 1. This is electron bookkeeping, not a reaction pathway.",
+    "cation": "Li",
+    "anion": "F",
+    "positive": 1,
+    "negative": -1,
+    "formula": "LiF",
+    "counts": [
+      1,
+      1
+    ]
+  },
+  {
+    "id": "BO032",
+    "skill": "Ionic ratios",
+    "level": 1,
+    "kind": "ratio",
+    "prompt": "Build the smallest neutral formula unit from Li (+1) and Cl (-1).",
+    "answer": {
+      "cation": 1,
+      "anion": 1
+    },
+    "hint": "Total positive and negative charge must cancel. Reduce the ratio to the smallest integers.",
+    "explanation": "LiCl: 1 × (+1) + 1 × (-1) = 0.",
+    "cation": "Li",
+    "anion": "Cl",
+    "positive": 1,
+    "negative": -1,
+    "formula": "LiCl"
+  },
+  {
+    "id": "BO033",
+    "skill": "Electron transfer",
+    "level": 1,
+    "kind": "transfer",
+    "prompt": "In the idealized ionic model for LiCl, show the total electrons lost and gained per formula unit.",
+    "answer": {
+      "lost": 1,
+      "gained": 1
+    },
+    "hint": "Multiply each ion charge magnitude by its count in the formula unit.",
+    "explanation": "1 Li atoms lose 1 electrons in total; 1 Cl atoms gain 1. This is electron bookkeeping, not a reaction pathway.",
+    "cation": "Li",
+    "anion": "Cl",
+    "positive": 1,
+    "negative": -1,
+    "formula": "LiCl",
+    "counts": [
+      1,
+      1
+    ]
+  },
+  {
+    "id": "BO034",
+    "skill": "Ionic ratios",
+    "level": 1,
+    "kind": "ratio",
+    "prompt": "Build the smallest neutral formula unit from Li (+1) and Br (-1).",
+    "answer": {
+      "cation": 1,
+      "anion": 1
+    },
+    "hint": "Total positive and negative charge must cancel. Reduce the ratio to the smallest integers.",
+    "explanation": "LiBr: 1 × (+1) + 1 × (-1) = 0.",
+    "cation": "Li",
+    "anion": "Br",
+    "positive": 1,
+    "negative": -1,
+    "formula": "LiBr"
+  },
+  {
+    "id": "BO035",
+    "skill": "Ionic ratios",
+    "level": 1,
+    "kind": "ratio",
+    "prompt": "Build the smallest neutral formula unit from Li (+1) and I (-1).",
+    "answer": {
+      "cation": 1,
+      "anion": 1
+    },
+    "hint": "Total positive and negative charge must cancel. Reduce the ratio to the smallest integers.",
+    "explanation": "LiI: 1 × (+1) + 1 × (-1) = 0.",
+    "cation": "Li",
+    "anion": "I",
+    "positive": 1,
+    "negative": -1,
+    "formula": "LiI"
+  },
+  {
+    "id": "BO036",
+    "skill": "Ionic ratios",
+    "level": 2,
+    "kind": "ratio",
+    "prompt": "Build the smallest neutral formula unit from Li (+1) and O (-2).",
+    "answer": {
+      "cation": 2,
+      "anion": 1
+    },
+    "hint": "Total positive and negative charge must cancel. Reduce the ratio to the smallest integers.",
+    "explanation": "Li2O: 2 × (+1) + 1 × (-2) = 0.",
+    "cation": "Li",
+    "anion": "O",
+    "positive": 1,
+    "negative": -2,
+    "formula": "Li2O"
+  },
+  {
+    "id": "BO037",
+    "skill": "Electron transfer",
+    "level": 2,
+    "kind": "transfer",
+    "prompt": "In the idealized ionic model for Li2O, show the total electrons lost and gained per formula unit.",
+    "answer": {
+      "lost": 2,
+      "gained": 2
+    },
+    "hint": "Multiply each ion charge magnitude by its count in the formula unit.",
+    "explanation": "2 Li atoms lose 2 electrons in total; 1 O atoms gain 2. This is electron bookkeeping, not a reaction pathway.",
+    "cation": "Li",
+    "anion": "O",
+    "positive": 1,
+    "negative": -2,
+    "formula": "Li2O",
+    "counts": [
+      2,
+      1
+    ]
+  },
+  {
+    "id": "BO038",
+    "skill": "Ionic ratios",
+    "level": 2,
+    "kind": "ratio",
+    "prompt": "Build the smallest neutral formula unit from Li (+1) and S (-2).",
+    "answer": {
+      "cation": 2,
+      "anion": 1
+    },
+    "hint": "Total positive and negative charge must cancel. Reduce the ratio to the smallest integers.",
+    "explanation": "Li2S: 2 × (+1) + 1 × (-2) = 0.",
+    "cation": "Li",
+    "anion": "S",
+    "positive": 1,
+    "negative": -2,
+    "formula": "Li2S"
+  },
+  {
+    "id": "BO039",
+    "skill": "Electron transfer",
+    "level": 2,
+    "kind": "transfer",
+    "prompt": "In the idealized ionic model for Li2S, show the total electrons lost and gained per formula unit.",
+    "answer": {
+      "lost": 2,
+      "gained": 2
+    },
+    "hint": "Multiply each ion charge magnitude by its count in the formula unit.",
+    "explanation": "2 Li atoms lose 2 electrons in total; 1 S atoms gain 2. This is electron bookkeeping, not a reaction pathway.",
+    "cation": "Li",
+    "anion": "S",
+    "positive": 1,
+    "negative": -2,
+    "formula": "Li2S",
+    "counts": [
+      2,
+      1
+    ]
+  },
+  {
+    "id": "BO040",
+    "skill": "Ionic ratios",
+    "level": 3,
+    "kind": "ratio",
+    "prompt": "Build the smallest neutral formula unit from Li (+1) and N (-3).",
+    "answer": {
+      "cation": 3,
+      "anion": 1
+    },
+    "hint": "Total positive and negative charge must cancel. Reduce the ratio to the smallest integers.",
+    "explanation": "Li3N: 3 × (+1) + 1 × (-3) = 0.",
+    "cation": "Li",
+    "anion": "N",
+    "positive": 1,
+    "negative": -3,
+    "formula": "Li3N"
+  },
+  {
+    "id": "BO041",
+    "skill": "Electron transfer",
+    "level": 3,
+    "kind": "transfer",
+    "prompt": "In the idealized ionic model for Li3N, show the total electrons lost and gained per formula unit.",
+    "answer": {
+      "lost": 3,
+      "gained": 3
+    },
+    "hint": "Multiply each ion charge magnitude by its count in the formula unit.",
+    "explanation": "3 Li atoms lose 3 electrons in total; 1 N atoms gain 3. This is electron bookkeeping, not a reaction pathway.",
+    "cation": "Li",
+    "anion": "N",
+    "positive": 1,
+    "negative": -3,
+    "formula": "Li3N",
+    "counts": [
+      3,
+      1
+    ]
+  },
+  {
+    "id": "BO042",
+    "skill": "Ionic ratios",
+    "level": 1,
+    "kind": "ratio",
+    "prompt": "Build the smallest neutral formula unit from Na (+1) and F (-1).",
+    "answer": {
+      "cation": 1,
+      "anion": 1
+    },
+    "hint": "Total positive and negative charge must cancel. Reduce the ratio to the smallest integers.",
+    "explanation": "NaF: 1 × (+1) + 1 × (-1) = 0.",
+    "cation": "Na",
+    "anion": "F",
+    "positive": 1,
+    "negative": -1,
+    "formula": "NaF"
+  },
+  {
+    "id": "BO043",
+    "skill": "Electron transfer",
+    "level": 1,
+    "kind": "transfer",
+    "prompt": "In the idealized ionic model for NaF, show the total electrons lost and gained per formula unit.",
+    "answer": {
+      "lost": 1,
+      "gained": 1
+    },
+    "hint": "Multiply each ion charge magnitude by its count in the formula unit.",
+    "explanation": "1 Na atoms lose 1 electrons in total; 1 F atoms gain 1. This is electron bookkeeping, not a reaction pathway.",
+    "cation": "Na",
+    "anion": "F",
+    "positive": 1,
+    "negative": -1,
+    "formula": "NaF",
+    "counts": [
+      1,
+      1
+    ]
+  },
+  {
+    "id": "BO044",
+    "skill": "Ionic ratios",
+    "level": 1,
+    "kind": "ratio",
+    "prompt": "Build the smallest neutral formula unit from Na (+1) and Cl (-1).",
+    "answer": {
+      "cation": 1,
+      "anion": 1
+    },
+    "hint": "Total positive and negative charge must cancel. Reduce the ratio to the smallest integers.",
+    "explanation": "NaCl: 1 × (+1) + 1 × (-1) = 0.",
+    "cation": "Na",
+    "anion": "Cl",
+    "positive": 1,
+    "negative": -1,
+    "formula": "NaCl"
+  },
+  {
+    "id": "BO045",
+    "skill": "Electron transfer",
+    "level": 1,
+    "kind": "transfer",
+    "prompt": "In the idealized ionic model for NaCl, show the total electrons lost and gained per formula unit.",
+    "answer": {
+      "lost": 1,
+      "gained": 1
+    },
+    "hint": "Multiply each ion charge magnitude by its count in the formula unit.",
+    "explanation": "1 Na atoms lose 1 electrons in total; 1 Cl atoms gain 1. This is electron bookkeeping, not a reaction pathway.",
+    "cation": "Na",
+    "anion": "Cl",
+    "positive": 1,
+    "negative": -1,
+    "formula": "NaCl",
+    "counts": [
+      1,
+      1
+    ]
+  },
+  {
+    "id": "BO046",
+    "skill": "Ionic ratios",
+    "level": 1,
+    "kind": "ratio",
+    "prompt": "Build the smallest neutral formula unit from Na (+1) and Br (-1).",
+    "answer": {
+      "cation": 1,
+      "anion": 1
+    },
+    "hint": "Total positive and negative charge must cancel. Reduce the ratio to the smallest integers.",
+    "explanation": "NaBr: 1 × (+1) + 1 × (-1) = 0.",
+    "cation": "Na",
+    "anion": "Br",
+    "positive": 1,
+    "negative": -1,
+    "formula": "NaBr"
+  },
+  {
+    "id": "BO047",
+    "skill": "Ionic ratios",
+    "level": 1,
+    "kind": "ratio",
+    "prompt": "Build the smallest neutral formula unit from Na (+1) and I (-1).",
+    "answer": {
+      "cation": 1,
+      "anion": 1
+    },
+    "hint": "Total positive and negative charge must cancel. Reduce the ratio to the smallest integers.",
+    "explanation": "NaI: 1 × (+1) + 1 × (-1) = 0.",
+    "cation": "Na",
+    "anion": "I",
+    "positive": 1,
+    "negative": -1,
+    "formula": "NaI"
+  },
+  {
+    "id": "BO048",
+    "skill": "Ionic ratios",
+    "level": 2,
+    "kind": "ratio",
+    "prompt": "Build the smallest neutral formula unit from Na (+1) and O (-2).",
+    "answer": {
+      "cation": 2,
+      "anion": 1
+    },
+    "hint": "Total positive and negative charge must cancel. Reduce the ratio to the smallest integers.",
+    "explanation": "Na2O: 2 × (+1) + 1 × (-2) = 0.",
+    "cation": "Na",
+    "anion": "O",
+    "positive": 1,
+    "negative": -2,
+    "formula": "Na2O"
+  },
+  {
+    "id": "BO049",
+    "skill": "Electron transfer",
+    "level": 2,
+    "kind": "transfer",
+    "prompt": "In the idealized ionic model for Na2O, show the total electrons lost and gained per formula unit.",
+    "answer": {
+      "lost": 2,
+      "gained": 2
+    },
+    "hint": "Multiply each ion charge magnitude by its count in the formula unit.",
+    "explanation": "2 Na atoms lose 2 electrons in total; 1 O atoms gain 2. This is electron bookkeeping, not a reaction pathway.",
+    "cation": "Na",
+    "anion": "O",
+    "positive": 1,
+    "negative": -2,
+    "formula": "Na2O",
+    "counts": [
+      2,
+      1
+    ]
+  },
+  {
+    "id": "BO050",
+    "skill": "Ionic ratios",
+    "level": 2,
+    "kind": "ratio",
+    "prompt": "Build the smallest neutral formula unit from Na (+1) and S (-2).",
+    "answer": {
+      "cation": 2,
+      "anion": 1
+    },
+    "hint": "Total positive and negative charge must cancel. Reduce the ratio to the smallest integers.",
+    "explanation": "Na2S: 2 × (+1) + 1 × (-2) = 0.",
+    "cation": "Na",
+    "anion": "S",
+    "positive": 1,
+    "negative": -2,
+    "formula": "Na2S"
+  },
+  {
+    "id": "BO051",
+    "skill": "Electron transfer",
+    "level": 2,
+    "kind": "transfer",
+    "prompt": "In the idealized ionic model for Na2S, show the total electrons lost and gained per formula unit.",
+    "answer": {
+      "lost": 2,
+      "gained": 2
+    },
+    "hint": "Multiply each ion charge magnitude by its count in the formula unit.",
+    "explanation": "2 Na atoms lose 2 electrons in total; 1 S atoms gain 2. This is electron bookkeeping, not a reaction pathway.",
+    "cation": "Na",
+    "anion": "S",
+    "positive": 1,
+    "negative": -2,
+    "formula": "Na2S",
+    "counts": [
+      2,
+      1
+    ]
+  },
+  {
+    "id": "BO052",
+    "skill": "Ionic ratios",
+    "level": 1,
+    "kind": "ratio",
+    "prompt": "Build the smallest neutral formula unit from K (+1) and F (-1).",
+    "answer": {
+      "cation": 1,
+      "anion": 1
+    },
+    "hint": "Total positive and negative charge must cancel. Reduce the ratio to the smallest integers.",
+    "explanation": "KF: 1 × (+1) + 1 × (-1) = 0.",
+    "cation": "K",
+    "anion": "F",
+    "positive": 1,
+    "negative": -1,
+    "formula": "KF"
+  },
+  {
+    "id": "BO053",
+    "skill": "Electron transfer",
+    "level": 1,
+    "kind": "transfer",
+    "prompt": "In the idealized ionic model for KF, show the total electrons lost and gained per formula unit.",
+    "answer": {
+      "lost": 1,
+      "gained": 1
+    },
+    "hint": "Multiply each ion charge magnitude by its count in the formula unit.",
+    "explanation": "1 K atoms lose 1 electrons in total; 1 F atoms gain 1. This is electron bookkeeping, not a reaction pathway.",
+    "cation": "K",
+    "anion": "F",
+    "positive": 1,
+    "negative": -1,
+    "formula": "KF",
+    "counts": [
+      1,
+      1
+    ]
+  },
+  {
+    "id": "BO054",
+    "skill": "Ionic ratios",
+    "level": 1,
+    "kind": "ratio",
+    "prompt": "Build the smallest neutral formula unit from K (+1) and Cl (-1).",
+    "answer": {
+      "cation": 1,
+      "anion": 1
+    },
+    "hint": "Total positive and negative charge must cancel. Reduce the ratio to the smallest integers.",
+    "explanation": "KCl: 1 × (+1) + 1 × (-1) = 0.",
+    "cation": "K",
+    "anion": "Cl",
+    "positive": 1,
+    "negative": -1,
+    "formula": "KCl"
+  },
+  {
+    "id": "BO055",
+    "skill": "Electron transfer",
+    "level": 1,
+    "kind": "transfer",
+    "prompt": "In the idealized ionic model for KCl, show the total electrons lost and gained per formula unit.",
+    "answer": {
+      "lost": 1,
+      "gained": 1
+    },
+    "hint": "Multiply each ion charge magnitude by its count in the formula unit.",
+    "explanation": "1 K atoms lose 1 electrons in total; 1 Cl atoms gain 1. This is electron bookkeeping, not a reaction pathway.",
+    "cation": "K",
+    "anion": "Cl",
+    "positive": 1,
+    "negative": -1,
+    "formula": "KCl",
+    "counts": [
+      1,
+      1
+    ]
+  },
+  {
+    "id": "BO056",
+    "skill": "Ionic ratios",
+    "level": 1,
+    "kind": "ratio",
+    "prompt": "Build the smallest neutral formula unit from K (+1) and Br (-1).",
+    "answer": {
+      "cation": 1,
+      "anion": 1
+    },
+    "hint": "Total positive and negative charge must cancel. Reduce the ratio to the smallest integers.",
+    "explanation": "KBr: 1 × (+1) + 1 × (-1) = 0.",
+    "cation": "K",
+    "anion": "Br",
+    "positive": 1,
+    "negative": -1,
+    "formula": "KBr"
+  },
+  {
+    "id": "BO057",
+    "skill": "Ionic ratios",
+    "level": 1,
+    "kind": "ratio",
+    "prompt": "Build the smallest neutral formula unit from K (+1) and I (-1).",
+    "answer": {
+      "cation": 1,
+      "anion": 1
+    },
+    "hint": "Total positive and negative charge must cancel. Reduce the ratio to the smallest integers.",
+    "explanation": "KI: 1 × (+1) + 1 × (-1) = 0.",
+    "cation": "K",
+    "anion": "I",
+    "positive": 1,
+    "negative": -1,
+    "formula": "KI"
+  },
+  {
+    "id": "BO058",
+    "skill": "Ionic ratios",
+    "level": 2,
+    "kind": "ratio",
+    "prompt": "Build the smallest neutral formula unit from K (+1) and O (-2).",
+    "answer": {
+      "cation": 2,
+      "anion": 1
+    },
+    "hint": "Total positive and negative charge must cancel. Reduce the ratio to the smallest integers.",
+    "explanation": "K2O: 2 × (+1) + 1 × (-2) = 0.",
+    "cation": "K",
+    "anion": "O",
+    "positive": 1,
+    "negative": -2,
+    "formula": "K2O"
+  },
+  {
+    "id": "BO059",
+    "skill": "Electron transfer",
+    "level": 2,
+    "kind": "transfer",
+    "prompt": "In the idealized ionic model for K2O, show the total electrons lost and gained per formula unit.",
+    "answer": {
+      "lost": 2,
+      "gained": 2
+    },
+    "hint": "Multiply each ion charge magnitude by its count in the formula unit.",
+    "explanation": "2 K atoms lose 2 electrons in total; 1 O atoms gain 2. This is electron bookkeeping, not a reaction pathway.",
+    "cation": "K",
+    "anion": "O",
+    "positive": 1,
+    "negative": -2,
+    "formula": "K2O",
+    "counts": [
+      2,
+      1
+    ]
+  },
+  {
+    "id": "BO060",
+    "skill": "Ionic ratios",
+    "level": 2,
+    "kind": "ratio",
+    "prompt": "Build the smallest neutral formula unit from K (+1) and S (-2).",
+    "answer": {
+      "cation": 2,
+      "anion": 1
+    },
+    "hint": "Total positive and negative charge must cancel. Reduce the ratio to the smallest integers.",
+    "explanation": "K2S: 2 × (+1) + 1 × (-2) = 0.",
+    "cation": "K",
+    "anion": "S",
+    "positive": 1,
+    "negative": -2,
+    "formula": "K2S"
+  },
+  {
+    "id": "BO061",
+    "skill": "Electron transfer",
+    "level": 2,
+    "kind": "transfer",
+    "prompt": "In the idealized ionic model for K2S, show the total electrons lost and gained per formula unit.",
+    "answer": {
+      "lost": 2,
+      "gained": 2
+    },
+    "hint": "Multiply each ion charge magnitude by its count in the formula unit.",
+    "explanation": "2 K atoms lose 2 electrons in total; 1 S atoms gain 2. This is electron bookkeeping, not a reaction pathway.",
+    "cation": "K",
+    "anion": "S",
+    "positive": 1,
+    "negative": -2,
+    "formula": "K2S",
+    "counts": [
+      2,
+      1
+    ]
+  },
+  {
+    "id": "BO062",
+    "skill": "Ionic ratios",
+    "level": 2,
+    "kind": "ratio",
+    "prompt": "Build the smallest neutral formula unit from Mg (+2) and F (-1).",
+    "answer": {
+      "cation": 1,
+      "anion": 2
+    },
+    "hint": "Total positive and negative charge must cancel. Reduce the ratio to the smallest integers.",
+    "explanation": "MgF2: 1 × (+2) + 2 × (-1) = 0.",
+    "cation": "Mg",
+    "anion": "F",
+    "positive": 2,
+    "negative": -1,
+    "formula": "MgF2"
+  },
+  {
+    "id": "BO063",
+    "skill": "Electron transfer",
+    "level": 2,
+    "kind": "transfer",
+    "prompt": "In the idealized ionic model for MgF2, show the total electrons lost and gained per formula unit.",
+    "answer": {
+      "lost": 2,
+      "gained": 2
+    },
+    "hint": "Multiply each ion charge magnitude by its count in the formula unit.",
+    "explanation": "1 Mg atoms lose 2 electrons in total; 2 F atoms gain 2. This is electron bookkeeping, not a reaction pathway.",
+    "cation": "Mg",
+    "anion": "F",
+    "positive": 2,
+    "negative": -1,
+    "formula": "MgF2",
+    "counts": [
+      1,
+      2
+    ]
+  },
+  {
+    "id": "BO064",
+    "skill": "Ionic ratios",
+    "level": 2,
+    "kind": "ratio",
+    "prompt": "Build the smallest neutral formula unit from Mg (+2) and Cl (-1).",
+    "answer": {
+      "cation": 1,
+      "anion": 2
+    },
+    "hint": "Total positive and negative charge must cancel. Reduce the ratio to the smallest integers.",
+    "explanation": "MgCl2: 1 × (+2) + 2 × (-1) = 0.",
+    "cation": "Mg",
+    "anion": "Cl",
+    "positive": 2,
+    "negative": -1,
+    "formula": "MgCl2"
+  },
+  {
+    "id": "BO065",
+    "skill": "Electron transfer",
+    "level": 2,
+    "kind": "transfer",
+    "prompt": "In the idealized ionic model for MgCl2, show the total electrons lost and gained per formula unit.",
+    "answer": {
+      "lost": 2,
+      "gained": 2
+    },
+    "hint": "Multiply each ion charge magnitude by its count in the formula unit.",
+    "explanation": "1 Mg atoms lose 2 electrons in total; 2 Cl atoms gain 2. This is electron bookkeeping, not a reaction pathway.",
+    "cation": "Mg",
+    "anion": "Cl",
+    "positive": 2,
+    "negative": -1,
+    "formula": "MgCl2",
+    "counts": [
+      1,
+      2
+    ]
+  },
+  {
+    "id": "BO066",
+    "skill": "Ionic ratios",
+    "level": 2,
+    "kind": "ratio",
+    "prompt": "Build the smallest neutral formula unit from Mg (+2) and Br (-1).",
+    "answer": {
+      "cation": 1,
+      "anion": 2
+    },
+    "hint": "Total positive and negative charge must cancel. Reduce the ratio to the smallest integers.",
+    "explanation": "MgBr2: 1 × (+2) + 2 × (-1) = 0.",
+    "cation": "Mg",
+    "anion": "Br",
+    "positive": 2,
+    "negative": -1,
+    "formula": "MgBr2"
+  },
+  {
+    "id": "BO067",
+    "skill": "Ionic ratios",
+    "level": 2,
+    "kind": "ratio",
+    "prompt": "Build the smallest neutral formula unit from Mg (+2) and I (-1).",
+    "answer": {
+      "cation": 1,
+      "anion": 2
+    },
+    "hint": "Total positive and negative charge must cancel. Reduce the ratio to the smallest integers.",
+    "explanation": "MgI2: 1 × (+2) + 2 × (-1) = 0.",
+    "cation": "Mg",
+    "anion": "I",
+    "positive": 2,
+    "negative": -1,
+    "formula": "MgI2"
+  },
+  {
+    "id": "BO068",
+    "skill": "Ionic ratios",
+    "level": 2,
+    "kind": "ratio",
+    "prompt": "Build the smallest neutral formula unit from Mg (+2) and O (-2).",
+    "answer": {
+      "cation": 1,
+      "anion": 1
+    },
+    "hint": "Total positive and negative charge must cancel. Reduce the ratio to the smallest integers.",
+    "explanation": "MgO: 1 × (+2) + 1 × (-2) = 0.",
+    "cation": "Mg",
+    "anion": "O",
+    "positive": 2,
+    "negative": -2,
+    "formula": "MgO"
+  },
+  {
+    "id": "BO069",
+    "skill": "Electron transfer",
+    "level": 2,
+    "kind": "transfer",
+    "prompt": "In the idealized ionic model for MgO, show the total electrons lost and gained per formula unit.",
+    "answer": {
+      "lost": 2,
+      "gained": 2
+    },
+    "hint": "Multiply each ion charge magnitude by its count in the formula unit.",
+    "explanation": "1 Mg atoms lose 2 electrons in total; 1 O atoms gain 2. This is electron bookkeeping, not a reaction pathway.",
+    "cation": "Mg",
+    "anion": "O",
+    "positive": 2,
+    "negative": -2,
+    "formula": "MgO",
+    "counts": [
+      1,
+      1
+    ]
+  },
+  {
+    "id": "BO070",
+    "skill": "Ionic ratios",
+    "level": 2,
+    "kind": "ratio",
+    "prompt": "Build the smallest neutral formula unit from Mg (+2) and S (-2).",
+    "answer": {
+      "cation": 1,
+      "anion": 1
+    },
+    "hint": "Total positive and negative charge must cancel. Reduce the ratio to the smallest integers.",
+    "explanation": "MgS: 1 × (+2) + 1 × (-2) = 0.",
+    "cation": "Mg",
+    "anion": "S",
+    "positive": 2,
+    "negative": -2,
+    "formula": "MgS"
+  },
+  {
+    "id": "BO071",
+    "skill": "Electron transfer",
+    "level": 2,
+    "kind": "transfer",
+    "prompt": "In the idealized ionic model for MgS, show the total electrons lost and gained per formula unit.",
+    "answer": {
+      "lost": 2,
+      "gained": 2
+    },
+    "hint": "Multiply each ion charge magnitude by its count in the formula unit.",
+    "explanation": "1 Mg atoms lose 2 electrons in total; 1 S atoms gain 2. This is electron bookkeeping, not a reaction pathway.",
+    "cation": "Mg",
+    "anion": "S",
+    "positive": 2,
+    "negative": -2,
+    "formula": "MgS",
+    "counts": [
+      1,
+      1
+    ]
+  },
+  {
+    "id": "BO072",
+    "skill": "Ionic ratios",
+    "level": 3,
+    "kind": "ratio",
+    "prompt": "Build the smallest neutral formula unit from Mg (+2) and N (-3).",
+    "answer": {
+      "cation": 3,
+      "anion": 2
+    },
+    "hint": "Total positive and negative charge must cancel. Reduce the ratio to the smallest integers.",
+    "explanation": "Mg3N2: 3 × (+2) + 2 × (-3) = 0.",
+    "cation": "Mg",
+    "anion": "N",
+    "positive": 2,
+    "negative": -3,
+    "formula": "Mg3N2"
+  },
+  {
+    "id": "BO073",
+    "skill": "Electron transfer",
+    "level": 3,
+    "kind": "transfer",
+    "prompt": "In the idealized ionic model for Mg3N2, show the total electrons lost and gained per formula unit.",
+    "answer": {
+      "lost": 6,
+      "gained": 6
+    },
+    "hint": "Multiply each ion charge magnitude by its count in the formula unit.",
+    "explanation": "3 Mg atoms lose 6 electrons in total; 2 N atoms gain 6. This is electron bookkeeping, not a reaction pathway.",
+    "cation": "Mg",
+    "anion": "N",
+    "positive": 2,
+    "negative": -3,
+    "formula": "Mg3N2",
+    "counts": [
+      3,
+      2
+    ]
+  },
+  {
+    "id": "BO074",
+    "skill": "Ionic ratios",
+    "level": 2,
+    "kind": "ratio",
+    "prompt": "Build the smallest neutral formula unit from Ca (+2) and F (-1).",
+    "answer": {
+      "cation": 1,
+      "anion": 2
+    },
+    "hint": "Total positive and negative charge must cancel. Reduce the ratio to the smallest integers.",
+    "explanation": "CaF2: 1 × (+2) + 2 × (-1) = 0.",
+    "cation": "Ca",
+    "anion": "F",
+    "positive": 2,
+    "negative": -1,
+    "formula": "CaF2"
+  },
+  {
+    "id": "BO075",
+    "skill": "Electron transfer",
+    "level": 2,
+    "kind": "transfer",
+    "prompt": "In the idealized ionic model for CaF2, show the total electrons lost and gained per formula unit.",
+    "answer": {
+      "lost": 2,
+      "gained": 2
+    },
+    "hint": "Multiply each ion charge magnitude by its count in the formula unit.",
+    "explanation": "1 Ca atoms lose 2 electrons in total; 2 F atoms gain 2. This is electron bookkeeping, not a reaction pathway.",
+    "cation": "Ca",
+    "anion": "F",
+    "positive": 2,
+    "negative": -1,
+    "formula": "CaF2",
+    "counts": [
+      1,
+      2
+    ]
+  },
+  {
+    "id": "BO076",
+    "skill": "Ionic ratios",
+    "level": 2,
+    "kind": "ratio",
+    "prompt": "Build the smallest neutral formula unit from Ca (+2) and Cl (-1).",
+    "answer": {
+      "cation": 1,
+      "anion": 2
+    },
+    "hint": "Total positive and negative charge must cancel. Reduce the ratio to the smallest integers.",
+    "explanation": "CaCl2: 1 × (+2) + 2 × (-1) = 0.",
+    "cation": "Ca",
+    "anion": "Cl",
+    "positive": 2,
+    "negative": -1,
+    "formula": "CaCl2"
+  },
+  {
+    "id": "BO077",
+    "skill": "Electron transfer",
+    "level": 2,
+    "kind": "transfer",
+    "prompt": "In the idealized ionic model for CaCl2, show the total electrons lost and gained per formula unit.",
+    "answer": {
+      "lost": 2,
+      "gained": 2
+    },
+    "hint": "Multiply each ion charge magnitude by its count in the formula unit.",
+    "explanation": "1 Ca atoms lose 2 electrons in total; 2 Cl atoms gain 2. This is electron bookkeeping, not a reaction pathway.",
+    "cation": "Ca",
+    "anion": "Cl",
+    "positive": 2,
+    "negative": -1,
+    "formula": "CaCl2",
+    "counts": [
+      1,
+      2
+    ]
+  },
+  {
+    "id": "BO078",
+    "skill": "Ionic ratios",
+    "level": 2,
+    "kind": "ratio",
+    "prompt": "Build the smallest neutral formula unit from Ca (+2) and Br (-1).",
+    "answer": {
+      "cation": 1,
+      "anion": 2
+    },
+    "hint": "Total positive and negative charge must cancel. Reduce the ratio to the smallest integers.",
+    "explanation": "CaBr2: 1 × (+2) + 2 × (-1) = 0.",
+    "cation": "Ca",
+    "anion": "Br",
+    "positive": 2,
+    "negative": -1,
+    "formula": "CaBr2"
+  },
+  {
+    "id": "BO079",
+    "skill": "Ionic ratios",
+    "level": 2,
+    "kind": "ratio",
+    "prompt": "Build the smallest neutral formula unit from Ca (+2) and I (-1).",
+    "answer": {
+      "cation": 1,
+      "anion": 2
+    },
+    "hint": "Total positive and negative charge must cancel. Reduce the ratio to the smallest integers.",
+    "explanation": "CaI2: 1 × (+2) + 2 × (-1) = 0.",
+    "cation": "Ca",
+    "anion": "I",
+    "positive": 2,
+    "negative": -1,
+    "formula": "CaI2"
+  },
+  {
+    "id": "BO080",
+    "skill": "Ionic ratios",
+    "level": 2,
+    "kind": "ratio",
+    "prompt": "Build the smallest neutral formula unit from Ca (+2) and O (-2).",
+    "answer": {
+      "cation": 1,
+      "anion": 1
+    },
+    "hint": "Total positive and negative charge must cancel. Reduce the ratio to the smallest integers.",
+    "explanation": "CaO: 1 × (+2) + 1 × (-2) = 0.",
+    "cation": "Ca",
+    "anion": "O",
+    "positive": 2,
+    "negative": -2,
+    "formula": "CaO"
+  },
+  {
+    "id": "BO081",
+    "skill": "Electron transfer",
+    "level": 2,
+    "kind": "transfer",
+    "prompt": "In the idealized ionic model for CaO, show the total electrons lost and gained per formula unit.",
+    "answer": {
+      "lost": 2,
+      "gained": 2
+    },
+    "hint": "Multiply each ion charge magnitude by its count in the formula unit.",
+    "explanation": "1 Ca atoms lose 2 electrons in total; 1 O atoms gain 2. This is electron bookkeeping, not a reaction pathway.",
+    "cation": "Ca",
+    "anion": "O",
+    "positive": 2,
+    "negative": -2,
+    "formula": "CaO",
+    "counts": [
+      1,
+      1
+    ]
+  },
+  {
+    "id": "BO082",
+    "skill": "Ionic ratios",
+    "level": 2,
+    "kind": "ratio",
+    "prompt": "Build the smallest neutral formula unit from Ca (+2) and S (-2).",
+    "answer": {
+      "cation": 1,
+      "anion": 1
+    },
+    "hint": "Total positive and negative charge must cancel. Reduce the ratio to the smallest integers.",
+    "explanation": "CaS: 1 × (+2) + 1 × (-2) = 0.",
+    "cation": "Ca",
+    "anion": "S",
+    "positive": 2,
+    "negative": -2,
+    "formula": "CaS"
+  },
+  {
+    "id": "BO083",
+    "skill": "Electron transfer",
+    "level": 2,
+    "kind": "transfer",
+    "prompt": "In the idealized ionic model for CaS, show the total electrons lost and gained per formula unit.",
+    "answer": {
+      "lost": 2,
+      "gained": 2
+    },
+    "hint": "Multiply each ion charge magnitude by its count in the formula unit.",
+    "explanation": "1 Ca atoms lose 2 electrons in total; 1 S atoms gain 2. This is electron bookkeeping, not a reaction pathway.",
+    "cation": "Ca",
+    "anion": "S",
+    "positive": 2,
+    "negative": -2,
+    "formula": "CaS",
+    "counts": [
+      1,
+      1
+    ]
+  },
+  {
+    "id": "BO084",
+    "skill": "Ionic ratios",
+    "level": 3,
+    "kind": "ratio",
+    "prompt": "Build the smallest neutral formula unit from Ca (+2) and N (-3).",
+    "answer": {
+      "cation": 3,
+      "anion": 2
+    },
+    "hint": "Total positive and negative charge must cancel. Reduce the ratio to the smallest integers.",
+    "explanation": "Ca3N2: 3 × (+2) + 2 × (-3) = 0.",
+    "cation": "Ca",
+    "anion": "N",
+    "positive": 2,
+    "negative": -3,
+    "formula": "Ca3N2"
+  },
+  {
+    "id": "BO085",
+    "skill": "Electron transfer",
+    "level": 3,
+    "kind": "transfer",
+    "prompt": "In the idealized ionic model for Ca3N2, show the total electrons lost and gained per formula unit.",
+    "answer": {
+      "lost": 6,
+      "gained": 6
+    },
+    "hint": "Multiply each ion charge magnitude by its count in the formula unit.",
+    "explanation": "3 Ca atoms lose 6 electrons in total; 2 N atoms gain 6. This is electron bookkeeping, not a reaction pathway.",
+    "cation": "Ca",
+    "anion": "N",
+    "positive": 2,
+    "negative": -3,
+    "formula": "Ca3N2",
+    "counts": [
+      3,
+      2
+    ]
+  },
+  {
+    "id": "BO086",
+    "skill": "Ionic ratios",
+    "level": 2,
+    "kind": "ratio",
+    "prompt": "Build the smallest neutral formula unit from Sr (+2) and F (-1).",
+    "answer": {
+      "cation": 1,
+      "anion": 2
+    },
+    "hint": "Total positive and negative charge must cancel. Reduce the ratio to the smallest integers.",
+    "explanation": "SrF2: 1 × (+2) + 2 × (-1) = 0.",
+    "cation": "Sr",
+    "anion": "F",
+    "positive": 2,
+    "negative": -1,
+    "formula": "SrF2"
+  },
+  {
+    "id": "BO087",
+    "skill": "Ionic ratios",
+    "level": 2,
+    "kind": "ratio",
+    "prompt": "Build the smallest neutral formula unit from Sr (+2) and Cl (-1).",
+    "answer": {
+      "cation": 1,
+      "anion": 2
+    },
+    "hint": "Total positive and negative charge must cancel. Reduce the ratio to the smallest integers.",
+    "explanation": "SrCl2: 1 × (+2) + 2 × (-1) = 0.",
+    "cation": "Sr",
+    "anion": "Cl",
+    "positive": 2,
+    "negative": -1,
+    "formula": "SrCl2"
+  },
+  {
+    "id": "BO088",
+    "skill": "Ionic ratios",
+    "level": 2,
+    "kind": "ratio",
+    "prompt": "Build the smallest neutral formula unit from Sr (+2) and Br (-1).",
+    "answer": {
+      "cation": 1,
+      "anion": 2
+    },
+    "hint": "Total positive and negative charge must cancel. Reduce the ratio to the smallest integers.",
+    "explanation": "SrBr2: 1 × (+2) + 2 × (-1) = 0.",
+    "cation": "Sr",
+    "anion": "Br",
+    "positive": 2,
+    "negative": -1,
+    "formula": "SrBr2"
+  },
+  {
+    "id": "BO089",
+    "skill": "Ionic ratios",
+    "level": 2,
+    "kind": "ratio",
+    "prompt": "Build the smallest neutral formula unit from Sr (+2) and I (-1).",
+    "answer": {
+      "cation": 1,
+      "anion": 2
+    },
+    "hint": "Total positive and negative charge must cancel. Reduce the ratio to the smallest integers.",
+    "explanation": "SrI2: 1 × (+2) + 2 × (-1) = 0.",
+    "cation": "Sr",
+    "anion": "I",
+    "positive": 2,
+    "negative": -1,
+    "formula": "SrI2"
+  },
+  {
+    "id": "BO090",
+    "skill": "Ionic ratios",
+    "level": 2,
+    "kind": "ratio",
+    "prompt": "Build the smallest neutral formula unit from Sr (+2) and O (-2).",
+    "answer": {
+      "cation": 1,
+      "anion": 1
+    },
+    "hint": "Total positive and negative charge must cancel. Reduce the ratio to the smallest integers.",
+    "explanation": "SrO: 1 × (+2) + 1 × (-2) = 0.",
+    "cation": "Sr",
+    "anion": "O",
+    "positive": 2,
+    "negative": -2,
+    "formula": "SrO"
+  },
+  {
+    "id": "BO091",
+    "skill": "Ionic ratios",
+    "level": 2,
+    "kind": "ratio",
+    "prompt": "Build the smallest neutral formula unit from Sr (+2) and S (-2).",
+    "answer": {
+      "cation": 1,
+      "anion": 1
+    },
+    "hint": "Total positive and negative charge must cancel. Reduce the ratio to the smallest integers.",
+    "explanation": "SrS: 1 × (+2) + 1 × (-2) = 0.",
+    "cation": "Sr",
+    "anion": "S",
+    "positive": 2,
+    "negative": -2,
+    "formula": "SrS"
+  },
+  {
+    "id": "BO092",
+    "skill": "Ionic ratios",
+    "level": 2,
+    "kind": "ratio",
+    "prompt": "Build the smallest neutral formula unit from Ba (+2) and F (-1).",
+    "answer": {
+      "cation": 1,
+      "anion": 2
+    },
+    "hint": "Total positive and negative charge must cancel. Reduce the ratio to the smallest integers.",
+    "explanation": "BaF2: 1 × (+2) + 2 × (-1) = 0.",
+    "cation": "Ba",
+    "anion": "F",
+    "positive": 2,
+    "negative": -1,
+    "formula": "BaF2"
+  },
+  {
+    "id": "BO093",
+    "skill": "Ionic ratios",
+    "level": 2,
+    "kind": "ratio",
+    "prompt": "Build the smallest neutral formula unit from Ba (+2) and Cl (-1).",
+    "answer": {
+      "cation": 1,
+      "anion": 2
+    },
+    "hint": "Total positive and negative charge must cancel. Reduce the ratio to the smallest integers.",
+    "explanation": "BaCl2: 1 × (+2) + 2 × (-1) = 0.",
+    "cation": "Ba",
+    "anion": "Cl",
+    "positive": 2,
+    "negative": -1,
+    "formula": "BaCl2"
+  },
+  {
+    "id": "BO094",
+    "skill": "Ionic ratios",
+    "level": 2,
+    "kind": "ratio",
+    "prompt": "Build the smallest neutral formula unit from Ba (+2) and Br (-1).",
+    "answer": {
+      "cation": 1,
+      "anion": 2
+    },
+    "hint": "Total positive and negative charge must cancel. Reduce the ratio to the smallest integers.",
+    "explanation": "BaBr2: 1 × (+2) + 2 × (-1) = 0.",
+    "cation": "Ba",
+    "anion": "Br",
+    "positive": 2,
+    "negative": -1,
+    "formula": "BaBr2"
+  },
+  {
+    "id": "BO095",
+    "skill": "Ionic ratios",
+    "level": 2,
+    "kind": "ratio",
+    "prompt": "Build the smallest neutral formula unit from Ba (+2) and I (-1).",
+    "answer": {
+      "cation": 1,
+      "anion": 2
+    },
+    "hint": "Total positive and negative charge must cancel. Reduce the ratio to the smallest integers.",
+    "explanation": "BaI2: 1 × (+2) + 2 × (-1) = 0.",
+    "cation": "Ba",
+    "anion": "I",
+    "positive": 2,
+    "negative": -1,
+    "formula": "BaI2"
+  },
+  {
+    "id": "BO096",
+    "skill": "Ionic ratios",
+    "level": 2,
+    "kind": "ratio",
+    "prompt": "Build the smallest neutral formula unit from Ba (+2) and O (-2).",
+    "answer": {
+      "cation": 1,
+      "anion": 1
+    },
+    "hint": "Total positive and negative charge must cancel. Reduce the ratio to the smallest integers.",
+    "explanation": "BaO: 1 × (+2) + 1 × (-2) = 0.",
+    "cation": "Ba",
+    "anion": "O",
+    "positive": 2,
+    "negative": -2,
+    "formula": "BaO"
+  },
+  {
+    "id": "BO097",
+    "skill": "Ionic ratios",
+    "level": 2,
+    "kind": "ratio",
+    "prompt": "Build the smallest neutral formula unit from Ba (+2) and S (-2).",
+    "answer": {
+      "cation": 1,
+      "anion": 1
+    },
+    "hint": "Total positive and negative charge must cancel. Reduce the ratio to the smallest integers.",
+    "explanation": "BaS: 1 × (+2) + 1 × (-2) = 0.",
+    "cation": "Ba",
+    "anion": "S",
+    "positive": 2,
+    "negative": -2,
+    "formula": "BaS"
+  },
+  {
+    "id": "BO098",
+    "skill": "Ionic ratios",
+    "level": 3,
+    "kind": "ratio",
+    "prompt": "Build the smallest neutral formula unit from Al (+3) and F (-1).",
+    "answer": {
+      "cation": 1,
+      "anion": 3
+    },
+    "hint": "Total positive and negative charge must cancel. Reduce the ratio to the smallest integers.",
+    "explanation": "AlF3: 1 × (+3) + 3 × (-1) = 0.",
+    "cation": "Al",
+    "anion": "F",
+    "positive": 3,
+    "negative": -1,
+    "formula": "AlF3"
+  },
+  {
+    "id": "BO099",
+    "skill": "Electron transfer",
+    "level": 3,
+    "kind": "transfer",
+    "prompt": "In the idealized ionic model for AlF3, show the total electrons lost and gained per formula unit.",
+    "answer": {
+      "lost": 3,
+      "gained": 3
+    },
+    "hint": "Multiply each ion charge magnitude by its count in the formula unit.",
+    "explanation": "1 Al atoms lose 3 electrons in total; 3 F atoms gain 3. This is electron bookkeeping, not a reaction pathway.",
+    "cation": "Al",
+    "anion": "F",
+    "positive": 3,
+    "negative": -1,
+    "formula": "AlF3",
+    "counts": [
+      1,
+      3
+    ]
+  },
+  {
+    "id": "BO100",
+    "skill": "Ionic ratios",
+    "level": 3,
+    "kind": "ratio",
+    "prompt": "Build the smallest neutral formula unit from Al (+3) and O (-2).",
+    "answer": {
+      "cation": 2,
+      "anion": 3
+    },
+    "hint": "Total positive and negative charge must cancel. Reduce the ratio to the smallest integers.",
+    "explanation": "Al2O3: 2 × (+3) + 3 × (-2) = 0.",
+    "cation": "Al",
+    "anion": "O",
+    "positive": 3,
+    "negative": -2,
+    "formula": "Al2O3"
+  },
+  {
+    "id": "BO101",
+    "skill": "Electron transfer",
+    "level": 3,
+    "kind": "transfer",
+    "prompt": "In the idealized ionic model for Al2O3, show the total electrons lost and gained per formula unit.",
+    "answer": {
+      "lost": 6,
+      "gained": 6
+    },
+    "hint": "Multiply each ion charge magnitude by its count in the formula unit.",
+    "explanation": "2 Al atoms lose 6 electrons in total; 3 O atoms gain 6. This is electron bookkeeping, not a reaction pathway.",
+    "cation": "Al",
+    "anion": "O",
+    "positive": 3,
+    "negative": -2,
+    "formula": "Al2O3",
+    "counts": [
+      2,
+      3
+    ]
+  },
+  {
+    "id": "BO102",
+    "skill": "Lewis structures",
+    "level": 2,
+    "kind": "lewis",
+    "prompt": "Complete the Lewis structure of H₂ molecule (H2).",
+    "answer": {
+      "b0": 1,
+      "l0": 0,
+      "l1": 0
+    },
+    "hint": "Each bond line is one shared pair. Complete H duets and octets for the other atoms in this selected skeleton.",
+    "explanation": "2 valence electrons: 1 shared pairs and 0 lone pairs. All atoms have formal charge zero in this structure.",
+    "molecule": {
+      "name": "H₂ molecule",
+      "formula": "H2",
+      "atoms": [
+        "H",
+        "H"
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "lone": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "BO103",
+    "skill": "Molecular electron totals",
+    "level": 2,
+    "kind": "number",
+    "prompt": "How many total valence electrons are in neutral H2 (H₂ molecule)?",
+    "answer": {
+      "value": 2
+    },
+    "hint": "Add the main-group valence counts of every atom in the formula.",
+    "explanation": "H2 contains 2 valence electrons.",
+    "formula": "H2"
+  },
+  {
+    "id": "BO104",
+    "skill": "Shared electrons",
+    "level": 2,
+    "kind": "number",
+    "prompt": "How many electrons are shared in all the bonds of the usual neutral Lewis structure of H2 (H₂ molecule)?",
+    "answer": {
+      "value": 2
+    },
+    "hint": "Count each single bond as one pair, double as two, triple as three. Each pair contains two electrons.",
+    "explanation": "1 shared pairs × 2 = 2 shared electrons.",
+    "formula": "H2"
+  },
+  {
+    "id": "BO105",
+    "skill": "Lewis structures",
+    "level": 2,
+    "kind": "lewis",
+    "prompt": "Complete the Lewis structure of F₂ molecule (F2).",
+    "answer": {
+      "b0": 1,
+      "l0": 3,
+      "l1": 3
+    },
+    "hint": "Each bond line is one shared pair. Complete H duets and octets for the other atoms in this selected skeleton.",
+    "explanation": "14 valence electrons: 1 shared pairs and 6 lone pairs. All atoms have formal charge zero in this structure.",
+    "molecule": {
+      "name": "F₂ molecule",
+      "formula": "F2",
+      "atoms": [
+        "F",
+        "F"
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "lone": [
+        3,
+        3
+      ]
+    }
+  },
+  {
+    "id": "BO106",
+    "skill": "Molecular electron totals",
+    "level": 2,
+    "kind": "number",
+    "prompt": "How many total valence electrons are in neutral F2 (F₂ molecule)?",
+    "answer": {
+      "value": 14
+    },
+    "hint": "Add the main-group valence counts of every atom in the formula.",
+    "explanation": "F2 contains 14 valence electrons.",
+    "formula": "F2"
+  },
+  {
+    "id": "BO107",
+    "skill": "Shared electrons",
+    "level": 2,
+    "kind": "number",
+    "prompt": "How many electrons are shared in all the bonds of the usual neutral Lewis structure of F2 (F₂ molecule)?",
+    "answer": {
+      "value": 2
+    },
+    "hint": "Count each single bond as one pair, double as two, triple as three. Each pair contains two electrons.",
+    "explanation": "1 shared pairs × 2 = 2 shared electrons.",
+    "formula": "F2"
+  },
+  {
+    "id": "BO108",
+    "skill": "Lewis structures",
+    "level": 2,
+    "kind": "lewis",
+    "prompt": "Complete the Lewis structure of Cl₂ molecule (Cl2).",
+    "answer": {
+      "b0": 1,
+      "l0": 3,
+      "l1": 3
+    },
+    "hint": "Each bond line is one shared pair. Complete H duets and octets for the other atoms in this selected skeleton.",
+    "explanation": "14 valence electrons: 1 shared pairs and 6 lone pairs. All atoms have formal charge zero in this structure.",
+    "molecule": {
+      "name": "Cl₂ molecule",
+      "formula": "Cl2",
+      "atoms": [
+        "Cl",
+        "Cl"
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "lone": [
+        3,
+        3
+      ]
+    }
+  },
+  {
+    "id": "BO109",
+    "skill": "Molecular electron totals",
+    "level": 2,
+    "kind": "number",
+    "prompt": "How many total valence electrons are in neutral Cl2 (Cl₂ molecule)?",
+    "answer": {
+      "value": 14
+    },
+    "hint": "Add the main-group valence counts of every atom in the formula.",
+    "explanation": "Cl2 contains 14 valence electrons.",
+    "formula": "Cl2"
+  },
+  {
+    "id": "BO110",
+    "skill": "Shared electrons",
+    "level": 2,
+    "kind": "number",
+    "prompt": "How many electrons are shared in all the bonds of the usual neutral Lewis structure of Cl2 (Cl₂ molecule)?",
+    "answer": {
+      "value": 2
+    },
+    "hint": "Count each single bond as one pair, double as two, triple as three. Each pair contains two electrons.",
+    "explanation": "1 shared pairs × 2 = 2 shared electrons.",
+    "formula": "Cl2"
+  },
+  {
+    "id": "BO111",
+    "skill": "Lewis structures",
+    "level": 2,
+    "kind": "lewis",
+    "prompt": "Complete the Lewis structure of Br₂ molecule (Br2).",
+    "answer": {
+      "b0": 1,
+      "l0": 3,
+      "l1": 3
+    },
+    "hint": "Each bond line is one shared pair. Complete H duets and octets for the other atoms in this selected skeleton.",
+    "explanation": "14 valence electrons: 1 shared pairs and 6 lone pairs. All atoms have formal charge zero in this structure.",
+    "molecule": {
+      "name": "Br₂ molecule",
+      "formula": "Br2",
+      "atoms": [
+        "Br",
+        "Br"
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "lone": [
+        3,
+        3
+      ]
+    }
+  },
+  {
+    "id": "BO112",
+    "skill": "Molecular electron totals",
+    "level": 2,
+    "kind": "number",
+    "prompt": "How many total valence electrons are in neutral Br2 (Br₂ molecule)?",
+    "answer": {
+      "value": 14
+    },
+    "hint": "Add the main-group valence counts of every atom in the formula.",
+    "explanation": "Br2 contains 14 valence electrons.",
+    "formula": "Br2"
+  },
+  {
+    "id": "BO113",
+    "skill": "Shared electrons",
+    "level": 2,
+    "kind": "number",
+    "prompt": "How many electrons are shared in all the bonds of the usual neutral Lewis structure of Br2 (Br₂ molecule)?",
+    "answer": {
+      "value": 2
+    },
+    "hint": "Count each single bond as one pair, double as two, triple as three. Each pair contains two electrons.",
+    "explanation": "1 shared pairs × 2 = 2 shared electrons.",
+    "formula": "Br2"
+  },
+  {
+    "id": "BO114",
+    "skill": "Lewis structures",
+    "level": 2,
+    "kind": "lewis",
+    "prompt": "Complete the Lewis structure of I₂ molecule (I2).",
+    "answer": {
+      "b0": 1,
+      "l0": 3,
+      "l1": 3
+    },
+    "hint": "Each bond line is one shared pair. Complete H duets and octets for the other atoms in this selected skeleton.",
+    "explanation": "14 valence electrons: 1 shared pairs and 6 lone pairs. All atoms have formal charge zero in this structure.",
+    "molecule": {
+      "name": "I₂ molecule",
+      "formula": "I2",
+      "atoms": [
+        "I",
+        "I"
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "lone": [
+        3,
+        3
+      ]
+    }
+  },
+  {
+    "id": "BO115",
+    "skill": "Molecular electron totals",
+    "level": 2,
+    "kind": "number",
+    "prompt": "How many total valence electrons are in neutral I2 (I₂ molecule)?",
+    "answer": {
+      "value": 14
+    },
+    "hint": "Add the main-group valence counts of every atom in the formula.",
+    "explanation": "I2 contains 14 valence electrons.",
+    "formula": "I2"
+  },
+  {
+    "id": "BO116",
+    "skill": "Shared electrons",
+    "level": 2,
+    "kind": "number",
+    "prompt": "How many electrons are shared in all the bonds of the usual neutral Lewis structure of I2 (I₂ molecule)?",
+    "answer": {
+      "value": 2
+    },
+    "hint": "Count each single bond as one pair, double as two, triple as three. Each pair contains two electrons.",
+    "explanation": "1 shared pairs × 2 = 2 shared electrons.",
+    "formula": "I2"
+  },
+  {
+    "id": "BO117",
+    "skill": "Lewis structures",
+    "level": 2,
+    "kind": "lewis",
+    "prompt": "Complete the Lewis structure of oxygen (O2).",
+    "answer": {
+      "b0": 2,
+      "l0": 2,
+      "l1": 2
+    },
+    "hint": "Each bond line is one shared pair. Complete H duets and octets for the other atoms in this selected skeleton.",
+    "explanation": "12 valence electrons: 2 shared pairs and 4 lone pairs. All atoms have formal charge zero in this structure.",
+    "molecule": {
+      "name": "oxygen",
+      "formula": "O2",
+      "atoms": [
+        "O",
+        "O"
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "lone": [
+        2,
+        2
+      ]
+    }
+  },
+  {
+    "id": "BO118",
+    "skill": "Molecular electron totals",
+    "level": 2,
+    "kind": "number",
+    "prompt": "How many total valence electrons are in neutral O2 (oxygen)?",
+    "answer": {
+      "value": 12
+    },
+    "hint": "Add the main-group valence counts of every atom in the formula.",
+    "explanation": "O2 contains 12 valence electrons.",
+    "formula": "O2"
+  },
+  {
+    "id": "BO119",
+    "skill": "Shared electrons",
+    "level": 2,
+    "kind": "number",
+    "prompt": "How many electrons are shared in all the bonds of the usual neutral Lewis structure of O2 (oxygen)?",
+    "answer": {
+      "value": 4
+    },
+    "hint": "Count each single bond as one pair, double as two, triple as three. Each pair contains two electrons.",
+    "explanation": "2 shared pairs × 2 = 4 shared electrons.",
+    "formula": "O2"
+  },
+  {
+    "id": "BO120",
+    "skill": "Lewis structures",
+    "level": 3,
+    "kind": "lewis",
+    "prompt": "Complete the Lewis structure of nitrogen (N2).",
+    "answer": {
+      "b0": 3,
+      "l0": 1,
+      "l1": 1
+    },
+    "hint": "Each bond line is one shared pair. Complete H duets and octets for the other atoms in this selected skeleton.",
+    "explanation": "10 valence electrons: 3 shared pairs and 2 lone pairs. All atoms have formal charge zero in this structure.",
+    "molecule": {
+      "name": "nitrogen",
+      "formula": "N2",
+      "atoms": [
+        "N",
+        "N"
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          3
+        ]
+      ],
+      "lone": [
+        1,
+        1
+      ]
+    }
+  },
+  {
+    "id": "BO121",
+    "skill": "Molecular electron totals",
+    "level": 3,
+    "kind": "number",
+    "prompt": "How many total valence electrons are in neutral N2 (nitrogen)?",
+    "answer": {
+      "value": 10
+    },
+    "hint": "Add the main-group valence counts of every atom in the formula.",
+    "explanation": "N2 contains 10 valence electrons.",
+    "formula": "N2"
+  },
+  {
+    "id": "BO122",
+    "skill": "Shared electrons",
+    "level": 3,
+    "kind": "number",
+    "prompt": "How many electrons are shared in all the bonds of the usual neutral Lewis structure of N2 (nitrogen)?",
+    "answer": {
+      "value": 6
+    },
+    "hint": "Count each single bond as one pair, double as two, triple as three. Each pair contains two electrons.",
+    "explanation": "3 shared pairs × 2 = 6 shared electrons.",
+    "formula": "N2"
+  },
+  {
+    "id": "BO123",
+    "skill": "Lewis structures",
+    "level": 2,
+    "kind": "lewis",
+    "prompt": "Complete the Lewis structure of hydrogen fluoride (HF).",
+    "answer": {
+      "b0": 1,
+      "l0": 0,
+      "l1": 3
+    },
+    "hint": "Each bond line is one shared pair. Complete H duets and octets for the other atoms in this selected skeleton.",
+    "explanation": "8 valence electrons: 1 shared pairs and 3 lone pairs. All atoms have formal charge zero in this structure.",
+    "molecule": {
+      "name": "hydrogen fluoride",
+      "formula": "HF",
+      "atoms": [
+        "H",
+        "F"
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "lone": [
+        0,
+        3
+      ]
+    }
+  },
+  {
+    "id": "BO124",
+    "skill": "Molecular electron totals",
+    "level": 2,
+    "kind": "number",
+    "prompt": "How many total valence electrons are in neutral HF (hydrogen fluoride)?",
+    "answer": {
+      "value": 8
+    },
+    "hint": "Add the main-group valence counts of every atom in the formula.",
+    "explanation": "HF contains 8 valence electrons.",
+    "formula": "HF"
+  },
+  {
+    "id": "BO125",
+    "skill": "Shared electrons",
+    "level": 2,
+    "kind": "number",
+    "prompt": "How many electrons are shared in all the bonds of the usual neutral Lewis structure of HF (hydrogen fluoride)?",
+    "answer": {
+      "value": 2
+    },
+    "hint": "Count each single bond as one pair, double as two, triple as three. Each pair contains two electrons.",
+    "explanation": "1 shared pairs × 2 = 2 shared electrons.",
+    "formula": "HF"
+  },
+  {
+    "id": "BO126",
+    "skill": "Lewis structures",
+    "level": 2,
+    "kind": "lewis",
+    "prompt": "Complete the Lewis structure of hydrogen chloride (HCl).",
+    "answer": {
+      "b0": 1,
+      "l0": 0,
+      "l1": 3
+    },
+    "hint": "Each bond line is one shared pair. Complete H duets and octets for the other atoms in this selected skeleton.",
+    "explanation": "8 valence electrons: 1 shared pairs and 3 lone pairs. All atoms have formal charge zero in this structure.",
+    "molecule": {
+      "name": "hydrogen chloride",
+      "formula": "HCl",
+      "atoms": [
+        "H",
+        "Cl"
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "lone": [
+        0,
+        3
+      ]
+    }
+  },
+  {
+    "id": "BO127",
+    "skill": "Molecular electron totals",
+    "level": 2,
+    "kind": "number",
+    "prompt": "How many total valence electrons are in neutral HCl (hydrogen chloride)?",
+    "answer": {
+      "value": 8
+    },
+    "hint": "Add the main-group valence counts of every atom in the formula.",
+    "explanation": "HCl contains 8 valence electrons.",
+    "formula": "HCl"
+  },
+  {
+    "id": "BO128",
+    "skill": "Shared electrons",
+    "level": 2,
+    "kind": "number",
+    "prompt": "How many electrons are shared in all the bonds of the usual neutral Lewis structure of HCl (hydrogen chloride)?",
+    "answer": {
+      "value": 2
+    },
+    "hint": "Count each single bond as one pair, double as two, triple as three. Each pair contains two electrons.",
+    "explanation": "1 shared pairs × 2 = 2 shared electrons.",
+    "formula": "HCl"
+  },
+  {
+    "id": "BO129",
+    "skill": "Lewis structures",
+    "level": 2,
+    "kind": "lewis",
+    "prompt": "Complete the Lewis structure of hydrogen bromide (HBr).",
+    "answer": {
+      "b0": 1,
+      "l0": 0,
+      "l1": 3
+    },
+    "hint": "Each bond line is one shared pair. Complete H duets and octets for the other atoms in this selected skeleton.",
+    "explanation": "8 valence electrons: 1 shared pairs and 3 lone pairs. All atoms have formal charge zero in this structure.",
+    "molecule": {
+      "name": "hydrogen bromide",
+      "formula": "HBr",
+      "atoms": [
+        "H",
+        "Br"
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "lone": [
+        0,
+        3
+      ]
+    }
+  },
+  {
+    "id": "BO130",
+    "skill": "Molecular electron totals",
+    "level": 2,
+    "kind": "number",
+    "prompt": "How many total valence electrons are in neutral HBr (hydrogen bromide)?",
+    "answer": {
+      "value": 8
+    },
+    "hint": "Add the main-group valence counts of every atom in the formula.",
+    "explanation": "HBr contains 8 valence electrons.",
+    "formula": "HBr"
+  },
+  {
+    "id": "BO131",
+    "skill": "Shared electrons",
+    "level": 2,
+    "kind": "number",
+    "prompt": "How many electrons are shared in all the bonds of the usual neutral Lewis structure of HBr (hydrogen bromide)?",
+    "answer": {
+      "value": 2
+    },
+    "hint": "Count each single bond as one pair, double as two, triple as three. Each pair contains two electrons.",
+    "explanation": "1 shared pairs × 2 = 2 shared electrons.",
+    "formula": "HBr"
+  },
+  {
+    "id": "BO132",
+    "skill": "Lewis structures",
+    "level": 2,
+    "kind": "lewis",
+    "prompt": "Complete the Lewis structure of hydrogen iodide (HI).",
+    "answer": {
+      "b0": 1,
+      "l0": 0,
+      "l1": 3
+    },
+    "hint": "Each bond line is one shared pair. Complete H duets and octets for the other atoms in this selected skeleton.",
+    "explanation": "8 valence electrons: 1 shared pairs and 3 lone pairs. All atoms have formal charge zero in this structure.",
+    "molecule": {
+      "name": "hydrogen iodide",
+      "formula": "HI",
+      "atoms": [
+        "H",
+        "I"
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          1
+        ]
+      ],
+      "lone": [
+        0,
+        3
+      ]
+    }
+  },
+  {
+    "id": "BO133",
+    "skill": "Molecular electron totals",
+    "level": 2,
+    "kind": "number",
+    "prompt": "How many total valence electrons are in neutral HI (hydrogen iodide)?",
+    "answer": {
+      "value": 8
+    },
+    "hint": "Add the main-group valence counts of every atom in the formula.",
+    "explanation": "HI contains 8 valence electrons.",
+    "formula": "HI"
+  },
+  {
+    "id": "BO134",
+    "skill": "Shared electrons",
+    "level": 2,
+    "kind": "number",
+    "prompt": "How many electrons are shared in all the bonds of the usual neutral Lewis structure of HI (hydrogen iodide)?",
+    "answer": {
+      "value": 2
+    },
+    "hint": "Count each single bond as one pair, double as two, triple as three. Each pair contains two electrons.",
+    "explanation": "1 shared pairs × 2 = 2 shared electrons.",
+    "formula": "HI"
+  },
+  {
+    "id": "BO135",
+    "skill": "Lewis structures",
+    "level": 2,
+    "kind": "lewis",
+    "prompt": "Complete the Lewis structure of water (H2O).",
+    "answer": {
+      "b0": 1,
+      "b1": 1,
+      "l0": 2,
+      "l1": 0,
+      "l2": 0
+    },
+    "hint": "Each bond line is one shared pair. Complete H duets and octets for the other atoms in this selected skeleton.",
+    "explanation": "8 valence electrons: 2 shared pairs and 2 lone pairs. All atoms have formal charge zero in this structure.",
+    "molecule": {
+      "name": "water",
+      "formula": "H2O",
+      "atoms": [
+        "O",
+        "H",
+        "H"
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "lone": [
+        2,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "BO136",
+    "skill": "Molecular electron totals",
+    "level": 2,
+    "kind": "number",
+    "prompt": "How many total valence electrons are in neutral H2O (water)?",
+    "answer": {
+      "value": 8
+    },
+    "hint": "Add the main-group valence counts of every atom in the formula.",
+    "explanation": "H2O contains 8 valence electrons.",
+    "formula": "H2O"
+  },
+  {
+    "id": "BO137",
+    "skill": "Shared electrons",
+    "level": 2,
+    "kind": "number",
+    "prompt": "How many electrons are shared in all the bonds of the usual neutral Lewis structure of H2O (water)?",
+    "answer": {
+      "value": 4
+    },
+    "hint": "Count each single bond as one pair, double as two, triple as three. Each pair contains two electrons.",
+    "explanation": "2 shared pairs × 2 = 4 shared electrons.",
+    "formula": "H2O"
+  },
+  {
+    "id": "BO138",
+    "skill": "Lewis structures",
+    "level": 2,
+    "kind": "lewis",
+    "prompt": "Complete the Lewis structure of hydrogen sulfide (H2S).",
+    "answer": {
+      "b0": 1,
+      "b1": 1,
+      "l0": 2,
+      "l1": 0,
+      "l2": 0
+    },
+    "hint": "Each bond line is one shared pair. Complete H duets and octets for the other atoms in this selected skeleton.",
+    "explanation": "8 valence electrons: 2 shared pairs and 2 lone pairs. All atoms have formal charge zero in this structure.",
+    "molecule": {
+      "name": "hydrogen sulfide",
+      "formula": "H2S",
+      "atoms": [
+        "S",
+        "H",
+        "H"
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          2,
+          1
+        ]
+      ],
+      "lone": [
+        2,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "BO139",
+    "skill": "Molecular electron totals",
+    "level": 2,
+    "kind": "number",
+    "prompt": "How many total valence electrons are in neutral H2S (hydrogen sulfide)?",
+    "answer": {
+      "value": 8
+    },
+    "hint": "Add the main-group valence counts of every atom in the formula.",
+    "explanation": "H2S contains 8 valence electrons.",
+    "formula": "H2S"
+  },
+  {
+    "id": "BO140",
+    "skill": "Shared electrons",
+    "level": 2,
+    "kind": "number",
+    "prompt": "How many electrons are shared in all the bonds of the usual neutral Lewis structure of H2S (hydrogen sulfide)?",
+    "answer": {
+      "value": 4
+    },
+    "hint": "Count each single bond as one pair, double as two, triple as three. Each pair contains two electrons.",
+    "explanation": "2 shared pairs × 2 = 4 shared electrons.",
+    "formula": "H2S"
+  },
+  {
+    "id": "BO141",
+    "skill": "Lewis structures",
+    "level": 3,
+    "kind": "lewis",
+    "prompt": "Complete the Lewis structure of ammonia (NH3).",
+    "answer": {
+      "b0": 1,
+      "b1": 1,
+      "b2": 1,
+      "l0": 1,
+      "l1": 0,
+      "l2": 0,
+      "l3": 0
+    },
+    "hint": "Each bond line is one shared pair. Complete H duets and octets for the other atoms in this selected skeleton.",
+    "explanation": "8 valence electrons: 3 shared pairs and 1 lone pairs. All atoms have formal charge zero in this structure.",
+    "molecule": {
+      "name": "ammonia",
+      "formula": "NH3",
+      "atoms": [
+        "N",
+        "H",
+        "H",
+        "H"
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          3,
+          1
+        ]
+      ],
+      "lone": [
+        1,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "BO142",
+    "skill": "Molecular electron totals",
+    "level": 3,
+    "kind": "number",
+    "prompt": "How many total valence electrons are in neutral NH3 (ammonia)?",
+    "answer": {
+      "value": 8
+    },
+    "hint": "Add the main-group valence counts of every atom in the formula.",
+    "explanation": "NH3 contains 8 valence electrons.",
+    "formula": "NH3"
+  },
+  {
+    "id": "BO143",
+    "skill": "Shared electrons",
+    "level": 3,
+    "kind": "number",
+    "prompt": "How many electrons are shared in all the bonds of the usual neutral Lewis structure of NH3 (ammonia)?",
+    "answer": {
+      "value": 6
+    },
+    "hint": "Count each single bond as one pair, double as two, triple as three. Each pair contains two electrons.",
+    "explanation": "3 shared pairs × 2 = 6 shared electrons.",
+    "formula": "NH3"
+  },
+  {
+    "id": "BO144",
+    "skill": "Lewis structures",
+    "level": 3,
+    "kind": "lewis",
+    "prompt": "Complete the Lewis structure of phosphine (PH3).",
+    "answer": {
+      "b0": 1,
+      "b1": 1,
+      "b2": 1,
+      "l0": 1,
+      "l1": 0,
+      "l2": 0,
+      "l3": 0
+    },
+    "hint": "Each bond line is one shared pair. Complete H duets and octets for the other atoms in this selected skeleton.",
+    "explanation": "8 valence electrons: 3 shared pairs and 1 lone pairs. All atoms have formal charge zero in this structure.",
+    "molecule": {
+      "name": "phosphine",
+      "formula": "PH3",
+      "atoms": [
+        "P",
+        "H",
+        "H",
+        "H"
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          3,
+          1
+        ]
+      ],
+      "lone": [
+        1,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "BO145",
+    "skill": "Molecular electron totals",
+    "level": 3,
+    "kind": "number",
+    "prompt": "How many total valence electrons are in neutral PH3 (phosphine)?",
+    "answer": {
+      "value": 8
+    },
+    "hint": "Add the main-group valence counts of every atom in the formula.",
+    "explanation": "PH3 contains 8 valence electrons.",
+    "formula": "PH3"
+  },
+  {
+    "id": "BO146",
+    "skill": "Shared electrons",
+    "level": 3,
+    "kind": "number",
+    "prompt": "How many electrons are shared in all the bonds of the usual neutral Lewis structure of PH3 (phosphine)?",
+    "answer": {
+      "value": 6
+    },
+    "hint": "Count each single bond as one pair, double as two, triple as three. Each pair contains two electrons.",
+    "explanation": "3 shared pairs × 2 = 6 shared electrons.",
+    "formula": "PH3"
+  },
+  {
+    "id": "BO147",
+    "skill": "Lewis structures",
+    "level": 3,
+    "kind": "lewis",
+    "prompt": "Complete the Lewis structure of methane (CH4).",
+    "answer": {
+      "b0": 1,
+      "b1": 1,
+      "b2": 1,
+      "b3": 1,
+      "l0": 0,
+      "l1": 0,
+      "l2": 0,
+      "l3": 0,
+      "l4": 0
+    },
+    "hint": "Each bond line is one shared pair. Complete H duets and octets for the other atoms in this selected skeleton.",
+    "explanation": "8 valence electrons: 4 shared pairs and 0 lone pairs. All atoms have formal charge zero in this structure.",
+    "molecule": {
+      "name": "methane",
+      "formula": "CH4",
+      "atoms": [
+        "C",
+        "H",
+        "H",
+        "H",
+        "H"
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          0,
+          4,
+          1
+        ]
+      ],
+      "lone": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "BO148",
+    "skill": "Molecular electron totals",
+    "level": 3,
+    "kind": "number",
+    "prompt": "How many total valence electrons are in neutral CH4 (methane)?",
+    "answer": {
+      "value": 8
+    },
+    "hint": "Add the main-group valence counts of every atom in the formula.",
+    "explanation": "CH4 contains 8 valence electrons.",
+    "formula": "CH4"
+  },
+  {
+    "id": "BO149",
+    "skill": "Shared electrons",
+    "level": 3,
+    "kind": "number",
+    "prompt": "How many electrons are shared in all the bonds of the usual neutral Lewis structure of CH4 (methane)?",
+    "answer": {
+      "value": 8
+    },
+    "hint": "Count each single bond as one pair, double as two, triple as three. Each pair contains two electrons.",
+    "explanation": "4 shared pairs × 2 = 8 shared electrons.",
+    "formula": "CH4"
+  },
+  {
+    "id": "BO150",
+    "skill": "Lewis structures",
+    "level": 3,
+    "kind": "lewis",
+    "prompt": "Complete the Lewis structure of silane (SiH4).",
+    "answer": {
+      "b0": 1,
+      "b1": 1,
+      "b2": 1,
+      "b3": 1,
+      "l0": 0,
+      "l1": 0,
+      "l2": 0,
+      "l3": 0,
+      "l4": 0
+    },
+    "hint": "Each bond line is one shared pair. Complete H duets and octets for the other atoms in this selected skeleton.",
+    "explanation": "8 valence electrons: 4 shared pairs and 0 lone pairs. All atoms have formal charge zero in this structure.",
+    "molecule": {
+      "name": "silane",
+      "formula": "SiH4",
+      "atoms": [
+        "Si",
+        "H",
+        "H",
+        "H",
+        "H"
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          0,
+          4,
+          1
+        ]
+      ],
+      "lone": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "BO151",
+    "skill": "Molecular electron totals",
+    "level": 3,
+    "kind": "number",
+    "prompt": "How many total valence electrons are in neutral SiH4 (silane)?",
+    "answer": {
+      "value": 8
+    },
+    "hint": "Add the main-group valence counts of every atom in the formula.",
+    "explanation": "SiH4 contains 8 valence electrons.",
+    "formula": "SiH4"
+  },
+  {
+    "id": "BO152",
+    "skill": "Shared electrons",
+    "level": 3,
+    "kind": "number",
+    "prompt": "How many electrons are shared in all the bonds of the usual neutral Lewis structure of SiH4 (silane)?",
+    "answer": {
+      "value": 8
+    },
+    "hint": "Count each single bond as one pair, double as two, triple as three. Each pair contains two electrons.",
+    "explanation": "4 shared pairs × 2 = 8 shared electrons.",
+    "formula": "SiH4"
+  },
+  {
+    "id": "BO153",
+    "skill": "Lewis structures",
+    "level": 2,
+    "kind": "lewis",
+    "prompt": "Complete the Lewis structure of carbon dioxide (CO2).",
+    "answer": {
+      "b0": 2,
+      "b1": 2,
+      "l0": 0,
+      "l1": 2,
+      "l2": 2
+    },
+    "hint": "Each bond line is one shared pair. Complete H duets and octets for the other atoms in this selected skeleton.",
+    "explanation": "16 valence electrons: 4 shared pairs and 4 lone pairs. All atoms have formal charge zero in this structure.",
+    "molecule": {
+      "name": "carbon dioxide",
+      "formula": "CO2",
+      "atoms": [
+        "C",
+        "O",
+        "O"
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          2
+        ]
+      ],
+      "lone": [
+        0,
+        2,
+        2
+      ]
+    }
+  },
+  {
+    "id": "BO154",
+    "skill": "Molecular electron totals",
+    "level": 2,
+    "kind": "number",
+    "prompt": "How many total valence electrons are in neutral CO2 (carbon dioxide)?",
+    "answer": {
+      "value": 16
+    },
+    "hint": "Add the main-group valence counts of every atom in the formula.",
+    "explanation": "CO2 contains 16 valence electrons.",
+    "formula": "CO2"
+  },
+  {
+    "id": "BO155",
+    "skill": "Shared electrons",
+    "level": 2,
+    "kind": "number",
+    "prompt": "How many electrons are shared in all the bonds of the usual neutral Lewis structure of CO2 (carbon dioxide)?",
+    "answer": {
+      "value": 8
+    },
+    "hint": "Count each single bond as one pair, double as two, triple as three. Each pair contains two electrons.",
+    "explanation": "4 shared pairs × 2 = 8 shared electrons.",
+    "formula": "CO2"
+  },
+  {
+    "id": "BO156",
+    "skill": "Lewis structures",
+    "level": 2,
+    "kind": "lewis",
+    "prompt": "Complete the Lewis structure of carbon disulfide (CS2).",
+    "answer": {
+      "b0": 2,
+      "b1": 2,
+      "l0": 0,
+      "l1": 2,
+      "l2": 2
+    },
+    "hint": "Each bond line is one shared pair. Complete H duets and octets for the other atoms in this selected skeleton.",
+    "explanation": "16 valence electrons: 4 shared pairs and 4 lone pairs. All atoms have formal charge zero in this structure.",
+    "molecule": {
+      "name": "carbon disulfide",
+      "formula": "CS2",
+      "atoms": [
+        "C",
+        "S",
+        "S"
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          2
+        ]
+      ],
+      "lone": [
+        0,
+        2,
+        2
+      ]
+    }
+  },
+  {
+    "id": "BO157",
+    "skill": "Molecular electron totals",
+    "level": 2,
+    "kind": "number",
+    "prompt": "How many total valence electrons are in neutral CS2 (carbon disulfide)?",
+    "answer": {
+      "value": 16
+    },
+    "hint": "Add the main-group valence counts of every atom in the formula.",
+    "explanation": "CS2 contains 16 valence electrons.",
+    "formula": "CS2"
+  },
+  {
+    "id": "BO158",
+    "skill": "Shared electrons",
+    "level": 2,
+    "kind": "number",
+    "prompt": "How many electrons are shared in all the bonds of the usual neutral Lewis structure of CS2 (carbon disulfide)?",
+    "answer": {
+      "value": 8
+    },
+    "hint": "Count each single bond as one pair, double as two, triple as three. Each pair contains two electrons.",
+    "explanation": "4 shared pairs × 2 = 8 shared electrons.",
+    "formula": "CS2"
+  },
+  {
+    "id": "BO159",
+    "skill": "Lewis structures",
+    "level": 3,
+    "kind": "lewis",
+    "prompt": "Complete the Lewis structure of carbon tetrachloride (CCl4).",
+    "answer": {
+      "b0": 1,
+      "b1": 1,
+      "b2": 1,
+      "b3": 1,
+      "l0": 0,
+      "l1": 3,
+      "l2": 3,
+      "l3": 3,
+      "l4": 3
+    },
+    "hint": "Each bond line is one shared pair. Complete H duets and octets for the other atoms in this selected skeleton.",
+    "explanation": "32 valence electrons: 4 shared pairs and 12 lone pairs. All atoms have formal charge zero in this structure.",
+    "molecule": {
+      "name": "carbon tetrachloride",
+      "formula": "CCl4",
+      "atoms": [
+        "C",
+        "Cl",
+        "Cl",
+        "Cl",
+        "Cl"
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          0,
+          4,
+          1
+        ]
+      ],
+      "lone": [
+        0,
+        3,
+        3,
+        3,
+        3
+      ]
+    }
+  },
+  {
+    "id": "BO160",
+    "skill": "Molecular electron totals",
+    "level": 3,
+    "kind": "number",
+    "prompt": "How many total valence electrons are in neutral CCl4 (carbon tetrachloride)?",
+    "answer": {
+      "value": 32
+    },
+    "hint": "Add the main-group valence counts of every atom in the formula.",
+    "explanation": "CCl4 contains 32 valence electrons.",
+    "formula": "CCl4"
+  },
+  {
+    "id": "BO161",
+    "skill": "Shared electrons",
+    "level": 3,
+    "kind": "number",
+    "prompt": "How many electrons are shared in all the bonds of the usual neutral Lewis structure of CCl4 (carbon tetrachloride)?",
+    "answer": {
+      "value": 8
+    },
+    "hint": "Count each single bond as one pair, double as two, triple as three. Each pair contains two electrons.",
+    "explanation": "4 shared pairs × 2 = 8 shared electrons.",
+    "formula": "CCl4"
+  },
+  {
+    "id": "BO162",
+    "skill": "Lewis structures",
+    "level": 3,
+    "kind": "lewis",
+    "prompt": "Complete the Lewis structure of formaldehyde (CH2O).",
+    "answer": {
+      "b0": 1,
+      "b1": 1,
+      "b2": 2,
+      "l0": 0,
+      "l1": 0,
+      "l2": 0,
+      "l3": 2
+    },
+    "hint": "Each bond line is one shared pair. Complete H duets and octets for the other atoms in this selected skeleton.",
+    "explanation": "12 valence electrons: 4 shared pairs and 2 lone pairs. All atoms have formal charge zero in this structure.",
+    "molecule": {
+      "name": "formaldehyde",
+      "formula": "CH2O",
+      "atoms": [
+        "C",
+        "H",
+        "H",
+        "O"
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          3,
+          2
+        ]
+      ],
+      "lone": [
+        0,
+        0,
+        0,
+        2
+      ]
+    }
+  },
+  {
+    "id": "BO163",
+    "skill": "Molecular electron totals",
+    "level": 3,
+    "kind": "number",
+    "prompt": "How many total valence electrons are in neutral CH2O (formaldehyde)?",
+    "answer": {
+      "value": 12
+    },
+    "hint": "Add the main-group valence counts of every atom in the formula.",
+    "explanation": "CH2O contains 12 valence electrons.",
+    "formula": "CH2O"
+  },
+  {
+    "id": "BO164",
+    "skill": "Shared electrons",
+    "level": 3,
+    "kind": "number",
+    "prompt": "How many electrons are shared in all the bonds of the usual neutral Lewis structure of CH2O (formaldehyde)?",
+    "answer": {
+      "value": 8
+    },
+    "hint": "Count each single bond as one pair, double as two, triple as three. Each pair contains two electrons.",
+    "explanation": "4 shared pairs × 2 = 8 shared electrons.",
+    "formula": "CH2O"
+  },
+  {
+    "id": "BO165",
+    "skill": "Lewis structures",
+    "level": 3,
+    "kind": "lewis",
+    "prompt": "Complete the Lewis structure of hydrogen cyanide (HCN).",
+    "answer": {
+      "b0": 1,
+      "b1": 3,
+      "l0": 0,
+      "l1": 0,
+      "l2": 1
+    },
+    "hint": "Each bond line is one shared pair. Complete H duets and octets for the other atoms in this selected skeleton.",
+    "explanation": "10 valence electrons: 4 shared pairs and 1 lone pairs. All atoms have formal charge zero in this structure.",
+    "molecule": {
+      "name": "hydrogen cyanide",
+      "formula": "HCN",
+      "atoms": [
+        "C",
+        "H",
+        "N"
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          2,
+          3
+        ]
+      ],
+      "lone": [
+        0,
+        0,
+        1
+      ]
+    }
+  },
+  {
+    "id": "BO166",
+    "skill": "Molecular electron totals",
+    "level": 3,
+    "kind": "number",
+    "prompt": "How many total valence electrons are in neutral HCN (hydrogen cyanide)?",
+    "answer": {
+      "value": 10
+    },
+    "hint": "Add the main-group valence counts of every atom in the formula.",
+    "explanation": "HCN contains 10 valence electrons.",
+    "formula": "HCN"
+  },
+  {
+    "id": "BO167",
+    "skill": "Shared electrons",
+    "level": 3,
+    "kind": "number",
+    "prompt": "How many electrons are shared in all the bonds of the usual neutral Lewis structure of HCN (hydrogen cyanide)?",
+    "answer": {
+      "value": 8
+    },
+    "hint": "Count each single bond as one pair, double as two, triple as three. Each pair contains two electrons.",
+    "explanation": "4 shared pairs × 2 = 8 shared electrons.",
+    "formula": "HCN"
+  },
+  {
+    "id": "BO168",
+    "skill": "Lewis structures",
+    "level": 3,
+    "kind": "lewis",
+    "prompt": "Complete the Lewis structure of hydrogen peroxide (H2O2).",
+    "answer": {
+      "b0": 1,
+      "b1": 1,
+      "b2": 1,
+      "l0": 2,
+      "l1": 2,
+      "l2": 0,
+      "l3": 0
+    },
+    "hint": "Each bond line is one shared pair. Complete H duets and octets for the other atoms in this selected skeleton.",
+    "explanation": "14 valence electrons: 3 shared pairs and 4 lone pairs. All atoms have formal charge zero in this structure.",
+    "molecule": {
+      "name": "hydrogen peroxide",
+      "formula": "H2O2",
+      "atoms": [
+        "O",
+        "O",
+        "H",
+        "H"
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          1,
+          3,
+          1
+        ]
+      ],
+      "lone": [
+        2,
+        2,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "BO169",
+    "skill": "Molecular electron totals",
+    "level": 3,
+    "kind": "number",
+    "prompt": "How many total valence electrons are in neutral H2O2 (hydrogen peroxide)?",
+    "answer": {
+      "value": 14
+    },
+    "hint": "Add the main-group valence counts of every atom in the formula.",
+    "explanation": "H2O2 contains 14 valence electrons.",
+    "formula": "H2O2"
+  },
+  {
+    "id": "BO170",
+    "skill": "Shared electrons",
+    "level": 3,
+    "kind": "number",
+    "prompt": "How many electrons are shared in all the bonds of the usual neutral Lewis structure of H2O2 (hydrogen peroxide)?",
+    "answer": {
+      "value": 6
+    },
+    "hint": "Count each single bond as one pair, double as two, triple as three. Each pair contains two electrons.",
+    "explanation": "3 shared pairs × 2 = 6 shared electrons.",
+    "formula": "H2O2"
+  },
+  {
+    "id": "BO171",
+    "skill": "Lewis structures",
+    "level": 3,
+    "kind": "lewis",
+    "prompt": "Complete the Lewis structure of ethane (C2H6).",
+    "answer": {
+      "b0": 1,
+      "b1": 1,
+      "b2": 1,
+      "b3": 1,
+      "b4": 1,
+      "b5": 1,
+      "b6": 1,
+      "l0": 0,
+      "l1": 0,
+      "l2": 0,
+      "l3": 0,
+      "l4": 0,
+      "l5": 0,
+      "l6": 0,
+      "l7": 0
+    },
+    "hint": "Each bond line is one shared pair. Complete H duets and octets for the other atoms in this selected skeleton.",
+    "explanation": "14 valence electrons: 7 shared pairs and 0 lone pairs. All atoms have formal charge zero in this structure.",
+    "molecule": {
+      "name": "ethane",
+      "formula": "C2H6",
+      "atoms": [
+        "C",
+        "C",
+        "H",
+        "H",
+        "H",
+        "H",
+        "H",
+        "H"
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          0,
+          4,
+          1
+        ],
+        [
+          1,
+          5,
+          1
+        ],
+        [
+          1,
+          6,
+          1
+        ],
+        [
+          1,
+          7,
+          1
+        ]
+      ],
+      "lone": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "BO172",
+    "skill": "Molecular electron totals",
+    "level": 3,
+    "kind": "number",
+    "prompt": "How many total valence electrons are in neutral C2H6 (ethane)?",
+    "answer": {
+      "value": 14
+    },
+    "hint": "Add the main-group valence counts of every atom in the formula.",
+    "explanation": "C2H6 contains 14 valence electrons.",
+    "formula": "C2H6"
+  },
+  {
+    "id": "BO173",
+    "skill": "Shared electrons",
+    "level": 3,
+    "kind": "number",
+    "prompt": "How many electrons are shared in all the bonds of the usual neutral Lewis structure of C2H6 (ethane)?",
+    "answer": {
+      "value": 14
+    },
+    "hint": "Count each single bond as one pair, double as two, triple as three. Each pair contains two electrons.",
+    "explanation": "7 shared pairs × 2 = 14 shared electrons.",
+    "formula": "C2H6"
+  },
+  {
+    "id": "BO174",
+    "skill": "Lewis structures",
+    "level": 3,
+    "kind": "lewis",
+    "prompt": "Complete the Lewis structure of ethene (C2H4).",
+    "answer": {
+      "b0": 2,
+      "b1": 1,
+      "b2": 1,
+      "b3": 1,
+      "b4": 1,
+      "l0": 0,
+      "l1": 0,
+      "l2": 0,
+      "l3": 0,
+      "l4": 0,
+      "l5": 0
+    },
+    "hint": "Each bond line is one shared pair. Complete H duets and octets for the other atoms in this selected skeleton.",
+    "explanation": "12 valence electrons: 6 shared pairs and 0 lone pairs. All atoms have formal charge zero in this structure.",
+    "molecule": {
+      "name": "ethene",
+      "formula": "C2H4",
+      "atoms": [
+        "C",
+        "C",
+        "H",
+        "H",
+        "H",
+        "H"
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          1,
+          4,
+          1
+        ],
+        [
+          1,
+          5,
+          1
+        ]
+      ],
+      "lone": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "BO175",
+    "skill": "Molecular electron totals",
+    "level": 3,
+    "kind": "number",
+    "prompt": "How many total valence electrons are in neutral C2H4 (ethene)?",
+    "answer": {
+      "value": 12
+    },
+    "hint": "Add the main-group valence counts of every atom in the formula.",
+    "explanation": "C2H4 contains 12 valence electrons.",
+    "formula": "C2H4"
+  },
+  {
+    "id": "BO176",
+    "skill": "Shared electrons",
+    "level": 3,
+    "kind": "number",
+    "prompt": "How many electrons are shared in all the bonds of the usual neutral Lewis structure of C2H4 (ethene)?",
+    "answer": {
+      "value": 12
+    },
+    "hint": "Count each single bond as one pair, double as two, triple as three. Each pair contains two electrons.",
+    "explanation": "6 shared pairs × 2 = 12 shared electrons.",
+    "formula": "C2H4"
+  },
+  {
+    "id": "BO177",
+    "skill": "Lewis structures",
+    "level": 3,
+    "kind": "lewis",
+    "prompt": "Complete the Lewis structure of ethyne (C2H2).",
+    "answer": {
+      "b0": 3,
+      "b1": 1,
+      "b2": 1,
+      "l0": 0,
+      "l1": 0,
+      "l2": 0,
+      "l3": 0
+    },
+    "hint": "Each bond line is one shared pair. Complete H duets and octets for the other atoms in this selected skeleton.",
+    "explanation": "10 valence electrons: 5 shared pairs and 0 lone pairs. All atoms have formal charge zero in this structure.",
+    "molecule": {
+      "name": "ethyne",
+      "formula": "C2H2",
+      "atoms": [
+        "C",
+        "C",
+        "H",
+        "H"
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          1,
+          3,
+          1
+        ]
+      ],
+      "lone": [
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "id": "BO178",
+    "skill": "Molecular electron totals",
+    "level": 3,
+    "kind": "number",
+    "prompt": "How many total valence electrons are in neutral C2H2 (ethyne)?",
+    "answer": {
+      "value": 10
+    },
+    "hint": "Add the main-group valence counts of every atom in the formula.",
+    "explanation": "C2H2 contains 10 valence electrons.",
+    "formula": "C2H2"
+  },
+  {
+    "id": "BO179",
+    "skill": "Shared electrons",
+    "level": 3,
+    "kind": "number",
+    "prompt": "How many electrons are shared in all the bonds of the usual neutral Lewis structure of C2H2 (ethyne)?",
+    "answer": {
+      "value": 10
+    },
+    "hint": "Count each single bond as one pair, double as two, triple as three. Each pair contains two electrons.",
+    "explanation": "5 shared pairs × 2 = 10 shared electrons.",
+    "formula": "C2H2"
+  },
+  {
+    "id": "BO180",
+    "skill": "Bond classification",
+    "level": 1,
+    "kind": "choice",
+    "prompt": "What is the predominant bonding model for solid NaCl?",
+    "answer": {
+      "value": "Ionic"
+    },
+    "hint": "Consider the attraction of oppositely charged ions in a solid lattice.",
+    "explanation": "NaCl is treated as an ionic solid in introductory chemistry."
+  },
+  {
+    "id": "BO181",
+    "skill": "Bond classification",
+    "level": 1,
+    "kind": "choice",
+    "prompt": "What is the predominant bonding model for solid LiF?",
+    "answer": {
+      "value": "Ionic"
+    },
+    "hint": "Consider the attraction of oppositely charged ions in a solid lattice.",
+    "explanation": "LiF is treated as an ionic solid in introductory chemistry."
+  },
+  {
+    "id": "BO182",
+    "skill": "Bond classification",
+    "level": 1,
+    "kind": "choice",
+    "prompt": "What is the predominant bonding model for solid KBr?",
+    "answer": {
+      "value": "Ionic"
+    },
+    "hint": "Consider the attraction of oppositely charged ions in a solid lattice.",
+    "explanation": "KBr is treated as an ionic solid in introductory chemistry."
+  },
+  {
+    "id": "BO183",
+    "skill": "Bond classification",
+    "level": 1,
+    "kind": "choice",
+    "prompt": "What is the predominant bonding model for solid MgO?",
+    "answer": {
+      "value": "Ionic"
+    },
+    "hint": "Consider the attraction of oppositely charged ions in a solid lattice.",
+    "explanation": "MgO is treated as an ionic solid in introductory chemistry."
+  },
+  {
+    "id": "BO184",
+    "skill": "Bond classification",
+    "level": 1,
+    "kind": "choice",
+    "prompt": "What is the predominant bonding model for solid CaF2?",
+    "answer": {
+      "value": "Ionic"
+    },
+    "hint": "Consider the attraction of oppositely charged ions in a solid lattice.",
+    "explanation": "CaF2 is treated as an ionic solid in introductory chemistry."
+  },
+  {
+    "id": "BO185",
+    "skill": "Bond classification",
+    "level": 1,
+    "kind": "choice",
+    "prompt": "What is the predominant bonding model for solid Na2O?",
+    "answer": {
+      "value": "Ionic"
+    },
+    "hint": "Consider the attraction of oppositely charged ions in a solid lattice.",
+    "explanation": "Na2O is treated as an ionic solid in introductory chemistry."
+  },
+  {
+    "id": "BO186",
+    "skill": "Bond classification",
+    "level": 1,
+    "kind": "choice",
+    "prompt": "What is the predominant bonding model for solid MgCl2?",
+    "answer": {
+      "value": "Ionic"
+    },
+    "hint": "Consider the attraction of oppositely charged ions in a solid lattice.",
+    "explanation": "MgCl2 is treated as an ionic solid in introductory chemistry."
+  },
+  {
+    "id": "BO187",
+    "skill": "Bond classification",
+    "level": 1,
+    "kind": "choice",
+    "prompt": "What is the predominant bonding model for solid CaO?",
+    "answer": {
+      "value": "Ionic"
+    },
+    "hint": "Consider the attraction of oppositely charged ions in a solid lattice.",
+    "explanation": "CaO is treated as an ionic solid in introductory chemistry."
+  },
+  {
+    "id": "BO188",
+    "skill": "Bond classification",
+    "level": 1,
+    "kind": "choice",
+    "prompt": "What is the predominant bonding model for solid K2S?",
+    "answer": {
+      "value": "Ionic"
+    },
+    "hint": "Consider the attraction of oppositely charged ions in a solid lattice.",
+    "explanation": "K2S is treated as an ionic solid in introductory chemistry."
+  },
+  {
+    "id": "BO189",
+    "skill": "Bond classification",
+    "level": 1,
+    "kind": "choice",
+    "prompt": "What is the predominant bonding model for solid BaCl2?",
+    "answer": {
+      "value": "Ionic"
+    },
+    "hint": "Consider the attraction of oppositely charged ions in a solid lattice.",
+    "explanation": "BaCl2 is treated as an ionic solid in introductory chemistry."
+  },
+  {
+    "id": "BO190",
+    "skill": "Bond classification",
+    "level": 1,
+    "kind": "choice",
+    "prompt": "What is the predominant bonding model for solid SrF2?",
+    "answer": {
+      "value": "Ionic"
+    },
+    "hint": "Consider the attraction of oppositely charged ions in a solid lattice.",
+    "explanation": "SrF2 is treated as an ionic solid in introductory chemistry."
+  },
+  {
+    "id": "BO191",
+    "skill": "Bond classification",
+    "level": 1,
+    "kind": "choice",
+    "prompt": "What is the predominant bonding model for solid LiCl?",
+    "answer": {
+      "value": "Ionic"
+    },
+    "hint": "Consider the attraction of oppositely charged ions in a solid lattice.",
+    "explanation": "LiCl is treated as an ionic solid in introductory chemistry."
+  },
+  {
+    "id": "BO192",
+    "skill": "Bond classification",
+    "level": 1,
+    "kind": "choice",
+    "prompt": "What type of bonding connects atoms within a H2 molecule?",
+    "answer": {
+      "value": "Covalent"
+    },
+    "hint": "Atoms within a molecule share electron pairs.",
+    "explanation": "The atoms within H2 are connected by covalent bonds."
+  },
+  {
+    "id": "BO193",
+    "skill": "Bond classification",
+    "level": 1,
+    "kind": "choice",
+    "prompt": "What type of bonding connects atoms within a F2 molecule?",
+    "answer": {
+      "value": "Covalent"
+    },
+    "hint": "Atoms within a molecule share electron pairs.",
+    "explanation": "The atoms within F2 are connected by covalent bonds."
+  },
+  {
+    "id": "BO194",
+    "skill": "Bond classification",
+    "level": 1,
+    "kind": "choice",
+    "prompt": "What type of bonding connects atoms within a Cl2 molecule?",
+    "answer": {
+      "value": "Covalent"
+    },
+    "hint": "Atoms within a molecule share electron pairs.",
+    "explanation": "The atoms within Cl2 are connected by covalent bonds."
+  },
+  {
+    "id": "BO195",
+    "skill": "Bond classification",
+    "level": 1,
+    "kind": "choice",
+    "prompt": "What type of bonding connects atoms within a Br2 molecule?",
+    "answer": {
+      "value": "Covalent"
+    },
+    "hint": "Atoms within a molecule share electron pairs.",
+    "explanation": "The atoms within Br2 are connected by covalent bonds."
+  },
+  {
+    "id": "BO196",
+    "skill": "Bond classification",
+    "level": 1,
+    "kind": "choice",
+    "prompt": "What type of bonding connects atoms within a I2 molecule?",
+    "answer": {
+      "value": "Covalent"
+    },
+    "hint": "Atoms within a molecule share electron pairs.",
+    "explanation": "The atoms within I2 are connected by covalent bonds."
+  },
+  {
+    "id": "BO197",
+    "skill": "Bond classification",
+    "level": 1,
+    "kind": "choice",
+    "prompt": "What type of bonding connects atoms within a O2 molecule?",
+    "answer": {
+      "value": "Covalent"
+    },
+    "hint": "Atoms within a molecule share electron pairs.",
+    "explanation": "The atoms within O2 are connected by covalent bonds."
+  },
+  {
+    "id": "BO198",
+    "skill": "Bond classification",
+    "level": 1,
+    "kind": "choice",
+    "prompt": "What type of bonding connects atoms within a N2 molecule?",
+    "answer": {
+      "value": "Covalent"
+    },
+    "hint": "Atoms within a molecule share electron pairs.",
+    "explanation": "The atoms within N2 are connected by covalent bonds."
+  },
+  {
+    "id": "BO199",
+    "skill": "Bond classification",
+    "level": 1,
+    "kind": "choice",
+    "prompt": "What type of bonding connects atoms within a HF molecule?",
+    "answer": {
+      "value": "Covalent"
+    },
+    "hint": "Atoms within a molecule share electron pairs.",
+    "explanation": "The atoms within HF are connected by covalent bonds."
+  },
+  {
+    "id": "BO200",
+    "skill": "Bond classification",
+    "level": 1,
+    "kind": "choice",
+    "prompt": "What type of bonding connects atoms within a HCl molecule?",
+    "answer": {
+      "value": "Covalent"
+    },
+    "hint": "Atoms within a molecule share electron pairs.",
+    "explanation": "The atoms within HCl are connected by covalent bonds."
+  },
+  {
+    "id": "BO201",
+    "skill": "Bond classification",
+    "level": 1,
+    "kind": "choice",
+    "prompt": "What type of bonding connects atoms within a HBr molecule?",
+    "answer": {
+      "value": "Covalent"
+    },
+    "hint": "Atoms within a molecule share electron pairs.",
+    "explanation": "The atoms within HBr are connected by covalent bonds."
+  },
+  {
+    "id": "BO202",
+    "skill": "Bond classification",
+    "level": 1,
+    "kind": "choice",
+    "prompt": "What type of bonding connects atoms within a HI molecule?",
+    "answer": {
+      "value": "Covalent"
+    },
+    "hint": "Atoms within a molecule share electron pairs.",
+    "explanation": "The atoms within HI are connected by covalent bonds."
+  },
+  {
+    "id": "BO203",
+    "skill": "Bond classification",
+    "level": 1,
+    "kind": "choice",
+    "prompt": "What type of bonding connects atoms within a H2O molecule?",
+    "answer": {
+      "value": "Covalent"
+    },
+    "hint": "Atoms within a molecule share electron pairs.",
+    "explanation": "The atoms within H2O are connected by covalent bonds."
+  },
+  {
+    "id": "BO204",
+    "skill": "Bond classification",
+    "level": 1,
+    "kind": "choice",
+    "prompt": "What type of bonding connects atoms within a H2S molecule?",
+    "answer": {
+      "value": "Covalent"
+    },
+    "hint": "Atoms within a molecule share electron pairs.",
+    "explanation": "The atoms within H2S are connected by covalent bonds."
+  },
+  {
+    "id": "BO205",
+    "skill": "Bond classification",
+    "level": 1,
+    "kind": "choice",
+    "prompt": "What type of bonding connects atoms within a NH3 molecule?",
+    "answer": {
+      "value": "Covalent"
+    },
+    "hint": "Atoms within a molecule share electron pairs.",
+    "explanation": "The atoms within NH3 are connected by covalent bonds."
+  },
+  {
+    "id": "BO206",
+    "skill": "Bond classification",
+    "level": 1,
+    "kind": "choice",
+    "prompt": "What type of bonding connects atoms within a PH3 molecule?",
+    "answer": {
+      "value": "Covalent"
+    },
+    "hint": "Atoms within a molecule share electron pairs.",
+    "explanation": "The atoms within PH3 are connected by covalent bonds."
+  },
+  {
+    "id": "BO207",
+    "skill": "Bond classification",
+    "level": 1,
+    "kind": "choice",
+    "prompt": "What type of bonding connects atoms within a CH4 molecule?",
+    "answer": {
+      "value": "Covalent"
+    },
+    "hint": "Atoms within a molecule share electron pairs.",
+    "explanation": "The atoms within CH4 are connected by covalent bonds."
+  },
+  {
+    "id": "BO208",
+    "skill": "Bond classification",
+    "level": 1,
+    "kind": "choice",
+    "prompt": "What type of bonding connects atoms within a SiH4 molecule?",
+    "answer": {
+      "value": "Covalent"
+    },
+    "hint": "Atoms within a molecule share electron pairs.",
+    "explanation": "The atoms within SiH4 are connected by covalent bonds."
+  },
+  {
+    "id": "BO209",
+    "skill": "Bond classification",
+    "level": 1,
+    "kind": "choice",
+    "prompt": "What type of bonding connects atoms within a CO2 molecule?",
+    "answer": {
+      "value": "Covalent"
+    },
+    "hint": "Atoms within a molecule share electron pairs.",
+    "explanation": "The atoms within CO2 are connected by covalent bonds."
+  },
+  {
+    "id": "BO210",
+    "skill": "Bond classification",
+    "level": 1,
+    "kind": "choice",
+    "prompt": "What type of bonding connects atoms within a CS2 molecule?",
+    "answer": {
+      "value": "Covalent"
+    },
+    "hint": "Atoms within a molecule share electron pairs.",
+    "explanation": "The atoms within CS2 are connected by covalent bonds."
+  },
+  {
+    "id": "BO211",
+    "skill": "Bond classification",
+    "level": 1,
+    "kind": "choice",
+    "prompt": "What type of bonding connects atoms within a CCl4 molecule?",
+    "answer": {
+      "value": "Covalent"
+    },
+    "hint": "Atoms within a molecule share electron pairs.",
+    "explanation": "The atoms within CCl4 are connected by covalent bonds."
+  },
+  {
+    "id": "BO212",
+    "skill": "Bond classification",
+    "level": 1,
+    "kind": "choice",
+    "prompt": "What type of bonding connects atoms within a CH2O molecule?",
+    "answer": {
+      "value": "Covalent"
+    },
+    "hint": "Atoms within a molecule share electron pairs.",
+    "explanation": "The atoms within CH2O are connected by covalent bonds."
+  },
+  {
+    "id": "BO213",
+    "skill": "Bond classification",
+    "level": 1,
+    "kind": "choice",
+    "prompt": "What type of bonding connects atoms within a HCN molecule?",
+    "answer": {
+      "value": "Covalent"
+    },
+    "hint": "Atoms within a molecule share electron pairs.",
+    "explanation": "The atoms within HCN are connected by covalent bonds."
+  },
+  {
+    "id": "BO214",
+    "skill": "Bond classification",
+    "level": 1,
+    "kind": "choice",
+    "prompt": "What type of bonding connects atoms within a H2O2 molecule?",
+    "answer": {
+      "value": "Covalent"
+    },
+    "hint": "Atoms within a molecule share electron pairs.",
+    "explanation": "The atoms within H2O2 are connected by covalent bonds."
+  },
+  {
+    "id": "BO215",
+    "skill": "Bond classification",
+    "level": 1,
+    "kind": "choice",
+    "prompt": "What type of bonding connects atoms within a C2H6 molecule?",
+    "answer": {
+      "value": "Covalent"
+    },
+    "hint": "Atoms within a molecule share electron pairs.",
+    "explanation": "The atoms within C2H6 are connected by covalent bonds."
+  },
+  {
+    "id": "BO216",
+    "skill": "Bond classification",
+    "level": 1,
+    "kind": "choice",
+    "prompt": "What type of bonding connects atoms within a C2H4 molecule?",
+    "answer": {
+      "value": "Covalent"
+    },
+    "hint": "Atoms within a molecule share electron pairs.",
+    "explanation": "The atoms within C2H4 are connected by covalent bonds."
+  },
+  {
+    "id": "BO217",
+    "skill": "Bond classification",
+    "level": 1,
+    "kind": "choice",
+    "prompt": "What type of bonding connects atoms within a C2H2 molecule?",
+    "answer": {
+      "value": "Covalent"
+    },
+    "hint": "Atoms within a molecule share electron pairs.",
+    "explanation": "The atoms within C2H2 are connected by covalent bonds."
+  },
+  {
+    "id": "BO218",
+    "skill": "Bond classification",
+    "level": 1,
+    "kind": "choice",
+    "prompt": "What is the predominant bonding in a pure solid sample of Cu?",
+    "answer": {
+      "value": "Metallic"
+    },
+    "hint": "Think of delocalized valence electrons in an elemental metal.",
+    "explanation": "Pure solid Cu exhibits metallic bonding."
+  },
+  {
+    "id": "BO219",
+    "skill": "Bond classification",
+    "level": 1,
+    "kind": "choice",
+    "prompt": "What is the predominant bonding in a pure solid sample of Fe?",
+    "answer": {
+      "value": "Metallic"
+    },
+    "hint": "Think of delocalized valence electrons in an elemental metal.",
+    "explanation": "Pure solid Fe exhibits metallic bonding."
+  },
+  {
+    "id": "BO220",
+    "skill": "Bond classification",
+    "level": 1,
+    "kind": "choice",
+    "prompt": "What is the predominant bonding in a pure solid sample of Al?",
+    "answer": {
+      "value": "Metallic"
+    },
+    "hint": "Think of delocalized valence electrons in an elemental metal.",
+    "explanation": "Pure solid Al exhibits metallic bonding."
+  },
+  {
+    "id": "BO221",
+    "skill": "Bond classification",
+    "level": 1,
+    "kind": "choice",
+    "prompt": "What is the predominant bonding in a pure solid sample of Ag?",
+    "answer": {
+      "value": "Metallic"
+    },
+    "hint": "Think of delocalized valence electrons in an elemental metal.",
+    "explanation": "Pure solid Ag exhibits metallic bonding."
+  },
+  {
+    "id": "BO222",
+    "skill": "Bond classification",
+    "level": 1,
+    "kind": "choice",
+    "prompt": "What is the predominant bonding in a pure solid sample of Au?",
+    "answer": {
+      "value": "Metallic"
+    },
+    "hint": "Think of delocalized valence electrons in an elemental metal.",
+    "explanation": "Pure solid Au exhibits metallic bonding."
+  },
+  {
+    "id": "BO223",
+    "skill": "Bond classification",
+    "level": 1,
+    "kind": "choice",
+    "prompt": "What is the predominant bonding in a pure solid sample of Mg?",
+    "answer": {
+      "value": "Metallic"
+    },
+    "hint": "Think of delocalized valence electrons in an elemental metal.",
+    "explanation": "Pure solid Mg exhibits metallic bonding."
+  },
+  {
+    "id": "BO224",
+    "skill": "Bond classification",
+    "level": 1,
+    "kind": "choice",
+    "prompt": "What is the predominant bonding in a pure solid sample of Na?",
+    "answer": {
+      "value": "Metallic"
+    },
+    "hint": "Think of delocalized valence electrons in an elemental metal.",
+    "explanation": "Pure solid Na exhibits metallic bonding."
+  },
+  {
+    "id": "BO225",
+    "skill": "Bond classification",
+    "level": 1,
+    "kind": "choice",
+    "prompt": "What is the predominant bonding in a pure solid sample of Zn?",
+    "answer": {
+      "value": "Metallic"
+    },
+    "hint": "Think of delocalized valence electrons in an elemental metal.",
+    "explanation": "Pure solid Zn exhibits metallic bonding."
+  },
+  {
+    "id": "BO226",
+    "skill": "Bond classification",
+    "level": 1,
+    "kind": "choice",
+    "prompt": "What is the predominant bonding in a pure solid sample of Ni?",
+    "answer": {
+      "value": "Metallic"
+    },
+    "hint": "Think of delocalized valence electrons in an elemental metal.",
+    "explanation": "Pure solid Ni exhibits metallic bonding."
+  },
+  {
+    "id": "BO227",
+    "skill": "Bond classification",
+    "level": 1,
+    "kind": "choice",
+    "prompt": "What is the predominant bonding in a pure solid sample of Pt?",
+    "answer": {
+      "value": "Metallic"
+    },
+    "hint": "Think of delocalized valence electrons in an elemental metal.",
+    "explanation": "Pure solid Pt exhibits metallic bonding."
+  }
+]

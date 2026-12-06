@@ -1,0 +1,2817 @@
+[
+  {
+    "id": "a0001",
+    "skill": "Neutral atoms",
+    "level": 1,
+    "prompt": "Build neutral Hydrogen-1.",
+    "answer": {
+      "p": 1,
+      "n": 0,
+      "e": 1
+    },
+    "hint": "Atomic number 1; mass number 1. A neutral atom has equal protons and electrons.",
+    "explanation": "H-1: 1 protons, 0 neutrons, 1 electrons.",
+    "kind": "atom"
+  },
+  {
+    "id": "a0002",
+    "skill": "Isotopes",
+    "level": 2,
+    "prompt": "Construct neutral Hydrogen-1.",
+    "answer": {
+      "p": 1,
+      "n": 0,
+      "e": 1
+    },
+    "hint": "Isotopes keep 1 protons. Neutrons = 1 − 1.",
+    "explanation": "H-1 has 0 neutrons and 1 protons.",
+    "kind": "atom"
+  },
+  {
+    "id": "a0003",
+    "skill": "Mass number",
+    "level": 1,
+    "prompt": "A Hydrogen nucleus has 1 protons and 0 neutrons. What is its mass number?",
+    "answer": {
+      "value": 1
+    },
+    "hint": "Add protons and neutrons; electrons do not count.",
+    "explanation": "A = 1 + 0 = 1.",
+    "kind": "number"
+  },
+  {
+    "id": "a0004",
+    "skill": "Isotopes",
+    "level": 2,
+    "prompt": "Construct neutral Hydrogen-2.",
+    "answer": {
+      "p": 1,
+      "n": 1,
+      "e": 1
+    },
+    "hint": "Isotopes keep 1 protons. Neutrons = 2 − 1.",
+    "explanation": "H-2 has 1 neutrons and 1 protons.",
+    "kind": "atom"
+  },
+  {
+    "id": "a0005",
+    "skill": "Mass number",
+    "level": 1,
+    "prompt": "A Hydrogen nucleus has 1 protons and 1 neutrons. What is its mass number?",
+    "answer": {
+      "value": 2
+    },
+    "hint": "Add protons and neutrons; electrons do not count.",
+    "explanation": "A = 1 + 1 = 2.",
+    "kind": "number"
+  },
+  {
+    "id": "a0006",
+    "skill": "Isotopes",
+    "level": 2,
+    "prompt": "Construct neutral Hydrogen-3.",
+    "answer": {
+      "p": 1,
+      "n": 2,
+      "e": 1
+    },
+    "hint": "Isotopes keep 1 protons. Neutrons = 3 − 1.",
+    "explanation": "H-3 has 2 neutrons and 1 protons. This isotope is radioactive.",
+    "kind": "atom"
+  },
+  {
+    "id": "a0007",
+    "skill": "Mass number",
+    "level": 1,
+    "prompt": "A Hydrogen nucleus has 1 protons and 2 neutrons. What is its mass number?",
+    "answer": {
+      "value": 3
+    },
+    "hint": "Add protons and neutrons; electrons do not count.",
+    "explanation": "A = 1 + 2 = 3.",
+    "kind": "number"
+  },
+  {
+    "id": "a0008",
+    "skill": "Ions",
+    "level": 2,
+    "prompt": "Build Hydrogen-1 with charge 1+.",
+    "answer": {
+      "p": 1,
+      "n": 0,
+      "e": 0
+    },
+    "hint": "Keep 1 protons. Charge = protons − electrons.",
+    "explanation": "H-1, charge 1+: 1 p, 0 n, 0 e.",
+    "kind": "atom"
+  },
+  {
+    "id": "a0009",
+    "skill": "Charge calculations",
+    "level": 2,
+    "prompt": "An ion has 1 protons and 0 electrons. What is its signed charge?",
+    "answer": {
+      "value": 1
+    },
+    "hint": "Subtract electron count from proton count.",
+    "explanation": "1 − 0 = +1.",
+    "kind": "number"
+  },
+  {
+    "id": "a0010",
+    "skill": "Ions",
+    "level": 2,
+    "prompt": "Build Hydrogen-2 with charge 1+.",
+    "answer": {
+      "p": 1,
+      "n": 1,
+      "e": 0
+    },
+    "hint": "Keep 1 protons. Charge = protons − electrons.",
+    "explanation": "H-2, charge 1+: 1 p, 1 n, 0 e.",
+    "kind": "atom"
+  },
+  {
+    "id": "a0011",
+    "skill": "Ions",
+    "level": 2,
+    "prompt": "Build Hydrogen-1 with charge 1−.",
+    "answer": {
+      "p": 1,
+      "n": 0,
+      "e": 2
+    },
+    "hint": "Keep 1 protons. Charge = protons − electrons.",
+    "explanation": "H-1, charge 1−: 1 p, 0 n, 2 e.",
+    "kind": "atom"
+  },
+  {
+    "id": "a0012",
+    "skill": "Charge calculations",
+    "level": 2,
+    "prompt": "An ion has 1 protons and 2 electrons. What is its signed charge?",
+    "answer": {
+      "value": -1
+    },
+    "hint": "Subtract electron count from proton count.",
+    "explanation": "1 − 2 = -1.",
+    "kind": "number"
+  },
+  {
+    "id": "a0013",
+    "skill": "Ions",
+    "level": 2,
+    "prompt": "Build Hydrogen-2 with charge 1−.",
+    "answer": {
+      "p": 1,
+      "n": 1,
+      "e": 2
+    },
+    "hint": "Keep 1 protons. Charge = protons − electrons.",
+    "explanation": "H-2, charge 1−: 1 p, 1 n, 2 e.",
+    "kind": "atom"
+  },
+  {
+    "id": "a0014",
+    "skill": "Electron shells",
+    "level": 1,
+    "prompt": "Arrange the electrons of neutral Hydrogen (atomic number 1) into shells, inner to outer.",
+    "answer": {
+      "s1": 1,
+      "s2": 0,
+      "s3": 0,
+      "s4": 0
+    },
+    "hint": "For neutral ground-state atoms through calcium, use the 2, 8, 8, 2 occupancy pattern as a guide.",
+    "explanation": "H: 1 electrons from inner to outer.",
+    "kind": "shell"
+  },
+  {
+    "id": "a0015",
+    "skill": "Neutral atoms",
+    "level": 1,
+    "prompt": "Build neutral Helium-4.",
+    "answer": {
+      "p": 2,
+      "n": 2,
+      "e": 2
+    },
+    "hint": "Atomic number 2; mass number 4. A neutral atom has equal protons and electrons.",
+    "explanation": "He-4: 2 protons, 2 neutrons, 2 electrons.",
+    "kind": "atom"
+  },
+  {
+    "id": "a0016",
+    "skill": "Isotopes",
+    "level": 2,
+    "prompt": "Construct neutral Helium-3.",
+    "answer": {
+      "p": 2,
+      "n": 1,
+      "e": 2
+    },
+    "hint": "Isotopes keep 2 protons. Neutrons = 3 − 2.",
+    "explanation": "He-3 has 1 neutrons and 2 protons.",
+    "kind": "atom"
+  },
+  {
+    "id": "a0017",
+    "skill": "Mass number",
+    "level": 1,
+    "prompt": "A Helium nucleus has 2 protons and 1 neutrons. What is its mass number?",
+    "answer": {
+      "value": 3
+    },
+    "hint": "Add protons and neutrons; electrons do not count.",
+    "explanation": "A = 2 + 1 = 3.",
+    "kind": "number"
+  },
+  {
+    "id": "a0018",
+    "skill": "Isotopes",
+    "level": 2,
+    "prompt": "Construct neutral Helium-4.",
+    "answer": {
+      "p": 2,
+      "n": 2,
+      "e": 2
+    },
+    "hint": "Isotopes keep 2 protons. Neutrons = 4 − 2.",
+    "explanation": "He-4 has 2 neutrons and 2 protons.",
+    "kind": "atom"
+  },
+  {
+    "id": "a0019",
+    "skill": "Mass number",
+    "level": 1,
+    "prompt": "A Helium nucleus has 2 protons and 2 neutrons. What is its mass number?",
+    "answer": {
+      "value": 4
+    },
+    "hint": "Add protons and neutrons; electrons do not count.",
+    "explanation": "A = 2 + 2 = 4.",
+    "kind": "number"
+  },
+  {
+    "id": "a0020",
+    "skill": "Electron shells",
+    "level": 1,
+    "prompt": "Arrange the electrons of neutral Helium (atomic number 2) into shells, inner to outer.",
+    "answer": {
+      "s1": 2,
+      "s2": 0,
+      "s3": 0,
+      "s4": 0
+    },
+    "hint": "For neutral ground-state atoms through calcium, use the 2, 8, 8, 2 occupancy pattern as a guide.",
+    "explanation": "He: 2 electrons from inner to outer.",
+    "kind": "shell"
+  },
+  {
+    "id": "a0021",
+    "skill": "Neutral atoms",
+    "level": 1,
+    "prompt": "Build neutral Lithium-7.",
+    "answer": {
+      "p": 3,
+      "n": 4,
+      "e": 3
+    },
+    "hint": "Atomic number 3; mass number 7. A neutral atom has equal protons and electrons.",
+    "explanation": "Li-7: 3 protons, 4 neutrons, 3 electrons.",
+    "kind": "atom"
+  },
+  {
+    "id": "a0022",
+    "skill": "Isotopes",
+    "level": 2,
+    "prompt": "Construct neutral Lithium-6.",
+    "answer": {
+      "p": 3,
+      "n": 3,
+      "e": 3
+    },
+    "hint": "Isotopes keep 3 protons. Neutrons = 6 − 3.",
+    "explanation": "Li-6 has 3 neutrons and 3 protons.",
+    "kind": "atom"
+  },
+  {
+    "id": "a0023",
+    "skill": "Mass number",
+    "level": 1,
+    "prompt": "A Lithium nucleus has 3 protons and 3 neutrons. What is its mass number?",
+    "answer": {
+      "value": 6
+    },
+    "hint": "Add protons and neutrons; electrons do not count.",
+    "explanation": "A = 3 + 3 = 6.",
+    "kind": "number"
+  },
+  {
+    "id": "a0024",
+    "skill": "Isotopes",
+    "level": 2,
+    "prompt": "Construct neutral Lithium-7.",
+    "answer": {
+      "p": 3,
+      "n": 4,
+      "e": 3
+    },
+    "hint": "Isotopes keep 3 protons. Neutrons = 7 − 3.",
+    "explanation": "Li-7 has 4 neutrons and 3 protons.",
+    "kind": "atom"
+  },
+  {
+    "id": "a0025",
+    "skill": "Mass number",
+    "level": 1,
+    "prompt": "A Lithium nucleus has 3 protons and 4 neutrons. What is its mass number?",
+    "answer": {
+      "value": 7
+    },
+    "hint": "Add protons and neutrons; electrons do not count.",
+    "explanation": "A = 3 + 4 = 7.",
+    "kind": "number"
+  },
+  {
+    "id": "a0026",
+    "skill": "Ions",
+    "level": 2,
+    "prompt": "Build Lithium-6 with charge 1+.",
+    "answer": {
+      "p": 3,
+      "n": 3,
+      "e": 2
+    },
+    "hint": "Keep 3 protons. Charge = protons − electrons.",
+    "explanation": "Li-6, charge 1+: 3 p, 3 n, 2 e.",
+    "kind": "atom"
+  },
+  {
+    "id": "a0027",
+    "skill": "Charge calculations",
+    "level": 2,
+    "prompt": "An ion has 3 protons and 2 electrons. What is its signed charge?",
+    "answer": {
+      "value": 1
+    },
+    "hint": "Subtract electron count from proton count.",
+    "explanation": "3 − 2 = +1.",
+    "kind": "number"
+  },
+  {
+    "id": "a0028",
+    "skill": "Ions",
+    "level": 2,
+    "prompt": "Build Lithium-7 with charge 1+.",
+    "answer": {
+      "p": 3,
+      "n": 4,
+      "e": 2
+    },
+    "hint": "Keep 3 protons. Charge = protons − electrons.",
+    "explanation": "Li-7, charge 1+: 3 p, 4 n, 2 e.",
+    "kind": "atom"
+  },
+  {
+    "id": "a0029",
+    "skill": "Electron shells",
+    "level": 1,
+    "prompt": "Arrange the electrons of neutral Lithium (atomic number 3) into shells, inner to outer.",
+    "answer": {
+      "s1": 2,
+      "s2": 1,
+      "s3": 0,
+      "s4": 0
+    },
+    "hint": "For neutral ground-state atoms through calcium, use the 2, 8, 8, 2 occupancy pattern as a guide.",
+    "explanation": "Li: 2, 1 electrons from inner to outer.",
+    "kind": "shell"
+  },
+  {
+    "id": "a0030",
+    "skill": "Neutral atoms",
+    "level": 1,
+    "prompt": "Build neutral Beryllium-9.",
+    "answer": {
+      "p": 4,
+      "n": 5,
+      "e": 4
+    },
+    "hint": "Atomic number 4; mass number 9. A neutral atom has equal protons and electrons.",
+    "explanation": "Be-9: 4 protons, 5 neutrons, 4 electrons.",
+    "kind": "atom"
+  },
+  {
+    "id": "a0031",
+    "skill": "Isotopes",
+    "level": 2,
+    "prompt": "Construct neutral Beryllium-9.",
+    "answer": {
+      "p": 4,
+      "n": 5,
+      "e": 4
+    },
+    "hint": "Isotopes keep 4 protons. Neutrons = 9 − 4.",
+    "explanation": "Be-9 has 5 neutrons and 4 protons.",
+    "kind": "atom"
+  },
+  {
+    "id": "a0032",
+    "skill": "Mass number",
+    "level": 1,
+    "prompt": "A Beryllium nucleus has 4 protons and 5 neutrons. What is its mass number?",
+    "answer": {
+      "value": 9
+    },
+    "hint": "Add protons and neutrons; electrons do not count.",
+    "explanation": "A = 4 + 5 = 9.",
+    "kind": "number"
+  },
+  {
+    "id": "a0033",
+    "skill": "Ions",
+    "level": 2,
+    "prompt": "Build Beryllium-9 with charge 2+.",
+    "answer": {
+      "p": 4,
+      "n": 5,
+      "e": 2
+    },
+    "hint": "Keep 4 protons. Charge = protons − electrons.",
+    "explanation": "Be-9, charge 2+: 4 p, 5 n, 2 e.",
+    "kind": "atom"
+  },
+  {
+    "id": "a0034",
+    "skill": "Charge calculations",
+    "level": 2,
+    "prompt": "An ion has 4 protons and 2 electrons. What is its signed charge?",
+    "answer": {
+      "value": 2
+    },
+    "hint": "Subtract electron count from proton count.",
+    "explanation": "4 − 2 = +2.",
+    "kind": "number"
+  },
+  {
+    "id": "a0035",
+    "skill": "Electron shells",
+    "level": 1,
+    "prompt": "Arrange the electrons of neutral Beryllium (atomic number 4) into shells, inner to outer.",
+    "answer": {
+      "s1": 2,
+      "s2": 2,
+      "s3": 0,
+      "s4": 0
+    },
+    "hint": "For neutral ground-state atoms through calcium, use the 2, 8, 8, 2 occupancy pattern as a guide.",
+    "explanation": "Be: 2, 2 electrons from inner to outer.",
+    "kind": "shell"
+  },
+  {
+    "id": "a0036",
+    "skill": "Neutral atoms",
+    "level": 1,
+    "prompt": "Build neutral Boron-11.",
+    "answer": {
+      "p": 5,
+      "n": 6,
+      "e": 5
+    },
+    "hint": "Atomic number 5; mass number 11. A neutral atom has equal protons and electrons.",
+    "explanation": "B-11: 5 protons, 6 neutrons, 5 electrons.",
+    "kind": "atom"
+  },
+  {
+    "id": "a0037",
+    "skill": "Isotopes",
+    "level": 2,
+    "prompt": "Construct neutral Boron-10.",
+    "answer": {
+      "p": 5,
+      "n": 5,
+      "e": 5
+    },
+    "hint": "Isotopes keep 5 protons. Neutrons = 10 − 5.",
+    "explanation": "B-10 has 5 neutrons and 5 protons.",
+    "kind": "atom"
+  },
+  {
+    "id": "a0038",
+    "skill": "Mass number",
+    "level": 1,
+    "prompt": "A Boron nucleus has 5 protons and 5 neutrons. What is its mass number?",
+    "answer": {
+      "value": 10
+    },
+    "hint": "Add protons and neutrons; electrons do not count.",
+    "explanation": "A = 5 + 5 = 10.",
+    "kind": "number"
+  },
+  {
+    "id": "a0039",
+    "skill": "Isotopes",
+    "level": 2,
+    "prompt": "Construct neutral Boron-11.",
+    "answer": {
+      "p": 5,
+      "n": 6,
+      "e": 5
+    },
+    "hint": "Isotopes keep 5 protons. Neutrons = 11 − 5.",
+    "explanation": "B-11 has 6 neutrons and 5 protons.",
+    "kind": "atom"
+  },
+  {
+    "id": "a0040",
+    "skill": "Mass number",
+    "level": 1,
+    "prompt": "A Boron nucleus has 5 protons and 6 neutrons. What is its mass number?",
+    "answer": {
+      "value": 11
+    },
+    "hint": "Add protons and neutrons; electrons do not count.",
+    "explanation": "A = 5 + 6 = 11.",
+    "kind": "number"
+  },
+  {
+    "id": "a0041",
+    "skill": "Electron shells",
+    "level": 1,
+    "prompt": "Arrange the electrons of neutral Boron (atomic number 5) into shells, inner to outer.",
+    "answer": {
+      "s1": 2,
+      "s2": 3,
+      "s3": 0,
+      "s4": 0
+    },
+    "hint": "For neutral ground-state atoms through calcium, use the 2, 8, 8, 2 occupancy pattern as a guide.",
+    "explanation": "B: 2, 3 electrons from inner to outer.",
+    "kind": "shell"
+  },
+  {
+    "id": "a0042",
+    "skill": "Neutral atoms",
+    "level": 1,
+    "prompt": "Build neutral Carbon-12.",
+    "answer": {
+      "p": 6,
+      "n": 6,
+      "e": 6
+    },
+    "hint": "Atomic number 6; mass number 12. A neutral atom has equal protons and electrons.",
+    "explanation": "C-12: 6 protons, 6 neutrons, 6 electrons.",
+    "kind": "atom"
+  },
+  {
+    "id": "a0043",
+    "skill": "Isotopes",
+    "level": 2,
+    "prompt": "Construct neutral Carbon-12.",
+    "answer": {
+      "p": 6,
+      "n": 6,
+      "e": 6
+    },
+    "hint": "Isotopes keep 6 protons. Neutrons = 12 − 6.",
+    "explanation": "C-12 has 6 neutrons and 6 protons.",
+    "kind": "atom"
+  },
+  {
+    "id": "a0044",
+    "skill": "Mass number",
+    "level": 1,
+    "prompt": "A Carbon nucleus has 6 protons and 6 neutrons. What is its mass number?",
+    "answer": {
+      "value": 12
+    },
+    "hint": "Add protons and neutrons; electrons do not count.",
+    "explanation": "A = 6 + 6 = 12.",
+    "kind": "number"
+  },
+  {
+    "id": "a0045",
+    "skill": "Isotopes",
+    "level": 2,
+    "prompt": "Construct neutral Carbon-13.",
+    "answer": {
+      "p": 6,
+      "n": 7,
+      "e": 6
+    },
+    "hint": "Isotopes keep 6 protons. Neutrons = 13 − 6.",
+    "explanation": "C-13 has 7 neutrons and 6 protons.",
+    "kind": "atom"
+  },
+  {
+    "id": "a0046",
+    "skill": "Mass number",
+    "level": 1,
+    "prompt": "A Carbon nucleus has 6 protons and 7 neutrons. What is its mass number?",
+    "answer": {
+      "value": 13
+    },
+    "hint": "Add protons and neutrons; electrons do not count.",
+    "explanation": "A = 6 + 7 = 13.",
+    "kind": "number"
+  },
+  {
+    "id": "a0047",
+    "skill": "Isotopes",
+    "level": 2,
+    "prompt": "Construct neutral Carbon-14.",
+    "answer": {
+      "p": 6,
+      "n": 8,
+      "e": 6
+    },
+    "hint": "Isotopes keep 6 protons. Neutrons = 14 − 6.",
+    "explanation": "C-14 has 8 neutrons and 6 protons. This isotope is radioactive.",
+    "kind": "atom"
+  },
+  {
+    "id": "a0048",
+    "skill": "Mass number",
+    "level": 1,
+    "prompt": "A Carbon nucleus has 6 protons and 8 neutrons. What is its mass number?",
+    "answer": {
+      "value": 14
+    },
+    "hint": "Add protons and neutrons; electrons do not count.",
+    "explanation": "A = 6 + 8 = 14.",
+    "kind": "number"
+  },
+  {
+    "id": "a0049",
+    "skill": "Electron shells",
+    "level": 1,
+    "prompt": "Arrange the electrons of neutral Carbon (atomic number 6) into shells, inner to outer.",
+    "answer": {
+      "s1": 2,
+      "s2": 4,
+      "s3": 0,
+      "s4": 0
+    },
+    "hint": "For neutral ground-state atoms through calcium, use the 2, 8, 8, 2 occupancy pattern as a guide.",
+    "explanation": "C: 2, 4 electrons from inner to outer.",
+    "kind": "shell"
+  },
+  {
+    "id": "a0050",
+    "skill": "Neutral atoms",
+    "level": 1,
+    "prompt": "Build neutral Nitrogen-14.",
+    "answer": {
+      "p": 7,
+      "n": 7,
+      "e": 7
+    },
+    "hint": "Atomic number 7; mass number 14. A neutral atom has equal protons and electrons.",
+    "explanation": "N-14: 7 protons, 7 neutrons, 7 electrons.",
+    "kind": "atom"
+  },
+  {
+    "id": "a0051",
+    "skill": "Isotopes",
+    "level": 2,
+    "prompt": "Construct neutral Nitrogen-14.",
+    "answer": {
+      "p": 7,
+      "n": 7,
+      "e": 7
+    },
+    "hint": "Isotopes keep 7 protons. Neutrons = 14 − 7.",
+    "explanation": "N-14 has 7 neutrons and 7 protons.",
+    "kind": "atom"
+  },
+  {
+    "id": "a0052",
+    "skill": "Mass number",
+    "level": 1,
+    "prompt": "A Nitrogen nucleus has 7 protons and 7 neutrons. What is its mass number?",
+    "answer": {
+      "value": 14
+    },
+    "hint": "Add protons and neutrons; electrons do not count.",
+    "explanation": "A = 7 + 7 = 14.",
+    "kind": "number"
+  },
+  {
+    "id": "a0053",
+    "skill": "Isotopes",
+    "level": 2,
+    "prompt": "Construct neutral Nitrogen-15.",
+    "answer": {
+      "p": 7,
+      "n": 8,
+      "e": 7
+    },
+    "hint": "Isotopes keep 7 protons. Neutrons = 15 − 7.",
+    "explanation": "N-15 has 8 neutrons and 7 protons.",
+    "kind": "atom"
+  },
+  {
+    "id": "a0054",
+    "skill": "Mass number",
+    "level": 1,
+    "prompt": "A Nitrogen nucleus has 7 protons and 8 neutrons. What is its mass number?",
+    "answer": {
+      "value": 15
+    },
+    "hint": "Add protons and neutrons; electrons do not count.",
+    "explanation": "A = 7 + 8 = 15.",
+    "kind": "number"
+  },
+  {
+    "id": "a0055",
+    "skill": "Ions",
+    "level": 2,
+    "prompt": "Build Nitrogen-14 with charge 3−.",
+    "answer": {
+      "p": 7,
+      "n": 7,
+      "e": 10
+    },
+    "hint": "Keep 7 protons. Charge = protons − electrons.",
+    "explanation": "N-14, charge 3−: 7 p, 7 n, 10 e.",
+    "kind": "atom"
+  },
+  {
+    "id": "a0056",
+    "skill": "Charge calculations",
+    "level": 2,
+    "prompt": "An ion has 7 protons and 10 electrons. What is its signed charge?",
+    "answer": {
+      "value": -3
+    },
+    "hint": "Subtract electron count from proton count.",
+    "explanation": "7 − 10 = -3.",
+    "kind": "number"
+  },
+  {
+    "id": "a0057",
+    "skill": "Ions",
+    "level": 2,
+    "prompt": "Build Nitrogen-15 with charge 3−.",
+    "answer": {
+      "p": 7,
+      "n": 8,
+      "e": 10
+    },
+    "hint": "Keep 7 protons. Charge = protons − electrons.",
+    "explanation": "N-15, charge 3−: 7 p, 8 n, 10 e.",
+    "kind": "atom"
+  },
+  {
+    "id": "a0058",
+    "skill": "Electron shells",
+    "level": 1,
+    "prompt": "Arrange the electrons of neutral Nitrogen (atomic number 7) into shells, inner to outer.",
+    "answer": {
+      "s1": 2,
+      "s2": 5,
+      "s3": 0,
+      "s4": 0
+    },
+    "hint": "For neutral ground-state atoms through calcium, use the 2, 8, 8, 2 occupancy pattern as a guide.",
+    "explanation": "N: 2, 5 electrons from inner to outer.",
+    "kind": "shell"
+  },
+  {
+    "id": "a0059",
+    "skill": "Neutral atoms",
+    "level": 1,
+    "prompt": "Build neutral Oxygen-16.",
+    "answer": {
+      "p": 8,
+      "n": 8,
+      "e": 8
+    },
+    "hint": "Atomic number 8; mass number 16. A neutral atom has equal protons and electrons.",
+    "explanation": "O-16: 8 protons, 8 neutrons, 8 electrons.",
+    "kind": "atom"
+  },
+  {
+    "id": "a0060",
+    "skill": "Isotopes",
+    "level": 2,
+    "prompt": "Construct neutral Oxygen-16.",
+    "answer": {
+      "p": 8,
+      "n": 8,
+      "e": 8
+    },
+    "hint": "Isotopes keep 8 protons. Neutrons = 16 − 8.",
+    "explanation": "O-16 has 8 neutrons and 8 protons.",
+    "kind": "atom"
+  },
+  {
+    "id": "a0061",
+    "skill": "Mass number",
+    "level": 1,
+    "prompt": "A Oxygen nucleus has 8 protons and 8 neutrons. What is its mass number?",
+    "answer": {
+      "value": 16
+    },
+    "hint": "Add protons and neutrons; electrons do not count.",
+    "explanation": "A = 8 + 8 = 16.",
+    "kind": "number"
+  },
+  {
+    "id": "a0062",
+    "skill": "Isotopes",
+    "level": 2,
+    "prompt": "Construct neutral Oxygen-17.",
+    "answer": {
+      "p": 8,
+      "n": 9,
+      "e": 8
+    },
+    "hint": "Isotopes keep 8 protons. Neutrons = 17 − 8.",
+    "explanation": "O-17 has 9 neutrons and 8 protons.",
+    "kind": "atom"
+  },
+  {
+    "id": "a0063",
+    "skill": "Mass number",
+    "level": 1,
+    "prompt": "A Oxygen nucleus has 8 protons and 9 neutrons. What is its mass number?",
+    "answer": {
+      "value": 17
+    },
+    "hint": "Add protons and neutrons; electrons do not count.",
+    "explanation": "A = 8 + 9 = 17.",
+    "kind": "number"
+  },
+  {
+    "id": "a0064",
+    "skill": "Isotopes",
+    "level": 2,
+    "prompt": "Construct neutral Oxygen-18.",
+    "answer": {
+      "p": 8,
+      "n": 10,
+      "e": 8
+    },
+    "hint": "Isotopes keep 8 protons. Neutrons = 18 − 8.",
+    "explanation": "O-18 has 10 neutrons and 8 protons.",
+    "kind": "atom"
+  },
+  {
+    "id": "a0065",
+    "skill": "Mass number",
+    "level": 1,
+    "prompt": "A Oxygen nucleus has 8 protons and 10 neutrons. What is its mass number?",
+    "answer": {
+      "value": 18
+    },
+    "hint": "Add protons and neutrons; electrons do not count.",
+    "explanation": "A = 8 + 10 = 18.",
+    "kind": "number"
+  },
+  {
+    "id": "a0066",
+    "skill": "Ions",
+    "level": 2,
+    "prompt": "Build Oxygen-16 with charge 2−.",
+    "answer": {
+      "p": 8,
+      "n": 8,
+      "e": 10
+    },
+    "hint": "Keep 8 protons. Charge = protons − electrons.",
+    "explanation": "O-16, charge 2−: 8 p, 8 n, 10 e.",
+    "kind": "atom"
+  },
+  {
+    "id": "a0067",
+    "skill": "Charge calculations",
+    "level": 2,
+    "prompt": "An ion has 8 protons and 10 electrons. What is its signed charge?",
+    "answer": {
+      "value": -2
+    },
+    "hint": "Subtract electron count from proton count.",
+    "explanation": "8 − 10 = -2.",
+    "kind": "number"
+  },
+  {
+    "id": "a0068",
+    "skill": "Ions",
+    "level": 2,
+    "prompt": "Build Oxygen-17 with charge 2−.",
+    "answer": {
+      "p": 8,
+      "n": 9,
+      "e": 10
+    },
+    "hint": "Keep 8 protons. Charge = protons − electrons.",
+    "explanation": "O-17, charge 2−: 8 p, 9 n, 10 e.",
+    "kind": "atom"
+  },
+  {
+    "id": "a0069",
+    "skill": "Electron shells",
+    "level": 1,
+    "prompt": "Arrange the electrons of neutral Oxygen (atomic number 8) into shells, inner to outer.",
+    "answer": {
+      "s1": 2,
+      "s2": 6,
+      "s3": 0,
+      "s4": 0
+    },
+    "hint": "For neutral ground-state atoms through calcium, use the 2, 8, 8, 2 occupancy pattern as a guide.",
+    "explanation": "O: 2, 6 electrons from inner to outer.",
+    "kind": "shell"
+  },
+  {
+    "id": "a0070",
+    "skill": "Neutral atoms",
+    "level": 1,
+    "prompt": "Build neutral Fluorine-19.",
+    "answer": {
+      "p": 9,
+      "n": 10,
+      "e": 9
+    },
+    "hint": "Atomic number 9; mass number 19. A neutral atom has equal protons and electrons.",
+    "explanation": "F-19: 9 protons, 10 neutrons, 9 electrons.",
+    "kind": "atom"
+  },
+  {
+    "id": "a0071",
+    "skill": "Isotopes",
+    "level": 2,
+    "prompt": "Construct neutral Fluorine-19.",
+    "answer": {
+      "p": 9,
+      "n": 10,
+      "e": 9
+    },
+    "hint": "Isotopes keep 9 protons. Neutrons = 19 − 9.",
+    "explanation": "F-19 has 10 neutrons and 9 protons.",
+    "kind": "atom"
+  },
+  {
+    "id": "a0072",
+    "skill": "Mass number",
+    "level": 1,
+    "prompt": "A Fluorine nucleus has 9 protons and 10 neutrons. What is its mass number?",
+    "answer": {
+      "value": 19
+    },
+    "hint": "Add protons and neutrons; electrons do not count.",
+    "explanation": "A = 9 + 10 = 19.",
+    "kind": "number"
+  },
+  {
+    "id": "a0073",
+    "skill": "Ions",
+    "level": 2,
+    "prompt": "Build Fluorine-19 with charge 1−.",
+    "answer": {
+      "p": 9,
+      "n": 10,
+      "e": 10
+    },
+    "hint": "Keep 9 protons. Charge = protons − electrons.",
+    "explanation": "F-19, charge 1−: 9 p, 10 n, 10 e.",
+    "kind": "atom"
+  },
+  {
+    "id": "a0074",
+    "skill": "Charge calculations",
+    "level": 2,
+    "prompt": "An ion has 9 protons and 10 electrons. What is its signed charge?",
+    "answer": {
+      "value": -1
+    },
+    "hint": "Subtract electron count from proton count.",
+    "explanation": "9 − 10 = -1.",
+    "kind": "number"
+  },
+  {
+    "id": "a0075",
+    "skill": "Electron shells",
+    "level": 1,
+    "prompt": "Arrange the electrons of neutral Fluorine (atomic number 9) into shells, inner to outer.",
+    "answer": {
+      "s1": 2,
+      "s2": 7,
+      "s3": 0,
+      "s4": 0
+    },
+    "hint": "For neutral ground-state atoms through calcium, use the 2, 8, 8, 2 occupancy pattern as a guide.",
+    "explanation": "F: 2, 7 electrons from inner to outer.",
+    "kind": "shell"
+  },
+  {
+    "id": "a0076",
+    "skill": "Neutral atoms",
+    "level": 1,
+    "prompt": "Build neutral Neon-20.",
+    "answer": {
+      "p": 10,
+      "n": 10,
+      "e": 10
+    },
+    "hint": "Atomic number 10; mass number 20. A neutral atom has equal protons and electrons.",
+    "explanation": "Ne-20: 10 protons, 10 neutrons, 10 electrons.",
+    "kind": "atom"
+  },
+  {
+    "id": "a0077",
+    "skill": "Isotopes",
+    "level": 2,
+    "prompt": "Construct neutral Neon-20.",
+    "answer": {
+      "p": 10,
+      "n": 10,
+      "e": 10
+    },
+    "hint": "Isotopes keep 10 protons. Neutrons = 20 − 10.",
+    "explanation": "Ne-20 has 10 neutrons and 10 protons.",
+    "kind": "atom"
+  },
+  {
+    "id": "a0078",
+    "skill": "Mass number",
+    "level": 1,
+    "prompt": "A Neon nucleus has 10 protons and 10 neutrons. What is its mass number?",
+    "answer": {
+      "value": 20
+    },
+    "hint": "Add protons and neutrons; electrons do not count.",
+    "explanation": "A = 10 + 10 = 20.",
+    "kind": "number"
+  },
+  {
+    "id": "a0079",
+    "skill": "Isotopes",
+    "level": 2,
+    "prompt": "Construct neutral Neon-21.",
+    "answer": {
+      "p": 10,
+      "n": 11,
+      "e": 10
+    },
+    "hint": "Isotopes keep 10 protons. Neutrons = 21 − 10.",
+    "explanation": "Ne-21 has 11 neutrons and 10 protons.",
+    "kind": "atom"
+  },
+  {
+    "id": "a0080",
+    "skill": "Mass number",
+    "level": 1,
+    "prompt": "A Neon nucleus has 10 protons and 11 neutrons. What is its mass number?",
+    "answer": {
+      "value": 21
+    },
+    "hint": "Add protons and neutrons; electrons do not count.",
+    "explanation": "A = 10 + 11 = 21.",
+    "kind": "number"
+  },
+  {
+    "id": "a0081",
+    "skill": "Isotopes",
+    "level": 2,
+    "prompt": "Construct neutral Neon-22.",
+    "answer": {
+      "p": 10,
+      "n": 12,
+      "e": 10
+    },
+    "hint": "Isotopes keep 10 protons. Neutrons = 22 − 10.",
+    "explanation": "Ne-22 has 12 neutrons and 10 protons.",
+    "kind": "atom"
+  },
+  {
+    "id": "a0082",
+    "skill": "Mass number",
+    "level": 1,
+    "prompt": "A Neon nucleus has 10 protons and 12 neutrons. What is its mass number?",
+    "answer": {
+      "value": 22
+    },
+    "hint": "Add protons and neutrons; electrons do not count.",
+    "explanation": "A = 10 + 12 = 22.",
+    "kind": "number"
+  },
+  {
+    "id": "a0083",
+    "skill": "Electron shells",
+    "level": 1,
+    "prompt": "Arrange the electrons of neutral Neon (atomic number 10) into shells, inner to outer.",
+    "answer": {
+      "s1": 2,
+      "s2": 8,
+      "s3": 0,
+      "s4": 0
+    },
+    "hint": "For neutral ground-state atoms through calcium, use the 2, 8, 8, 2 occupancy pattern as a guide.",
+    "explanation": "Ne: 2, 8 electrons from inner to outer.",
+    "kind": "shell"
+  },
+  {
+    "id": "a0084",
+    "skill": "Neutral atoms",
+    "level": 2,
+    "prompt": "Build neutral Sodium-23.",
+    "answer": {
+      "p": 11,
+      "n": 12,
+      "e": 11
+    },
+    "hint": "Atomic number 11; mass number 23. A neutral atom has equal protons and electrons.",
+    "explanation": "Na-23: 11 protons, 12 neutrons, 11 electrons.",
+    "kind": "atom"
+  },
+  {
+    "id": "a0085",
+    "skill": "Isotopes",
+    "level": 3,
+    "prompt": "Construct neutral Sodium-23.",
+    "answer": {
+      "p": 11,
+      "n": 12,
+      "e": 11
+    },
+    "hint": "Isotopes keep 11 protons. Neutrons = 23 − 11.",
+    "explanation": "Na-23 has 12 neutrons and 11 protons.",
+    "kind": "atom"
+  },
+  {
+    "id": "a0086",
+    "skill": "Mass number",
+    "level": 2,
+    "prompt": "A Sodium nucleus has 11 protons and 12 neutrons. What is its mass number?",
+    "answer": {
+      "value": 23
+    },
+    "hint": "Add protons and neutrons; electrons do not count.",
+    "explanation": "A = 11 + 12 = 23.",
+    "kind": "number"
+  },
+  {
+    "id": "a0087",
+    "skill": "Ions",
+    "level": 3,
+    "prompt": "Build Sodium-23 with charge 1+.",
+    "answer": {
+      "p": 11,
+      "n": 12,
+      "e": 10
+    },
+    "hint": "Keep 11 protons. Charge = protons − electrons.",
+    "explanation": "Na-23, charge 1+: 11 p, 12 n, 10 e.",
+    "kind": "atom"
+  },
+  {
+    "id": "a0088",
+    "skill": "Charge calculations",
+    "level": 3,
+    "prompt": "An ion has 11 protons and 10 electrons. What is its signed charge?",
+    "answer": {
+      "value": 1
+    },
+    "hint": "Subtract electron count from proton count.",
+    "explanation": "11 − 10 = +1.",
+    "kind": "number"
+  },
+  {
+    "id": "a0089",
+    "skill": "Electron shells",
+    "level": 2,
+    "prompt": "Arrange the electrons of neutral Sodium (atomic number 11) into shells, inner to outer.",
+    "answer": {
+      "s1": 2,
+      "s2": 8,
+      "s3": 1,
+      "s4": 0
+    },
+    "hint": "For neutral ground-state atoms through calcium, use the 2, 8, 8, 2 occupancy pattern as a guide.",
+    "explanation": "Na: 2, 8, 1 electrons from inner to outer.",
+    "kind": "shell"
+  },
+  {
+    "id": "a0090",
+    "skill": "Neutral atoms",
+    "level": 2,
+    "prompt": "Build neutral Magnesium-24.",
+    "answer": {
+      "p": 12,
+      "n": 12,
+      "e": 12
+    },
+    "hint": "Atomic number 12; mass number 24. A neutral atom has equal protons and electrons.",
+    "explanation": "Mg-24: 12 protons, 12 neutrons, 12 electrons.",
+    "kind": "atom"
+  },
+  {
+    "id": "a0091",
+    "skill": "Isotopes",
+    "level": 3,
+    "prompt": "Construct neutral Magnesium-24.",
+    "answer": {
+      "p": 12,
+      "n": 12,
+      "e": 12
+    },
+    "hint": "Isotopes keep 12 protons. Neutrons = 24 − 12.",
+    "explanation": "Mg-24 has 12 neutrons and 12 protons.",
+    "kind": "atom"
+  },
+  {
+    "id": "a0092",
+    "skill": "Mass number",
+    "level": 2,
+    "prompt": "A Magnesium nucleus has 12 protons and 12 neutrons. What is its mass number?",
+    "answer": {
+      "value": 24
+    },
+    "hint": "Add protons and neutrons; electrons do not count.",
+    "explanation": "A = 12 + 12 = 24.",
+    "kind": "number"
+  },
+  {
+    "id": "a0093",
+    "skill": "Isotopes",
+    "level": 3,
+    "prompt": "Construct neutral Magnesium-25.",
+    "answer": {
+      "p": 12,
+      "n": 13,
+      "e": 12
+    },
+    "hint": "Isotopes keep 12 protons. Neutrons = 25 − 12.",
+    "explanation": "Mg-25 has 13 neutrons and 12 protons.",
+    "kind": "atom"
+  },
+  {
+    "id": "a0094",
+    "skill": "Mass number",
+    "level": 2,
+    "prompt": "A Magnesium nucleus has 12 protons and 13 neutrons. What is its mass number?",
+    "answer": {
+      "value": 25
+    },
+    "hint": "Add protons and neutrons; electrons do not count.",
+    "explanation": "A = 12 + 13 = 25.",
+    "kind": "number"
+  },
+  {
+    "id": "a0095",
+    "skill": "Isotopes",
+    "level": 3,
+    "prompt": "Construct neutral Magnesium-26.",
+    "answer": {
+      "p": 12,
+      "n": 14,
+      "e": 12
+    },
+    "hint": "Isotopes keep 12 protons. Neutrons = 26 − 12.",
+    "explanation": "Mg-26 has 14 neutrons and 12 protons.",
+    "kind": "atom"
+  },
+  {
+    "id": "a0096",
+    "skill": "Mass number",
+    "level": 2,
+    "prompt": "A Magnesium nucleus has 12 protons and 14 neutrons. What is its mass number?",
+    "answer": {
+      "value": 26
+    },
+    "hint": "Add protons and neutrons; electrons do not count.",
+    "explanation": "A = 12 + 14 = 26.",
+    "kind": "number"
+  },
+  {
+    "id": "a0097",
+    "skill": "Ions",
+    "level": 3,
+    "prompt": "Build Magnesium-24 with charge 2+.",
+    "answer": {
+      "p": 12,
+      "n": 12,
+      "e": 10
+    },
+    "hint": "Keep 12 protons. Charge = protons − electrons.",
+    "explanation": "Mg-24, charge 2+: 12 p, 12 n, 10 e.",
+    "kind": "atom"
+  },
+  {
+    "id": "a0098",
+    "skill": "Charge calculations",
+    "level": 3,
+    "prompt": "An ion has 12 protons and 10 electrons. What is its signed charge?",
+    "answer": {
+      "value": 2
+    },
+    "hint": "Subtract electron count from proton count.",
+    "explanation": "12 − 10 = +2.",
+    "kind": "number"
+  },
+  {
+    "id": "a0099",
+    "skill": "Ions",
+    "level": 3,
+    "prompt": "Build Magnesium-25 with charge 2+.",
+    "answer": {
+      "p": 12,
+      "n": 13,
+      "e": 10
+    },
+    "hint": "Keep 12 protons. Charge = protons − electrons.",
+    "explanation": "Mg-25, charge 2+: 12 p, 13 n, 10 e.",
+    "kind": "atom"
+  },
+  {
+    "id": "a0100",
+    "skill": "Electron shells",
+    "level": 2,
+    "prompt": "Arrange the electrons of neutral Magnesium (atomic number 12) into shells, inner to outer.",
+    "answer": {
+      "s1": 2,
+      "s2": 8,
+      "s3": 2,
+      "s4": 0
+    },
+    "hint": "For neutral ground-state atoms through calcium, use the 2, 8, 8, 2 occupancy pattern as a guide.",
+    "explanation": "Mg: 2, 8, 2 electrons from inner to outer.",
+    "kind": "shell"
+  },
+  {
+    "id": "a0101",
+    "skill": "Neutral atoms",
+    "level": 2,
+    "prompt": "Build neutral Aluminum-27.",
+    "answer": {
+      "p": 13,
+      "n": 14,
+      "e": 13
+    },
+    "hint": "Atomic number 13; mass number 27. A neutral atom has equal protons and electrons.",
+    "explanation": "Al-27: 13 protons, 14 neutrons, 13 electrons.",
+    "kind": "atom"
+  },
+  {
+    "id": "a0102",
+    "skill": "Isotopes",
+    "level": 3,
+    "prompt": "Construct neutral Aluminum-27.",
+    "answer": {
+      "p": 13,
+      "n": 14,
+      "e": 13
+    },
+    "hint": "Isotopes keep 13 protons. Neutrons = 27 − 13.",
+    "explanation": "Al-27 has 14 neutrons and 13 protons.",
+    "kind": "atom"
+  },
+  {
+    "id": "a0103",
+    "skill": "Mass number",
+    "level": 2,
+    "prompt": "A Aluminum nucleus has 13 protons and 14 neutrons. What is its mass number?",
+    "answer": {
+      "value": 27
+    },
+    "hint": "Add protons and neutrons; electrons do not count.",
+    "explanation": "A = 13 + 14 = 27.",
+    "kind": "number"
+  },
+  {
+    "id": "a0104",
+    "skill": "Ions",
+    "level": 3,
+    "prompt": "Build Aluminum-27 with charge 3+.",
+    "answer": {
+      "p": 13,
+      "n": 14,
+      "e": 10
+    },
+    "hint": "Keep 13 protons. Charge = protons − electrons.",
+    "explanation": "Al-27, charge 3+: 13 p, 14 n, 10 e.",
+    "kind": "atom"
+  },
+  {
+    "id": "a0105",
+    "skill": "Charge calculations",
+    "level": 3,
+    "prompt": "An ion has 13 protons and 10 electrons. What is its signed charge?",
+    "answer": {
+      "value": 3
+    },
+    "hint": "Subtract electron count from proton count.",
+    "explanation": "13 − 10 = +3.",
+    "kind": "number"
+  },
+  {
+    "id": "a0106",
+    "skill": "Electron shells",
+    "level": 2,
+    "prompt": "Arrange the electrons of neutral Aluminum (atomic number 13) into shells, inner to outer.",
+    "answer": {
+      "s1": 2,
+      "s2": 8,
+      "s3": 3,
+      "s4": 0
+    },
+    "hint": "For neutral ground-state atoms through calcium, use the 2, 8, 8, 2 occupancy pattern as a guide.",
+    "explanation": "Al: 2, 8, 3 electrons from inner to outer.",
+    "kind": "shell"
+  },
+  {
+    "id": "a0107",
+    "skill": "Neutral atoms",
+    "level": 2,
+    "prompt": "Build neutral Silicon-28.",
+    "answer": {
+      "p": 14,
+      "n": 14,
+      "e": 14
+    },
+    "hint": "Atomic number 14; mass number 28. A neutral atom has equal protons and electrons.",
+    "explanation": "Si-28: 14 protons, 14 neutrons, 14 electrons.",
+    "kind": "atom"
+  },
+  {
+    "id": "a0108",
+    "skill": "Isotopes",
+    "level": 3,
+    "prompt": "Construct neutral Silicon-28.",
+    "answer": {
+      "p": 14,
+      "n": 14,
+      "e": 14
+    },
+    "hint": "Isotopes keep 14 protons. Neutrons = 28 − 14.",
+    "explanation": "Si-28 has 14 neutrons and 14 protons.",
+    "kind": "atom"
+  },
+  {
+    "id": "a0109",
+    "skill": "Mass number",
+    "level": 2,
+    "prompt": "A Silicon nucleus has 14 protons and 14 neutrons. What is its mass number?",
+    "answer": {
+      "value": 28
+    },
+    "hint": "Add protons and neutrons; electrons do not count.",
+    "explanation": "A = 14 + 14 = 28.",
+    "kind": "number"
+  },
+  {
+    "id": "a0110",
+    "skill": "Isotopes",
+    "level": 3,
+    "prompt": "Construct neutral Silicon-29.",
+    "answer": {
+      "p": 14,
+      "n": 15,
+      "e": 14
+    },
+    "hint": "Isotopes keep 14 protons. Neutrons = 29 − 14.",
+    "explanation": "Si-29 has 15 neutrons and 14 protons.",
+    "kind": "atom"
+  },
+  {
+    "id": "a0111",
+    "skill": "Mass number",
+    "level": 2,
+    "prompt": "A Silicon nucleus has 14 protons and 15 neutrons. What is its mass number?",
+    "answer": {
+      "value": 29
+    },
+    "hint": "Add protons and neutrons; electrons do not count.",
+    "explanation": "A = 14 + 15 = 29.",
+    "kind": "number"
+  },
+  {
+    "id": "a0112",
+    "skill": "Isotopes",
+    "level": 3,
+    "prompt": "Construct neutral Silicon-30.",
+    "answer": {
+      "p": 14,
+      "n": 16,
+      "e": 14
+    },
+    "hint": "Isotopes keep 14 protons. Neutrons = 30 − 14.",
+    "explanation": "Si-30 has 16 neutrons and 14 protons.",
+    "kind": "atom"
+  },
+  {
+    "id": "a0113",
+    "skill": "Mass number",
+    "level": 2,
+    "prompt": "A Silicon nucleus has 14 protons and 16 neutrons. What is its mass number?",
+    "answer": {
+      "value": 30
+    },
+    "hint": "Add protons and neutrons; electrons do not count.",
+    "explanation": "A = 14 + 16 = 30.",
+    "kind": "number"
+  },
+  {
+    "id": "a0114",
+    "skill": "Electron shells",
+    "level": 2,
+    "prompt": "Arrange the electrons of neutral Silicon (atomic number 14) into shells, inner to outer.",
+    "answer": {
+      "s1": 2,
+      "s2": 8,
+      "s3": 4,
+      "s4": 0
+    },
+    "hint": "For neutral ground-state atoms through calcium, use the 2, 8, 8, 2 occupancy pattern as a guide.",
+    "explanation": "Si: 2, 8, 4 electrons from inner to outer.",
+    "kind": "shell"
+  },
+  {
+    "id": "a0115",
+    "skill": "Neutral atoms",
+    "level": 2,
+    "prompt": "Build neutral Phosphorus-31.",
+    "answer": {
+      "p": 15,
+      "n": 16,
+      "e": 15
+    },
+    "hint": "Atomic number 15; mass number 31. A neutral atom has equal protons and electrons.",
+    "explanation": "P-31: 15 protons, 16 neutrons, 15 electrons.",
+    "kind": "atom"
+  },
+  {
+    "id": "a0116",
+    "skill": "Isotopes",
+    "level": 3,
+    "prompt": "Construct neutral Phosphorus-31.",
+    "answer": {
+      "p": 15,
+      "n": 16,
+      "e": 15
+    },
+    "hint": "Isotopes keep 15 protons. Neutrons = 31 − 15.",
+    "explanation": "P-31 has 16 neutrons and 15 protons.",
+    "kind": "atom"
+  },
+  {
+    "id": "a0117",
+    "skill": "Mass number",
+    "level": 2,
+    "prompt": "A Phosphorus nucleus has 15 protons and 16 neutrons. What is its mass number?",
+    "answer": {
+      "value": 31
+    },
+    "hint": "Add protons and neutrons; electrons do not count.",
+    "explanation": "A = 15 + 16 = 31.",
+    "kind": "number"
+  },
+  {
+    "id": "a0118",
+    "skill": "Ions",
+    "level": 3,
+    "prompt": "Build Phosphorus-31 with charge 3−.",
+    "answer": {
+      "p": 15,
+      "n": 16,
+      "e": 18
+    },
+    "hint": "Keep 15 protons. Charge = protons − electrons.",
+    "explanation": "P-31, charge 3−: 15 p, 16 n, 18 e.",
+    "kind": "atom"
+  },
+  {
+    "id": "a0119",
+    "skill": "Charge calculations",
+    "level": 3,
+    "prompt": "An ion has 15 protons and 18 electrons. What is its signed charge?",
+    "answer": {
+      "value": -3
+    },
+    "hint": "Subtract electron count from proton count.",
+    "explanation": "15 − 18 = -3.",
+    "kind": "number"
+  },
+  {
+    "id": "a0120",
+    "skill": "Electron shells",
+    "level": 2,
+    "prompt": "Arrange the electrons of neutral Phosphorus (atomic number 15) into shells, inner to outer.",
+    "answer": {
+      "s1": 2,
+      "s2": 8,
+      "s3": 5,
+      "s4": 0
+    },
+    "hint": "For neutral ground-state atoms through calcium, use the 2, 8, 8, 2 occupancy pattern as a guide.",
+    "explanation": "P: 2, 8, 5 electrons from inner to outer.",
+    "kind": "shell"
+  },
+  {
+    "id": "a0121",
+    "skill": "Neutral atoms",
+    "level": 2,
+    "prompt": "Build neutral Sulfur-32.",
+    "answer": {
+      "p": 16,
+      "n": 16,
+      "e": 16
+    },
+    "hint": "Atomic number 16; mass number 32. A neutral atom has equal protons and electrons.",
+    "explanation": "S-32: 16 protons, 16 neutrons, 16 electrons.",
+    "kind": "atom"
+  },
+  {
+    "id": "a0122",
+    "skill": "Isotopes",
+    "level": 3,
+    "prompt": "Construct neutral Sulfur-32.",
+    "answer": {
+      "p": 16,
+      "n": 16,
+      "e": 16
+    },
+    "hint": "Isotopes keep 16 protons. Neutrons = 32 − 16.",
+    "explanation": "S-32 has 16 neutrons and 16 protons.",
+    "kind": "atom"
+  },
+  {
+    "id": "a0123",
+    "skill": "Mass number",
+    "level": 2,
+    "prompt": "A Sulfur nucleus has 16 protons and 16 neutrons. What is its mass number?",
+    "answer": {
+      "value": 32
+    },
+    "hint": "Add protons and neutrons; electrons do not count.",
+    "explanation": "A = 16 + 16 = 32.",
+    "kind": "number"
+  },
+  {
+    "id": "a0124",
+    "skill": "Isotopes",
+    "level": 3,
+    "prompt": "Construct neutral Sulfur-33.",
+    "answer": {
+      "p": 16,
+      "n": 17,
+      "e": 16
+    },
+    "hint": "Isotopes keep 16 protons. Neutrons = 33 − 16.",
+    "explanation": "S-33 has 17 neutrons and 16 protons.",
+    "kind": "atom"
+  },
+  {
+    "id": "a0125",
+    "skill": "Mass number",
+    "level": 2,
+    "prompt": "A Sulfur nucleus has 16 protons and 17 neutrons. What is its mass number?",
+    "answer": {
+      "value": 33
+    },
+    "hint": "Add protons and neutrons; electrons do not count.",
+    "explanation": "A = 16 + 17 = 33.",
+    "kind": "number"
+  },
+  {
+    "id": "a0126",
+    "skill": "Isotopes",
+    "level": 3,
+    "prompt": "Construct neutral Sulfur-34.",
+    "answer": {
+      "p": 16,
+      "n": 18,
+      "e": 16
+    },
+    "hint": "Isotopes keep 16 protons. Neutrons = 34 − 16.",
+    "explanation": "S-34 has 18 neutrons and 16 protons.",
+    "kind": "atom"
+  },
+  {
+    "id": "a0127",
+    "skill": "Mass number",
+    "level": 2,
+    "prompt": "A Sulfur nucleus has 16 protons and 18 neutrons. What is its mass number?",
+    "answer": {
+      "value": 34
+    },
+    "hint": "Add protons and neutrons; electrons do not count.",
+    "explanation": "A = 16 + 18 = 34.",
+    "kind": "number"
+  },
+  {
+    "id": "a0128",
+    "skill": "Isotopes",
+    "level": 3,
+    "prompt": "Construct neutral Sulfur-36.",
+    "answer": {
+      "p": 16,
+      "n": 20,
+      "e": 16
+    },
+    "hint": "Isotopes keep 16 protons. Neutrons = 36 − 16.",
+    "explanation": "S-36 has 20 neutrons and 16 protons.",
+    "kind": "atom"
+  },
+  {
+    "id": "a0129",
+    "skill": "Mass number",
+    "level": 2,
+    "prompt": "A Sulfur nucleus has 16 protons and 20 neutrons. What is its mass number?",
+    "answer": {
+      "value": 36
+    },
+    "hint": "Add protons and neutrons; electrons do not count.",
+    "explanation": "A = 16 + 20 = 36.",
+    "kind": "number"
+  },
+  {
+    "id": "a0130",
+    "skill": "Ions",
+    "level": 3,
+    "prompt": "Build Sulfur-32 with charge 2−.",
+    "answer": {
+      "p": 16,
+      "n": 16,
+      "e": 18
+    },
+    "hint": "Keep 16 protons. Charge = protons − electrons.",
+    "explanation": "S-32, charge 2−: 16 p, 16 n, 18 e.",
+    "kind": "atom"
+  },
+  {
+    "id": "a0131",
+    "skill": "Charge calculations",
+    "level": 3,
+    "prompt": "An ion has 16 protons and 18 electrons. What is its signed charge?",
+    "answer": {
+      "value": -2
+    },
+    "hint": "Subtract electron count from proton count.",
+    "explanation": "16 − 18 = -2.",
+    "kind": "number"
+  },
+  {
+    "id": "a0132",
+    "skill": "Ions",
+    "level": 3,
+    "prompt": "Build Sulfur-33 with charge 2−.",
+    "answer": {
+      "p": 16,
+      "n": 17,
+      "e": 18
+    },
+    "hint": "Keep 16 protons. Charge = protons − electrons.",
+    "explanation": "S-33, charge 2−: 16 p, 17 n, 18 e.",
+    "kind": "atom"
+  },
+  {
+    "id": "a0133",
+    "skill": "Electron shells",
+    "level": 2,
+    "prompt": "Arrange the electrons of neutral Sulfur (atomic number 16) into shells, inner to outer.",
+    "answer": {
+      "s1": 2,
+      "s2": 8,
+      "s3": 6,
+      "s4": 0
+    },
+    "hint": "For neutral ground-state atoms through calcium, use the 2, 8, 8, 2 occupancy pattern as a guide.",
+    "explanation": "S: 2, 8, 6 electrons from inner to outer.",
+    "kind": "shell"
+  },
+  {
+    "id": "a0134",
+    "skill": "Neutral atoms",
+    "level": 2,
+    "prompt": "Build neutral Chlorine-35.",
+    "answer": {
+      "p": 17,
+      "n": 18,
+      "e": 17
+    },
+    "hint": "Atomic number 17; mass number 35. A neutral atom has equal protons and electrons.",
+    "explanation": "Cl-35: 17 protons, 18 neutrons, 17 electrons.",
+    "kind": "atom"
+  },
+  {
+    "id": "a0135",
+    "skill": "Isotopes",
+    "level": 3,
+    "prompt": "Construct neutral Chlorine-35.",
+    "answer": {
+      "p": 17,
+      "n": 18,
+      "e": 17
+    },
+    "hint": "Isotopes keep 17 protons. Neutrons = 35 − 17.",
+    "explanation": "Cl-35 has 18 neutrons and 17 protons.",
+    "kind": "atom"
+  },
+  {
+    "id": "a0136",
+    "skill": "Mass number",
+    "level": 2,
+    "prompt": "A Chlorine nucleus has 17 protons and 18 neutrons. What is its mass number?",
+    "answer": {
+      "value": 35
+    },
+    "hint": "Add protons and neutrons; electrons do not count.",
+    "explanation": "A = 17 + 18 = 35.",
+    "kind": "number"
+  },
+  {
+    "id": "a0137",
+    "skill": "Isotopes",
+    "level": 3,
+    "prompt": "Construct neutral Chlorine-37.",
+    "answer": {
+      "p": 17,
+      "n": 20,
+      "e": 17
+    },
+    "hint": "Isotopes keep 17 protons. Neutrons = 37 − 17.",
+    "explanation": "Cl-37 has 20 neutrons and 17 protons.",
+    "kind": "atom"
+  },
+  {
+    "id": "a0138",
+    "skill": "Mass number",
+    "level": 2,
+    "prompt": "A Chlorine nucleus has 17 protons and 20 neutrons. What is its mass number?",
+    "answer": {
+      "value": 37
+    },
+    "hint": "Add protons and neutrons; electrons do not count.",
+    "explanation": "A = 17 + 20 = 37.",
+    "kind": "number"
+  },
+  {
+    "id": "a0139",
+    "skill": "Ions",
+    "level": 3,
+    "prompt": "Build Chlorine-35 with charge 1−.",
+    "answer": {
+      "p": 17,
+      "n": 18,
+      "e": 18
+    },
+    "hint": "Keep 17 protons. Charge = protons − electrons.",
+    "explanation": "Cl-35, charge 1−: 17 p, 18 n, 18 e.",
+    "kind": "atom"
+  },
+  {
+    "id": "a0140",
+    "skill": "Charge calculations",
+    "level": 3,
+    "prompt": "An ion has 17 protons and 18 electrons. What is its signed charge?",
+    "answer": {
+      "value": -1
+    },
+    "hint": "Subtract electron count from proton count.",
+    "explanation": "17 − 18 = -1.",
+    "kind": "number"
+  },
+  {
+    "id": "a0141",
+    "skill": "Ions",
+    "level": 3,
+    "prompt": "Build Chlorine-37 with charge 1−.",
+    "answer": {
+      "p": 17,
+      "n": 20,
+      "e": 18
+    },
+    "hint": "Keep 17 protons. Charge = protons − electrons.",
+    "explanation": "Cl-37, charge 1−: 17 p, 20 n, 18 e.",
+    "kind": "atom"
+  },
+  {
+    "id": "a0142",
+    "skill": "Electron shells",
+    "level": 2,
+    "prompt": "Arrange the electrons of neutral Chlorine (atomic number 17) into shells, inner to outer.",
+    "answer": {
+      "s1": 2,
+      "s2": 8,
+      "s3": 7,
+      "s4": 0
+    },
+    "hint": "For neutral ground-state atoms through calcium, use the 2, 8, 8, 2 occupancy pattern as a guide.",
+    "explanation": "Cl: 2, 8, 7 electrons from inner to outer.",
+    "kind": "shell"
+  },
+  {
+    "id": "a0143",
+    "skill": "Neutral atoms",
+    "level": 2,
+    "prompt": "Build neutral Argon-40.",
+    "answer": {
+      "p": 18,
+      "n": 22,
+      "e": 18
+    },
+    "hint": "Atomic number 18; mass number 40. A neutral atom has equal protons and electrons.",
+    "explanation": "Ar-40: 18 protons, 22 neutrons, 18 electrons.",
+    "kind": "atom"
+  },
+  {
+    "id": "a0144",
+    "skill": "Isotopes",
+    "level": 3,
+    "prompt": "Construct neutral Argon-36.",
+    "answer": {
+      "p": 18,
+      "n": 18,
+      "e": 18
+    },
+    "hint": "Isotopes keep 18 protons. Neutrons = 36 − 18.",
+    "explanation": "Ar-36 has 18 neutrons and 18 protons.",
+    "kind": "atom"
+  },
+  {
+    "id": "a0145",
+    "skill": "Mass number",
+    "level": 2,
+    "prompt": "A Argon nucleus has 18 protons and 18 neutrons. What is its mass number?",
+    "answer": {
+      "value": 36
+    },
+    "hint": "Add protons and neutrons; electrons do not count.",
+    "explanation": "A = 18 + 18 = 36.",
+    "kind": "number"
+  },
+  {
+    "id": "a0146",
+    "skill": "Isotopes",
+    "level": 3,
+    "prompt": "Construct neutral Argon-38.",
+    "answer": {
+      "p": 18,
+      "n": 20,
+      "e": 18
+    },
+    "hint": "Isotopes keep 18 protons. Neutrons = 38 − 18.",
+    "explanation": "Ar-38 has 20 neutrons and 18 protons.",
+    "kind": "atom"
+  },
+  {
+    "id": "a0147",
+    "skill": "Mass number",
+    "level": 2,
+    "prompt": "A Argon nucleus has 18 protons and 20 neutrons. What is its mass number?",
+    "answer": {
+      "value": 38
+    },
+    "hint": "Add protons and neutrons; electrons do not count.",
+    "explanation": "A = 18 + 20 = 38.",
+    "kind": "number"
+  },
+  {
+    "id": "a0148",
+    "skill": "Isotopes",
+    "level": 3,
+    "prompt": "Construct neutral Argon-40.",
+    "answer": {
+      "p": 18,
+      "n": 22,
+      "e": 18
+    },
+    "hint": "Isotopes keep 18 protons. Neutrons = 40 − 18.",
+    "explanation": "Ar-40 has 22 neutrons and 18 protons.",
+    "kind": "atom"
+  },
+  {
+    "id": "a0149",
+    "skill": "Mass number",
+    "level": 2,
+    "prompt": "A Argon nucleus has 18 protons and 22 neutrons. What is its mass number?",
+    "answer": {
+      "value": 40
+    },
+    "hint": "Add protons and neutrons; electrons do not count.",
+    "explanation": "A = 18 + 22 = 40.",
+    "kind": "number"
+  },
+  {
+    "id": "a0150",
+    "skill": "Electron shells",
+    "level": 2,
+    "prompt": "Arrange the electrons of neutral Argon (atomic number 18) into shells, inner to outer.",
+    "answer": {
+      "s1": 2,
+      "s2": 8,
+      "s3": 8,
+      "s4": 0
+    },
+    "hint": "For neutral ground-state atoms through calcium, use the 2, 8, 8, 2 occupancy pattern as a guide.",
+    "explanation": "Ar: 2, 8, 8 electrons from inner to outer.",
+    "kind": "shell"
+  },
+  {
+    "id": "a0151",
+    "skill": "Neutral atoms",
+    "level": 2,
+    "prompt": "Build neutral Potassium-39.",
+    "answer": {
+      "p": 19,
+      "n": 20,
+      "e": 19
+    },
+    "hint": "Atomic number 19; mass number 39. A neutral atom has equal protons and electrons.",
+    "explanation": "K-39: 19 protons, 20 neutrons, 19 electrons.",
+    "kind": "atom"
+  },
+  {
+    "id": "a0152",
+    "skill": "Isotopes",
+    "level": 3,
+    "prompt": "Construct neutral Potassium-39.",
+    "answer": {
+      "p": 19,
+      "n": 20,
+      "e": 19
+    },
+    "hint": "Isotopes keep 19 protons. Neutrons = 39 − 19.",
+    "explanation": "K-39 has 20 neutrons and 19 protons.",
+    "kind": "atom"
+  },
+  {
+    "id": "a0153",
+    "skill": "Mass number",
+    "level": 2,
+    "prompt": "A Potassium nucleus has 19 protons and 20 neutrons. What is its mass number?",
+    "answer": {
+      "value": 39
+    },
+    "hint": "Add protons and neutrons; electrons do not count.",
+    "explanation": "A = 19 + 20 = 39.",
+    "kind": "number"
+  },
+  {
+    "id": "a0154",
+    "skill": "Isotopes",
+    "level": 3,
+    "prompt": "Construct neutral Potassium-40.",
+    "answer": {
+      "p": 19,
+      "n": 21,
+      "e": 19
+    },
+    "hint": "Isotopes keep 19 protons. Neutrons = 40 − 19.",
+    "explanation": "K-40 has 21 neutrons and 19 protons. This isotope is radioactive.",
+    "kind": "atom"
+  },
+  {
+    "id": "a0155",
+    "skill": "Mass number",
+    "level": 2,
+    "prompt": "A Potassium nucleus has 19 protons and 21 neutrons. What is its mass number?",
+    "answer": {
+      "value": 40
+    },
+    "hint": "Add protons and neutrons; electrons do not count.",
+    "explanation": "A = 19 + 21 = 40.",
+    "kind": "number"
+  },
+  {
+    "id": "a0156",
+    "skill": "Isotopes",
+    "level": 3,
+    "prompt": "Construct neutral Potassium-41.",
+    "answer": {
+      "p": 19,
+      "n": 22,
+      "e": 19
+    },
+    "hint": "Isotopes keep 19 protons. Neutrons = 41 − 19.",
+    "explanation": "K-41 has 22 neutrons and 19 protons.",
+    "kind": "atom"
+  },
+  {
+    "id": "a0157",
+    "skill": "Mass number",
+    "level": 2,
+    "prompt": "A Potassium nucleus has 19 protons and 22 neutrons. What is its mass number?",
+    "answer": {
+      "value": 41
+    },
+    "hint": "Add protons and neutrons; electrons do not count.",
+    "explanation": "A = 19 + 22 = 41.",
+    "kind": "number"
+  },
+  {
+    "id": "a0158",
+    "skill": "Ions",
+    "level": 3,
+    "prompt": "Build Potassium-39 with charge 1+.",
+    "answer": {
+      "p": 19,
+      "n": 20,
+      "e": 18
+    },
+    "hint": "Keep 19 protons. Charge = protons − electrons.",
+    "explanation": "K-39, charge 1+: 19 p, 20 n, 18 e.",
+    "kind": "atom"
+  },
+  {
+    "id": "a0159",
+    "skill": "Charge calculations",
+    "level": 3,
+    "prompt": "An ion has 19 protons and 18 electrons. What is its signed charge?",
+    "answer": {
+      "value": 1
+    },
+    "hint": "Subtract electron count from proton count.",
+    "explanation": "19 − 18 = +1.",
+    "kind": "number"
+  },
+  {
+    "id": "a0160",
+    "skill": "Ions",
+    "level": 3,
+    "prompt": "Build Potassium-40 with charge 1+.",
+    "answer": {
+      "p": 19,
+      "n": 21,
+      "e": 18
+    },
+    "hint": "Keep 19 protons. Charge = protons − electrons.",
+    "explanation": "K-40, charge 1+: 19 p, 21 n, 18 e.",
+    "kind": "atom"
+  },
+  {
+    "id": "a0161",
+    "skill": "Electron shells",
+    "level": 2,
+    "prompt": "Arrange the electrons of neutral Potassium (atomic number 19) into shells, inner to outer.",
+    "answer": {
+      "s1": 2,
+      "s2": 8,
+      "s3": 8,
+      "s4": 1
+    },
+    "hint": "For neutral ground-state atoms through calcium, use the 2, 8, 8, 2 occupancy pattern as a guide.",
+    "explanation": "K: 2, 8, 8, 1 electrons from inner to outer.",
+    "kind": "shell"
+  },
+  {
+    "id": "a0162",
+    "skill": "Neutral atoms",
+    "level": 2,
+    "prompt": "Build neutral Calcium-40.",
+    "answer": {
+      "p": 20,
+      "n": 20,
+      "e": 20
+    },
+    "hint": "Atomic number 20; mass number 40. A neutral atom has equal protons and electrons.",
+    "explanation": "Ca-40: 20 protons, 20 neutrons, 20 electrons.",
+    "kind": "atom"
+  },
+  {
+    "id": "a0163",
+    "skill": "Isotopes",
+    "level": 3,
+    "prompt": "Construct neutral Calcium-40.",
+    "answer": {
+      "p": 20,
+      "n": 20,
+      "e": 20
+    },
+    "hint": "Isotopes keep 20 protons. Neutrons = 40 − 20.",
+    "explanation": "Ca-40 has 20 neutrons and 20 protons.",
+    "kind": "atom"
+  },
+  {
+    "id": "a0164",
+    "skill": "Mass number",
+    "level": 2,
+    "prompt": "A Calcium nucleus has 20 protons and 20 neutrons. What is its mass number?",
+    "answer": {
+      "value": 40
+    },
+    "hint": "Add protons and neutrons; electrons do not count.",
+    "explanation": "A = 20 + 20 = 40.",
+    "kind": "number"
+  },
+  {
+    "id": "a0165",
+    "skill": "Isotopes",
+    "level": 3,
+    "prompt": "Construct neutral Calcium-42.",
+    "answer": {
+      "p": 20,
+      "n": 22,
+      "e": 20
+    },
+    "hint": "Isotopes keep 20 protons. Neutrons = 42 − 20.",
+    "explanation": "Ca-42 has 22 neutrons and 20 protons.",
+    "kind": "atom"
+  },
+  {
+    "id": "a0166",
+    "skill": "Mass number",
+    "level": 2,
+    "prompt": "A Calcium nucleus has 20 protons and 22 neutrons. What is its mass number?",
+    "answer": {
+      "value": 42
+    },
+    "hint": "Add protons and neutrons; electrons do not count.",
+    "explanation": "A = 20 + 22 = 42.",
+    "kind": "number"
+  },
+  {
+    "id": "a0167",
+    "skill": "Isotopes",
+    "level": 3,
+    "prompt": "Construct neutral Calcium-43.",
+    "answer": {
+      "p": 20,
+      "n": 23,
+      "e": 20
+    },
+    "hint": "Isotopes keep 20 protons. Neutrons = 43 − 20.",
+    "explanation": "Ca-43 has 23 neutrons and 20 protons.",
+    "kind": "atom"
+  },
+  {
+    "id": "a0168",
+    "skill": "Mass number",
+    "level": 2,
+    "prompt": "A Calcium nucleus has 20 protons and 23 neutrons. What is its mass number?",
+    "answer": {
+      "value": 43
+    },
+    "hint": "Add protons and neutrons; electrons do not count.",
+    "explanation": "A = 20 + 23 = 43.",
+    "kind": "number"
+  },
+  {
+    "id": "a0169",
+    "skill": "Isotopes",
+    "level": 3,
+    "prompt": "Construct neutral Calcium-44.",
+    "answer": {
+      "p": 20,
+      "n": 24,
+      "e": 20
+    },
+    "hint": "Isotopes keep 20 protons. Neutrons = 44 − 20.",
+    "explanation": "Ca-44 has 24 neutrons and 20 protons.",
+    "kind": "atom"
+  },
+  {
+    "id": "a0170",
+    "skill": "Mass number",
+    "level": 2,
+    "prompt": "A Calcium nucleus has 20 protons and 24 neutrons. What is its mass number?",
+    "answer": {
+      "value": 44
+    },
+    "hint": "Add protons and neutrons; electrons do not count.",
+    "explanation": "A = 20 + 24 = 44.",
+    "kind": "number"
+  },
+  {
+    "id": "a0171",
+    "skill": "Isotopes",
+    "level": 3,
+    "prompt": "Construct neutral Calcium-46.",
+    "answer": {
+      "p": 20,
+      "n": 26,
+      "e": 20
+    },
+    "hint": "Isotopes keep 20 protons. Neutrons = 46 − 20.",
+    "explanation": "Ca-46 has 26 neutrons and 20 protons.",
+    "kind": "atom"
+  },
+  {
+    "id": "a0172",
+    "skill": "Mass number",
+    "level": 2,
+    "prompt": "A Calcium nucleus has 20 protons and 26 neutrons. What is its mass number?",
+    "answer": {
+      "value": 46
+    },
+    "hint": "Add protons and neutrons; electrons do not count.",
+    "explanation": "A = 20 + 26 = 46.",
+    "kind": "number"
+  },
+  {
+    "id": "a0173",
+    "skill": "Isotopes",
+    "level": 3,
+    "prompt": "Construct neutral Calcium-48.",
+    "answer": {
+      "p": 20,
+      "n": 28,
+      "e": 20
+    },
+    "hint": "Isotopes keep 20 protons. Neutrons = 48 − 20.",
+    "explanation": "Ca-48 has 28 neutrons and 20 protons.",
+    "kind": "atom"
+  },
+  {
+    "id": "a0174",
+    "skill": "Mass number",
+    "level": 2,
+    "prompt": "A Calcium nucleus has 20 protons and 28 neutrons. What is its mass number?",
+    "answer": {
+      "value": 48
+    },
+    "hint": "Add protons and neutrons; electrons do not count.",
+    "explanation": "A = 20 + 28 = 48.",
+    "kind": "number"
+  },
+  {
+    "id": "a0175",
+    "skill": "Ions",
+    "level": 3,
+    "prompt": "Build Calcium-40 with charge 2+.",
+    "answer": {
+      "p": 20,
+      "n": 20,
+      "e": 18
+    },
+    "hint": "Keep 20 protons. Charge = protons − electrons.",
+    "explanation": "Ca-40, charge 2+: 20 p, 20 n, 18 e.",
+    "kind": "atom"
+  },
+  {
+    "id": "a0176",
+    "skill": "Charge calculations",
+    "level": 3,
+    "prompt": "An ion has 20 protons and 18 electrons. What is its signed charge?",
+    "answer": {
+      "value": 2
+    },
+    "hint": "Subtract electron count from proton count.",
+    "explanation": "20 − 18 = +2.",
+    "kind": "number"
+  },
+  {
+    "id": "a0177",
+    "skill": "Ions",
+    "level": 3,
+    "prompt": "Build Calcium-42 with charge 2+.",
+    "answer": {
+      "p": 20,
+      "n": 22,
+      "e": 18
+    },
+    "hint": "Keep 20 protons. Charge = protons − electrons.",
+    "explanation": "Ca-42, charge 2+: 20 p, 22 n, 18 e.",
+    "kind": "atom"
+  },
+  {
+    "id": "a0178",
+    "skill": "Electron shells",
+    "level": 2,
+    "prompt": "Arrange the electrons of neutral Calcium (atomic number 20) into shells, inner to outer.",
+    "answer": {
+      "s1": 2,
+      "s2": 8,
+      "s3": 8,
+      "s4": 2
+    },
+    "hint": "For neutral ground-state atoms through calcium, use the 2, 8, 8, 2 occupancy pattern as a guide.",
+    "explanation": "Ca: 2, 8, 8, 2 electrons from inner to outer.",
+    "kind": "shell"
+  },
+  {
+    "id": "a0179",
+    "skill": "Molecule assembly",
+    "level": 1,
+    "prompt": "Assemble the atom inventory for Hydrogen: H2.",
+    "answer": {
+      "H": 2
+    },
+    "hint": "Each subscript tells you how many atoms of that element to add. A missing subscript means one.",
+    "explanation": "H2: 2 H. This verifies composition, not bonding or molecular shape.",
+    "kind": "molecule",
+    "formula": "H2"
+  },
+  {
+    "id": "a0180",
+    "skill": "Molecule assembly",
+    "level": 1,
+    "prompt": "Assemble the atom inventory for Nitrogen: N2.",
+    "answer": {
+      "N": 2
+    },
+    "hint": "Each subscript tells you how many atoms of that element to add. A missing subscript means one.",
+    "explanation": "N2: 2 N. This verifies composition, not bonding or molecular shape.",
+    "kind": "molecule",
+    "formula": "N2"
+  },
+  {
+    "id": "a0181",
+    "skill": "Molecule assembly",
+    "level": 1,
+    "prompt": "Assemble the atom inventory for Oxygen: O2.",
+    "answer": {
+      "O": 2
+    },
+    "hint": "Each subscript tells you how many atoms of that element to add. A missing subscript means one.",
+    "explanation": "O2: 2 O. This verifies composition, not bonding or molecular shape.",
+    "kind": "molecule",
+    "formula": "O2"
+  },
+  {
+    "id": "a0182",
+    "skill": "Molecule assembly",
+    "level": 1,
+    "prompt": "Assemble the atom inventory for Fluorine: F2.",
+    "answer": {
+      "F": 2
+    },
+    "hint": "Each subscript tells you how many atoms of that element to add. A missing subscript means one.",
+    "explanation": "F2: 2 F. This verifies composition, not bonding or molecular shape.",
+    "kind": "molecule",
+    "formula": "F2"
+  },
+  {
+    "id": "a0183",
+    "skill": "Molecule assembly",
+    "level": 1,
+    "prompt": "Assemble the atom inventory for Chlorine: Cl2.",
+    "answer": {
+      "Cl": 2
+    },
+    "hint": "Each subscript tells you how many atoms of that element to add. A missing subscript means one.",
+    "explanation": "Cl2: 2 Cl. This verifies composition, not bonding or molecular shape.",
+    "kind": "molecule",
+    "formula": "Cl2"
+  },
+  {
+    "id": "a0184",
+    "skill": "Molecule assembly",
+    "level": 1,
+    "prompt": "Assemble the atom inventory for Ozone: O3.",
+    "answer": {
+      "O": 3
+    },
+    "hint": "Each subscript tells you how many atoms of that element to add. A missing subscript means one.",
+    "explanation": "O3: 3 O. This verifies composition, not bonding or molecular shape.",
+    "kind": "molecule",
+    "formula": "O3"
+  },
+  {
+    "id": "a0185",
+    "skill": "Molecule assembly",
+    "level": 1,
+    "prompt": "Assemble the atom inventory for Water: H2O.",
+    "answer": {
+      "H": 2,
+      "O": 1
+    },
+    "hint": "Each subscript tells you how many atoms of that element to add. A missing subscript means one.",
+    "explanation": "H2O: 2 H, 1 O. This verifies composition, not bonding or molecular shape.",
+    "kind": "molecule",
+    "formula": "H2O"
+  },
+  {
+    "id": "a0186",
+    "skill": "Molecule assembly",
+    "level": 1,
+    "prompt": "Assemble the atom inventory for Carbon dioxide: CO2.",
+    "answer": {
+      "C": 1,
+      "O": 2
+    },
+    "hint": "Each subscript tells you how many atoms of that element to add. A missing subscript means one.",
+    "explanation": "CO2: 1 C, 2 O. This verifies composition, not bonding or molecular shape.",
+    "kind": "molecule",
+    "formula": "CO2"
+  },
+  {
+    "id": "a0187",
+    "skill": "Molecule assembly",
+    "level": 1,
+    "prompt": "Assemble the atom inventory for Carbon monoxide: CO.",
+    "answer": {
+      "C": 1,
+      "O": 1
+    },
+    "hint": "Each subscript tells you how many atoms of that element to add. A missing subscript means one.",
+    "explanation": "CO: 1 C, 1 O. This verifies composition, not bonding or molecular shape.",
+    "kind": "molecule",
+    "formula": "CO"
+  },
+  {
+    "id": "a0188",
+    "skill": "Molecule assembly",
+    "level": 2,
+    "prompt": "Assemble the atom inventory for Ammonia: NH3.",
+    "answer": {
+      "N": 1,
+      "H": 3
+    },
+    "hint": "Each subscript tells you how many atoms of that element to add. A missing subscript means one.",
+    "explanation": "NH3: 1 N, 3 H. This verifies composition, not bonding or molecular shape.",
+    "kind": "molecule",
+    "formula": "NH3"
+  },
+  {
+    "id": "a0189",
+    "skill": "Molecule assembly",
+    "level": 2,
+    "prompt": "Assemble the atom inventory for Methane: CH4.",
+    "answer": {
+      "C": 1,
+      "H": 4
+    },
+    "hint": "Each subscript tells you how many atoms of that element to add. A missing subscript means one.",
+    "explanation": "CH4: 1 C, 4 H. This verifies composition, not bonding or molecular shape.",
+    "kind": "molecule",
+    "formula": "CH4"
+  },
+  {
+    "id": "a0190",
+    "skill": "Molecule assembly",
+    "level": 1,
+    "prompt": "Assemble the atom inventory for Hydrogen chloride: HCl.",
+    "answer": {
+      "H": 1,
+      "Cl": 1
+    },
+    "hint": "Each subscript tells you how many atoms of that element to add. A missing subscript means one.",
+    "explanation": "HCl: 1 H, 1 Cl. This verifies composition, not bonding or molecular shape.",
+    "kind": "molecule",
+    "formula": "HCl"
+  },
+  {
+    "id": "a0191",
+    "skill": "Molecule assembly",
+    "level": 1,
+    "prompt": "Assemble the atom inventory for Hydrogen fluoride: HF.",
+    "answer": {
+      "H": 1,
+      "F": 1
+    },
+    "hint": "Each subscript tells you how many atoms of that element to add. A missing subscript means one.",
+    "explanation": "HF: 1 H, 1 F. This verifies composition, not bonding or molecular shape.",
+    "kind": "molecule",
+    "formula": "HF"
+  },
+  {
+    "id": "a0192",
+    "skill": "Molecule assembly",
+    "level": 1,
+    "prompt": "Assemble the atom inventory for Hydrogen sulfide: H2S.",
+    "answer": {
+      "H": 2,
+      "S": 1
+    },
+    "hint": "Each subscript tells you how many atoms of that element to add. A missing subscript means one.",
+    "explanation": "H2S: 2 H, 1 S. This verifies composition, not bonding or molecular shape.",
+    "kind": "molecule",
+    "formula": "H2S"
+  },
+  {
+    "id": "a0193",
+    "skill": "Molecule assembly",
+    "level": 1,
+    "prompt": "Assemble the atom inventory for Sulfur dioxide: SO2.",
+    "answer": {
+      "S": 1,
+      "O": 2
+    },
+    "hint": "Each subscript tells you how many atoms of that element to add. A missing subscript means one.",
+    "explanation": "SO2: 1 S, 2 O. This verifies composition, not bonding or molecular shape.",
+    "kind": "molecule",
+    "formula": "SO2"
+  },
+  {
+    "id": "a0194",
+    "skill": "Molecule assembly",
+    "level": 2,
+    "prompt": "Assemble the atom inventory for Sulfur trioxide: SO3.",
+    "answer": {
+      "S": 1,
+      "O": 3
+    },
+    "hint": "Each subscript tells you how many atoms of that element to add. A missing subscript means one.",
+    "explanation": "SO3: 1 S, 3 O. This verifies composition, not bonding or molecular shape.",
+    "kind": "molecule",
+    "formula": "SO3"
+  },
+  {
+    "id": "a0195",
+    "skill": "Molecule assembly",
+    "level": 1,
+    "prompt": "Assemble the atom inventory for Nitric oxide: NO.",
+    "answer": {
+      "N": 1,
+      "O": 1
+    },
+    "hint": "Each subscript tells you how many atoms of that element to add. A missing subscript means one.",
+    "explanation": "NO: 1 N, 1 O. This verifies composition, not bonding or molecular shape.",
+    "kind": "molecule",
+    "formula": "NO"
+  },
+  {
+    "id": "a0196",
+    "skill": "Molecule assembly",
+    "level": 1,
+    "prompt": "Assemble the atom inventory for Nitrogen dioxide: NO2.",
+    "answer": {
+      "N": 1,
+      "O": 2
+    },
+    "hint": "Each subscript tells you how many atoms of that element to add. A missing subscript means one.",
+    "explanation": "NO2: 1 N, 2 O. This verifies composition, not bonding or molecular shape.",
+    "kind": "molecule",
+    "formula": "NO2"
+  },
+  {
+    "id": "a0197",
+    "skill": "Molecule assembly",
+    "level": 1,
+    "prompt": "Assemble the atom inventory for Nitrous oxide: N2O.",
+    "answer": {
+      "N": 2,
+      "O": 1
+    },
+    "hint": "Each subscript tells you how many atoms of that element to add. A missing subscript means one.",
+    "explanation": "N2O: 2 N, 1 O. This verifies composition, not bonding or molecular shape.",
+    "kind": "molecule",
+    "formula": "N2O"
+  },
+  {
+    "id": "a0198",
+    "skill": "Molecule assembly",
+    "level": 2,
+    "prompt": "Assemble the atom inventory for Hydrogen peroxide: H2O2.",
+    "answer": {
+      "H": 2,
+      "O": 2
+    },
+    "hint": "Each subscript tells you how many atoms of that element to add. A missing subscript means one.",
+    "explanation": "H2O2: 2 H, 2 O. This verifies composition, not bonding or molecular shape.",
+    "kind": "molecule",
+    "formula": "H2O2"
+  },
+  {
+    "id": "a0199",
+    "skill": "Molecule assembly",
+    "level": 2,
+    "prompt": "Assemble the atom inventory for Phosphine: PH3.",
+    "answer": {
+      "P": 1,
+      "H": 3
+    },
+    "hint": "Each subscript tells you how many atoms of that element to add. A missing subscript means one.",
+    "explanation": "PH3: 1 P, 3 H. This verifies composition, not bonding or molecular shape.",
+    "kind": "molecule",
+    "formula": "PH3"
+  },
+  {
+    "id": "a0200",
+    "skill": "Molecule assembly",
+    "level": 2,
+    "prompt": "Assemble the atom inventory for Phosphorus trichloride: PCl3.",
+    "answer": {
+      "P": 1,
+      "Cl": 3
+    },
+    "hint": "Each subscript tells you how many atoms of that element to add. A missing subscript means one.",
+    "explanation": "PCl3: 1 P, 3 Cl. This verifies composition, not bonding or molecular shape.",
+    "kind": "molecule",
+    "formula": "PCl3"
+  },
+  {
+    "id": "a0201",
+    "skill": "Molecule assembly",
+    "level": 2,
+    "prompt": "Assemble the atom inventory for Silane: SiH4.",
+    "answer": {
+      "Si": 1,
+      "H": 4
+    },
+    "hint": "Each subscript tells you how many atoms of that element to add. A missing subscript means one.",
+    "explanation": "SiH4: 1 Si, 4 H. This verifies composition, not bonding or molecular shape.",
+    "kind": "molecule",
+    "formula": "SiH4"
+  },
+  {
+    "id": "a0202",
+    "skill": "Molecule assembly",
+    "level": 2,
+    "prompt": "Assemble the atom inventory for Ethane: C2H6.",
+    "answer": {
+      "C": 2,
+      "H": 6
+    },
+    "hint": "Each subscript tells you how many atoms of that element to add. A missing subscript means one.",
+    "explanation": "C2H6: 2 C, 6 H. This verifies composition, not bonding or molecular shape.",
+    "kind": "molecule",
+    "formula": "C2H6"
+  },
+  {
+    "id": "a0203",
+    "skill": "Molecule assembly",
+    "level": 2,
+    "prompt": "Assemble the atom inventory for Ethene: C2H4.",
+    "answer": {
+      "C": 2,
+      "H": 4
+    },
+    "hint": "Each subscript tells you how many atoms of that element to add. A missing subscript means one.",
+    "explanation": "C2H4: 2 C, 4 H. This verifies composition, not bonding or molecular shape.",
+    "kind": "molecule",
+    "formula": "C2H4"
+  },
+  {
+    "id": "a0204",
+    "skill": "Molecule assembly",
+    "level": 2,
+    "prompt": "Assemble the atom inventory for Ethyne: C2H2.",
+    "answer": {
+      "C": 2,
+      "H": 2
+    },
+    "hint": "Each subscript tells you how many atoms of that element to add. A missing subscript means one.",
+    "explanation": "C2H2: 2 C, 2 H. This verifies composition, not bonding or molecular shape.",
+    "kind": "molecule",
+    "formula": "C2H2"
+  },
+  {
+    "id": "a0205",
+    "skill": "Molecule assembly",
+    "level": 3,
+    "prompt": "Assemble the atom inventory for Propane: C3H8.",
+    "answer": {
+      "C": 3,
+      "H": 8
+    },
+    "hint": "Each subscript tells you how many atoms of that element to add. A missing subscript means one.",
+    "explanation": "C3H8: 3 C, 8 H. This verifies composition, not bonding or molecular shape.",
+    "kind": "molecule",
+    "formula": "C3H8"
+  },
+  {
+    "id": "a0206",
+    "skill": "Molecule assembly",
+    "level": 3,
+    "prompt": "Assemble the atom inventory for Butane: C4H10.",
+    "answer": {
+      "C": 4,
+      "H": 10
+    },
+    "hint": "Each subscript tells you how many atoms of that element to add. A missing subscript means one.",
+    "explanation": "C4H10: 4 C, 10 H. This verifies composition, not bonding or molecular shape.",
+    "kind": "molecule",
+    "formula": "C4H10"
+  },
+  {
+    "id": "a0207",
+    "skill": "Molecule assembly",
+    "level": 2,
+    "prompt": "Assemble the atom inventory for Methanal: CH2O.",
+    "answer": {
+      "C": 1,
+      "H": 2,
+      "O": 1
+    },
+    "hint": "Each subscript tells you how many atoms of that element to add. A missing subscript means one.",
+    "explanation": "CH2O: 1 C, 2 H, 1 O. This verifies composition, not bonding or molecular shape.",
+    "kind": "molecule",
+    "formula": "CH2O"
+  },
+  {
+    "id": "a0208",
+    "skill": "Molecule assembly",
+    "level": 3,
+    "prompt": "Assemble the atom inventory for Ethanol (composition only): C2H6O.",
+    "answer": {
+      "C": 2,
+      "H": 6,
+      "O": 1
+    },
+    "hint": "Each subscript tells you how many atoms of that element to add. A missing subscript means one.",
+    "explanation": "C2H6O: 2 C, 6 H, 1 O. This verifies composition, not bonding or molecular shape.",
+    "kind": "molecule",
+    "formula": "C2H6O"
+  },
+  {
+    "id": "a0209",
+    "skill": "Molecule assembly",
+    "level": 3,
+    "prompt": "Assemble the atom inventory for Glucose (composition only): C6H12O6.",
+    "answer": {
+      "C": 6,
+      "H": 12,
+      "O": 6
+    },
+    "hint": "Each subscript tells you how many atoms of that element to add. A missing subscript means one.",
+    "explanation": "C6H12O6: 6 C, 12 H, 6 O. This verifies composition, not bonding or molecular shape.",
+    "kind": "molecule",
+    "formula": "C6H12O6"
+  }
+]

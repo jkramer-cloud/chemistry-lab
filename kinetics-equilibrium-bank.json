@@ -1,0 +1,6910 @@
+[
+  {
+    "id": "ke0001",
+    "skill": "Average reaction rate",
+    "level": 1,
+    "formula": "A → B",
+    "prompt": "[A] falls from 0.4 M to 0.32 M in 5 s. Calculate the positive average disappearance rate.",
+    "answer": 0.016000000000000004,
+    "out": "M/s",
+    "hint": "Subtract final concentration from initial, then divide by time.",
+    "steps": "(0.4 − 0.32) / 5 = 0.016 M/s.",
+    "meta": [
+      0.4,
+      0.32,
+      5
+    ]
+  },
+  {
+    "id": "ke0002",
+    "skill": "Stoichiometric rates",
+    "level": 2,
+    "formula": "1A → B",
+    "prompt": "A disappears at 0.012 M/s. Find the reaction rate normalized to the coefficient of A.",
+    "answer": 0.012,
+    "out": "M/s",
+    "hint": "Divide the disappearance rate by the reactant coefficient.",
+    "steps": "0.012 / 1 = 0.012 M/s.",
+    "meta": [
+      0.012,
+      1
+    ]
+  },
+  {
+    "id": "ke0003",
+    "skill": "Rate laws",
+    "level": 2,
+    "formula": "rate = k[A]^0[B]^1",
+    "prompt": "Given k = 0.12 in compatible units, [A] = 0.2 M and [B] = 0.3 M, find the rate.",
+    "answer": 0.036,
+    "out": "M/s",
+    "hint": "Raise each concentration to its stated order and multiply by k.",
+    "steps": "0.12 × 0.2^0 × 0.3^1 = 0.036 M/s.",
+    "meta": [
+      0.12,
+      0.2,
+      0.3,
+      0,
+      1
+    ]
+  },
+  {
+    "id": "ke0004",
+    "skill": "Reaction order",
+    "level": 2,
+    "formula": "rate = k[A]^m",
+    "prompt": "Increasing [A] by a factor of 2 changes the initial rate by a factor of 1, at fixed temperature. Find m.",
+    "answer": 0,
+    "out": "order",
+    "hint": "Compare the rate factor with powers of the concentration factor.",
+    "steps": "2^0 = 1; order = 0.",
+    "meta": [
+      2,
+      0
+    ]
+  },
+  {
+    "id": "ke0005",
+    "skill": "First order decay",
+    "level": 3,
+    "formula": "[A]t = [A]₀ exp(−kt)",
+    "prompt": "A first-order reaction starts at 0.5 M, k = 0.015 s⁻¹. Find [A] after 10 s.",
+    "answer": 0.4303539882125289,
+    "out": "M",
+    "hint": "Use the exponential integrated rate law.",
+    "steps": "0.5 × exp(−0.015 × 10) = 0.43035399 M.",
+    "meta": [
+      0.5,
+      0.015,
+      10
+    ]
+  },
+  {
+    "id": "ke0006",
+    "skill": "Half life",
+    "level": 2,
+    "formula": "First-order reaction",
+    "prompt": "For a first-order reaction with k = 0.01 s⁻¹, calculate its half-life.",
+    "answer": 69.31471805599453,
+    "out": "s",
+    "hint": "For first-order reactions, half-life is ln(2) divided by k.",
+    "steps": "ln(2) / 0.01 = 69.314718 s.",
+    "meta": [
+      0.01
+    ]
+  },
+  {
+    "id": "ke0007",
+    "skill": "Activation energy",
+    "level": 1,
+    "formula": "Reaction energy profile",
+    "prompt": "Reactants: 10 kJ/mol; products: 20 kJ/mol; transition state: 40 kJ/mol. Calculate forward activation energy.",
+    "answer": 30,
+    "out": "kJ/mol",
+    "hint": "Subtract reactant energy from transition-state energy.",
+    "steps": "40 − 10 = 30 kJ/mol.",
+    "meta": [
+      10,
+      20,
+      40
+    ]
+  },
+  {
+    "id": "ke0008",
+    "skill": "Equilibrium constant",
+    "level": 2,
+    "formula": "A + B ⇌ 2C",
+    "prompt": "At equilibrium, [A] = 0.2 M, [B] = 0.15 M, [C] = 0.3 M. Find Kc using concentrations relative to 1 M.",
+    "answer": 3.0,
+    "out": "ratio",
+    "hint": "Products over reactants; coefficients are exponents.",
+    "steps": "0.3² / (0.2 × 0.15) = 3.",
+    "meta": [
+      0.2,
+      0.15,
+      0.3
+    ]
+  },
+  {
+    "id": "ke0009",
+    "skill": "Reaction quotient",
+    "level": 2,
+    "formula": "A ⇌ B",
+    "prompt": "At this instant [A] = 0.3 M and [B] = 0.1 M. Find Qc using concentrations relative to 1 M.",
+    "answer": 0.33333333333333337,
+    "out": "ratio",
+    "hint": "Divide product concentration by reactant concentration.",
+    "steps": "0.1 / 0.3 = 0.33333333.",
+    "meta": [
+      0.3,
+      0.1
+    ]
+  },
+  {
+    "id": "ke0274",
+    "skill": "Equilibrium direction",
+    "level": 2,
+    "formula": "A ⇌ B",
+    "prompt": "At a fixed temperature K = 0.5, Q = 0.25. Which net direction occurs: forward, reverse, or neither?",
+    "answer": "forward",
+    "out": "text",
+    "hint": "Compare Q to K.",
+    "steps": "Q is less than K; net direction: forward.",
+    "meta": [
+      0.5,
+      0.25
+    ]
+  },
+  {
+    "id": "ke0011",
+    "skill": "Equilibrium composition",
+    "level": 3,
+    "formula": "A ⇌ B",
+    "prompt": "In a closed constant-volume ideal model, [A] + [B] = 0.5 M and K = [B]/[A] = 0.25. Calculate equilibrium [B].",
+    "answer": 0.1,
+    "out": "M",
+    "hint": "Use [B] = K[A] together with the total concentration.",
+    "steps": "0.5 × 0.25/(1 + 0.25) = 0.1 M.",
+    "meta": [
+      0.5,
+      0.25
+    ]
+  },
+  {
+    "id": "ke0012",
+    "skill": "Average reaction rate",
+    "level": 1,
+    "formula": "A → B",
+    "prompt": "[A] falls from 0.47 M to 0.39 M in 8 s. Calculate the positive average disappearance rate.",
+    "answer": 0.009999999999999995,
+    "out": "M/s",
+    "hint": "Subtract final concentration from initial, then divide by time.",
+    "steps": "(0.47 − 0.39) / 8 = 0.01 M/s.",
+    "meta": [
+      0.47,
+      0.39,
+      8
+    ]
+  },
+  {
+    "id": "ke0013",
+    "skill": "Stoichiometric rates",
+    "level": 2,
+    "formula": "2A → B",
+    "prompt": "A disappears at 0.016 M/s. Find the reaction rate normalized to the coefficient of A.",
+    "answer": 0.008,
+    "out": "M/s",
+    "hint": "Divide the disappearance rate by the reactant coefficient.",
+    "steps": "0.016 / 2 = 0.008 M/s.",
+    "meta": [
+      0.016,
+      2
+    ]
+  },
+  {
+    "id": "ke0014",
+    "skill": "Rate laws",
+    "level": 2,
+    "formula": "rate = k[A]^1[B]^1",
+    "prompt": "Given k = 0.15 in compatible units, [A] = 0.2 M and [B] = 0.35 M, find the rate.",
+    "answer": 0.010499999999999999,
+    "out": "M/s",
+    "hint": "Raise each concentration to its stated order and multiply by k.",
+    "steps": "0.15 × 0.2^1 × 0.35^1 = 0.0105 M/s.",
+    "meta": [
+      0.15,
+      0.2,
+      0.35,
+      1,
+      1
+    ]
+  },
+  {
+    "id": "ke0015",
+    "skill": "Reaction order",
+    "level": 2,
+    "formula": "rate = k[A]^m",
+    "prompt": "Increasing [A] by a factor of 2 changes the initial rate by a factor of 2, at fixed temperature. Find m.",
+    "answer": 1,
+    "out": "order",
+    "hint": "Compare the rate factor with powers of the concentration factor.",
+    "steps": "2^1 = 2; order = 1.",
+    "meta": [
+      2,
+      1
+    ]
+  },
+  {
+    "id": "ke0016",
+    "skill": "First order decay",
+    "level": 3,
+    "formula": "[A]t = [A]₀ exp(−kt)",
+    "prompt": "A first-order reaction starts at 0.5 M, k = 0.02 s⁻¹. Find [A] after 12 s.",
+    "answer": 0.39331393053327673,
+    "out": "M",
+    "hint": "Use the exponential integrated rate law.",
+    "steps": "0.5 × exp(−0.02 × 12) = 0.39331393 M.",
+    "meta": [
+      0.5,
+      0.02,
+      12
+    ]
+  },
+  {
+    "id": "ke0017",
+    "skill": "Half life",
+    "level": 2,
+    "formula": "First-order reaction",
+    "prompt": "For a first-order reaction with k = 0.013 s⁻¹, calculate its half-life.",
+    "answer": 53.31901388922656,
+    "out": "s",
+    "hint": "For first-order reactions, half-life is ln(2) divided by k.",
+    "steps": "ln(2) / 0.013 = 53.319014 s.",
+    "meta": [
+      0.013
+    ]
+  },
+  {
+    "id": "ke0018",
+    "skill": "Activation energy",
+    "level": 1,
+    "formula": "Reaction energy profile",
+    "prompt": "Reactants: 12 kJ/mol; products: 1 kJ/mol; transition state: 33 kJ/mol. Calculate forward activation energy.",
+    "answer": 21,
+    "out": "kJ/mol",
+    "hint": "Subtract reactant energy from transition-state energy.",
+    "steps": "33 − 12 = 21 kJ/mol.",
+    "meta": [
+      12,
+      1,
+      33
+    ]
+  },
+  {
+    "id": "ke0019",
+    "skill": "Equilibrium constant",
+    "level": 2,
+    "formula": "A + B ⇌ 2C",
+    "prompt": "At equilibrium, [A] = 0.3 M, [B] = 0.15 M, [C] = 0.34 M. Find Kc using concentrations relative to 1 M.",
+    "answer": 2.5688888888888894,
+    "out": "ratio",
+    "hint": "Products over reactants; coefficients are exponents.",
+    "steps": "0.34² / (0.3 × 0.15) = 2.5688889.",
+    "meta": [
+      0.3,
+      0.15,
+      0.34
+    ]
+  },
+  {
+    "id": "ke0020",
+    "skill": "Reaction quotient",
+    "level": 2,
+    "formula": "A ⇌ B",
+    "prompt": "At this instant [A] = 0.35 M and [B] = 0.2 M. Find Qc using concentrations relative to 1 M.",
+    "answer": 0.5714285714285715,
+    "out": "ratio",
+    "hint": "Divide product concentration by reactant concentration.",
+    "steps": "0.2 / 0.35 = 0.57142857.",
+    "meta": [
+      0.35,
+      0.2
+    ]
+  },
+  {
+    "id": "ke0285",
+    "skill": "Equilibrium direction",
+    "level": 2,
+    "formula": "A ⇌ B",
+    "prompt": "At a fixed temperature K = 0.75, Q = 0.75. Which net direction occurs: forward, reverse, or neither?",
+    "answer": "neither",
+    "out": "text",
+    "hint": "Compare Q to K.",
+    "steps": "Q is equal to K; net direction: neither.",
+    "meta": [
+      0.75,
+      0.75
+    ]
+  },
+  {
+    "id": "ke0022",
+    "skill": "Equilibrium composition",
+    "level": 3,
+    "formula": "A ⇌ B",
+    "prompt": "In a closed constant-volume ideal model, [A] + [B] = 0.65 M and K = [B]/[A] = 0.5. Calculate equilibrium [B].",
+    "answer": 0.21666666666666667,
+    "out": "M",
+    "hint": "Use [B] = K[A] together with the total concentration.",
+    "steps": "0.65 × 0.5/(1 + 0.5) = 0.21666667 M.",
+    "meta": [
+      0.65,
+      0.5
+    ]
+  },
+  {
+    "id": "ke0023",
+    "skill": "Average reaction rate",
+    "level": 1,
+    "formula": "A → B",
+    "prompt": "[A] falls from 0.54 M to 0.46 M in 11 s. Calculate the positive average disappearance rate.",
+    "answer": 0.0072727272727272745,
+    "out": "M/s",
+    "hint": "Subtract final concentration from initial, then divide by time.",
+    "steps": "(0.54 − 0.46) / 11 = 0.0072727273 M/s.",
+    "meta": [
+      0.54,
+      0.46,
+      11
+    ]
+  },
+  {
+    "id": "ke0024",
+    "skill": "Stoichiometric rates",
+    "level": 2,
+    "formula": "3A → B",
+    "prompt": "A disappears at 0.02 M/s. Find the reaction rate normalized to the coefficient of A.",
+    "answer": 0.006666666666666667,
+    "out": "M/s",
+    "hint": "Divide the disappearance rate by the reactant coefficient.",
+    "steps": "0.02 / 3 = 0.0066666667 M/s.",
+    "meta": [
+      0.02,
+      3
+    ]
+  },
+  {
+    "id": "ke0025",
+    "skill": "Rate laws",
+    "level": 2,
+    "formula": "rate = k[A]^2[B]^1",
+    "prompt": "Given k = 0.18 in compatible units, [A] = 0.2 M and [B] = 0.4 M, find the rate.",
+    "answer": 0.0028800000000000006,
+    "out": "M/s",
+    "hint": "Raise each concentration to its stated order and multiply by k.",
+    "steps": "0.18 × 0.2^2 × 0.4^1 = 0.00288 M/s.",
+    "meta": [
+      0.18,
+      0.2,
+      0.4,
+      2,
+      1
+    ]
+  },
+  {
+    "id": "ke0026",
+    "skill": "Reaction order",
+    "level": 2,
+    "formula": "rate = k[A]^m",
+    "prompt": "Increasing [A] by a factor of 2 changes the initial rate by a factor of 4, at fixed temperature. Find m.",
+    "answer": 2,
+    "out": "order",
+    "hint": "Compare the rate factor with powers of the concentration factor.",
+    "steps": "2^2 = 4; order = 2.",
+    "meta": [
+      2,
+      2
+    ]
+  },
+  {
+    "id": "ke0027",
+    "skill": "First order decay",
+    "level": 3,
+    "formula": "[A]t = [A]₀ exp(−kt)",
+    "prompt": "A first-order reaction starts at 0.5 M, k = 0.025 s⁻¹. Find [A] after 14 s.",
+    "answer": 0.3523440448593567,
+    "out": "M",
+    "hint": "Use the exponential integrated rate law.",
+    "steps": "0.5 × exp(−0.025 × 14) = 0.35234404 M.",
+    "meta": [
+      0.5,
+      0.025,
+      14
+    ]
+  },
+  {
+    "id": "ke0028",
+    "skill": "Half life",
+    "level": 2,
+    "formula": "First-order reaction",
+    "prompt": "For a first-order reaction with k = 0.016 s⁻¹, calculate its half-life.",
+    "answer": 43.32169878499658,
+    "out": "s",
+    "hint": "For first-order reactions, half-life is ln(2) divided by k.",
+    "steps": "ln(2) / 0.016 = 43.321699 s.",
+    "meta": [
+      0.016
+    ]
+  },
+  {
+    "id": "ke0029",
+    "skill": "Activation energy",
+    "level": 1,
+    "formula": "Reaction energy profile",
+    "prompt": "Reactants: 14 kJ/mol; products: 26 kJ/mol; transition state: 48 kJ/mol. Calculate forward activation energy.",
+    "answer": 34,
+    "out": "kJ/mol",
+    "hint": "Subtract reactant energy from transition-state energy.",
+    "steps": "48 − 14 = 34 kJ/mol.",
+    "meta": [
+      14,
+      26,
+      48
+    ]
+  },
+  {
+    "id": "ke0030",
+    "skill": "Equilibrium constant",
+    "level": 2,
+    "formula": "A + B ⇌ 2C",
+    "prompt": "At equilibrium, [A] = 0.4 M, [B] = 0.15 M, [C] = 0.38 M. Find Kc using concentrations relative to 1 M.",
+    "answer": 2.4066666666666667,
+    "out": "ratio",
+    "hint": "Products over reactants; coefficients are exponents.",
+    "steps": "0.38² / (0.4 × 0.15) = 2.4066667.",
+    "meta": [
+      0.4,
+      0.15,
+      0.38
+    ]
+  },
+  {
+    "id": "ke0031",
+    "skill": "Reaction quotient",
+    "level": 2,
+    "formula": "A ⇌ B",
+    "prompt": "At this instant [A] = 0.4 M and [B] = 0.3 M. Find Qc using concentrations relative to 1 M.",
+    "answer": 0.7499999999999999,
+    "out": "ratio",
+    "hint": "Divide product concentration by reactant concentration.",
+    "steps": "0.3 / 0.4 = 0.75.",
+    "meta": [
+      0.4,
+      0.3
+    ]
+  },
+  {
+    "id": "ke0296",
+    "skill": "Equilibrium direction",
+    "level": 2,
+    "formula": "A ⇌ B",
+    "prompt": "At a fixed temperature K = 1.0, Q = 2.0. Which net direction occurs: forward, reverse, or neither?",
+    "answer": "reverse",
+    "out": "text",
+    "hint": "Compare Q to K.",
+    "steps": "Q is greater than K; net direction: reverse.",
+    "meta": [
+      1.0,
+      2.0
+    ]
+  },
+  {
+    "id": "ke0033",
+    "skill": "Equilibrium composition",
+    "level": 3,
+    "formula": "A ⇌ B",
+    "prompt": "In a closed constant-volume ideal model, [A] + [B] = 0.8 M and K = [B]/[A] = 0.75. Calculate equilibrium [B].",
+    "answer": 0.3428571428571429,
+    "out": "M",
+    "hint": "Use [B] = K[A] together with the total concentration.",
+    "steps": "0.8 × 0.75/(1 + 0.75) = 0.34285714 M.",
+    "meta": [
+      0.8,
+      0.75
+    ]
+  },
+  {
+    "id": "ke0034",
+    "skill": "Average reaction rate",
+    "level": 1,
+    "formula": "A → B",
+    "prompt": "[A] falls from 0.61 M to 0.53 M in 14 s. Calculate the positive average disappearance rate.",
+    "answer": 0.005714285714285712,
+    "out": "M/s",
+    "hint": "Subtract final concentration from initial, then divide by time.",
+    "steps": "(0.61 − 0.53) / 14 = 0.0057142857 M/s.",
+    "meta": [
+      0.61,
+      0.53,
+      14
+    ]
+  },
+  {
+    "id": "ke0035",
+    "skill": "Stoichiometric rates",
+    "level": 2,
+    "formula": "4A → B",
+    "prompt": "A disappears at 0.024 M/s. Find the reaction rate normalized to the coefficient of A.",
+    "answer": 0.006,
+    "out": "M/s",
+    "hint": "Divide the disappearance rate by the reactant coefficient.",
+    "steps": "0.024 / 4 = 0.006 M/s.",
+    "meta": [
+      0.024,
+      4
+    ]
+  },
+  {
+    "id": "ke0036",
+    "skill": "Rate laws",
+    "level": 2,
+    "formula": "rate = k[A]^0[B]^2",
+    "prompt": "Given k = 0.21 in compatible units, [A] = 0.2 M and [B] = 0.45 M, find the rate.",
+    "answer": 0.042525,
+    "out": "M/s",
+    "hint": "Raise each concentration to its stated order and multiply by k.",
+    "steps": "0.21 × 0.2^0 × 0.45^2 = 0.042525 M/s.",
+    "meta": [
+      0.21,
+      0.2,
+      0.45,
+      0,
+      2
+    ]
+  },
+  {
+    "id": "ke0037",
+    "skill": "Reaction order",
+    "level": 2,
+    "formula": "rate = k[A]^m",
+    "prompt": "Increasing [A] by a factor of 2 changes the initial rate by a factor of 8, at fixed temperature. Find m.",
+    "answer": 3,
+    "out": "order",
+    "hint": "Compare the rate factor with powers of the concentration factor.",
+    "steps": "2^3 = 8; order = 3.",
+    "meta": [
+      2,
+      3
+    ]
+  },
+  {
+    "id": "ke0038",
+    "skill": "First order decay",
+    "level": 3,
+    "formula": "[A]t = [A]₀ exp(−kt)",
+    "prompt": "A first-order reaction starts at 0.5 M, k = 0.03 s⁻¹. Find [A] after 16 s.",
+    "answer": 0.3093916959030704,
+    "out": "M",
+    "hint": "Use the exponential integrated rate law.",
+    "steps": "0.5 × exp(−0.03 × 16) = 0.3093917 M.",
+    "meta": [
+      0.5,
+      0.03,
+      16
+    ]
+  },
+  {
+    "id": "ke0039",
+    "skill": "Half life",
+    "level": 2,
+    "formula": "First-order reaction",
+    "prompt": "For a first-order reaction with k = 0.019 s⁻¹, calculate its half-life.",
+    "answer": 36.481430555786595,
+    "out": "s",
+    "hint": "For first-order reactions, half-life is ln(2) divided by k.",
+    "steps": "ln(2) / 0.019 = 36.481431 s.",
+    "meta": [
+      0.019
+    ]
+  },
+  {
+    "id": "ke0040",
+    "skill": "Activation energy",
+    "level": 1,
+    "formula": "Reaction energy profile",
+    "prompt": "Reactants: 16 kJ/mol; products: 3 kJ/mol; transition state: 39 kJ/mol. Calculate forward activation energy.",
+    "answer": 23,
+    "out": "kJ/mol",
+    "hint": "Subtract reactant energy from transition-state energy.",
+    "steps": "39 − 16 = 23 kJ/mol.",
+    "meta": [
+      16,
+      3,
+      39
+    ]
+  },
+  {
+    "id": "ke0041",
+    "skill": "Equilibrium constant",
+    "level": 2,
+    "formula": "A + B ⇌ 2C",
+    "prompt": "At equilibrium, [A] = 0.5 M, [B] = 0.15 M, [C] = 0.42 M. Find Kc using concentrations relative to 1 M.",
+    "answer": 2.352,
+    "out": "ratio",
+    "hint": "Products over reactants; coefficients are exponents.",
+    "steps": "0.42² / (0.5 × 0.15) = 2.352.",
+    "meta": [
+      0.5,
+      0.15,
+      0.42
+    ]
+  },
+  {
+    "id": "ke0042",
+    "skill": "Reaction quotient",
+    "level": 2,
+    "formula": "A ⇌ B",
+    "prompt": "At this instant [A] = 0.45 M and [B] = 0.4 M. Find Qc using concentrations relative to 1 M.",
+    "answer": 0.888888888888889,
+    "out": "ratio",
+    "hint": "Divide product concentration by reactant concentration.",
+    "steps": "0.4 / 0.45 = 0.88888889.",
+    "meta": [
+      0.45,
+      0.4
+    ]
+  },
+  {
+    "id": "ke0307",
+    "skill": "Equilibrium direction",
+    "level": 2,
+    "formula": "A ⇌ B",
+    "prompt": "At a fixed temperature K = 1.25, Q = 0.625. Which net direction occurs: forward, reverse, or neither?",
+    "answer": "forward",
+    "out": "text",
+    "hint": "Compare Q to K.",
+    "steps": "Q is less than K; net direction: forward.",
+    "meta": [
+      1.25,
+      0.625
+    ]
+  },
+  {
+    "id": "ke0044",
+    "skill": "Equilibrium composition",
+    "level": 3,
+    "formula": "A ⇌ B",
+    "prompt": "In a closed constant-volume ideal model, [A] + [B] = 0.95 M and K = [B]/[A] = 1.0. Calculate equilibrium [B].",
+    "answer": 0.475,
+    "out": "M",
+    "hint": "Use [B] = K[A] together with the total concentration.",
+    "steps": "0.95 × 1.0/(1 + 1.0) = 0.475 M.",
+    "meta": [
+      0.95,
+      1.0
+    ]
+  },
+  {
+    "id": "ke0045",
+    "skill": "Average reaction rate",
+    "level": 1,
+    "formula": "A → B",
+    "prompt": "[A] falls from 0.68 M to 0.6 M in 17 s. Calculate the positive average disappearance rate.",
+    "answer": 0.00470588235294118,
+    "out": "M/s",
+    "hint": "Subtract final concentration from initial, then divide by time.",
+    "steps": "(0.68 − 0.6) / 17 = 0.0047058824 M/s.",
+    "meta": [
+      0.68,
+      0.6,
+      17
+    ]
+  },
+  {
+    "id": "ke0046",
+    "skill": "Stoichiometric rates",
+    "level": 2,
+    "formula": "1A → B",
+    "prompt": "A disappears at 0.028 M/s. Find the reaction rate normalized to the coefficient of A.",
+    "answer": 0.028,
+    "out": "M/s",
+    "hint": "Divide the disappearance rate by the reactant coefficient.",
+    "steps": "0.028 / 1 = 0.028 M/s.",
+    "meta": [
+      0.028,
+      1
+    ]
+  },
+  {
+    "id": "ke0047",
+    "skill": "Rate laws",
+    "level": 2,
+    "formula": "rate = k[A]^1[B]^2",
+    "prompt": "Given k = 0.24 in compatible units, [A] = 0.2 M and [B] = 0.5 M, find the rate.",
+    "answer": 0.012,
+    "out": "M/s",
+    "hint": "Raise each concentration to its stated order and multiply by k.",
+    "steps": "0.24 × 0.2^1 × 0.5^2 = 0.012 M/s.",
+    "meta": [
+      0.24,
+      0.2,
+      0.5,
+      1,
+      2
+    ]
+  },
+  {
+    "id": "ke0048",
+    "skill": "Reaction order",
+    "level": 2,
+    "formula": "rate = k[A]^m",
+    "prompt": "Increasing [A] by a factor of 3 changes the initial rate by a factor of 1, at fixed temperature. Find m.",
+    "answer": 0,
+    "out": "order",
+    "hint": "Compare the rate factor with powers of the concentration factor.",
+    "steps": "3^0 = 1; order = 0.",
+    "meta": [
+      3,
+      0
+    ]
+  },
+  {
+    "id": "ke0049",
+    "skill": "First order decay",
+    "level": 3,
+    "formula": "[A]t = [A]₀ exp(−kt)",
+    "prompt": "A first-order reaction starts at 0.5 M, k = 0.035 s⁻¹. Find [A] after 18 s.",
+    "answer": 0.2662959005034486,
+    "out": "M",
+    "hint": "Use the exponential integrated rate law.",
+    "steps": "0.5 × exp(−0.035 × 18) = 0.2662959 M.",
+    "meta": [
+      0.5,
+      0.035,
+      18
+    ]
+  },
+  {
+    "id": "ke0050",
+    "skill": "Half life",
+    "level": 2,
+    "formula": "First-order reaction",
+    "prompt": "For a first-order reaction with k = 0.022 s⁻¹, calculate its half-life.",
+    "answer": 31.50669002545206,
+    "out": "s",
+    "hint": "For first-order reactions, half-life is ln(2) divided by k.",
+    "steps": "ln(2) / 0.022 = 31.50669 s.",
+    "meta": [
+      0.022
+    ]
+  },
+  {
+    "id": "ke0051",
+    "skill": "Activation energy",
+    "level": 1,
+    "formula": "Reaction energy profile",
+    "prompt": "Reactants: 18 kJ/mol; products: 32 kJ/mol; transition state: 56 kJ/mol. Calculate forward activation energy.",
+    "answer": 38,
+    "out": "kJ/mol",
+    "hint": "Subtract reactant energy from transition-state energy.",
+    "steps": "56 − 18 = 38 kJ/mol.",
+    "meta": [
+      18,
+      32,
+      56
+    ]
+  },
+  {
+    "id": "ke0052",
+    "skill": "Equilibrium constant",
+    "level": 2,
+    "formula": "A + B ⇌ 2C",
+    "prompt": "At equilibrium, [A] = 0.6 M, [B] = 0.15 M, [C] = 0.46 M. Find Kc using concentrations relative to 1 M.",
+    "answer": 2.3511111111111114,
+    "out": "ratio",
+    "hint": "Products over reactants; coefficients are exponents.",
+    "steps": "0.46² / (0.6 × 0.15) = 2.3511111.",
+    "meta": [
+      0.6,
+      0.15,
+      0.46
+    ]
+  },
+  {
+    "id": "ke0053",
+    "skill": "Reaction quotient",
+    "level": 2,
+    "formula": "A ⇌ B",
+    "prompt": "At this instant [A] = 0.5 M and [B] = 0.5 M. Find Qc using concentrations relative to 1 M.",
+    "answer": 1.0,
+    "out": "ratio",
+    "hint": "Divide product concentration by reactant concentration.",
+    "steps": "0.5 / 0.5 = 1.",
+    "meta": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "ke0318",
+    "skill": "Equilibrium direction",
+    "level": 2,
+    "formula": "A ⇌ B",
+    "prompt": "At a fixed temperature K = 1.5, Q = 1.5. Which net direction occurs: forward, reverse, or neither?",
+    "answer": "neither",
+    "out": "text",
+    "hint": "Compare Q to K.",
+    "steps": "Q is equal to K; net direction: neither.",
+    "meta": [
+      1.5,
+      1.5
+    ]
+  },
+  {
+    "id": "ke0055",
+    "skill": "Equilibrium composition",
+    "level": 3,
+    "formula": "A ⇌ B",
+    "prompt": "In a closed constant-volume ideal model, [A] + [B] = 1.1 M and K = [B]/[A] = 1.25. Calculate equilibrium [B].",
+    "answer": 0.6111111111111112,
+    "out": "M",
+    "hint": "Use [B] = K[A] together with the total concentration.",
+    "steps": "1.1 × 1.25/(1 + 1.25) = 0.61111111 M.",
+    "meta": [
+      1.1,
+      1.25
+    ]
+  },
+  {
+    "id": "ke0056",
+    "skill": "Average reaction rate",
+    "level": 1,
+    "formula": "A → B",
+    "prompt": "[A] falls from 0.75 M to 0.67 M in 20 s. Calculate the positive average disappearance rate.",
+    "answer": 0.003999999999999998,
+    "out": "M/s",
+    "hint": "Subtract final concentration from initial, then divide by time.",
+    "steps": "(0.75 − 0.67) / 20 = 0.004 M/s.",
+    "meta": [
+      0.75,
+      0.67,
+      20
+    ]
+  },
+  {
+    "id": "ke0057",
+    "skill": "Stoichiometric rates",
+    "level": 2,
+    "formula": "2A → B",
+    "prompt": "A disappears at 0.032 M/s. Find the reaction rate normalized to the coefficient of A.",
+    "answer": 0.016,
+    "out": "M/s",
+    "hint": "Divide the disappearance rate by the reactant coefficient.",
+    "steps": "0.032 / 2 = 0.016 M/s.",
+    "meta": [
+      0.032,
+      2
+    ]
+  },
+  {
+    "id": "ke0058",
+    "skill": "Rate laws",
+    "level": 2,
+    "formula": "rate = k[A]^2[B]^2",
+    "prompt": "Given k = 0.27 in compatible units, [A] = 0.2 M and [B] = 0.55 M, find the rate.",
+    "answer": 0.0032670000000000012,
+    "out": "M/s",
+    "hint": "Raise each concentration to its stated order and multiply by k.",
+    "steps": "0.27 × 0.2^2 × 0.55^2 = 0.003267 M/s.",
+    "meta": [
+      0.27,
+      0.2,
+      0.55,
+      2,
+      2
+    ]
+  },
+  {
+    "id": "ke0059",
+    "skill": "Reaction order",
+    "level": 2,
+    "formula": "rate = k[A]^m",
+    "prompt": "Increasing [A] by a factor of 3 changes the initial rate by a factor of 3, at fixed temperature. Find m.",
+    "answer": 1,
+    "out": "order",
+    "hint": "Compare the rate factor with powers of the concentration factor.",
+    "steps": "3^1 = 3; order = 1.",
+    "meta": [
+      3,
+      1
+    ]
+  },
+  {
+    "id": "ke0060",
+    "skill": "First order decay",
+    "level": 3,
+    "formula": "[A]t = [A]₀ exp(−kt)",
+    "prompt": "A first-order reaction starts at 0.5 M, k = 0.04 s⁻¹. Find [A] after 20 s.",
+    "answer": 0.22466448205861078,
+    "out": "M",
+    "hint": "Use the exponential integrated rate law.",
+    "steps": "0.5 × exp(−0.04 × 20) = 0.22466448 M.",
+    "meta": [
+      0.5,
+      0.04,
+      20
+    ]
+  },
+  {
+    "id": "ke0061",
+    "skill": "Half life",
+    "level": 2,
+    "formula": "First-order reaction",
+    "prompt": "For a first-order reaction with k = 0.025 s⁻¹, calculate its half-life.",
+    "answer": 27.72588722239781,
+    "out": "s",
+    "hint": "For first-order reactions, half-life is ln(2) divided by k.",
+    "steps": "ln(2) / 0.025 = 27.725887 s.",
+    "meta": [
+      0.025
+    ]
+  },
+  {
+    "id": "ke0062",
+    "skill": "Activation energy",
+    "level": 1,
+    "formula": "Reaction energy profile",
+    "prompt": "Reactants: 20 kJ/mol; products: 5 kJ/mol; transition state: 45 kJ/mol. Calculate forward activation energy.",
+    "answer": 25,
+    "out": "kJ/mol",
+    "hint": "Subtract reactant energy from transition-state energy.",
+    "steps": "45 − 20 = 25 kJ/mol.",
+    "meta": [
+      20,
+      5,
+      45
+    ]
+  },
+  {
+    "id": "ke0063",
+    "skill": "Equilibrium constant",
+    "level": 2,
+    "formula": "A + B ⇌ 2C",
+    "prompt": "At equilibrium, [A] = 0.7 M, [B] = 0.15 M, [C] = 0.5 M. Find Kc using concentrations relative to 1 M.",
+    "answer": 2.380952380952381,
+    "out": "ratio",
+    "hint": "Products over reactants; coefficients are exponents.",
+    "steps": "0.5² / (0.7 × 0.15) = 2.3809524.",
+    "meta": [
+      0.7,
+      0.15,
+      0.5
+    ]
+  },
+  {
+    "id": "ke0064",
+    "skill": "Reaction quotient",
+    "level": 2,
+    "formula": "A ⇌ B",
+    "prompt": "At this instant [A] = 0.55 M and [B] = 0.6 M. Find Qc using concentrations relative to 1 M.",
+    "answer": 1.0909090909090908,
+    "out": "ratio",
+    "hint": "Divide product concentration by reactant concentration.",
+    "steps": "0.6 / 0.55 = 1.0909091.",
+    "meta": [
+      0.55,
+      0.6
+    ]
+  },
+  {
+    "id": "ke0329",
+    "skill": "Equilibrium direction",
+    "level": 2,
+    "formula": "A ⇌ B",
+    "prompt": "At a fixed temperature K = 1.75, Q = 3.5. Which net direction occurs: forward, reverse, or neither?",
+    "answer": "reverse",
+    "out": "text",
+    "hint": "Compare Q to K.",
+    "steps": "Q is greater than K; net direction: reverse.",
+    "meta": [
+      1.75,
+      3.5
+    ]
+  },
+  {
+    "id": "ke0066",
+    "skill": "Equilibrium composition",
+    "level": 3,
+    "formula": "A ⇌ B",
+    "prompt": "In a closed constant-volume ideal model, [A] + [B] = 1.25 M and K = [B]/[A] = 1.5. Calculate equilibrium [B].",
+    "answer": 0.75,
+    "out": "M",
+    "hint": "Use [B] = K[A] together with the total concentration.",
+    "steps": "1.25 × 1.5/(1 + 1.5) = 0.75 M.",
+    "meta": [
+      1.25,
+      1.5
+    ]
+  },
+  {
+    "id": "ke0067",
+    "skill": "Average reaction rate",
+    "level": 1,
+    "formula": "A → B",
+    "prompt": "[A] falls from 0.82 M to 0.74 M in 23 s. Calculate the positive average disappearance rate.",
+    "answer": 0.003478260869565216,
+    "out": "M/s",
+    "hint": "Subtract final concentration from initial, then divide by time.",
+    "steps": "(0.82 − 0.74) / 23 = 0.0034782609 M/s.",
+    "meta": [
+      0.82,
+      0.74,
+      23
+    ]
+  },
+  {
+    "id": "ke0068",
+    "skill": "Stoichiometric rates",
+    "level": 2,
+    "formula": "3A → B",
+    "prompt": "A disappears at 0.036 M/s. Find the reaction rate normalized to the coefficient of A.",
+    "answer": 0.011999999999999999,
+    "out": "M/s",
+    "hint": "Divide the disappearance rate by the reactant coefficient.",
+    "steps": "0.036 / 3 = 0.012 M/s.",
+    "meta": [
+      0.036,
+      3
+    ]
+  },
+  {
+    "id": "ke0069",
+    "skill": "Rate laws",
+    "level": 2,
+    "formula": "rate = k[A]^0[B]^1",
+    "prompt": "Given k = 0.3 in compatible units, [A] = 0.2 M and [B] = 0.6 M, find the rate.",
+    "answer": 0.18,
+    "out": "M/s",
+    "hint": "Raise each concentration to its stated order and multiply by k.",
+    "steps": "0.3 × 0.2^0 × 0.6^1 = 0.18 M/s.",
+    "meta": [
+      0.3,
+      0.2,
+      0.6,
+      0,
+      1
+    ]
+  },
+  {
+    "id": "ke0070",
+    "skill": "Reaction order",
+    "level": 2,
+    "formula": "rate = k[A]^m",
+    "prompt": "Increasing [A] by a factor of 3 changes the initial rate by a factor of 9, at fixed temperature. Find m.",
+    "answer": 2,
+    "out": "order",
+    "hint": "Compare the rate factor with powers of the concentration factor.",
+    "steps": "3^2 = 9; order = 2.",
+    "meta": [
+      3,
+      2
+    ]
+  },
+  {
+    "id": "ke0071",
+    "skill": "First order decay",
+    "level": 3,
+    "formula": "[A]t = [A]₀ exp(−kt)",
+    "prompt": "A first-order reaction starts at 0.5 M, k = 0.045 s⁻¹. Find [A] after 22 s.",
+    "answer": 0.18578834551102286,
+    "out": "M",
+    "hint": "Use the exponential integrated rate law.",
+    "steps": "0.5 × exp(−0.045 × 22) = 0.18578835 M.",
+    "meta": [
+      0.5,
+      0.045,
+      22
+    ]
+  },
+  {
+    "id": "ke0072",
+    "skill": "Half life",
+    "level": 2,
+    "formula": "First-order reaction",
+    "prompt": "For a first-order reaction with k = 0.028 s⁻¹, calculate its half-life.",
+    "answer": 24.755256448569472,
+    "out": "s",
+    "hint": "For first-order reactions, half-life is ln(2) divided by k.",
+    "steps": "ln(2) / 0.028 = 24.755256 s.",
+    "meta": [
+      0.028
+    ]
+  },
+  {
+    "id": "ke0073",
+    "skill": "Activation energy",
+    "level": 1,
+    "formula": "Reaction energy profile",
+    "prompt": "Reactants: 22 kJ/mol; products: 38 kJ/mol; transition state: 64 kJ/mol. Calculate forward activation energy.",
+    "answer": 42,
+    "out": "kJ/mol",
+    "hint": "Subtract reactant energy from transition-state energy.",
+    "steps": "64 − 22 = 42 kJ/mol.",
+    "meta": [
+      22,
+      38,
+      64
+    ]
+  },
+  {
+    "id": "ke0074",
+    "skill": "Equilibrium constant",
+    "level": 2,
+    "formula": "A + B ⇌ 2C",
+    "prompt": "At equilibrium, [A] = 0.8 M, [B] = 0.15 M, [C] = 0.54 M. Find Kc using concentrations relative to 1 M.",
+    "answer": 2.43,
+    "out": "ratio",
+    "hint": "Products over reactants; coefficients are exponents.",
+    "steps": "0.54² / (0.8 × 0.15) = 2.43.",
+    "meta": [
+      0.8,
+      0.15,
+      0.54
+    ]
+  },
+  {
+    "id": "ke0075",
+    "skill": "Reaction quotient",
+    "level": 2,
+    "formula": "A ⇌ B",
+    "prompt": "At this instant [A] = 0.6 M and [B] = 0.7 M. Find Qc using concentrations relative to 1 M.",
+    "answer": 1.1666666666666667,
+    "out": "ratio",
+    "hint": "Divide product concentration by reactant concentration.",
+    "steps": "0.7 / 0.6 = 1.1666667.",
+    "meta": [
+      0.6,
+      0.7
+    ]
+  },
+  {
+    "id": "ke0340",
+    "skill": "Equilibrium direction",
+    "level": 2,
+    "formula": "A ⇌ B",
+    "prompt": "At a fixed temperature K = 2.0, Q = 1.0. Which net direction occurs: forward, reverse, or neither?",
+    "answer": "forward",
+    "out": "text",
+    "hint": "Compare Q to K.",
+    "steps": "Q is less than K; net direction: forward.",
+    "meta": [
+      2.0,
+      1.0
+    ]
+  },
+  {
+    "id": "ke0077",
+    "skill": "Equilibrium composition",
+    "level": 3,
+    "formula": "A ⇌ B",
+    "prompt": "In a closed constant-volume ideal model, [A] + [B] = 1.4 M and K = [B]/[A] = 1.75. Calculate equilibrium [B].",
+    "answer": 0.8909090909090908,
+    "out": "M",
+    "hint": "Use [B] = K[A] together with the total concentration.",
+    "steps": "1.4 × 1.75/(1 + 1.75) = 0.89090909 M.",
+    "meta": [
+      1.4,
+      1.75
+    ]
+  },
+  {
+    "id": "ke0078",
+    "skill": "Average reaction rate",
+    "level": 1,
+    "formula": "A → B",
+    "prompt": "[A] falls from 0.89 M to 0.81 M in 26 s. Calculate the positive average disappearance rate.",
+    "answer": 0.003076923076923075,
+    "out": "M/s",
+    "hint": "Subtract final concentration from initial, then divide by time.",
+    "steps": "(0.89 − 0.81) / 26 = 0.0030769231 M/s.",
+    "meta": [
+      0.89,
+      0.81,
+      26
+    ]
+  },
+  {
+    "id": "ke0079",
+    "skill": "Stoichiometric rates",
+    "level": 2,
+    "formula": "4A → B",
+    "prompt": "A disappears at 0.04 M/s. Find the reaction rate normalized to the coefficient of A.",
+    "answer": 0.01,
+    "out": "M/s",
+    "hint": "Divide the disappearance rate by the reactant coefficient.",
+    "steps": "0.04 / 4 = 0.01 M/s.",
+    "meta": [
+      0.04,
+      4
+    ]
+  },
+  {
+    "id": "ke0080",
+    "skill": "Rate laws",
+    "level": 2,
+    "formula": "rate = k[A]^1[B]^1",
+    "prompt": "Given k = 0.33 in compatible units, [A] = 0.2 M and [B] = 0.65 M, find the rate.",
+    "answer": 0.0429,
+    "out": "M/s",
+    "hint": "Raise each concentration to its stated order and multiply by k.",
+    "steps": "0.33 × 0.2^1 × 0.65^1 = 0.0429 M/s.",
+    "meta": [
+      0.33,
+      0.2,
+      0.65,
+      1,
+      1
+    ]
+  },
+  {
+    "id": "ke0081",
+    "skill": "Reaction order",
+    "level": 2,
+    "formula": "rate = k[A]^m",
+    "prompt": "Increasing [A] by a factor of 3 changes the initial rate by a factor of 27, at fixed temperature. Find m.",
+    "answer": 3,
+    "out": "order",
+    "hint": "Compare the rate factor with powers of the concentration factor.",
+    "steps": "3^3 = 27; order = 3.",
+    "meta": [
+      3,
+      3
+    ]
+  },
+  {
+    "id": "ke0082",
+    "skill": "First order decay",
+    "level": 3,
+    "formula": "[A]t = [A]₀ exp(−kt)",
+    "prompt": "A first-order reaction starts at 0.5 M, k = 0.05 s⁻¹. Find [A] after 24 s.",
+    "answer": 0.150597105956101,
+    "out": "M",
+    "hint": "Use the exponential integrated rate law.",
+    "steps": "0.5 × exp(−0.05 × 24) = 0.15059711 M.",
+    "meta": [
+      0.5,
+      0.05,
+      24
+    ]
+  },
+  {
+    "id": "ke0083",
+    "skill": "Half life",
+    "level": 2,
+    "formula": "First-order reaction",
+    "prompt": "For a first-order reaction with k = 0.031 s⁻¹, calculate its half-life.",
+    "answer": 22.359586469675655,
+    "out": "s",
+    "hint": "For first-order reactions, half-life is ln(2) divided by k.",
+    "steps": "ln(2) / 0.031 = 22.359586 s.",
+    "meta": [
+      0.031
+    ]
+  },
+  {
+    "id": "ke0084",
+    "skill": "Activation energy",
+    "level": 1,
+    "formula": "Reaction energy profile",
+    "prompt": "Reactants: 24 kJ/mol; products: 7 kJ/mol; transition state: 51 kJ/mol. Calculate forward activation energy.",
+    "answer": 27,
+    "out": "kJ/mol",
+    "hint": "Subtract reactant energy from transition-state energy.",
+    "steps": "51 − 24 = 27 kJ/mol.",
+    "meta": [
+      24,
+      7,
+      51
+    ]
+  },
+  {
+    "id": "ke0085",
+    "skill": "Equilibrium constant",
+    "level": 2,
+    "formula": "A + B ⇌ 2C",
+    "prompt": "At equilibrium, [A] = 0.9 M, [B] = 0.15 M, [C] = 0.58 M. Find Kc using concentrations relative to 1 M.",
+    "answer": 2.4918518518518513,
+    "out": "ratio",
+    "hint": "Products over reactants; coefficients are exponents.",
+    "steps": "0.58² / (0.9 × 0.15) = 2.4918519.",
+    "meta": [
+      0.9,
+      0.15,
+      0.58
+    ]
+  },
+  {
+    "id": "ke0086",
+    "skill": "Reaction quotient",
+    "level": 2,
+    "formula": "A ⇌ B",
+    "prompt": "At this instant [A] = 0.65 M and [B] = 0.1 M. Find Qc using concentrations relative to 1 M.",
+    "answer": 0.15384615384615385,
+    "out": "ratio",
+    "hint": "Divide product concentration by reactant concentration.",
+    "steps": "0.1 / 0.65 = 0.15384615.",
+    "meta": [
+      0.65,
+      0.1
+    ]
+  },
+  {
+    "id": "ke0351",
+    "skill": "Equilibrium direction",
+    "level": 2,
+    "formula": "A ⇌ B",
+    "prompt": "At a fixed temperature K = 2.25, Q = 2.25. Which net direction occurs: forward, reverse, or neither?",
+    "answer": "neither",
+    "out": "text",
+    "hint": "Compare Q to K.",
+    "steps": "Q is equal to K; net direction: neither.",
+    "meta": [
+      2.25,
+      2.25
+    ]
+  },
+  {
+    "id": "ke0088",
+    "skill": "Equilibrium composition",
+    "level": 3,
+    "formula": "A ⇌ B",
+    "prompt": "In a closed constant-volume ideal model, [A] + [B] = 1.55 M and K = [B]/[A] = 2.0. Calculate equilibrium [B].",
+    "answer": 1.0333333333333334,
+    "out": "M",
+    "hint": "Use [B] = K[A] together with the total concentration.",
+    "steps": "1.55 × 2.0/(1 + 2.0) = 1.0333333 M.",
+    "meta": [
+      1.55,
+      2.0
+    ]
+  },
+  {
+    "id": "ke0089",
+    "skill": "Average reaction rate",
+    "level": 1,
+    "formula": "A → B",
+    "prompt": "[A] falls from 0.96 M to 0.88 M in 29 s. Calculate the positive average disappearance rate.",
+    "answer": 0.002758620689655171,
+    "out": "M/s",
+    "hint": "Subtract final concentration from initial, then divide by time.",
+    "steps": "(0.96 − 0.88) / 29 = 0.0027586207 M/s.",
+    "meta": [
+      0.96,
+      0.88,
+      29
+    ]
+  },
+  {
+    "id": "ke0090",
+    "skill": "Stoichiometric rates",
+    "level": 2,
+    "formula": "1A → B",
+    "prompt": "A disappears at 0.044 M/s. Find the reaction rate normalized to the coefficient of A.",
+    "answer": 0.044,
+    "out": "M/s",
+    "hint": "Divide the disappearance rate by the reactant coefficient.",
+    "steps": "0.044 / 1 = 0.044 M/s.",
+    "meta": [
+      0.044,
+      1
+    ]
+  },
+  {
+    "id": "ke0091",
+    "skill": "Rate laws",
+    "level": 2,
+    "formula": "rate = k[A]^2[B]^1",
+    "prompt": "Given k = 0.12 in compatible units, [A] = 0.3 M and [B] = 0.3 M, find the rate.",
+    "answer": 0.0032399999999999994,
+    "out": "M/s",
+    "hint": "Raise each concentration to its stated order and multiply by k.",
+    "steps": "0.12 × 0.3^2 × 0.3^1 = 0.00324 M/s.",
+    "meta": [
+      0.12,
+      0.3,
+      0.3,
+      2,
+      1
+    ]
+  },
+  {
+    "id": "ke0092",
+    "skill": "Reaction order",
+    "level": 2,
+    "formula": "rate = k[A]^m",
+    "prompt": "Increasing [A] by a factor of 4 changes the initial rate by a factor of 1, at fixed temperature. Find m.",
+    "answer": 0,
+    "out": "order",
+    "hint": "Compare the rate factor with powers of the concentration factor.",
+    "steps": "4^0 = 1; order = 0.",
+    "meta": [
+      4,
+      0
+    ]
+  },
+  {
+    "id": "ke0093",
+    "skill": "First order decay",
+    "level": 3,
+    "formula": "[A]t = [A]₀ exp(−kt)",
+    "prompt": "A first-order reaction starts at 0.5 M, k = 0.055 s⁻¹. Find [A] after 26 s.",
+    "answer": 0.11965446112187728,
+    "out": "M",
+    "hint": "Use the exponential integrated rate law.",
+    "steps": "0.5 × exp(−0.055 × 26) = 0.11965446 M.",
+    "meta": [
+      0.5,
+      0.055,
+      26
+    ]
+  },
+  {
+    "id": "ke0094",
+    "skill": "Half life",
+    "level": 2,
+    "formula": "First-order reaction",
+    "prompt": "For a first-order reaction with k = 0.034 s⁻¹, calculate its half-life.",
+    "answer": 20.38668178117486,
+    "out": "s",
+    "hint": "For first-order reactions, half-life is ln(2) divided by k.",
+    "steps": "ln(2) / 0.034 = 20.386682 s.",
+    "meta": [
+      0.034
+    ]
+  },
+  {
+    "id": "ke0095",
+    "skill": "Activation energy",
+    "level": 1,
+    "formula": "Reaction energy profile",
+    "prompt": "Reactants: 26 kJ/mol; products: 36 kJ/mol; transition state: 64 kJ/mol. Calculate forward activation energy.",
+    "answer": 38,
+    "out": "kJ/mol",
+    "hint": "Subtract reactant energy from transition-state energy.",
+    "steps": "64 − 26 = 38 kJ/mol.",
+    "meta": [
+      26,
+      36,
+      64
+    ]
+  },
+  {
+    "id": "ke0096",
+    "skill": "Equilibrium constant",
+    "level": 2,
+    "formula": "A + B ⇌ 2C",
+    "prompt": "At equilibrium, [A] = 1.0 M, [B] = 0.15 M, [C] = 0.62 M. Find Kc using concentrations relative to 1 M.",
+    "answer": 2.562666666666667,
+    "out": "ratio",
+    "hint": "Products over reactants; coefficients are exponents.",
+    "steps": "0.62² / (1.0 × 0.15) = 2.5626667.",
+    "meta": [
+      1.0,
+      0.15,
+      0.62
+    ]
+  },
+  {
+    "id": "ke0097",
+    "skill": "Reaction quotient",
+    "level": 2,
+    "formula": "A ⇌ B",
+    "prompt": "At this instant [A] = 0.7 M and [B] = 0.2 M. Find Qc using concentrations relative to 1 M.",
+    "answer": 0.28571428571428575,
+    "out": "ratio",
+    "hint": "Divide product concentration by reactant concentration.",
+    "steps": "0.2 / 0.7 = 0.28571429.",
+    "meta": [
+      0.7,
+      0.2
+    ]
+  },
+  {
+    "id": "ke0362",
+    "skill": "Equilibrium direction",
+    "level": 2,
+    "formula": "A ⇌ B",
+    "prompt": "At a fixed temperature K = 0.5, Q = 1.0. Which net direction occurs: forward, reverse, or neither?",
+    "answer": "reverse",
+    "out": "text",
+    "hint": "Compare Q to K.",
+    "steps": "Q is greater than K; net direction: reverse.",
+    "meta": [
+      0.5,
+      1.0
+    ]
+  },
+  {
+    "id": "ke0099",
+    "skill": "Equilibrium composition",
+    "level": 3,
+    "formula": "A ⇌ B",
+    "prompt": "In a closed constant-volume ideal model, [A] + [B] = 1.7 M and K = [B]/[A] = 2.25. Calculate equilibrium [B].",
+    "answer": 1.1769230769230767,
+    "out": "M",
+    "hint": "Use [B] = K[A] together with the total concentration.",
+    "steps": "1.7 × 2.25/(1 + 2.25) = 1.1769231 M.",
+    "meta": [
+      1.7,
+      2.25
+    ]
+  },
+  {
+    "id": "ke0100",
+    "skill": "Average reaction rate",
+    "level": 1,
+    "formula": "A → B",
+    "prompt": "[A] falls from 1.03 M to 0.95 M in 32 s. Calculate the positive average disappearance rate.",
+    "answer": 0.0025000000000000022,
+    "out": "M/s",
+    "hint": "Subtract final concentration from initial, then divide by time.",
+    "steps": "(1.03 − 0.95) / 32 = 0.0025 M/s.",
+    "meta": [
+      1.03,
+      0.95,
+      32
+    ]
+  },
+  {
+    "id": "ke0101",
+    "skill": "Stoichiometric rates",
+    "level": 2,
+    "formula": "2A → B",
+    "prompt": "A disappears at 0.048 M/s. Find the reaction rate normalized to the coefficient of A.",
+    "answer": 0.024,
+    "out": "M/s",
+    "hint": "Divide the disappearance rate by the reactant coefficient.",
+    "steps": "0.048 / 2 = 0.024 M/s.",
+    "meta": [
+      0.048,
+      2
+    ]
+  },
+  {
+    "id": "ke0102",
+    "skill": "Rate laws",
+    "level": 2,
+    "formula": "rate = k[A]^0[B]^2",
+    "prompt": "Given k = 0.15 in compatible units, [A] = 0.3 M and [B] = 0.35 M, find the rate.",
+    "answer": 0.018374999999999996,
+    "out": "M/s",
+    "hint": "Raise each concentration to its stated order and multiply by k.",
+    "steps": "0.15 × 0.3^0 × 0.35^2 = 0.018375 M/s.",
+    "meta": [
+      0.15,
+      0.3,
+      0.35,
+      0,
+      2
+    ]
+  },
+  {
+    "id": "ke0103",
+    "skill": "Reaction order",
+    "level": 2,
+    "formula": "rate = k[A]^m",
+    "prompt": "Increasing [A] by a factor of 4 changes the initial rate by a factor of 4, at fixed temperature. Find m.",
+    "answer": 1,
+    "out": "order",
+    "hint": "Compare the rate factor with powers of the concentration factor.",
+    "steps": "4^1 = 4; order = 1.",
+    "meta": [
+      4,
+      1
+    ]
+  },
+  {
+    "id": "ke0104",
+    "skill": "First order decay",
+    "level": 3,
+    "formula": "[A]t = [A]₀ exp(−kt)",
+    "prompt": "A first-order reaction starts at 0.5 M, k = 0.06 s⁻¹. Find [A] after 28 s.",
+    "answer": 0.09318698801970499,
+    "out": "M",
+    "hint": "Use the exponential integrated rate law.",
+    "steps": "0.5 × exp(−0.06 × 28) = 0.093186988 M.",
+    "meta": [
+      0.5,
+      0.06,
+      28
+    ]
+  },
+  {
+    "id": "ke0105",
+    "skill": "Half life",
+    "level": 2,
+    "formula": "First-order reaction",
+    "prompt": "For a first-order reaction with k = 0.037 s⁻¹, calculate its half-life.",
+    "answer": 18.733707582701225,
+    "out": "s",
+    "hint": "For first-order reactions, half-life is ln(2) divided by k.",
+    "steps": "ln(2) / 0.037 = 18.733708 s.",
+    "meta": [
+      0.037
+    ]
+  },
+  {
+    "id": "ke0106",
+    "skill": "Activation energy",
+    "level": 1,
+    "formula": "Reaction energy profile",
+    "prompt": "Reactants: 28 kJ/mol; products: 17 kJ/mol; transition state: 48 kJ/mol. Calculate forward activation energy.",
+    "answer": 20,
+    "out": "kJ/mol",
+    "hint": "Subtract reactant energy from transition-state energy.",
+    "steps": "48 − 28 = 20 kJ/mol.",
+    "meta": [
+      28,
+      17,
+      48
+    ]
+  },
+  {
+    "id": "ke0107",
+    "skill": "Equilibrium constant",
+    "level": 2,
+    "formula": "A + B ⇌ 2C",
+    "prompt": "At equilibrium, [A] = 1.1 M, [B] = 0.15 M, [C] = 0.66 M. Find Kc using concentrations relative to 1 M.",
+    "answer": 2.64,
+    "out": "ratio",
+    "hint": "Products over reactants; coefficients are exponents.",
+    "steps": "0.66² / (1.1 × 0.15) = 2.64.",
+    "meta": [
+      1.1,
+      0.15,
+      0.66
+    ]
+  },
+  {
+    "id": "ke0108",
+    "skill": "Reaction quotient",
+    "level": 2,
+    "formula": "A ⇌ B",
+    "prompt": "At this instant [A] = 0.75 M and [B] = 0.3 M. Find Qc using concentrations relative to 1 M.",
+    "answer": 0.39999999999999997,
+    "out": "ratio",
+    "hint": "Divide product concentration by reactant concentration.",
+    "steps": "0.3 / 0.75 = 0.4.",
+    "meta": [
+      0.75,
+      0.3
+    ]
+  },
+  {
+    "id": "ke0373",
+    "skill": "Equilibrium direction",
+    "level": 2,
+    "formula": "A ⇌ B",
+    "prompt": "At a fixed temperature K = 0.75, Q = 0.375. Which net direction occurs: forward, reverse, or neither?",
+    "answer": "forward",
+    "out": "text",
+    "hint": "Compare Q to K.",
+    "steps": "Q is less than K; net direction: forward.",
+    "meta": [
+      0.75,
+      0.375
+    ]
+  },
+  {
+    "id": "ke0110",
+    "skill": "Equilibrium composition",
+    "level": 3,
+    "formula": "A ⇌ B",
+    "prompt": "In a closed constant-volume ideal model, [A] + [B] = 1.85 M and K = [B]/[A] = 0.25. Calculate equilibrium [B].",
+    "answer": 0.37,
+    "out": "M",
+    "hint": "Use [B] = K[A] together with the total concentration.",
+    "steps": "1.85 × 0.25/(1 + 0.25) = 0.37 M.",
+    "meta": [
+      1.85,
+      0.25
+    ]
+  },
+  {
+    "id": "ke0111",
+    "skill": "Average reaction rate",
+    "level": 1,
+    "formula": "A → B",
+    "prompt": "[A] falls from 0.4 M to 0.29 M in 35 s. Calculate the positive average disappearance rate.",
+    "answer": 0.003142857142857144,
+    "out": "M/s",
+    "hint": "Subtract final concentration from initial, then divide by time.",
+    "steps": "(0.4 − 0.29) / 35 = 0.0031428571 M/s.",
+    "meta": [
+      0.4,
+      0.29,
+      35
+    ]
+  },
+  {
+    "id": "ke0112",
+    "skill": "Stoichiometric rates",
+    "level": 2,
+    "formula": "3A → B",
+    "prompt": "A disappears at 0.052 M/s. Find the reaction rate normalized to the coefficient of A.",
+    "answer": 0.017333333333333333,
+    "out": "M/s",
+    "hint": "Divide the disappearance rate by the reactant coefficient.",
+    "steps": "0.052 / 3 = 0.017333333 M/s.",
+    "meta": [
+      0.052,
+      3
+    ]
+  },
+  {
+    "id": "ke0113",
+    "skill": "Rate laws",
+    "level": 2,
+    "formula": "rate = k[A]^1[B]^2",
+    "prompt": "Given k = 0.18 in compatible units, [A] = 0.3 M and [B] = 0.4 M, find the rate.",
+    "answer": 0.008640000000000002,
+    "out": "M/s",
+    "hint": "Raise each concentration to its stated order and multiply by k.",
+    "steps": "0.18 × 0.3^1 × 0.4^2 = 0.00864 M/s.",
+    "meta": [
+      0.18,
+      0.3,
+      0.4,
+      1,
+      2
+    ]
+  },
+  {
+    "id": "ke0114",
+    "skill": "Reaction order",
+    "level": 2,
+    "formula": "rate = k[A]^m",
+    "prompt": "Increasing [A] by a factor of 4 changes the initial rate by a factor of 16, at fixed temperature. Find m.",
+    "answer": 2,
+    "out": "order",
+    "hint": "Compare the rate factor with powers of the concentration factor.",
+    "steps": "4^2 = 16; order = 2.",
+    "meta": [
+      4,
+      2
+    ]
+  },
+  {
+    "id": "ke0115",
+    "skill": "First order decay",
+    "level": 3,
+    "formula": "[A]t = [A]₀ exp(−kt)",
+    "prompt": "A first-order reaction starts at 0.65 M, k = 0.015 s⁻¹. Find [A] after 30 s.",
+    "answer": 0.41445829855415267,
+    "out": "M",
+    "hint": "Use the exponential integrated rate law.",
+    "steps": "0.65 × exp(−0.015 × 30) = 0.4144583 M.",
+    "meta": [
+      0.65,
+      0.015,
+      30
+    ]
+  },
+  {
+    "id": "ke0116",
+    "skill": "Half life",
+    "level": 2,
+    "formula": "First-order reaction",
+    "prompt": "For a first-order reaction with k = 0.04 s⁻¹, calculate its half-life.",
+    "answer": 17.328679513998633,
+    "out": "s",
+    "hint": "For first-order reactions, half-life is ln(2) divided by k.",
+    "steps": "ln(2) / 0.04 = 17.32868 s.",
+    "meta": [
+      0.04
+    ]
+  },
+  {
+    "id": "ke0117",
+    "skill": "Activation energy",
+    "level": 1,
+    "formula": "Reaction energy profile",
+    "prompt": "Reactants: 30 kJ/mol; products: 42 kJ/mol; transition state: 63 kJ/mol. Calculate forward activation energy.",
+    "answer": 33,
+    "out": "kJ/mol",
+    "hint": "Subtract reactant energy from transition-state energy.",
+    "steps": "63 − 30 = 33 kJ/mol.",
+    "meta": [
+      30,
+      42,
+      63
+    ]
+  },
+  {
+    "id": "ke0118",
+    "skill": "Equilibrium constant",
+    "level": 2,
+    "formula": "A + B ⇌ 2C",
+    "prompt": "At equilibrium, [A] = 0.2 M, [B] = 0.2 M, [C] = 0.7 M. Find Kc using concentrations relative to 1 M.",
+    "answer": 12.249999999999996,
+    "out": "ratio",
+    "hint": "Products over reactants; coefficients are exponents.",
+    "steps": "0.7² / (0.2 × 0.2) = 12.25.",
+    "meta": [
+      0.2,
+      0.2,
+      0.7
+    ]
+  },
+  {
+    "id": "ke0119",
+    "skill": "Reaction quotient",
+    "level": 2,
+    "formula": "A ⇌ B",
+    "prompt": "At this instant [A] = 0.8 M and [B] = 0.4 M. Find Qc using concentrations relative to 1 M.",
+    "answer": 0.5,
+    "out": "ratio",
+    "hint": "Divide product concentration by reactant concentration.",
+    "steps": "0.4 / 0.8 = 0.5.",
+    "meta": [
+      0.8,
+      0.4
+    ]
+  },
+  {
+    "id": "ke0384",
+    "skill": "Equilibrium direction",
+    "level": 2,
+    "formula": "A ⇌ B",
+    "prompt": "At a fixed temperature K = 1.0, Q = 1.0. Which net direction occurs: forward, reverse, or neither?",
+    "answer": "neither",
+    "out": "text",
+    "hint": "Compare Q to K.",
+    "steps": "Q is equal to K; net direction: neither.",
+    "meta": [
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "id": "ke0121",
+    "skill": "Equilibrium composition",
+    "level": 3,
+    "formula": "A ⇌ B",
+    "prompt": "In a closed constant-volume ideal model, [A] + [B] = 2.0 M and K = [B]/[A] = 0.5. Calculate equilibrium [B].",
+    "answer": 0.6666666666666666,
+    "out": "M",
+    "hint": "Use [B] = K[A] together with the total concentration.",
+    "steps": "2.0 × 0.5/(1 + 0.5) = 0.66666667 M.",
+    "meta": [
+      2.0,
+      0.5
+    ]
+  },
+  {
+    "id": "ke0122",
+    "skill": "Average reaction rate",
+    "level": 1,
+    "formula": "A → B",
+    "prompt": "[A] falls from 0.47 M to 0.36 M in 38 s. Calculate the positive average disappearance rate.",
+    "answer": 0.002894736842105263,
+    "out": "M/s",
+    "hint": "Subtract final concentration from initial, then divide by time.",
+    "steps": "(0.47 − 0.36) / 38 = 0.0028947368 M/s.",
+    "meta": [
+      0.47,
+      0.36,
+      38
+    ]
+  },
+  {
+    "id": "ke0123",
+    "skill": "Stoichiometric rates",
+    "level": 2,
+    "formula": "4A → B",
+    "prompt": "A disappears at 0.056 M/s. Find the reaction rate normalized to the coefficient of A.",
+    "answer": 0.014,
+    "out": "M/s",
+    "hint": "Divide the disappearance rate by the reactant coefficient.",
+    "steps": "0.056 / 4 = 0.014 M/s.",
+    "meta": [
+      0.056,
+      4
+    ]
+  },
+  {
+    "id": "ke0124",
+    "skill": "Rate laws",
+    "level": 2,
+    "formula": "rate = k[A]^2[B]^2",
+    "prompt": "Given k = 0.21 in compatible units, [A] = 0.3 M and [B] = 0.45 M, find the rate.",
+    "answer": 0.0038272500000000004,
+    "out": "M/s",
+    "hint": "Raise each concentration to its stated order and multiply by k.",
+    "steps": "0.21 × 0.3^2 × 0.45^2 = 0.00382725 M/s.",
+    "meta": [
+      0.21,
+      0.3,
+      0.45,
+      2,
+      2
+    ]
+  },
+  {
+    "id": "ke0125",
+    "skill": "Reaction order",
+    "level": 2,
+    "formula": "rate = k[A]^m",
+    "prompt": "Increasing [A] by a factor of 4 changes the initial rate by a factor of 64, at fixed temperature. Find m.",
+    "answer": 3,
+    "out": "order",
+    "hint": "Compare the rate factor with powers of the concentration factor.",
+    "steps": "4^3 = 64; order = 3.",
+    "meta": [
+      4,
+      3
+    ]
+  },
+  {
+    "id": "ke0126",
+    "skill": "First order decay",
+    "level": 3,
+    "formula": "[A]t = [A]₀ exp(−kt)",
+    "prompt": "A first-order reaction starts at 0.65 M, k = 0.02 s⁻¹. Find [A] after 32 s.",
+    "answer": 0.3427400756279816,
+    "out": "M",
+    "hint": "Use the exponential integrated rate law.",
+    "steps": "0.65 × exp(−0.02 × 32) = 0.34274008 M.",
+    "meta": [
+      0.65,
+      0.02,
+      32
+    ]
+  },
+  {
+    "id": "ke0127",
+    "skill": "Half life",
+    "level": 2,
+    "formula": "First-order reaction",
+    "prompt": "For a first-order reaction with k = 0.043 s⁻¹, calculate its half-life.",
+    "answer": 16.119701873487102,
+    "out": "s",
+    "hint": "For first-order reactions, half-life is ln(2) divided by k.",
+    "steps": "ln(2) / 0.043 = 16.119702 s.",
+    "meta": [
+      0.043
+    ]
+  },
+  {
+    "id": "ke0128",
+    "skill": "Activation energy",
+    "level": 1,
+    "formula": "Reaction energy profile",
+    "prompt": "Reactants: 32 kJ/mol; products: 19 kJ/mol; transition state: 54 kJ/mol. Calculate forward activation energy.",
+    "answer": 22,
+    "out": "kJ/mol",
+    "hint": "Subtract reactant energy from transition-state energy.",
+    "steps": "54 − 32 = 22 kJ/mol.",
+    "meta": [
+      32,
+      19,
+      54
+    ]
+  },
+  {
+    "id": "ke0129",
+    "skill": "Equilibrium constant",
+    "level": 2,
+    "formula": "A + B ⇌ 2C",
+    "prompt": "At equilibrium, [A] = 0.3 M, [B] = 0.2 M, [C] = 0.74 M. Find Kc using concentrations relative to 1 M.",
+    "answer": 9.126666666666667,
+    "out": "ratio",
+    "hint": "Products over reactants; coefficients are exponents.",
+    "steps": "0.74² / (0.3 × 0.2) = 9.1266667.",
+    "meta": [
+      0.3,
+      0.2,
+      0.74
+    ]
+  },
+  {
+    "id": "ke0130",
+    "skill": "Reaction quotient",
+    "level": 2,
+    "formula": "A ⇌ B",
+    "prompt": "At this instant [A] = 0.85 M and [B] = 0.5 M. Find Qc using concentrations relative to 1 M.",
+    "answer": 0.5882352941176471,
+    "out": "ratio",
+    "hint": "Divide product concentration by reactant concentration.",
+    "steps": "0.5 / 0.85 = 0.58823529.",
+    "meta": [
+      0.85,
+      0.5
+    ]
+  },
+  {
+    "id": "ke0395",
+    "skill": "Equilibrium direction",
+    "level": 2,
+    "formula": "A ⇌ B",
+    "prompt": "At a fixed temperature K = 1.25, Q = 2.5. Which net direction occurs: forward, reverse, or neither?",
+    "answer": "reverse",
+    "out": "text",
+    "hint": "Compare Q to K.",
+    "steps": "Q is greater than K; net direction: reverse.",
+    "meta": [
+      1.25,
+      2.5
+    ]
+  },
+  {
+    "id": "ke0132",
+    "skill": "Equilibrium composition",
+    "level": 3,
+    "formula": "A ⇌ B",
+    "prompt": "In a closed constant-volume ideal model, [A] + [B] = 2.15 M and K = [B]/[A] = 0.75. Calculate equilibrium [B].",
+    "answer": 0.9214285714285714,
+    "out": "M",
+    "hint": "Use [B] = K[A] together with the total concentration.",
+    "steps": "2.15 × 0.75/(1 + 0.75) = 0.92142857 M.",
+    "meta": [
+      2.15,
+      0.75
+    ]
+  },
+  {
+    "id": "ke0133",
+    "skill": "Average reaction rate",
+    "level": 1,
+    "formula": "A → B",
+    "prompt": "[A] falls from 0.54 M to 0.43 M in 41 s. Calculate the positive average disappearance rate.",
+    "answer": 0.0026829268292682938,
+    "out": "M/s",
+    "hint": "Subtract final concentration from initial, then divide by time.",
+    "steps": "(0.54 − 0.43) / 41 = 0.0026829268 M/s.",
+    "meta": [
+      0.54,
+      0.43,
+      41
+    ]
+  },
+  {
+    "id": "ke0134",
+    "skill": "Stoichiometric rates",
+    "level": 2,
+    "formula": "1A → B",
+    "prompt": "A disappears at 0.06 M/s. Find the reaction rate normalized to the coefficient of A.",
+    "answer": 0.06,
+    "out": "M/s",
+    "hint": "Divide the disappearance rate by the reactant coefficient.",
+    "steps": "0.06 / 1 = 0.06 M/s.",
+    "meta": [
+      0.06,
+      1
+    ]
+  },
+  {
+    "id": "ke0135",
+    "skill": "Rate laws",
+    "level": 2,
+    "formula": "rate = k[A]^0[B]^1",
+    "prompt": "Given k = 0.24 in compatible units, [A] = 0.3 M and [B] = 0.5 M, find the rate.",
+    "answer": 0.12,
+    "out": "M/s",
+    "hint": "Raise each concentration to its stated order and multiply by k.",
+    "steps": "0.24 × 0.3^0 × 0.5^1 = 0.12 M/s.",
+    "meta": [
+      0.24,
+      0.3,
+      0.5,
+      0,
+      1
+    ]
+  },
+  {
+    "id": "ke0136",
+    "skill": "Reaction order",
+    "level": 2,
+    "formula": "rate = k[A]^m",
+    "prompt": "Increasing [A] by a factor of 5 changes the initial rate by a factor of 1, at fixed temperature. Find m.",
+    "answer": 0,
+    "out": "order",
+    "hint": "Compare the rate factor with powers of the concentration factor.",
+    "steps": "5^0 = 1; order = 0.",
+    "meta": [
+      5,
+      0
+    ]
+  },
+  {
+    "id": "ke0137",
+    "skill": "First order decay",
+    "level": 3,
+    "formula": "[A]t = [A]₀ exp(−kt)",
+    "prompt": "A first-order reaction starts at 0.65 M, k = 0.025 s⁻¹. Find [A] after 34 s.",
+    "answer": 0.2778197057666723,
+    "out": "M",
+    "hint": "Use the exponential integrated rate law.",
+    "steps": "0.65 × exp(−0.025 × 34) = 0.27781971 M.",
+    "meta": [
+      0.65,
+      0.025,
+      34
+    ]
+  },
+  {
+    "id": "ke0138",
+    "skill": "Half life",
+    "level": 2,
+    "formula": "First-order reaction",
+    "prompt": "For a first-order reaction with k = 0.046 s⁻¹, calculate its half-life.",
+    "answer": 15.068416968694462,
+    "out": "s",
+    "hint": "For first-order reactions, half-life is ln(2) divided by k.",
+    "steps": "ln(2) / 0.046 = 15.068417 s.",
+    "meta": [
+      0.046
+    ]
+  },
+  {
+    "id": "ke0139",
+    "skill": "Activation energy",
+    "level": 1,
+    "formula": "Reaction energy profile",
+    "prompt": "Reactants: 34 kJ/mol; products: 48 kJ/mol; transition state: 71 kJ/mol. Calculate forward activation energy.",
+    "answer": 37,
+    "out": "kJ/mol",
+    "hint": "Subtract reactant energy from transition-state energy.",
+    "steps": "71 − 34 = 37 kJ/mol.",
+    "meta": [
+      34,
+      48,
+      71
+    ]
+  },
+  {
+    "id": "ke0140",
+    "skill": "Equilibrium constant",
+    "level": 2,
+    "formula": "A + B ⇌ 2C",
+    "prompt": "At equilibrium, [A] = 0.4 M, [B] = 0.2 M, [C] = 0.78 M. Find Kc using concentrations relative to 1 M.",
+    "answer": 7.6049999999999995,
+    "out": "ratio",
+    "hint": "Products over reactants; coefficients are exponents.",
+    "steps": "0.78² / (0.4 × 0.2) = 7.605.",
+    "meta": [
+      0.4,
+      0.2,
+      0.78
+    ]
+  },
+  {
+    "id": "ke0141",
+    "skill": "Reaction quotient",
+    "level": 2,
+    "formula": "A ⇌ B",
+    "prompt": "At this instant [A] = 0.9 M and [B] = 0.6 M. Find Qc using concentrations relative to 1 M.",
+    "answer": 0.6666666666666666,
+    "out": "ratio",
+    "hint": "Divide product concentration by reactant concentration.",
+    "steps": "0.6 / 0.9 = 0.66666667.",
+    "meta": [
+      0.9,
+      0.6
+    ]
+  },
+  {
+    "id": "ke0406",
+    "skill": "Equilibrium direction",
+    "level": 2,
+    "formula": "A ⇌ B",
+    "prompt": "At a fixed temperature K = 1.5, Q = 0.75. Which net direction occurs: forward, reverse, or neither?",
+    "answer": "forward",
+    "out": "text",
+    "hint": "Compare Q to K.",
+    "steps": "Q is less than K; net direction: forward.",
+    "meta": [
+      1.5,
+      0.75
+    ]
+  },
+  {
+    "id": "ke0143",
+    "skill": "Equilibrium composition",
+    "level": 3,
+    "formula": "A ⇌ B",
+    "prompt": "In a closed constant-volume ideal model, [A] + [B] = 2.3 M and K = [B]/[A] = 1.0. Calculate equilibrium [B].",
+    "answer": 1.15,
+    "out": "M",
+    "hint": "Use [B] = K[A] together with the total concentration.",
+    "steps": "2.3 × 1.0/(1 + 1.0) = 1.15 M.",
+    "meta": [
+      2.3,
+      1.0
+    ]
+  },
+  {
+    "id": "ke0144",
+    "skill": "Average reaction rate",
+    "level": 1,
+    "formula": "A → B",
+    "prompt": "[A] falls from 0.61 M to 0.5 M in 44 s. Calculate the positive average disappearance rate.",
+    "answer": 0.0024999999999999996,
+    "out": "M/s",
+    "hint": "Subtract final concentration from initial, then divide by time.",
+    "steps": "(0.61 − 0.5) / 44 = 0.0025 M/s.",
+    "meta": [
+      0.61,
+      0.5,
+      44
+    ]
+  },
+  {
+    "id": "ke0145",
+    "skill": "Stoichiometric rates",
+    "level": 2,
+    "formula": "2A → B",
+    "prompt": "A disappears at 0.064 M/s. Find the reaction rate normalized to the coefficient of A.",
+    "answer": 0.032,
+    "out": "M/s",
+    "hint": "Divide the disappearance rate by the reactant coefficient.",
+    "steps": "0.064 / 2 = 0.032 M/s.",
+    "meta": [
+      0.064,
+      2
+    ]
+  },
+  {
+    "id": "ke0146",
+    "skill": "Rate laws",
+    "level": 2,
+    "formula": "rate = k[A]^1[B]^1",
+    "prompt": "Given k = 0.27 in compatible units, [A] = 0.3 M and [B] = 0.55 M, find the rate.",
+    "answer": 0.044550000000000006,
+    "out": "M/s",
+    "hint": "Raise each concentration to its stated order and multiply by k.",
+    "steps": "0.27 × 0.3^1 × 0.55^1 = 0.04455 M/s.",
+    "meta": [
+      0.27,
+      0.3,
+      0.55,
+      1,
+      1
+    ]
+  },
+  {
+    "id": "ke0147",
+    "skill": "Reaction order",
+    "level": 2,
+    "formula": "rate = k[A]^m",
+    "prompt": "Increasing [A] by a factor of 5 changes the initial rate by a factor of 5, at fixed temperature. Find m.",
+    "answer": 1,
+    "out": "order",
+    "hint": "Compare the rate factor with powers of the concentration factor.",
+    "steps": "5^1 = 5; order = 1.",
+    "meta": [
+      5,
+      1
+    ]
+  },
+  {
+    "id": "ke0148",
+    "skill": "First order decay",
+    "level": 3,
+    "formula": "[A]t = [A]₀ exp(−kt)",
+    "prompt": "A first-order reaction starts at 0.65 M, k = 0.03 s⁻¹. Find [A] after 36 s.",
+    "answer": 0.22073709166921043,
+    "out": "M",
+    "hint": "Use the exponential integrated rate law.",
+    "steps": "0.65 × exp(−0.03 × 36) = 0.22073709 M.",
+    "meta": [
+      0.65,
+      0.03,
+      36
+    ]
+  },
+  {
+    "id": "ke0149",
+    "skill": "Half life",
+    "level": 2,
+    "formula": "First-order reaction",
+    "prompt": "For a first-order reaction with k = 0.049 s⁻¹, calculate its half-life.",
+    "answer": 14.145860827753985,
+    "out": "s",
+    "hint": "For first-order reactions, half-life is ln(2) divided by k.",
+    "steps": "ln(2) / 0.049 = 14.145861 s.",
+    "meta": [
+      0.049
+    ]
+  },
+  {
+    "id": "ke0150",
+    "skill": "Activation energy",
+    "level": 1,
+    "formula": "Reaction energy profile",
+    "prompt": "Reactants: 36 kJ/mol; products: 21 kJ/mol; transition state: 60 kJ/mol. Calculate forward activation energy.",
+    "answer": 24,
+    "out": "kJ/mol",
+    "hint": "Subtract reactant energy from transition-state energy.",
+    "steps": "60 − 36 = 24 kJ/mol.",
+    "meta": [
+      36,
+      21,
+      60
+    ]
+  },
+  {
+    "id": "ke0151",
+    "skill": "Equilibrium constant",
+    "level": 2,
+    "formula": "A + B ⇌ 2C",
+    "prompt": "At equilibrium, [A] = 0.5 M, [B] = 0.2 M, [C] = 0.82 M. Find Kc using concentrations relative to 1 M.",
+    "answer": 6.723999999999998,
+    "out": "ratio",
+    "hint": "Products over reactants; coefficients are exponents.",
+    "steps": "0.82² / (0.5 × 0.2) = 6.724.",
+    "meta": [
+      0.5,
+      0.2,
+      0.82
+    ]
+  },
+  {
+    "id": "ke0152",
+    "skill": "Reaction quotient",
+    "level": 2,
+    "formula": "A ⇌ B",
+    "prompt": "At this instant [A] = 0.95 M and [B] = 0.7 M. Find Qc using concentrations relative to 1 M.",
+    "answer": 0.7368421052631579,
+    "out": "ratio",
+    "hint": "Divide product concentration by reactant concentration.",
+    "steps": "0.7 / 0.95 = 0.73684211.",
+    "meta": [
+      0.95,
+      0.7
+    ]
+  },
+  {
+    "id": "ke0417",
+    "skill": "Equilibrium direction",
+    "level": 2,
+    "formula": "A ⇌ B",
+    "prompt": "At a fixed temperature K = 1.75, Q = 1.75. Which net direction occurs: forward, reverse, or neither?",
+    "answer": "neither",
+    "out": "text",
+    "hint": "Compare Q to K.",
+    "steps": "Q is equal to K; net direction: neither.",
+    "meta": [
+      1.75,
+      1.75
+    ]
+  },
+  {
+    "id": "ke0154",
+    "skill": "Equilibrium composition",
+    "level": 3,
+    "formula": "A ⇌ B",
+    "prompt": "In a closed constant-volume ideal model, [A] + [B] = 2.45 M and K = [B]/[A] = 1.25. Calculate equilibrium [B].",
+    "answer": 1.3611111111111112,
+    "out": "M",
+    "hint": "Use [B] = K[A] together with the total concentration.",
+    "steps": "2.45 × 1.25/(1 + 1.25) = 1.3611111 M.",
+    "meta": [
+      2.45,
+      1.25
+    ]
+  },
+  {
+    "id": "ke0155",
+    "skill": "Average reaction rate",
+    "level": 1,
+    "formula": "A → B",
+    "prompt": "[A] falls from 0.68 M to 0.57 M in 47 s. Calculate the positive average disappearance rate.",
+    "answer": 0.0023404255319148955,
+    "out": "M/s",
+    "hint": "Subtract final concentration from initial, then divide by time.",
+    "steps": "(0.68 − 0.57) / 47 = 0.0023404255 M/s.",
+    "meta": [
+      0.68,
+      0.57,
+      47
+    ]
+  },
+  {
+    "id": "ke0156",
+    "skill": "Stoichiometric rates",
+    "level": 2,
+    "formula": "3A → B",
+    "prompt": "A disappears at 0.068 M/s. Find the reaction rate normalized to the coefficient of A.",
+    "answer": 0.02266666666666667,
+    "out": "M/s",
+    "hint": "Divide the disappearance rate by the reactant coefficient.",
+    "steps": "0.068 / 3 = 0.022666667 M/s.",
+    "meta": [
+      0.068,
+      3
+    ]
+  },
+  {
+    "id": "ke0157",
+    "skill": "Rate laws",
+    "level": 2,
+    "formula": "rate = k[A]^2[B]^1",
+    "prompt": "Given k = 0.3 in compatible units, [A] = 0.3 M and [B] = 0.6 M, find the rate.",
+    "answer": 0.0162,
+    "out": "M/s",
+    "hint": "Raise each concentration to its stated order and multiply by k.",
+    "steps": "0.3 × 0.3^2 × 0.6^1 = 0.0162 M/s.",
+    "meta": [
+      0.3,
+      0.3,
+      0.6,
+      2,
+      1
+    ]
+  },
+  {
+    "id": "ke0158",
+    "skill": "Reaction order",
+    "level": 2,
+    "formula": "rate = k[A]^m",
+    "prompt": "Increasing [A] by a factor of 5 changes the initial rate by a factor of 25, at fixed temperature. Find m.",
+    "answer": 2,
+    "out": "order",
+    "hint": "Compare the rate factor with powers of the concentration factor.",
+    "steps": "5^2 = 25; order = 2.",
+    "meta": [
+      5,
+      2
+    ]
+  },
+  {
+    "id": "ke0159",
+    "skill": "First order decay",
+    "level": 3,
+    "formula": "[A]t = [A]₀ exp(−kt)",
+    "prompt": "A first-order reaction starts at 0.65 M, k = 0.035 s⁻¹. Find [A] after 38 s.",
+    "answer": 0.17191021984488558,
+    "out": "M",
+    "hint": "Use the exponential integrated rate law.",
+    "steps": "0.65 × exp(−0.035 × 38) = 0.17191022 M.",
+    "meta": [
+      0.65,
+      0.035,
+      38
+    ]
+  },
+  {
+    "id": "ke0160",
+    "skill": "Half life",
+    "level": 2,
+    "formula": "First-order reaction",
+    "prompt": "For a first-order reaction with k = 0.052 s⁻¹, calculate its half-life.",
+    "answer": 13.32975347230664,
+    "out": "s",
+    "hint": "For first-order reactions, half-life is ln(2) divided by k.",
+    "steps": "ln(2) / 0.052 = 13.329753 s.",
+    "meta": [
+      0.052
+    ]
+  },
+  {
+    "id": "ke0161",
+    "skill": "Activation energy",
+    "level": 1,
+    "formula": "Reaction energy profile",
+    "prompt": "Reactants: 38 kJ/mol; products: 54 kJ/mol; transition state: 79 kJ/mol. Calculate forward activation energy.",
+    "answer": 41,
+    "out": "kJ/mol",
+    "hint": "Subtract reactant energy from transition-state energy.",
+    "steps": "79 − 38 = 41 kJ/mol.",
+    "meta": [
+      38,
+      54,
+      79
+    ]
+  },
+  {
+    "id": "ke0162",
+    "skill": "Equilibrium constant",
+    "level": 2,
+    "formula": "A + B ⇌ 2C",
+    "prompt": "At equilibrium, [A] = 0.6 M, [B] = 0.2 M, [C] = 0.86 M. Find Kc using concentrations relative to 1 M.",
+    "answer": 6.163333333333333,
+    "out": "ratio",
+    "hint": "Products over reactants; coefficients are exponents.",
+    "steps": "0.86² / (0.6 × 0.2) = 6.1633333.",
+    "meta": [
+      0.6,
+      0.2,
+      0.86
+    ]
+  },
+  {
+    "id": "ke0163",
+    "skill": "Reaction quotient",
+    "level": 2,
+    "formula": "A ⇌ B",
+    "prompt": "At this instant [A] = 1.0 M and [B] = 0.1 M. Find Qc using concentrations relative to 1 M.",
+    "answer": 0.1,
+    "out": "ratio",
+    "hint": "Divide product concentration by reactant concentration.",
+    "steps": "0.1 / 1.0 = 0.1.",
+    "meta": [
+      1.0,
+      0.1
+    ]
+  },
+  {
+    "id": "ke0428",
+    "skill": "Equilibrium direction",
+    "level": 2,
+    "formula": "A ⇌ B",
+    "prompt": "At a fixed temperature K = 2.0, Q = 4.0. Which net direction occurs: forward, reverse, or neither?",
+    "answer": "reverse",
+    "out": "text",
+    "hint": "Compare Q to K.",
+    "steps": "Q is greater than K; net direction: reverse.",
+    "meta": [
+      2.0,
+      4.0
+    ]
+  },
+  {
+    "id": "ke0165",
+    "skill": "Equilibrium composition",
+    "level": 3,
+    "formula": "A ⇌ B",
+    "prompt": "In a closed constant-volume ideal model, [A] + [B] = 2.6 M and K = [B]/[A] = 1.5. Calculate equilibrium [B].",
+    "answer": 1.56,
+    "out": "M",
+    "hint": "Use [B] = K[A] together with the total concentration.",
+    "steps": "2.6 × 1.5/(1 + 1.5) = 1.56 M.",
+    "meta": [
+      2.6,
+      1.5
+    ]
+  },
+  {
+    "id": "ke0166",
+    "skill": "Average reaction rate",
+    "level": 1,
+    "formula": "A → B",
+    "prompt": "[A] falls from 0.75 M to 0.64 M in 50 s. Calculate the positive average disappearance rate.",
+    "answer": 0.0021999999999999997,
+    "out": "M/s",
+    "hint": "Subtract final concentration from initial, then divide by time.",
+    "steps": "(0.75 − 0.64) / 50 = 0.0022 M/s.",
+    "meta": [
+      0.75,
+      0.64,
+      50
+    ]
+  },
+  {
+    "id": "ke0167",
+    "skill": "Stoichiometric rates",
+    "level": 2,
+    "formula": "4A → B",
+    "prompt": "A disappears at 0.072 M/s. Find the reaction rate normalized to the coefficient of A.",
+    "answer": 0.018,
+    "out": "M/s",
+    "hint": "Divide the disappearance rate by the reactant coefficient.",
+    "steps": "0.072 / 4 = 0.018 M/s.",
+    "meta": [
+      0.072,
+      4
+    ]
+  },
+  {
+    "id": "ke0168",
+    "skill": "Rate laws",
+    "level": 2,
+    "formula": "rate = k[A]^0[B]^2",
+    "prompt": "Given k = 0.33 in compatible units, [A] = 0.3 M and [B] = 0.65 M, find the rate.",
+    "answer": 0.13942500000000002,
+    "out": "M/s",
+    "hint": "Raise each concentration to its stated order and multiply by k.",
+    "steps": "0.33 × 0.3^0 × 0.65^2 = 0.139425 M/s.",
+    "meta": [
+      0.33,
+      0.3,
+      0.65,
+      0,
+      2
+    ]
+  },
+  {
+    "id": "ke0169",
+    "skill": "Reaction order",
+    "level": 2,
+    "formula": "rate = k[A]^m",
+    "prompt": "Increasing [A] by a factor of 5 changes the initial rate by a factor of 125, at fixed temperature. Find m.",
+    "answer": 3,
+    "out": "order",
+    "hint": "Compare the rate factor with powers of the concentration factor.",
+    "steps": "5^3 = 125; order = 3.",
+    "meta": [
+      5,
+      3
+    ]
+  },
+  {
+    "id": "ke0170",
+    "skill": "First order decay",
+    "level": 3,
+    "formula": "[A]t = [A]₀ exp(−kt)",
+    "prompt": "A first-order reaction starts at 0.65 M, k = 0.04 s⁻¹. Find [A] after 40 s.",
+    "answer": 0.131232736696526,
+    "out": "M",
+    "hint": "Use the exponential integrated rate law.",
+    "steps": "0.65 × exp(−0.04 × 40) = 0.13123274 M.",
+    "meta": [
+      0.65,
+      0.04,
+      40
+    ]
+  },
+  {
+    "id": "ke0171",
+    "skill": "Half life",
+    "level": 2,
+    "formula": "First-order reaction",
+    "prompt": "For a first-order reaction with k = 0.055 s⁻¹, calculate its half-life.",
+    "answer": 12.602676010180824,
+    "out": "s",
+    "hint": "For first-order reactions, half-life is ln(2) divided by k.",
+    "steps": "ln(2) / 0.055 = 12.602676 s.",
+    "meta": [
+      0.055
+    ]
+  },
+  {
+    "id": "ke0172",
+    "skill": "Activation energy",
+    "level": 1,
+    "formula": "Reaction energy profile",
+    "prompt": "Reactants: 40 kJ/mol; products: 23 kJ/mol; transition state: 66 kJ/mol. Calculate forward activation energy.",
+    "answer": 26,
+    "out": "kJ/mol",
+    "hint": "Subtract reactant energy from transition-state energy.",
+    "steps": "66 − 40 = 26 kJ/mol.",
+    "meta": [
+      40,
+      23,
+      66
+    ]
+  },
+  {
+    "id": "ke0173",
+    "skill": "Equilibrium constant",
+    "level": 2,
+    "formula": "A + B ⇌ 2C",
+    "prompt": "At equilibrium, [A] = 0.7 M, [B] = 0.2 M, [C] = 0.9 M. Find Kc using concentrations relative to 1 M.",
+    "answer": 5.7857142857142865,
+    "out": "ratio",
+    "hint": "Products over reactants; coefficients are exponents.",
+    "steps": "0.9² / (0.7 × 0.2) = 5.7857143.",
+    "meta": [
+      0.7,
+      0.2,
+      0.9
+    ]
+  },
+  {
+    "id": "ke0174",
+    "skill": "Reaction quotient",
+    "level": 2,
+    "formula": "A ⇌ B",
+    "prompt": "At this instant [A] = 1.05 M and [B] = 0.2 M. Find Qc using concentrations relative to 1 M.",
+    "answer": 0.19047619047619047,
+    "out": "ratio",
+    "hint": "Divide product concentration by reactant concentration.",
+    "steps": "0.2 / 1.05 = 0.19047619.",
+    "meta": [
+      1.05,
+      0.2
+    ]
+  },
+  {
+    "id": "ke0439",
+    "skill": "Equilibrium direction",
+    "level": 2,
+    "formula": "A ⇌ B",
+    "prompt": "At a fixed temperature K = 2.25, Q = 1.125. Which net direction occurs: forward, reverse, or neither?",
+    "answer": "forward",
+    "out": "text",
+    "hint": "Compare Q to K.",
+    "steps": "Q is less than K; net direction: forward.",
+    "meta": [
+      2.25,
+      1.125
+    ]
+  },
+  {
+    "id": "ke0176",
+    "skill": "Equilibrium composition",
+    "level": 3,
+    "formula": "A ⇌ B",
+    "prompt": "In a closed constant-volume ideal model, [A] + [B] = 2.75 M and K = [B]/[A] = 1.75. Calculate equilibrium [B].",
+    "answer": 1.75,
+    "out": "M",
+    "hint": "Use [B] = K[A] together with the total concentration.",
+    "steps": "2.75 × 1.75/(1 + 1.75) = 1.75 M.",
+    "meta": [
+      2.75,
+      1.75
+    ]
+  },
+  {
+    "id": "ke0177",
+    "skill": "Average reaction rate",
+    "level": 1,
+    "formula": "A → B",
+    "prompt": "[A] falls from 0.82 M to 0.71 M in 53 s. Calculate the positive average disappearance rate.",
+    "answer": 0.002075471698113207,
+    "out": "M/s",
+    "hint": "Subtract final concentration from initial, then divide by time.",
+    "steps": "(0.82 − 0.71) / 53 = 0.0020754717 M/s.",
+    "meta": [
+      0.82,
+      0.71,
+      53
+    ]
+  },
+  {
+    "id": "ke0178",
+    "skill": "Stoichiometric rates",
+    "level": 2,
+    "formula": "1A → B",
+    "prompt": "A disappears at 0.076 M/s. Find the reaction rate normalized to the coefficient of A.",
+    "answer": 0.076,
+    "out": "M/s",
+    "hint": "Divide the disappearance rate by the reactant coefficient.",
+    "steps": "0.076 / 1 = 0.076 M/s.",
+    "meta": [
+      0.076,
+      1
+    ]
+  },
+  {
+    "id": "ke0179",
+    "skill": "Rate laws",
+    "level": 2,
+    "formula": "rate = k[A]^1[B]^2",
+    "prompt": "Given k = 0.12 in compatible units, [A] = 0.4 M and [B] = 0.3 M, find the rate.",
+    "answer": 0.00432,
+    "out": "M/s",
+    "hint": "Raise each concentration to its stated order and multiply by k.",
+    "steps": "0.12 × 0.4^1 × 0.3^2 = 0.00432 M/s.",
+    "meta": [
+      0.12,
+      0.4,
+      0.3,
+      1,
+      2
+    ]
+  },
+  {
+    "id": "ke0180",
+    "skill": "Reaction order",
+    "level": 2,
+    "formula": "rate = k[A]^m",
+    "prompt": "Increasing [A] by a factor of 6 changes the initial rate by a factor of 1, at fixed temperature. Find m.",
+    "answer": 0,
+    "out": "order",
+    "hint": "Compare the rate factor with powers of the concentration factor.",
+    "steps": "6^0 = 1; order = 0.",
+    "meta": [
+      6,
+      0
+    ]
+  },
+  {
+    "id": "ke0181",
+    "skill": "First order decay",
+    "level": 3,
+    "formula": "[A]t = [A]₀ exp(−kt)",
+    "prompt": "A first-order reaction starts at 0.65 M, k = 0.045 s⁻¹. Find [A] after 42 s.",
+    "answer": 0.09819667574364106,
+    "out": "M",
+    "hint": "Use the exponential integrated rate law.",
+    "steps": "0.65 × exp(−0.045 × 42) = 0.098196676 M.",
+    "meta": [
+      0.65,
+      0.045,
+      42
+    ]
+  },
+  {
+    "id": "ke0182",
+    "skill": "Half life",
+    "level": 2,
+    "formula": "First-order reaction",
+    "prompt": "For a first-order reaction with k = 0.058 s⁻¹, calculate its half-life.",
+    "answer": 11.95081345793009,
+    "out": "s",
+    "hint": "For first-order reactions, half-life is ln(2) divided by k.",
+    "steps": "ln(2) / 0.058 = 11.950813 s.",
+    "meta": [
+      0.058
+    ]
+  },
+  {
+    "id": "ke0183",
+    "skill": "Activation energy",
+    "level": 1,
+    "formula": "Reaction energy profile",
+    "prompt": "Reactants: 42 kJ/mol; products: 52 kJ/mol; transition state: 79 kJ/mol. Calculate forward activation energy.",
+    "answer": 37,
+    "out": "kJ/mol",
+    "hint": "Subtract reactant energy from transition-state energy.",
+    "steps": "79 − 42 = 37 kJ/mol.",
+    "meta": [
+      42,
+      52,
+      79
+    ]
+  },
+  {
+    "id": "ke0184",
+    "skill": "Equilibrium constant",
+    "level": 2,
+    "formula": "A + B ⇌ 2C",
+    "prompt": "At equilibrium, [A] = 0.8 M, [B] = 0.2 M, [C] = 0.94 M. Find Kc using concentrations relative to 1 M.",
+    "answer": 5.522499999999998,
+    "out": "ratio",
+    "hint": "Products over reactants; coefficients are exponents.",
+    "steps": "0.94² / (0.8 × 0.2) = 5.5225.",
+    "meta": [
+      0.8,
+      0.2,
+      0.94
+    ]
+  },
+  {
+    "id": "ke0185",
+    "skill": "Reaction quotient",
+    "level": 2,
+    "formula": "A ⇌ B",
+    "prompt": "At this instant [A] = 1.1 M and [B] = 0.3 M. Find Qc using concentrations relative to 1 M.",
+    "answer": 0.2727272727272727,
+    "out": "ratio",
+    "hint": "Divide product concentration by reactant concentration.",
+    "steps": "0.3 / 1.1 = 0.27272727.",
+    "meta": [
+      1.1,
+      0.3
+    ]
+  },
+  {
+    "id": "ke0186",
+    "skill": "Equilibrium direction",
+    "level": 2,
+    "formula": "A ⇌ B",
+    "prompt": "At a fixed temperature K = 0.5, Q = 0.5. Which net direction occurs: forward, reverse, or neither?",
+    "answer": "neither",
+    "out": "text",
+    "hint": "Compare Q to K.",
+    "steps": "Q is equal to K; net direction: neither.",
+    "meta": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "id": "ke0187",
+    "skill": "Equilibrium composition",
+    "level": 3,
+    "formula": "A ⇌ B",
+    "prompt": "In a closed constant-volume ideal model, [A] + [B] = 2.9 M and K = [B]/[A] = 2.0. Calculate equilibrium [B].",
+    "answer": 1.9333333333333333,
+    "out": "M",
+    "hint": "Use [B] = K[A] together with the total concentration.",
+    "steps": "2.9 × 2.0/(1 + 2.0) = 1.9333333 M.",
+    "meta": [
+      2.9,
+      2.0
+    ]
+  },
+  {
+    "id": "ke0188",
+    "skill": "Average reaction rate",
+    "level": 1,
+    "formula": "A → B",
+    "prompt": "[A] falls from 0.89 M to 0.78 M in 56 s. Calculate the positive average disappearance rate.",
+    "answer": 0.001964285714285714,
+    "out": "M/s",
+    "hint": "Subtract final concentration from initial, then divide by time.",
+    "steps": "(0.89 − 0.78) / 56 = 0.0019642857 M/s.",
+    "meta": [
+      0.89,
+      0.78,
+      56
+    ]
+  },
+  {
+    "id": "ke0189",
+    "skill": "Stoichiometric rates",
+    "level": 2,
+    "formula": "2A → B",
+    "prompt": "A disappears at 0.08 M/s. Find the reaction rate normalized to the coefficient of A.",
+    "answer": 0.04,
+    "out": "M/s",
+    "hint": "Divide the disappearance rate by the reactant coefficient.",
+    "steps": "0.08 / 2 = 0.04 M/s.",
+    "meta": [
+      0.08,
+      2
+    ]
+  },
+  {
+    "id": "ke0190",
+    "skill": "Rate laws",
+    "level": 2,
+    "formula": "rate = k[A]^2[B]^2",
+    "prompt": "Given k = 0.15 in compatible units, [A] = 0.4 M and [B] = 0.35 M, find the rate.",
+    "answer": 0.00294,
+    "out": "M/s",
+    "hint": "Raise each concentration to its stated order and multiply by k.",
+    "steps": "0.15 × 0.4^2 × 0.35^2 = 0.00294 M/s.",
+    "meta": [
+      0.15,
+      0.4,
+      0.35,
+      2,
+      2
+    ]
+  },
+  {
+    "id": "ke0191",
+    "skill": "Reaction order",
+    "level": 2,
+    "formula": "rate = k[A]^m",
+    "prompt": "Increasing [A] by a factor of 6 changes the initial rate by a factor of 6, at fixed temperature. Find m.",
+    "answer": 1,
+    "out": "order",
+    "hint": "Compare the rate factor with powers of the concentration factor.",
+    "steps": "6^1 = 6; order = 1.",
+    "meta": [
+      6,
+      1
+    ]
+  },
+  {
+    "id": "ke0192",
+    "skill": "First order decay",
+    "level": 3,
+    "formula": "[A]t = [A]₀ exp(−kt)",
+    "prompt": "A first-order reaction starts at 0.65 M, k = 0.05 s⁻¹. Find [A] after 44 s.",
+    "answer": 0.07202205293551701,
+    "out": "M",
+    "hint": "Use the exponential integrated rate law.",
+    "steps": "0.65 × exp(−0.05 × 44) = 0.072022053 M.",
+    "meta": [
+      0.65,
+      0.05,
+      44
+    ]
+  },
+  {
+    "id": "ke0193",
+    "skill": "Half life",
+    "level": 2,
+    "formula": "First-order reaction",
+    "prompt": "For a first-order reaction with k = 0.061 s⁻¹, calculate its half-life.",
+    "answer": 11.363068533769596,
+    "out": "s",
+    "hint": "For first-order reactions, half-life is ln(2) divided by k.",
+    "steps": "ln(2) / 0.061 = 11.363069 s.",
+    "meta": [
+      0.061
+    ]
+  },
+  {
+    "id": "ke0194",
+    "skill": "Activation energy",
+    "level": 1,
+    "formula": "Reaction energy profile",
+    "prompt": "Reactants: 44 kJ/mol; products: 33 kJ/mol; transition state: 72 kJ/mol. Calculate forward activation energy.",
+    "answer": 28,
+    "out": "kJ/mol",
+    "hint": "Subtract reactant energy from transition-state energy.",
+    "steps": "72 − 44 = 28 kJ/mol.",
+    "meta": [
+      44,
+      33,
+      72
+    ]
+  },
+  {
+    "id": "ke0195",
+    "skill": "Equilibrium constant",
+    "level": 2,
+    "formula": "A + B ⇌ 2C",
+    "prompt": "At equilibrium, [A] = 0.9 M, [B] = 0.2 M, [C] = 0.98 M. Find Kc using concentrations relative to 1 M.",
+    "answer": 5.335555555555555,
+    "out": "ratio",
+    "hint": "Products over reactants; coefficients are exponents.",
+    "steps": "0.98² / (0.9 × 0.2) = 5.3355556.",
+    "meta": [
+      0.9,
+      0.2,
+      0.98
+    ]
+  },
+  {
+    "id": "ke0196",
+    "skill": "Reaction quotient",
+    "level": 2,
+    "formula": "A ⇌ B",
+    "prompt": "At this instant [A] = 1.15 M and [B] = 0.4 M. Find Qc using concentrations relative to 1 M.",
+    "answer": 0.3478260869565218,
+    "out": "ratio",
+    "hint": "Divide product concentration by reactant concentration.",
+    "steps": "0.4 / 1.15 = 0.34782609.",
+    "meta": [
+      1.15,
+      0.4
+    ]
+  },
+  {
+    "id": "ke0197",
+    "skill": "Equilibrium direction",
+    "level": 2,
+    "formula": "A ⇌ B",
+    "prompt": "At a fixed temperature K = 0.75, Q = 1.5. Which net direction occurs: forward, reverse, or neither?",
+    "answer": "reverse",
+    "out": "text",
+    "hint": "Compare Q to K.",
+    "steps": "Q is greater than K; net direction: reverse.",
+    "meta": [
+      0.75,
+      1.5
+    ]
+  },
+  {
+    "id": "ke0198",
+    "skill": "Equilibrium composition",
+    "level": 3,
+    "formula": "A ⇌ B",
+    "prompt": "In a closed constant-volume ideal model, [A] + [B] = 3.05 M and K = [B]/[A] = 2.25. Calculate equilibrium [B].",
+    "answer": 2.1115384615384616,
+    "out": "M",
+    "hint": "Use [B] = K[A] together with the total concentration.",
+    "steps": "3.05 × 2.25/(1 + 2.25) = 2.1115385 M.",
+    "meta": [
+      3.05,
+      2.25
+    ]
+  },
+  {
+    "id": "ke0199",
+    "skill": "Average reaction rate",
+    "level": 1,
+    "formula": "A → B",
+    "prompt": "[A] falls from 0.96 M to 0.85 M in 59 s. Calculate the positive average disappearance rate.",
+    "answer": 0.0018644067796610168,
+    "out": "M/s",
+    "hint": "Subtract final concentration from initial, then divide by time.",
+    "steps": "(0.96 − 0.85) / 59 = 0.0018644068 M/s.",
+    "meta": [
+      0.96,
+      0.85,
+      59
+    ]
+  },
+  {
+    "id": "ke0200",
+    "skill": "Stoichiometric rates",
+    "level": 2,
+    "formula": "3A → B",
+    "prompt": "A disappears at 0.084 M/s. Find the reaction rate normalized to the coefficient of A.",
+    "answer": 0.028,
+    "out": "M/s",
+    "hint": "Divide the disappearance rate by the reactant coefficient.",
+    "steps": "0.084 / 3 = 0.028 M/s.",
+    "meta": [
+      0.084,
+      3
+    ]
+  },
+  {
+    "id": "ke0201",
+    "skill": "Rate laws",
+    "level": 2,
+    "formula": "rate = k[A]^0[B]^1",
+    "prompt": "Given k = 0.18 in compatible units, [A] = 0.4 M and [B] = 0.4 M, find the rate.",
+    "answer": 0.072,
+    "out": "M/s",
+    "hint": "Raise each concentration to its stated order and multiply by k.",
+    "steps": "0.18 × 0.4^0 × 0.4^1 = 0.072 M/s.",
+    "meta": [
+      0.18,
+      0.4,
+      0.4,
+      0,
+      1
+    ]
+  },
+  {
+    "id": "ke0202",
+    "skill": "Reaction order",
+    "level": 2,
+    "formula": "rate = k[A]^m",
+    "prompt": "Increasing [A] by a factor of 6 changes the initial rate by a factor of 36, at fixed temperature. Find m.",
+    "answer": 2,
+    "out": "order",
+    "hint": "Compare the rate factor with powers of the concentration factor.",
+    "steps": "6^2 = 36; order = 2.",
+    "meta": [
+      6,
+      2
+    ]
+  },
+  {
+    "id": "ke0203",
+    "skill": "First order decay",
+    "level": 3,
+    "formula": "[A]t = [A]₀ exp(−kt)",
+    "prompt": "A first-order reaction starts at 0.65 M, k = 0.055 s⁻¹. Find [A] after 46 s.",
+    "answer": 0.051778363185833724,
+    "out": "M",
+    "hint": "Use the exponential integrated rate law.",
+    "steps": "0.65 × exp(−0.055 × 46) = 0.051778363 M.",
+    "meta": [
+      0.65,
+      0.055,
+      46
+    ]
+  },
+  {
+    "id": "ke0204",
+    "skill": "Half life",
+    "level": 2,
+    "formula": "First-order reaction",
+    "prompt": "For a first-order reaction with k = 0.064 s⁻¹, calculate its half-life.",
+    "answer": 10.830424696249144,
+    "out": "s",
+    "hint": "For first-order reactions, half-life is ln(2) divided by k.",
+    "steps": "ln(2) / 0.064 = 10.830425 s.",
+    "meta": [
+      0.064
+    ]
+  },
+  {
+    "id": "ke0205",
+    "skill": "Activation energy",
+    "level": 1,
+    "formula": "Reaction energy profile",
+    "prompt": "Reactants: 46 kJ/mol; products: 58 kJ/mol; transition state: 78 kJ/mol. Calculate forward activation energy.",
+    "answer": 32,
+    "out": "kJ/mol",
+    "hint": "Subtract reactant energy from transition-state energy.",
+    "steps": "78 − 46 = 32 kJ/mol.",
+    "meta": [
+      46,
+      58,
+      78
+    ]
+  },
+  {
+    "id": "ke0206",
+    "skill": "Equilibrium constant",
+    "level": 2,
+    "formula": "A + B ⇌ 2C",
+    "prompt": "At equilibrium, [A] = 1.0 M, [B] = 0.2 M, [C] = 1.02 M. Find Kc using concentrations relative to 1 M.",
+    "answer": 5.202,
+    "out": "ratio",
+    "hint": "Products over reactants; coefficients are exponents.",
+    "steps": "1.02² / (1.0 × 0.2) = 5.202.",
+    "meta": [
+      1.0,
+      0.2,
+      1.02
+    ]
+  },
+  {
+    "id": "ke0207",
+    "skill": "Reaction quotient",
+    "level": 2,
+    "formula": "A ⇌ B",
+    "prompt": "At this instant [A] = 1.2 M and [B] = 0.5 M. Find Qc using concentrations relative to 1 M.",
+    "answer": 0.4166666666666667,
+    "out": "ratio",
+    "hint": "Divide product concentration by reactant concentration.",
+    "steps": "0.5 / 1.2 = 0.41666667.",
+    "meta": [
+      1.2,
+      0.5
+    ]
+  },
+  {
+    "id": "ke0208",
+    "skill": "Equilibrium direction",
+    "level": 2,
+    "formula": "A ⇌ B",
+    "prompt": "At a fixed temperature K = 1.0, Q = 0.5. Which net direction occurs: forward, reverse, or neither?",
+    "answer": "forward",
+    "out": "text",
+    "hint": "Compare Q to K.",
+    "steps": "Q is less than K; net direction: forward.",
+    "meta": [
+      1.0,
+      0.5
+    ]
+  },
+  {
+    "id": "ke0209",
+    "skill": "Equilibrium composition",
+    "level": 3,
+    "formula": "A ⇌ B",
+    "prompt": "In a closed constant-volume ideal model, [A] + [B] = 3.2 M and K = [B]/[A] = 0.25. Calculate equilibrium [B].",
+    "answer": 0.64,
+    "out": "M",
+    "hint": "Use [B] = K[A] together with the total concentration.",
+    "steps": "3.2 × 0.25/(1 + 0.25) = 0.64 M.",
+    "meta": [
+      3.2,
+      0.25
+    ]
+  },
+  {
+    "id": "ke0210",
+    "skill": "Average reaction rate",
+    "level": 1,
+    "formula": "A → B",
+    "prompt": "[A] falls from 1.03 M to 0.92 M in 62 s. Calculate the positive average disappearance rate.",
+    "answer": 0.0017741935483870967,
+    "out": "M/s",
+    "hint": "Subtract final concentration from initial, then divide by time.",
+    "steps": "(1.03 − 0.92) / 62 = 0.0017741935 M/s.",
+    "meta": [
+      1.03,
+      0.92,
+      62
+    ]
+  },
+  {
+    "id": "ke0211",
+    "skill": "Stoichiometric rates",
+    "level": 2,
+    "formula": "4A → B",
+    "prompt": "A disappears at 0.088 M/s. Find the reaction rate normalized to the coefficient of A.",
+    "answer": 0.022,
+    "out": "M/s",
+    "hint": "Divide the disappearance rate by the reactant coefficient.",
+    "steps": "0.088 / 4 = 0.022 M/s.",
+    "meta": [
+      0.088,
+      4
+    ]
+  },
+  {
+    "id": "ke0212",
+    "skill": "Rate laws",
+    "level": 2,
+    "formula": "rate = k[A]^1[B]^1",
+    "prompt": "Given k = 0.21 in compatible units, [A] = 0.4 M and [B] = 0.45 M, find the rate.",
+    "answer": 0.0378,
+    "out": "M/s",
+    "hint": "Raise each concentration to its stated order and multiply by k.",
+    "steps": "0.21 × 0.4^1 × 0.45^1 = 0.0378 M/s.",
+    "meta": [
+      0.21,
+      0.4,
+      0.45,
+      1,
+      1
+    ]
+  },
+  {
+    "id": "ke0213",
+    "skill": "Reaction order",
+    "level": 2,
+    "formula": "rate = k[A]^m",
+    "prompt": "Increasing [A] by a factor of 6 changes the initial rate by a factor of 216, at fixed temperature. Find m.",
+    "answer": 3,
+    "out": "order",
+    "hint": "Compare the rate factor with powers of the concentration factor.",
+    "steps": "6^3 = 216; order = 3.",
+    "meta": [
+      6,
+      3
+    ]
+  },
+  {
+    "id": "ke0214",
+    "skill": "First order decay",
+    "level": 3,
+    "formula": "[A]t = [A]₀ exp(−kt)",
+    "prompt": "A first-order reaction starts at 0.65 M, k = 0.06 s⁻¹. Find [A] after 48 s.",
+    "answer": 0.03648759584218692,
+    "out": "M",
+    "hint": "Use the exponential integrated rate law.",
+    "steps": "0.65 × exp(−0.06 × 48) = 0.036487596 M.",
+    "meta": [
+      0.65,
+      0.06,
+      48
+    ]
+  },
+  {
+    "id": "ke0215",
+    "skill": "Half life",
+    "level": 2,
+    "formula": "First-order reaction",
+    "prompt": "For a first-order reaction with k = 0.067 s⁻¹, calculate its half-life.",
+    "answer": 10.345480306864854,
+    "out": "s",
+    "hint": "For first-order reactions, half-life is ln(2) divided by k.",
+    "steps": "ln(2) / 0.067 = 10.34548 s.",
+    "meta": [
+      0.067
+    ]
+  },
+  {
+    "id": "ke0216",
+    "skill": "Activation energy",
+    "level": 1,
+    "formula": "Reaction energy profile",
+    "prompt": "Reactants: 48 kJ/mol; products: 35 kJ/mol; transition state: 69 kJ/mol. Calculate forward activation energy.",
+    "answer": 21,
+    "out": "kJ/mol",
+    "hint": "Subtract reactant energy from transition-state energy.",
+    "steps": "69 − 48 = 21 kJ/mol.",
+    "meta": [
+      48,
+      35,
+      69
+    ]
+  },
+  {
+    "id": "ke0217",
+    "skill": "Equilibrium constant",
+    "level": 2,
+    "formula": "A + B ⇌ 2C",
+    "prompt": "At equilibrium, [A] = 1.1 M, [B] = 0.2 M, [C] = 1.06 M. Find Kc using concentrations relative to 1 M.",
+    "answer": 5.107272727272727,
+    "out": "ratio",
+    "hint": "Products over reactants; coefficients are exponents.",
+    "steps": "1.06² / (1.1 × 0.2) = 5.1072727.",
+    "meta": [
+      1.1,
+      0.2,
+      1.06
+    ]
+  },
+  {
+    "id": "ke0218",
+    "skill": "Reaction quotient",
+    "level": 2,
+    "formula": "A ⇌ B",
+    "prompt": "At this instant [A] = 1.25 M and [B] = 0.6 M. Find Qc using concentrations relative to 1 M.",
+    "answer": 0.48,
+    "out": "ratio",
+    "hint": "Divide product concentration by reactant concentration.",
+    "steps": "0.6 / 1.25 = 0.48.",
+    "meta": [
+      1.25,
+      0.6
+    ]
+  },
+  {
+    "id": "ke0219",
+    "skill": "Equilibrium direction",
+    "level": 2,
+    "formula": "A ⇌ B",
+    "prompt": "At a fixed temperature K = 1.25, Q = 1.25. Which net direction occurs: forward, reverse, or neither?",
+    "answer": "neither",
+    "out": "text",
+    "hint": "Compare Q to K.",
+    "steps": "Q is equal to K; net direction: neither.",
+    "meta": [
+      1.25,
+      1.25
+    ]
+  },
+  {
+    "id": "ke0220",
+    "skill": "Equilibrium composition",
+    "level": 3,
+    "formula": "A ⇌ B",
+    "prompt": "In a closed constant-volume ideal model, [A] + [B] = 3.35 M and K = [B]/[A] = 0.5. Calculate equilibrium [B].",
+    "answer": 1.1166666666666667,
+    "out": "M",
+    "hint": "Use [B] = K[A] together with the total concentration.",
+    "steps": "3.35 × 0.5/(1 + 0.5) = 1.1166667 M.",
+    "meta": [
+      3.35,
+      0.5
+    ]
+  },
+  {
+    "id": "ke0221",
+    "skill": "Average reaction rate",
+    "level": 1,
+    "formula": "A → B",
+    "prompt": "[A] falls from 0.4 M to 0.26 M in 65 s. Calculate the positive average disappearance rate.",
+    "answer": 0.002153846153846154,
+    "out": "M/s",
+    "hint": "Subtract final concentration from initial, then divide by time.",
+    "steps": "(0.4 − 0.26) / 65 = 0.0021538462 M/s.",
+    "meta": [
+      0.4,
+      0.26,
+      65
+    ]
+  },
+  {
+    "id": "ke0222",
+    "skill": "Stoichiometric rates",
+    "level": 2,
+    "formula": "1A → B",
+    "prompt": "A disappears at 0.092 M/s. Find the reaction rate normalized to the coefficient of A.",
+    "answer": 0.092,
+    "out": "M/s",
+    "hint": "Divide the disappearance rate by the reactant coefficient.",
+    "steps": "0.092 / 1 = 0.092 M/s.",
+    "meta": [
+      0.092,
+      1
+    ]
+  },
+  {
+    "id": "ke0223",
+    "skill": "Rate laws",
+    "level": 2,
+    "formula": "rate = k[A]^2[B]^1",
+    "prompt": "Given k = 0.24 in compatible units, [A] = 0.4 M and [B] = 0.5 M, find the rate.",
+    "answer": 0.019200000000000002,
+    "out": "M/s",
+    "hint": "Raise each concentration to its stated order and multiply by k.",
+    "steps": "0.24 × 0.4^2 × 0.5^1 = 0.0192 M/s.",
+    "meta": [
+      0.24,
+      0.4,
+      0.5,
+      2,
+      1
+    ]
+  },
+  {
+    "id": "ke0224",
+    "skill": "Reaction order",
+    "level": 2,
+    "formula": "rate = k[A]^m",
+    "prompt": "Increasing [A] by a factor of 7 changes the initial rate by a factor of 1, at fixed temperature. Find m.",
+    "answer": 0,
+    "out": "order",
+    "hint": "Compare the rate factor with powers of the concentration factor.",
+    "steps": "7^0 = 1; order = 0.",
+    "meta": [
+      7,
+      0
+    ]
+  },
+  {
+    "id": "ke0225",
+    "skill": "First order decay",
+    "level": 3,
+    "formula": "[A]t = [A]₀ exp(−kt)",
+    "prompt": "A first-order reaction starts at 0.8 M, k = 0.015 s⁻¹. Find [A] after 50 s.",
+    "answer": 0.3778932421928118,
+    "out": "M",
+    "hint": "Use the exponential integrated rate law.",
+    "steps": "0.8 × exp(−0.015 × 50) = 0.37789324 M.",
+    "meta": [
+      0.8,
+      0.015,
+      50
+    ]
+  },
+  {
+    "id": "ke0226",
+    "skill": "Half life",
+    "level": 2,
+    "formula": "First-order reaction",
+    "prompt": "For a first-order reaction with k = 0.07 s⁻¹, calculate its half-life.",
+    "answer": 9.902102579427789,
+    "out": "s",
+    "hint": "For first-order reactions, half-life is ln(2) divided by k.",
+    "steps": "ln(2) / 0.07 = 9.9021026 s.",
+    "meta": [
+      0.07
+    ]
+  },
+  {
+    "id": "ke0227",
+    "skill": "Activation energy",
+    "level": 1,
+    "formula": "Reaction energy profile",
+    "prompt": "Reactants: 50 kJ/mol; products: 64 kJ/mol; transition state: 86 kJ/mol. Calculate forward activation energy.",
+    "answer": 36,
+    "out": "kJ/mol",
+    "hint": "Subtract reactant energy from transition-state energy.",
+    "steps": "86 − 50 = 36 kJ/mol.",
+    "meta": [
+      50,
+      64,
+      86
+    ]
+  },
+  {
+    "id": "ke0228",
+    "skill": "Equilibrium constant",
+    "level": 2,
+    "formula": "A + B ⇌ 2C",
+    "prompt": "At equilibrium, [A] = 0.2 M, [B] = 0.25 M, [C] = 1.1 M. Find Kc using concentrations relative to 1 M.",
+    "answer": 24.200000000000003,
+    "out": "ratio",
+    "hint": "Products over reactants; coefficients are exponents.",
+    "steps": "1.1² / (0.2 × 0.25) = 24.2.",
+    "meta": [
+      0.2,
+      0.25,
+      1.1
+    ]
+  },
+  {
+    "id": "ke0229",
+    "skill": "Reaction quotient",
+    "level": 2,
+    "formula": "A ⇌ B",
+    "prompt": "At this instant [A] = 1.3 M and [B] = 0.7 M. Find Qc using concentrations relative to 1 M.",
+    "answer": 0.5384615384615384,
+    "out": "ratio",
+    "hint": "Divide product concentration by reactant concentration.",
+    "steps": "0.7 / 1.3 = 0.53846154.",
+    "meta": [
+      1.3,
+      0.7
+    ]
+  },
+  {
+    "id": "ke0230",
+    "skill": "Equilibrium direction",
+    "level": 2,
+    "formula": "A ⇌ B",
+    "prompt": "At a fixed temperature K = 1.5, Q = 3.0. Which net direction occurs: forward, reverse, or neither?",
+    "answer": "reverse",
+    "out": "text",
+    "hint": "Compare Q to K.",
+    "steps": "Q is greater than K; net direction: reverse.",
+    "meta": [
+      1.5,
+      3.0
+    ]
+  },
+  {
+    "id": "ke0231",
+    "skill": "Equilibrium composition",
+    "level": 3,
+    "formula": "A ⇌ B",
+    "prompt": "In a closed constant-volume ideal model, [A] + [B] = 3.5 M and K = [B]/[A] = 0.75. Calculate equilibrium [B].",
+    "answer": 1.5,
+    "out": "M",
+    "hint": "Use [B] = K[A] together with the total concentration.",
+    "steps": "3.5 × 0.75/(1 + 0.75) = 1.5 M.",
+    "meta": [
+      3.5,
+      0.75
+    ]
+  },
+  {
+    "id": "ke0232",
+    "skill": "Average reaction rate",
+    "level": 1,
+    "formula": "A → B",
+    "prompt": "[A] falls from 0.47 M to 0.33 M in 68 s. Calculate the positive average disappearance rate.",
+    "answer": 0.002058823529411764,
+    "out": "M/s",
+    "hint": "Subtract final concentration from initial, then divide by time.",
+    "steps": "(0.47 − 0.33) / 68 = 0.0020588235 M/s.",
+    "meta": [
+      0.47,
+      0.33,
+      68
+    ]
+  },
+  {
+    "id": "ke0233",
+    "skill": "Stoichiometric rates",
+    "level": 2,
+    "formula": "2A → B",
+    "prompt": "A disappears at 0.096 M/s. Find the reaction rate normalized to the coefficient of A.",
+    "answer": 0.048,
+    "out": "M/s",
+    "hint": "Divide the disappearance rate by the reactant coefficient.",
+    "steps": "0.096 / 2 = 0.048 M/s.",
+    "meta": [
+      0.096,
+      2
+    ]
+  },
+  {
+    "id": "ke0234",
+    "skill": "Rate laws",
+    "level": 2,
+    "formula": "rate = k[A]^0[B]^2",
+    "prompt": "Given k = 0.27 in compatible units, [A] = 0.4 M and [B] = 0.55 M, find the rate.",
+    "answer": 0.08167500000000001,
+    "out": "M/s",
+    "hint": "Raise each concentration to its stated order and multiply by k.",
+    "steps": "0.27 × 0.4^0 × 0.55^2 = 0.081675 M/s.",
+    "meta": [
+      0.27,
+      0.4,
+      0.55,
+      0,
+      2
+    ]
+  },
+  {
+    "id": "ke0235",
+    "skill": "Reaction order",
+    "level": 2,
+    "formula": "rate = k[A]^m",
+    "prompt": "Increasing [A] by a factor of 7 changes the initial rate by a factor of 7, at fixed temperature. Find m.",
+    "answer": 1,
+    "out": "order",
+    "hint": "Compare the rate factor with powers of the concentration factor.",
+    "steps": "7^1 = 7; order = 1.",
+    "meta": [
+      7,
+      1
+    ]
+  },
+  {
+    "id": "ke0236",
+    "skill": "First order decay",
+    "level": 3,
+    "formula": "[A]t = [A]₀ exp(−kt)",
+    "prompt": "A first-order reaction starts at 0.8 M, k = 0.02 s⁻¹. Find [A] after 52 s.",
+    "answer": 0.28276374556702416,
+    "out": "M",
+    "hint": "Use the exponential integrated rate law.",
+    "steps": "0.8 × exp(−0.02 × 52) = 0.28276375 M.",
+    "meta": [
+      0.8,
+      0.02,
+      52
+    ]
+  },
+  {
+    "id": "ke0237",
+    "skill": "Half life",
+    "level": 2,
+    "formula": "First-order reaction",
+    "prompt": "For a first-order reaction with k = 0.073 s⁻¹, calculate its half-life.",
+    "answer": 9.495166856985552,
+    "out": "s",
+    "hint": "For first-order reactions, half-life is ln(2) divided by k.",
+    "steps": "ln(2) / 0.073 = 9.4951669 s.",
+    "meta": [
+      0.073
+    ]
+  },
+  {
+    "id": "ke0238",
+    "skill": "Activation energy",
+    "level": 1,
+    "formula": "Reaction energy profile",
+    "prompt": "Reactants: 52 kJ/mol; products: 37 kJ/mol; transition state: 75 kJ/mol. Calculate forward activation energy.",
+    "answer": 23,
+    "out": "kJ/mol",
+    "hint": "Subtract reactant energy from transition-state energy.",
+    "steps": "75 − 52 = 23 kJ/mol.",
+    "meta": [
+      52,
+      37,
+      75
+    ]
+  },
+  {
+    "id": "ke0239",
+    "skill": "Equilibrium constant",
+    "level": 2,
+    "formula": "A + B ⇌ 2C",
+    "prompt": "At equilibrium, [A] = 0.3 M, [B] = 0.25 M, [C] = 1.14 M. Find Kc using concentrations relative to 1 M.",
+    "answer": 17.328,
+    "out": "ratio",
+    "hint": "Products over reactants; coefficients are exponents.",
+    "steps": "1.14² / (0.3 × 0.25) = 17.328.",
+    "meta": [
+      0.3,
+      0.25,
+      1.14
+    ]
+  },
+  {
+    "id": "ke0240",
+    "skill": "Reaction quotient",
+    "level": 2,
+    "formula": "A ⇌ B",
+    "prompt": "At this instant [A] = 1.35 M and [B] = 0.1 M. Find Qc using concentrations relative to 1 M.",
+    "answer": 0.07407407407407407,
+    "out": "ratio",
+    "hint": "Divide product concentration by reactant concentration.",
+    "steps": "0.1 / 1.35 = 0.074074074.",
+    "meta": [
+      1.35,
+      0.1
+    ]
+  },
+  {
+    "id": "ke0241",
+    "skill": "Equilibrium direction",
+    "level": 2,
+    "formula": "A ⇌ B",
+    "prompt": "At a fixed temperature K = 1.75, Q = 0.875. Which net direction occurs: forward, reverse, or neither?",
+    "answer": "forward",
+    "out": "text",
+    "hint": "Compare Q to K.",
+    "steps": "Q is less than K; net direction: forward.",
+    "meta": [
+      1.75,
+      0.875
+    ]
+  },
+  {
+    "id": "ke0242",
+    "skill": "Equilibrium composition",
+    "level": 3,
+    "formula": "A ⇌ B",
+    "prompt": "In a closed constant-volume ideal model, [A] + [B] = 3.65 M and K = [B]/[A] = 1.0. Calculate equilibrium [B].",
+    "answer": 1.825,
+    "out": "M",
+    "hint": "Use [B] = K[A] together with the total concentration.",
+    "steps": "3.65 × 1.0/(1 + 1.0) = 1.825 M.",
+    "meta": [
+      3.65,
+      1.0
+    ]
+  },
+  {
+    "id": "ke0243",
+    "skill": "Average reaction rate",
+    "level": 1,
+    "formula": "A → B",
+    "prompt": "[A] falls from 0.54 M to 0.4 M in 71 s. Calculate the positive average disappearance rate.",
+    "answer": 0.0019718309859154933,
+    "out": "M/s",
+    "hint": "Subtract final concentration from initial, then divide by time.",
+    "steps": "(0.54 − 0.4) / 71 = 0.001971831 M/s.",
+    "meta": [
+      0.54,
+      0.4,
+      71
+    ]
+  },
+  {
+    "id": "ke0244",
+    "skill": "Stoichiometric rates",
+    "level": 2,
+    "formula": "3A → B",
+    "prompt": "A disappears at 0.1 M/s. Find the reaction rate normalized to the coefficient of A.",
+    "answer": 0.03333333333333333,
+    "out": "M/s",
+    "hint": "Divide the disappearance rate by the reactant coefficient.",
+    "steps": "0.1 / 3 = 0.033333333 M/s.",
+    "meta": [
+      0.1,
+      3
+    ]
+  },
+  {
+    "id": "ke0245",
+    "skill": "Rate laws",
+    "level": 2,
+    "formula": "rate = k[A]^1[B]^2",
+    "prompt": "Given k = 0.3 in compatible units, [A] = 0.4 M and [B] = 0.6 M, find the rate.",
+    "answer": 0.043199999999999995,
+    "out": "M/s",
+    "hint": "Raise each concentration to its stated order and multiply by k.",
+    "steps": "0.3 × 0.4^1 × 0.6^2 = 0.0432 M/s.",
+    "meta": [
+      0.3,
+      0.4,
+      0.6,
+      1,
+      2
+    ]
+  },
+  {
+    "id": "ke0246",
+    "skill": "Reaction order",
+    "level": 2,
+    "formula": "rate = k[A]^m",
+    "prompt": "Increasing [A] by a factor of 7 changes the initial rate by a factor of 49, at fixed temperature. Find m.",
+    "answer": 2,
+    "out": "order",
+    "hint": "Compare the rate factor with powers of the concentration factor.",
+    "steps": "7^2 = 49; order = 2.",
+    "meta": [
+      7,
+      2
+    ]
+  },
+  {
+    "id": "ke0247",
+    "skill": "First order decay",
+    "level": 3,
+    "formula": "[A]t = [A]₀ exp(−kt)",
+    "prompt": "A first-order reaction starts at 0.8 M, k = 0.025 s⁻¹. Find [A] after 54 s.",
+    "answer": 0.20739220851671322,
+    "out": "M",
+    "hint": "Use the exponential integrated rate law.",
+    "steps": "0.8 × exp(−0.025 × 54) = 0.20739221 M.",
+    "meta": [
+      0.8,
+      0.025,
+      54
+    ]
+  },
+  {
+    "id": "ke0248",
+    "skill": "Half life",
+    "level": 2,
+    "formula": "First-order reaction",
+    "prompt": "For a first-order reaction with k = 0.076 s⁻¹, calculate its half-life.",
+    "answer": 9.120357638946649,
+    "out": "s",
+    "hint": "For first-order reactions, half-life is ln(2) divided by k.",
+    "steps": "ln(2) / 0.076 = 9.1203576 s.",
+    "meta": [
+      0.076
+    ]
+  },
+  {
+    "id": "ke0249",
+    "skill": "Activation energy",
+    "level": 1,
+    "formula": "Reaction energy profile",
+    "prompt": "Reactants: 54 kJ/mol; products: 70 kJ/mol; transition state: 94 kJ/mol. Calculate forward activation energy.",
+    "answer": 40,
+    "out": "kJ/mol",
+    "hint": "Subtract reactant energy from transition-state energy.",
+    "steps": "94 − 54 = 40 kJ/mol.",
+    "meta": [
+      54,
+      70,
+      94
+    ]
+  },
+  {
+    "id": "ke0250",
+    "skill": "Equilibrium constant",
+    "level": 2,
+    "formula": "A + B ⇌ 2C",
+    "prompt": "At equilibrium, [A] = 0.4 M, [B] = 0.25 M, [C] = 1.18 M. Find Kc using concentrations relative to 1 M.",
+    "answer": 13.923999999999998,
+    "out": "ratio",
+    "hint": "Products over reactants; coefficients are exponents.",
+    "steps": "1.18² / (0.4 × 0.25) = 13.924.",
+    "meta": [
+      0.4,
+      0.25,
+      1.18
+    ]
+  },
+  {
+    "id": "ke0251",
+    "skill": "Reaction quotient",
+    "level": 2,
+    "formula": "A ⇌ B",
+    "prompt": "At this instant [A] = 1.4 M and [B] = 0.2 M. Find Qc using concentrations relative to 1 M.",
+    "answer": 0.14285714285714288,
+    "out": "ratio",
+    "hint": "Divide product concentration by reactant concentration.",
+    "steps": "0.2 / 1.4 = 0.14285714.",
+    "meta": [
+      1.4,
+      0.2
+    ]
+  },
+  {
+    "id": "ke0252",
+    "skill": "Equilibrium direction",
+    "level": 2,
+    "formula": "A ⇌ B",
+    "prompt": "At a fixed temperature K = 2.0, Q = 2.0. Which net direction occurs: forward, reverse, or neither?",
+    "answer": "neither",
+    "out": "text",
+    "hint": "Compare Q to K.",
+    "steps": "Q is equal to K; net direction: neither.",
+    "meta": [
+      2.0,
+      2.0
+    ]
+  },
+  {
+    "id": "ke0253",
+    "skill": "Equilibrium composition",
+    "level": 3,
+    "formula": "A ⇌ B",
+    "prompt": "In a closed constant-volume ideal model, [A] + [B] = 3.8 M and K = [B]/[A] = 1.25. Calculate equilibrium [B].",
+    "answer": 2.111111111111111,
+    "out": "M",
+    "hint": "Use [B] = K[A] together with the total concentration.",
+    "steps": "3.8 × 1.25/(1 + 1.25) = 2.1111111 M.",
+    "meta": [
+      3.8,
+      1.25
+    ]
+  },
+  {
+    "id": "ke0254",
+    "skill": "Average reaction rate",
+    "level": 1,
+    "formula": "A → B",
+    "prompt": "[A] falls from 0.61 M to 0.47 M in 74 s. Calculate the positive average disappearance rate.",
+    "answer": 0.001891891891891892,
+    "out": "M/s",
+    "hint": "Subtract final concentration from initial, then divide by time.",
+    "steps": "(0.61 − 0.47) / 74 = 0.0018918919 M/s.",
+    "meta": [
+      0.61,
+      0.47,
+      74
+    ]
+  },
+  {
+    "id": "ke0255",
+    "skill": "Stoichiometric rates",
+    "level": 2,
+    "formula": "4A → B",
+    "prompt": "A disappears at 0.104 M/s. Find the reaction rate normalized to the coefficient of A.",
+    "answer": 0.026,
+    "out": "M/s",
+    "hint": "Divide the disappearance rate by the reactant coefficient.",
+    "steps": "0.104 / 4 = 0.026 M/s.",
+    "meta": [
+      0.104,
+      4
+    ]
+  },
+  {
+    "id": "ke0256",
+    "skill": "Rate laws",
+    "level": 2,
+    "formula": "rate = k[A]^2[B]^2",
+    "prompt": "Given k = 0.33 in compatible units, [A] = 0.4 M and [B] = 0.65 M, find the rate.",
+    "answer": 0.02230800000000001,
+    "out": "M/s",
+    "hint": "Raise each concentration to its stated order and multiply by k.",
+    "steps": "0.33 × 0.4^2 × 0.65^2 = 0.022308 M/s.",
+    "meta": [
+      0.33,
+      0.4,
+      0.65,
+      2,
+      2
+    ]
+  },
+  {
+    "id": "ke0257",
+    "skill": "Reaction order",
+    "level": 2,
+    "formula": "rate = k[A]^m",
+    "prompt": "Increasing [A] by a factor of 7 changes the initial rate by a factor of 343, at fixed temperature. Find m.",
+    "answer": 3,
+    "out": "order",
+    "hint": "Compare the rate factor with powers of the concentration factor.",
+    "steps": "7^3 = 343; order = 3.",
+    "meta": [
+      7,
+      3
+    ]
+  },
+  {
+    "id": "ke0258",
+    "skill": "First order decay",
+    "level": 3,
+    "formula": "[A]t = [A]₀ exp(−kt)",
+    "prompt": "A first-order reaction starts at 0.8 M, k = 0.03 s⁻¹. Find [A] after 56 s.",
+    "answer": 0.14909918083152798,
+    "out": "M",
+    "hint": "Use the exponential integrated rate law.",
+    "steps": "0.8 × exp(−0.03 × 56) = 0.14909918 M.",
+    "meta": [
+      0.8,
+      0.03,
+      56
+    ]
+  },
+  {
+    "id": "ke0259",
+    "skill": "Half life",
+    "level": 2,
+    "formula": "First-order reaction",
+    "prompt": "For a first-order reaction with k = 0.079 s⁻¹, calculate its half-life.",
+    "answer": 8.774014943796775,
+    "out": "s",
+    "hint": "For first-order reactions, half-life is ln(2) divided by k.",
+    "steps": "ln(2) / 0.079 = 8.7740149 s.",
+    "meta": [
+      0.079
+    ]
+  },
+  {
+    "id": "ke0260",
+    "skill": "Activation energy",
+    "level": 1,
+    "formula": "Reaction energy profile",
+    "prompt": "Reactants: 56 kJ/mol; products: 39 kJ/mol; transition state: 81 kJ/mol. Calculate forward activation energy.",
+    "answer": 25,
+    "out": "kJ/mol",
+    "hint": "Subtract reactant energy from transition-state energy.",
+    "steps": "81 − 56 = 25 kJ/mol.",
+    "meta": [
+      56,
+      39,
+      81
+    ]
+  },
+  {
+    "id": "ke0261",
+    "skill": "Equilibrium constant",
+    "level": 2,
+    "formula": "A + B ⇌ 2C",
+    "prompt": "At equilibrium, [A] = 0.5 M, [B] = 0.25 M, [C] = 1.22 M. Find Kc using concentrations relative to 1 M.",
+    "answer": 11.9072,
+    "out": "ratio",
+    "hint": "Products over reactants; coefficients are exponents.",
+    "steps": "1.22² / (0.5 × 0.25) = 11.9072.",
+    "meta": [
+      0.5,
+      0.25,
+      1.22
+    ]
+  },
+  {
+    "id": "ke0262",
+    "skill": "Reaction quotient",
+    "level": 2,
+    "formula": "A ⇌ B",
+    "prompt": "At this instant [A] = 1.45 M and [B] = 0.3 M. Find Qc using concentrations relative to 1 M.",
+    "answer": 0.20689655172413793,
+    "out": "ratio",
+    "hint": "Divide product concentration by reactant concentration.",
+    "steps": "0.3 / 1.45 = 0.20689655.",
+    "meta": [
+      1.45,
+      0.3
+    ]
+  },
+  {
+    "id": "ke0263",
+    "skill": "Equilibrium direction",
+    "level": 2,
+    "formula": "A ⇌ B",
+    "prompt": "At a fixed temperature K = 2.25, Q = 4.5. Which net direction occurs: forward, reverse, or neither?",
+    "answer": "reverse",
+    "out": "text",
+    "hint": "Compare Q to K.",
+    "steps": "Q is greater than K; net direction: reverse.",
+    "meta": [
+      2.25,
+      4.5
+    ]
+  },
+  {
+    "id": "ke0264",
+    "skill": "Equilibrium composition",
+    "level": 3,
+    "formula": "A ⇌ B",
+    "prompt": "In a closed constant-volume ideal model, [A] + [B] = 3.95 M and K = [B]/[A] = 1.5. Calculate equilibrium [B].",
+    "answer": 2.37,
+    "out": "M",
+    "hint": "Use [B] = K[A] together with the total concentration.",
+    "steps": "3.95 × 1.5/(1 + 1.5) = 2.37 M.",
+    "meta": [
+      3.95,
+      1.5
+    ]
+  },
+  {
+    "id": "ke0265",
+    "skill": "Average reaction rate",
+    "level": 1,
+    "formula": "A → B",
+    "prompt": "[A] falls from 0.68 M to 0.54 M in 77 s. Calculate the positive average disappearance rate.",
+    "answer": 0.0018181818181818184,
+    "out": "M/s",
+    "hint": "Subtract final concentration from initial, then divide by time.",
+    "steps": "(0.68 − 0.54) / 77 = 0.0018181818 M/s.",
+    "meta": [
+      0.68,
+      0.54,
+      77
+    ]
+  },
+  {
+    "id": "ke0266",
+    "skill": "Stoichiometric rates",
+    "level": 2,
+    "formula": "1A → B",
+    "prompt": "A disappears at 0.108 M/s. Find the reaction rate normalized to the coefficient of A.",
+    "answer": 0.108,
+    "out": "M/s",
+    "hint": "Divide the disappearance rate by the reactant coefficient.",
+    "steps": "0.108 / 1 = 0.108 M/s.",
+    "meta": [
+      0.108,
+      1
+    ]
+  },
+  {
+    "id": "ke0267",
+    "skill": "Rate laws",
+    "level": 2,
+    "formula": "rate = k[A]^0[B]^1",
+    "prompt": "Given k = 0.12 in compatible units, [A] = 0.5 M and [B] = 0.3 M, find the rate.",
+    "answer": 0.036,
+    "out": "M/s",
+    "hint": "Raise each concentration to its stated order and multiply by k.",
+    "steps": "0.12 × 0.5^0 × 0.3^1 = 0.036 M/s.",
+    "meta": [
+      0.12,
+      0.5,
+      0.3,
+      0,
+      1
+    ]
+  },
+  {
+    "id": "ke0268",
+    "skill": "Reaction order",
+    "level": 2,
+    "formula": "rate = k[A]^m",
+    "prompt": "Increasing [A] by a factor of 8 changes the initial rate by a factor of 1, at fixed temperature. Find m.",
+    "answer": 0,
+    "out": "order",
+    "hint": "Compare the rate factor with powers of the concentration factor.",
+    "steps": "8^0 = 1; order = 0.",
+    "meta": [
+      8,
+      0
+    ]
+  },
+  {
+    "id": "ke0269",
+    "skill": "First order decay",
+    "level": 3,
+    "formula": "[A]t = [A]₀ exp(−kt)",
+    "prompt": "A first-order reaction starts at 0.8 M, k = 0.035 s⁻¹. Find [A] after 58 s.",
+    "answer": 0.10506841691879443,
+    "out": "M",
+    "hint": "Use the exponential integrated rate law.",
+    "steps": "0.8 × exp(−0.035 × 58) = 0.10506842 M.",
+    "meta": [
+      0.8,
+      0.035,
+      58
+    ]
+  },
+  {
+    "id": "ke0270",
+    "skill": "Half life",
+    "level": 2,
+    "formula": "First-order reaction",
+    "prompt": "For a first-order reaction with k = 0.082 s⁻¹, calculate its half-life.",
+    "answer": 8.453014397072502,
+    "out": "s",
+    "hint": "For first-order reactions, half-life is ln(2) divided by k.",
+    "steps": "ln(2) / 0.082 = 8.4530144 s.",
+    "meta": [
+      0.082
+    ]
+  },
+  {
+    "id": "ke0271",
+    "skill": "Activation energy",
+    "level": 1,
+    "formula": "Reaction energy profile",
+    "prompt": "Reactants: 58 kJ/mol; products: 68 kJ/mol; transition state: 94 kJ/mol. Calculate forward activation energy.",
+    "answer": 36,
+    "out": "kJ/mol",
+    "hint": "Subtract reactant energy from transition-state energy.",
+    "steps": "94 − 58 = 36 kJ/mol.",
+    "meta": [
+      58,
+      68,
+      94
+    ]
+  },
+  {
+    "id": "ke0272",
+    "skill": "Equilibrium constant",
+    "level": 2,
+    "formula": "A + B ⇌ 2C",
+    "prompt": "At equilibrium, [A] = 0.6 M, [B] = 0.25 M, [C] = 1.26 M. Find Kc using concentrations relative to 1 M.",
+    "answer": 10.584000000000001,
+    "out": "ratio",
+    "hint": "Products over reactants; coefficients are exponents.",
+    "steps": "1.26² / (0.6 × 0.25) = 10.584.",
+    "meta": [
+      0.6,
+      0.25,
+      1.26
+    ]
+  },
+  {
+    "id": "ke0273",
+    "skill": "Reaction quotient",
+    "level": 2,
+    "formula": "A ⇌ B",
+    "prompt": "At this instant [A] = 1.5 M and [B] = 0.4 M. Find Qc using concentrations relative to 1 M.",
+    "answer": 0.26666666666666666,
+    "out": "ratio",
+    "hint": "Divide product concentration by reactant concentration.",
+    "steps": "0.4 / 1.5 = 0.26666667.",
+    "meta": [
+      1.5,
+      0.4
+    ]
+  },
+  {
+    "id": "ke0275",
+    "skill": "Equilibrium composition",
+    "level": 3,
+    "formula": "A ⇌ B",
+    "prompt": "In a closed constant-volume ideal model, [A] + [B] = 4.1 M and K = [B]/[A] = 1.75. Calculate equilibrium [B].",
+    "answer": 2.609090909090909,
+    "out": "M",
+    "hint": "Use [B] = K[A] together with the total concentration.",
+    "steps": "4.1 × 1.75/(1 + 1.75) = 2.6090909 M.",
+    "meta": [
+      4.1,
+      1.75
+    ]
+  },
+  {
+    "id": "ke0276",
+    "skill": "Average reaction rate",
+    "level": 1,
+    "formula": "A → B",
+    "prompt": "[A] falls from 0.75 M to 0.61 M in 80 s. Calculate the positive average disappearance rate.",
+    "answer": 0.0017500000000000003,
+    "out": "M/s",
+    "hint": "Subtract final concentration from initial, then divide by time.",
+    "steps": "(0.75 − 0.61) / 80 = 0.00175 M/s.",
+    "meta": [
+      0.75,
+      0.61,
+      80
+    ]
+  },
+  {
+    "id": "ke0277",
+    "skill": "Stoichiometric rates",
+    "level": 2,
+    "formula": "2A → B",
+    "prompt": "A disappears at 0.112 M/s. Find the reaction rate normalized to the coefficient of A.",
+    "answer": 0.056,
+    "out": "M/s",
+    "hint": "Divide the disappearance rate by the reactant coefficient.",
+    "steps": "0.112 / 2 = 0.056 M/s.",
+    "meta": [
+      0.112,
+      2
+    ]
+  },
+  {
+    "id": "ke0278",
+    "skill": "Rate laws",
+    "level": 2,
+    "formula": "rate = k[A]^1[B]^1",
+    "prompt": "Given k = 0.15 in compatible units, [A] = 0.5 M and [B] = 0.35 M, find the rate.",
+    "answer": 0.02625,
+    "out": "M/s",
+    "hint": "Raise each concentration to its stated order and multiply by k.",
+    "steps": "0.15 × 0.5^1 × 0.35^1 = 0.02625 M/s.",
+    "meta": [
+      0.15,
+      0.5,
+      0.35,
+      1,
+      1
+    ]
+  },
+  {
+    "id": "ke0279",
+    "skill": "Reaction order",
+    "level": 2,
+    "formula": "rate = k[A]^m",
+    "prompt": "Increasing [A] by a factor of 8 changes the initial rate by a factor of 8, at fixed temperature. Find m.",
+    "answer": 1,
+    "out": "order",
+    "hint": "Compare the rate factor with powers of the concentration factor.",
+    "steps": "8^1 = 8; order = 1.",
+    "meta": [
+      8,
+      1
+    ]
+  },
+  {
+    "id": "ke0280",
+    "skill": "First order decay",
+    "level": 3,
+    "formula": "[A]t = [A]₀ exp(−kt)",
+    "prompt": "A first-order reaction starts at 0.8 M, k = 0.04 s⁻¹. Find [A] after 60 s.",
+    "answer": 0.07257436263153001,
+    "out": "M",
+    "hint": "Use the exponential integrated rate law.",
+    "steps": "0.8 × exp(−0.04 × 60) = 0.072574363 M.",
+    "meta": [
+      0.8,
+      0.04,
+      60
+    ]
+  },
+  {
+    "id": "ke0281",
+    "skill": "Half life",
+    "level": 2,
+    "formula": "First-order reaction",
+    "prompt": "For a first-order reaction with k = 0.085 s⁻¹, calculate its half-life.",
+    "answer": 8.154672712469944,
+    "out": "s",
+    "hint": "For first-order reactions, half-life is ln(2) divided by k.",
+    "steps": "ln(2) / 0.085 = 8.1546727 s.",
+    "meta": [
+      0.085
+    ]
+  },
+  {
+    "id": "ke0282",
+    "skill": "Activation energy",
+    "level": 1,
+    "formula": "Reaction energy profile",
+    "prompt": "Reactants: 60 kJ/mol; products: 49 kJ/mol; transition state: 87 kJ/mol. Calculate forward activation energy.",
+    "answer": 27,
+    "out": "kJ/mol",
+    "hint": "Subtract reactant energy from transition-state energy.",
+    "steps": "87 − 60 = 27 kJ/mol.",
+    "meta": [
+      60,
+      49,
+      87
+    ]
+  },
+  {
+    "id": "ke0283",
+    "skill": "Equilibrium constant",
+    "level": 2,
+    "formula": "A + B ⇌ 2C",
+    "prompt": "At equilibrium, [A] = 0.7 M, [B] = 0.25 M, [C] = 1.3 M. Find Kc using concentrations relative to 1 M.",
+    "answer": 9.657142857142858,
+    "out": "ratio",
+    "hint": "Products over reactants; coefficients are exponents.",
+    "steps": "1.3² / (0.7 × 0.25) = 9.6571429.",
+    "meta": [
+      0.7,
+      0.25,
+      1.3
+    ]
+  },
+  {
+    "id": "ke0284",
+    "skill": "Reaction quotient",
+    "level": 2,
+    "formula": "A ⇌ B",
+    "prompt": "At this instant [A] = 1.55 M and [B] = 0.5 M. Find Qc using concentrations relative to 1 M.",
+    "answer": 0.3225806451612903,
+    "out": "ratio",
+    "hint": "Divide product concentration by reactant concentration.",
+    "steps": "0.5 / 1.55 = 0.32258065.",
+    "meta": [
+      1.55,
+      0.5
+    ]
+  },
+  {
+    "id": "ke0286",
+    "skill": "Equilibrium composition",
+    "level": 3,
+    "formula": "A ⇌ B",
+    "prompt": "In a closed constant-volume ideal model, [A] + [B] = 4.25 M and K = [B]/[A] = 2.0. Calculate equilibrium [B].",
+    "answer": 2.8333333333333335,
+    "out": "M",
+    "hint": "Use [B] = K[A] together with the total concentration.",
+    "steps": "4.25 × 2.0/(1 + 2.0) = 2.8333333 M.",
+    "meta": [
+      4.25,
+      2.0
+    ]
+  },
+  {
+    "id": "ke0287",
+    "skill": "Average reaction rate",
+    "level": 1,
+    "formula": "A → B",
+    "prompt": "[A] falls from 0.82 M to 0.68 M in 83 s. Calculate the positive average disappearance rate.",
+    "answer": 0.0016867469879518061,
+    "out": "M/s",
+    "hint": "Subtract final concentration from initial, then divide by time.",
+    "steps": "(0.82 − 0.68) / 83 = 0.001686747 M/s.",
+    "meta": [
+      0.82,
+      0.68,
+      83
+    ]
+  },
+  {
+    "id": "ke0288",
+    "skill": "Stoichiometric rates",
+    "level": 2,
+    "formula": "3A → B",
+    "prompt": "A disappears at 0.116 M/s. Find the reaction rate normalized to the coefficient of A.",
+    "answer": 0.03866666666666667,
+    "out": "M/s",
+    "hint": "Divide the disappearance rate by the reactant coefficient.",
+    "steps": "0.116 / 3 = 0.038666667 M/s.",
+    "meta": [
+      0.116,
+      3
+    ]
+  },
+  {
+    "id": "ke0289",
+    "skill": "Rate laws",
+    "level": 2,
+    "formula": "rate = k[A]^2[B]^1",
+    "prompt": "Given k = 0.18 in compatible units, [A] = 0.5 M and [B] = 0.4 M, find the rate.",
+    "answer": 0.018,
+    "out": "M/s",
+    "hint": "Raise each concentration to its stated order and multiply by k.",
+    "steps": "0.18 × 0.5^2 × 0.4^1 = 0.018 M/s.",
+    "meta": [
+      0.18,
+      0.5,
+      0.4,
+      2,
+      1
+    ]
+  },
+  {
+    "id": "ke0290",
+    "skill": "Reaction order",
+    "level": 2,
+    "formula": "rate = k[A]^m",
+    "prompt": "Increasing [A] by a factor of 8 changes the initial rate by a factor of 64, at fixed temperature. Find m.",
+    "answer": 2,
+    "out": "order",
+    "hint": "Compare the rate factor with powers of the concentration factor.",
+    "steps": "8^2 = 64; order = 2.",
+    "meta": [
+      8,
+      2
+    ]
+  },
+  {
+    "id": "ke0291",
+    "skill": "First order decay",
+    "level": 3,
+    "formula": "[A]t = [A]₀ exp(−kt)",
+    "prompt": "A first-order reaction starts at 0.8 M, k = 0.045 s⁻¹. Find [A] after 62 s.",
+    "answer": 0.04913697113200011,
+    "out": "M",
+    "hint": "Use the exponential integrated rate law.",
+    "steps": "0.8 × exp(−0.045 × 62) = 0.049136971 M.",
+    "meta": [
+      0.8,
+      0.045,
+      62
+    ]
+  },
+  {
+    "id": "ke0292",
+    "skill": "Half life",
+    "level": 2,
+    "formula": "First-order reaction",
+    "prompt": "For a first-order reaction with k = 0.088 s⁻¹, calculate its half-life.",
+    "answer": 7.876672506363015,
+    "out": "s",
+    "hint": "For first-order reactions, half-life is ln(2) divided by k.",
+    "steps": "ln(2) / 0.088 = 7.8766725 s.",
+    "meta": [
+      0.088
+    ]
+  },
+  {
+    "id": "ke0293",
+    "skill": "Activation energy",
+    "level": 1,
+    "formula": "Reaction energy profile",
+    "prompt": "Reactants: 62 kJ/mol; products: 74 kJ/mol; transition state: 102 kJ/mol. Calculate forward activation energy.",
+    "answer": 40,
+    "out": "kJ/mol",
+    "hint": "Subtract reactant energy from transition-state energy.",
+    "steps": "102 − 62 = 40 kJ/mol.",
+    "meta": [
+      62,
+      74,
+      102
+    ]
+  },
+  {
+    "id": "ke0294",
+    "skill": "Equilibrium constant",
+    "level": 2,
+    "formula": "A + B ⇌ 2C",
+    "prompt": "At equilibrium, [A] = 0.8 M, [B] = 0.25 M, [C] = 1.34 M. Find Kc using concentrations relative to 1 M.",
+    "answer": 8.978000000000002,
+    "out": "ratio",
+    "hint": "Products over reactants; coefficients are exponents.",
+    "steps": "1.34² / (0.8 × 0.25) = 8.978.",
+    "meta": [
+      0.8,
+      0.25,
+      1.34
+    ]
+  },
+  {
+    "id": "ke0295",
+    "skill": "Reaction quotient",
+    "level": 2,
+    "formula": "A ⇌ B",
+    "prompt": "At this instant [A] = 1.6 M and [B] = 0.6 M. Find Qc using concentrations relative to 1 M.",
+    "answer": 0.37499999999999994,
+    "out": "ratio",
+    "hint": "Divide product concentration by reactant concentration.",
+    "steps": "0.6 / 1.6 = 0.375.",
+    "meta": [
+      1.6,
+      0.6
+    ]
+  },
+  {
+    "id": "ke0297",
+    "skill": "Equilibrium composition",
+    "level": 3,
+    "formula": "A ⇌ B",
+    "prompt": "In a closed constant-volume ideal model, [A] + [B] = 4.4 M and K = [B]/[A] = 2.25. Calculate equilibrium [B].",
+    "answer": 3.0461538461538464,
+    "out": "M",
+    "hint": "Use [B] = K[A] together with the total concentration.",
+    "steps": "4.4 × 2.25/(1 + 2.25) = 3.0461538 M.",
+    "meta": [
+      4.4,
+      2.25
+    ]
+  },
+  {
+    "id": "ke0298",
+    "skill": "Average reaction rate",
+    "level": 1,
+    "formula": "A → B",
+    "prompt": "[A] falls from 0.89 M to 0.75 M in 86 s. Calculate the positive average disappearance rate.",
+    "answer": 0.0016279069767441861,
+    "out": "M/s",
+    "hint": "Subtract final concentration from initial, then divide by time.",
+    "steps": "(0.89 − 0.75) / 86 = 0.001627907 M/s.",
+    "meta": [
+      0.89,
+      0.75,
+      86
+    ]
+  },
+  {
+    "id": "ke0299",
+    "skill": "Stoichiometric rates",
+    "level": 2,
+    "formula": "4A → B",
+    "prompt": "A disappears at 0.12 M/s. Find the reaction rate normalized to the coefficient of A.",
+    "answer": 0.03,
+    "out": "M/s",
+    "hint": "Divide the disappearance rate by the reactant coefficient.",
+    "steps": "0.12 / 4 = 0.03 M/s.",
+    "meta": [
+      0.12,
+      4
+    ]
+  },
+  {
+    "id": "ke0300",
+    "skill": "Rate laws",
+    "level": 2,
+    "formula": "rate = k[A]^0[B]^2",
+    "prompt": "Given k = 0.21 in compatible units, [A] = 0.5 M and [B] = 0.45 M, find the rate.",
+    "answer": 0.042525,
+    "out": "M/s",
+    "hint": "Raise each concentration to its stated order and multiply by k.",
+    "steps": "0.21 × 0.5^0 × 0.45^2 = 0.042525 M/s.",
+    "meta": [
+      0.21,
+      0.5,
+      0.45,
+      0,
+      2
+    ]
+  },
+  {
+    "id": "ke0301",
+    "skill": "Reaction order",
+    "level": 2,
+    "formula": "rate = k[A]^m",
+    "prompt": "Increasing [A] by a factor of 8 changes the initial rate by a factor of 512, at fixed temperature. Find m.",
+    "answer": 3,
+    "out": "order",
+    "hint": "Compare the rate factor with powers of the concentration factor.",
+    "steps": "8^3 = 512; order = 3.",
+    "meta": [
+      8,
+      3
+    ]
+  },
+  {
+    "id": "ke0302",
+    "skill": "First order decay",
+    "level": 3,
+    "formula": "[A]t = [A]₀ exp(−kt)",
+    "prompt": "A first-order reaction starts at 0.8 M, k = 0.05 s⁻¹. Find [A] after 64 s.",
+    "answer": 0.03260976318269297,
+    "out": "M",
+    "hint": "Use the exponential integrated rate law.",
+    "steps": "0.8 × exp(−0.05 × 64) = 0.032609763 M.",
+    "meta": [
+      0.8,
+      0.05,
+      64
+    ]
+  },
+  {
+    "id": "ke0303",
+    "skill": "Half life",
+    "level": 2,
+    "formula": "First-order reaction",
+    "prompt": "For a first-order reaction with k = 0.091 s⁻¹, calculate its half-life.",
+    "answer": 7.617001984175223,
+    "out": "s",
+    "hint": "For first-order reactions, half-life is ln(2) divided by k.",
+    "steps": "ln(2) / 0.091 = 7.617002 s.",
+    "meta": [
+      0.091
+    ]
+  },
+  {
+    "id": "ke0304",
+    "skill": "Activation energy",
+    "level": 1,
+    "formula": "Reaction energy profile",
+    "prompt": "Reactants: 64 kJ/mol; products: 51 kJ/mol; transition state: 84 kJ/mol. Calculate forward activation energy.",
+    "answer": 20,
+    "out": "kJ/mol",
+    "hint": "Subtract reactant energy from transition-state energy.",
+    "steps": "84 − 64 = 20 kJ/mol.",
+    "meta": [
+      64,
+      51,
+      84
+    ]
+  },
+  {
+    "id": "ke0305",
+    "skill": "Equilibrium constant",
+    "level": 2,
+    "formula": "A + B ⇌ 2C",
+    "prompt": "At equilibrium, [A] = 0.9 M, [B] = 0.25 M, [C] = 1.38 M. Find Kc using concentrations relative to 1 M.",
+    "answer": 8.463999999999999,
+    "out": "ratio",
+    "hint": "Products over reactants; coefficients are exponents.",
+    "steps": "1.38² / (0.9 × 0.25) = 8.464.",
+    "meta": [
+      0.9,
+      0.25,
+      1.38
+    ]
+  },
+  {
+    "id": "ke0306",
+    "skill": "Reaction quotient",
+    "level": 2,
+    "formula": "A ⇌ B",
+    "prompt": "At this instant [A] = 1.65 M and [B] = 0.7 M. Find Qc using concentrations relative to 1 M.",
+    "answer": 0.42424242424242425,
+    "out": "ratio",
+    "hint": "Divide product concentration by reactant concentration.",
+    "steps": "0.7 / 1.65 = 0.42424242.",
+    "meta": [
+      1.65,
+      0.7
+    ]
+  },
+  {
+    "id": "ke0308",
+    "skill": "Equilibrium composition",
+    "level": 3,
+    "formula": "A ⇌ B",
+    "prompt": "In a closed constant-volume ideal model, [A] + [B] = 4.55 M and K = [B]/[A] = 0.25. Calculate equilibrium [B].",
+    "answer": 0.9099999999999999,
+    "out": "M",
+    "hint": "Use [B] = K[A] together with the total concentration.",
+    "steps": "4.55 × 0.25/(1 + 0.25) = 0.91 M.",
+    "meta": [
+      4.55,
+      0.25
+    ]
+  },
+  {
+    "id": "ke0309",
+    "skill": "Average reaction rate",
+    "level": 1,
+    "formula": "A → B",
+    "prompt": "[A] falls from 0.96 M to 0.82 M in 89 s. Calculate the positive average disappearance rate.",
+    "answer": 0.0015730337078651688,
+    "out": "M/s",
+    "hint": "Subtract final concentration from initial, then divide by time.",
+    "steps": "(0.96 − 0.82) / 89 = 0.0015730337 M/s.",
+    "meta": [
+      0.96,
+      0.82,
+      89
+    ]
+  },
+  {
+    "id": "ke0310",
+    "skill": "Stoichiometric rates",
+    "level": 2,
+    "formula": "1A → B",
+    "prompt": "A disappears at 0.124 M/s. Find the reaction rate normalized to the coefficient of A.",
+    "answer": 0.124,
+    "out": "M/s",
+    "hint": "Divide the disappearance rate by the reactant coefficient.",
+    "steps": "0.124 / 1 = 0.124 M/s.",
+    "meta": [
+      0.124,
+      1
+    ]
+  },
+  {
+    "id": "ke0311",
+    "skill": "Rate laws",
+    "level": 2,
+    "formula": "rate = k[A]^1[B]^2",
+    "prompt": "Given k = 0.24 in compatible units, [A] = 0.5 M and [B] = 0.5 M, find the rate.",
+    "answer": 0.03,
+    "out": "M/s",
+    "hint": "Raise each concentration to its stated order and multiply by k.",
+    "steps": "0.24 × 0.5^1 × 0.5^2 = 0.03 M/s.",
+    "meta": [
+      0.24,
+      0.5,
+      0.5,
+      1,
+      2
+    ]
+  },
+  {
+    "id": "ke0312",
+    "skill": "Reaction order",
+    "level": 2,
+    "formula": "rate = k[A]^m",
+    "prompt": "Increasing [A] by a factor of 9 changes the initial rate by a factor of 1, at fixed temperature. Find m.",
+    "answer": 0,
+    "out": "order",
+    "hint": "Compare the rate factor with powers of the concentration factor.",
+    "steps": "9^0 = 1; order = 0.",
+    "meta": [
+      9,
+      0
+    ]
+  },
+  {
+    "id": "ke0313",
+    "skill": "First order decay",
+    "level": 3,
+    "formula": "[A]t = [A]₀ exp(−kt)",
+    "prompt": "A first-order reaction starts at 0.8 M, k = 0.055 s⁻¹. Find [A] after 66 s.",
+    "answer": 0.021212947527115347,
+    "out": "M",
+    "hint": "Use the exponential integrated rate law.",
+    "steps": "0.8 × exp(−0.055 × 66) = 0.021212948 M.",
+    "meta": [
+      0.8,
+      0.055,
+      66
+    ]
+  },
+  {
+    "id": "ke0314",
+    "skill": "Half life",
+    "level": 2,
+    "formula": "First-order reaction",
+    "prompt": "For a first-order reaction with k = 0.094 s⁻¹, calculate its half-life.",
+    "answer": 7.373906176169631,
+    "out": "s",
+    "hint": "For first-order reactions, half-life is ln(2) divided by k.",
+    "steps": "ln(2) / 0.094 = 7.3739062 s.",
+    "meta": [
+      0.094
+    ]
+  },
+  {
+    "id": "ke0315",
+    "skill": "Activation energy",
+    "level": 1,
+    "formula": "Reaction energy profile",
+    "prompt": "Reactants: 66 kJ/mol; products: 80 kJ/mol; transition state: 101 kJ/mol. Calculate forward activation energy.",
+    "answer": 35,
+    "out": "kJ/mol",
+    "hint": "Subtract reactant energy from transition-state energy.",
+    "steps": "101 − 66 = 35 kJ/mol.",
+    "meta": [
+      66,
+      80,
+      101
+    ]
+  },
+  {
+    "id": "ke0316",
+    "skill": "Equilibrium constant",
+    "level": 2,
+    "formula": "A + B ⇌ 2C",
+    "prompt": "At equilibrium, [A] = 1.0 M, [B] = 0.25 M, [C] = 1.42 M. Find Kc using concentrations relative to 1 M.",
+    "answer": 8.0656,
+    "out": "ratio",
+    "hint": "Products over reactants; coefficients are exponents.",
+    "steps": "1.42² / (1.0 × 0.25) = 8.0656.",
+    "meta": [
+      1.0,
+      0.25,
+      1.42
+    ]
+  },
+  {
+    "id": "ke0317",
+    "skill": "Reaction quotient",
+    "level": 2,
+    "formula": "A ⇌ B",
+    "prompt": "At this instant [A] = 1.7 M and [B] = 0.1 M. Find Qc using concentrations relative to 1 M.",
+    "answer": 0.05882352941176471,
+    "out": "ratio",
+    "hint": "Divide product concentration by reactant concentration.",
+    "steps": "0.1 / 1.7 = 0.058823529.",
+    "meta": [
+      1.7,
+      0.1
+    ]
+  },
+  {
+    "id": "ke0319",
+    "skill": "Equilibrium composition",
+    "level": 3,
+    "formula": "A ⇌ B",
+    "prompt": "In a closed constant-volume ideal model, [A] + [B] = 4.7 M and K = [B]/[A] = 0.5. Calculate equilibrium [B].",
+    "answer": 1.5666666666666667,
+    "out": "M",
+    "hint": "Use [B] = K[A] together with the total concentration.",
+    "steps": "4.7 × 0.5/(1 + 0.5) = 1.5666667 M.",
+    "meta": [
+      4.7,
+      0.5
+    ]
+  },
+  {
+    "id": "ke0320",
+    "skill": "Average reaction rate",
+    "level": 1,
+    "formula": "A → B",
+    "prompt": "[A] falls from 1.03 M to 0.89 M in 92 s. Calculate the positive average disappearance rate.",
+    "answer": 0.0015217391304347828,
+    "out": "M/s",
+    "hint": "Subtract final concentration from initial, then divide by time.",
+    "steps": "(1.03 − 0.89) / 92 = 0.0015217391 M/s.",
+    "meta": [
+      1.03,
+      0.89,
+      92
+    ]
+  },
+  {
+    "id": "ke0321",
+    "skill": "Stoichiometric rates",
+    "level": 2,
+    "formula": "2A → B",
+    "prompt": "A disappears at 0.128 M/s. Find the reaction rate normalized to the coefficient of A.",
+    "answer": 0.064,
+    "out": "M/s",
+    "hint": "Divide the disappearance rate by the reactant coefficient.",
+    "steps": "0.128 / 2 = 0.064 M/s.",
+    "meta": [
+      0.128,
+      2
+    ]
+  },
+  {
+    "id": "ke0322",
+    "skill": "Rate laws",
+    "level": 2,
+    "formula": "rate = k[A]^2[B]^2",
+    "prompt": "Given k = 0.27 in compatible units, [A] = 0.5 M and [B] = 0.55 M, find the rate.",
+    "answer": 0.020418750000000003,
+    "out": "M/s",
+    "hint": "Raise each concentration to its stated order and multiply by k.",
+    "steps": "0.27 × 0.5^2 × 0.55^2 = 0.02041875 M/s.",
+    "meta": [
+      0.27,
+      0.5,
+      0.55,
+      2,
+      2
+    ]
+  },
+  {
+    "id": "ke0323",
+    "skill": "Reaction order",
+    "level": 2,
+    "formula": "rate = k[A]^m",
+    "prompt": "Increasing [A] by a factor of 9 changes the initial rate by a factor of 9, at fixed temperature. Find m.",
+    "answer": 1,
+    "out": "order",
+    "hint": "Compare the rate factor with powers of the concentration factor.",
+    "steps": "9^1 = 9; order = 1.",
+    "meta": [
+      9,
+      1
+    ]
+  },
+  {
+    "id": "ke0324",
+    "skill": "First order decay",
+    "level": 3,
+    "formula": "[A]t = [A]₀ exp(−kt)",
+    "prompt": "A first-order reaction starts at 0.8 M, k = 0.06 s⁻¹. Find [A] after 68 s.",
+    "answer": 0.013525972522164224,
+    "out": "M",
+    "hint": "Use the exponential integrated rate law.",
+    "steps": "0.8 × exp(−0.06 × 68) = 0.013525973 M.",
+    "meta": [
+      0.8,
+      0.06,
+      68
+    ]
+  },
+  {
+    "id": "ke0325",
+    "skill": "Half life",
+    "level": 2,
+    "formula": "First-order reaction",
+    "prompt": "For a first-order reaction with k = 0.097 s⁻¹, calculate its half-life.",
+    "answer": 7.145847222267477,
+    "out": "s",
+    "hint": "For first-order reactions, half-life is ln(2) divided by k.",
+    "steps": "ln(2) / 0.097 = 7.1458472 s.",
+    "meta": [
+      0.097
+    ]
+  },
+  {
+    "id": "ke0326",
+    "skill": "Activation energy",
+    "level": 1,
+    "formula": "Reaction energy profile",
+    "prompt": "Reactants: 68 kJ/mol; products: 53 kJ/mol; transition state: 90 kJ/mol. Calculate forward activation energy.",
+    "answer": 22,
+    "out": "kJ/mol",
+    "hint": "Subtract reactant energy from transition-state energy.",
+    "steps": "90 − 68 = 22 kJ/mol.",
+    "meta": [
+      68,
+      53,
+      90
+    ]
+  },
+  {
+    "id": "ke0327",
+    "skill": "Equilibrium constant",
+    "level": 2,
+    "formula": "A + B ⇌ 2C",
+    "prompt": "At equilibrium, [A] = 1.1 M, [B] = 0.25 M, [C] = 1.46 M. Find Kc using concentrations relative to 1 M.",
+    "answer": 7.751272727272726,
+    "out": "ratio",
+    "hint": "Products over reactants; coefficients are exponents.",
+    "steps": "1.46² / (1.1 × 0.25) = 7.7512727.",
+    "meta": [
+      1.1,
+      0.25,
+      1.46
+    ]
+  },
+  {
+    "id": "ke0328",
+    "skill": "Reaction quotient",
+    "level": 2,
+    "formula": "A ⇌ B",
+    "prompt": "At this instant [A] = 1.75 M and [B] = 0.2 M. Find Qc using concentrations relative to 1 M.",
+    "answer": 0.1142857142857143,
+    "out": "ratio",
+    "hint": "Divide product concentration by reactant concentration.",
+    "steps": "0.2 / 1.75 = 0.11428571.",
+    "meta": [
+      1.75,
+      0.2
+    ]
+  },
+  {
+    "id": "ke0330",
+    "skill": "Equilibrium composition",
+    "level": 3,
+    "formula": "A ⇌ B",
+    "prompt": "In a closed constant-volume ideal model, [A] + [B] = 4.85 M and K = [B]/[A] = 0.75. Calculate equilibrium [B].",
+    "answer": 2.0785714285714283,
+    "out": "M",
+    "hint": "Use [B] = K[A] together with the total concentration.",
+    "steps": "4.85 × 0.75/(1 + 0.75) = 2.0785714 M.",
+    "meta": [
+      4.85,
+      0.75
+    ]
+  },
+  {
+    "id": "ke0331",
+    "skill": "Average reaction rate",
+    "level": 1,
+    "formula": "A → B",
+    "prompt": "[A] falls from 0.4 M to 0.23 M in 95 s. Calculate the positive average disappearance rate.",
+    "answer": 0.0017894736842105265,
+    "out": "M/s",
+    "hint": "Subtract final concentration from initial, then divide by time.",
+    "steps": "(0.4 − 0.23) / 95 = 0.0017894737 M/s.",
+    "meta": [
+      0.4,
+      0.23,
+      95
+    ]
+  },
+  {
+    "id": "ke0332",
+    "skill": "Stoichiometric rates",
+    "level": 2,
+    "formula": "3A → B",
+    "prompt": "A disappears at 0.132 M/s. Find the reaction rate normalized to the coefficient of A.",
+    "answer": 0.044000000000000004,
+    "out": "M/s",
+    "hint": "Divide the disappearance rate by the reactant coefficient.",
+    "steps": "0.132 / 3 = 0.044 M/s.",
+    "meta": [
+      0.132,
+      3
+    ]
+  },
+  {
+    "id": "ke0333",
+    "skill": "Rate laws",
+    "level": 2,
+    "formula": "rate = k[A]^0[B]^1",
+    "prompt": "Given k = 0.3 in compatible units, [A] = 0.5 M and [B] = 0.6 M, find the rate.",
+    "answer": 0.18,
+    "out": "M/s",
+    "hint": "Raise each concentration to its stated order and multiply by k.",
+    "steps": "0.3 × 0.5^0 × 0.6^1 = 0.18 M/s.",
+    "meta": [
+      0.3,
+      0.5,
+      0.6,
+      0,
+      1
+    ]
+  },
+  {
+    "id": "ke0334",
+    "skill": "Reaction order",
+    "level": 2,
+    "formula": "rate = k[A]^m",
+    "prompt": "Increasing [A] by a factor of 9 changes the initial rate by a factor of 81, at fixed temperature. Find m.",
+    "answer": 2,
+    "out": "order",
+    "hint": "Compare the rate factor with powers of the concentration factor.",
+    "steps": "9^2 = 81; order = 2.",
+    "meta": [
+      9,
+      2
+    ]
+  },
+  {
+    "id": "ke0335",
+    "skill": "First order decay",
+    "level": 3,
+    "formula": "[A]t = [A]₀ exp(−kt)",
+    "prompt": "A first-order reaction starts at 0.95 M, k = 0.015 s⁻¹. Find [A] after 70 s.",
+    "answer": 0.33244086165559755,
+    "out": "M",
+    "hint": "Use the exponential integrated rate law.",
+    "steps": "0.95 × exp(−0.015 × 70) = 0.33244086 M.",
+    "meta": [
+      0.95,
+      0.015,
+      70
+    ]
+  },
+  {
+    "id": "ke0336",
+    "skill": "Half life",
+    "level": 2,
+    "formula": "First-order reaction",
+    "prompt": "For a first-order reaction with k = 0.1 s⁻¹, calculate its half-life.",
+    "answer": 6.931471805599452,
+    "out": "s",
+    "hint": "For first-order reactions, half-life is ln(2) divided by k.",
+    "steps": "ln(2) / 0.1 = 6.9314718 s.",
+    "meta": [
+      0.1
+    ]
+  },
+  {
+    "id": "ke0337",
+    "skill": "Activation energy",
+    "level": 1,
+    "formula": "Reaction energy profile",
+    "prompt": "Reactants: 70 kJ/mol; products: 86 kJ/mol; transition state: 109 kJ/mol. Calculate forward activation energy.",
+    "answer": 39,
+    "out": "kJ/mol",
+    "hint": "Subtract reactant energy from transition-state energy.",
+    "steps": "109 − 70 = 39 kJ/mol.",
+    "meta": [
+      70,
+      86,
+      109
+    ]
+  },
+  {
+    "id": "ke0338",
+    "skill": "Equilibrium constant",
+    "level": 2,
+    "formula": "A + B ⇌ 2C",
+    "prompt": "At equilibrium, [A] = 0.2 M, [B] = 0.3 M, [C] = 1.5 M. Find Kc using concentrations relative to 1 M.",
+    "answer": 37.5,
+    "out": "ratio",
+    "hint": "Products over reactants; coefficients are exponents.",
+    "steps": "1.5² / (0.2 × 0.3) = 37.5.",
+    "meta": [
+      0.2,
+      0.3,
+      1.5
+    ]
+  },
+  {
+    "id": "ke0339",
+    "skill": "Reaction quotient",
+    "level": 2,
+    "formula": "A ⇌ B",
+    "prompt": "At this instant [A] = 1.8 M and [B] = 0.3 M. Find Qc using concentrations relative to 1 M.",
+    "answer": 0.16666666666666666,
+    "out": "ratio",
+    "hint": "Divide product concentration by reactant concentration.",
+    "steps": "0.3 / 1.8 = 0.16666667.",
+    "meta": [
+      1.8,
+      0.3
+    ]
+  },
+  {
+    "id": "ke0341",
+    "skill": "Equilibrium composition",
+    "level": 3,
+    "formula": "A ⇌ B",
+    "prompt": "In a closed constant-volume ideal model, [A] + [B] = 5.0 M and K = [B]/[A] = 1.0. Calculate equilibrium [B].",
+    "answer": 2.5,
+    "out": "M",
+    "hint": "Use [B] = K[A] together with the total concentration.",
+    "steps": "5.0 × 1.0/(1 + 1.0) = 2.5 M.",
+    "meta": [
+      5.0,
+      1.0
+    ]
+  },
+  {
+    "id": "ke0342",
+    "skill": "Average reaction rate",
+    "level": 1,
+    "formula": "A → B",
+    "prompt": "[A] falls from 0.47 M to 0.3 M in 98 s. Calculate the positive average disappearance rate.",
+    "answer": 0.0017346938775510202,
+    "out": "M/s",
+    "hint": "Subtract final concentration from initial, then divide by time.",
+    "steps": "(0.47 − 0.3) / 98 = 0.0017346939 M/s.",
+    "meta": [
+      0.47,
+      0.3,
+      98
+    ]
+  },
+  {
+    "id": "ke0343",
+    "skill": "Stoichiometric rates",
+    "level": 2,
+    "formula": "4A → B",
+    "prompt": "A disappears at 0.136 M/s. Find the reaction rate normalized to the coefficient of A.",
+    "answer": 0.034,
+    "out": "M/s",
+    "hint": "Divide the disappearance rate by the reactant coefficient.",
+    "steps": "0.136 / 4 = 0.034 M/s.",
+    "meta": [
+      0.136,
+      4
+    ]
+  },
+  {
+    "id": "ke0344",
+    "skill": "Rate laws",
+    "level": 2,
+    "formula": "rate = k[A]^1[B]^1",
+    "prompt": "Given k = 0.33 in compatible units, [A] = 0.5 M and [B] = 0.65 M, find the rate.",
+    "answer": 0.10725000000000001,
+    "out": "M/s",
+    "hint": "Raise each concentration to its stated order and multiply by k.",
+    "steps": "0.33 × 0.5^1 × 0.65^1 = 0.10725 M/s.",
+    "meta": [
+      0.33,
+      0.5,
+      0.65,
+      1,
+      1
+    ]
+  },
+  {
+    "id": "ke0345",
+    "skill": "Reaction order",
+    "level": 2,
+    "formula": "rate = k[A]^m",
+    "prompt": "Increasing [A] by a factor of 9 changes the initial rate by a factor of 729, at fixed temperature. Find m.",
+    "answer": 3,
+    "out": "order",
+    "hint": "Compare the rate factor with powers of the concentration factor.",
+    "steps": "9^3 = 729; order = 3.",
+    "meta": [
+      9,
+      3
+    ]
+  },
+  {
+    "id": "ke0346",
+    "skill": "First order decay",
+    "level": 3,
+    "formula": "[A]t = [A]₀ exp(−kt)",
+    "prompt": "A first-order reaction starts at 0.95 M, k = 0.02 s⁻¹. Find [A] after 72 s.",
+    "answer": 0.22508137074801565,
+    "out": "M",
+    "hint": "Use the exponential integrated rate law.",
+    "steps": "0.95 × exp(−0.02 × 72) = 0.22508137 M.",
+    "meta": [
+      0.95,
+      0.02,
+      72
+    ]
+  },
+  {
+    "id": "ke0347",
+    "skill": "Half life",
+    "level": 2,
+    "formula": "First-order reaction",
+    "prompt": "For a first-order reaction with k = 0.103 s⁻¹, calculate its half-life.",
+    "answer": 6.729584277281022,
+    "out": "s",
+    "hint": "For first-order reactions, half-life is ln(2) divided by k.",
+    "steps": "ln(2) / 0.103 = 6.7295843 s.",
+    "meta": [
+      0.103
+    ]
+  },
+  {
+    "id": "ke0348",
+    "skill": "Activation energy",
+    "level": 1,
+    "formula": "Reaction energy profile",
+    "prompt": "Reactants: 72 kJ/mol; products: 55 kJ/mol; transition state: 96 kJ/mol. Calculate forward activation energy.",
+    "answer": 24,
+    "out": "kJ/mol",
+    "hint": "Subtract reactant energy from transition-state energy.",
+    "steps": "96 − 72 = 24 kJ/mol.",
+    "meta": [
+      72,
+      55,
+      96
+    ]
+  },
+  {
+    "id": "ke0349",
+    "skill": "Equilibrium constant",
+    "level": 2,
+    "formula": "A + B ⇌ 2C",
+    "prompt": "At equilibrium, [A] = 0.3 M, [B] = 0.3 M, [C] = 1.54 M. Find Kc using concentrations relative to 1 M.",
+    "answer": 26.351111111111113,
+    "out": "ratio",
+    "hint": "Products over reactants; coefficients are exponents.",
+    "steps": "1.54² / (0.3 × 0.3) = 26.351111.",
+    "meta": [
+      0.3,
+      0.3,
+      1.54
+    ]
+  },
+  {
+    "id": "ke0350",
+    "skill": "Reaction quotient",
+    "level": 2,
+    "formula": "A ⇌ B",
+    "prompt": "At this instant [A] = 1.85 M and [B] = 0.4 M. Find Qc using concentrations relative to 1 M.",
+    "answer": 0.21621621621621623,
+    "out": "ratio",
+    "hint": "Divide product concentration by reactant concentration.",
+    "steps": "0.4 / 1.85 = 0.21621622.",
+    "meta": [
+      1.85,
+      0.4
+    ]
+  },
+  {
+    "id": "ke0352",
+    "skill": "Equilibrium composition",
+    "level": 3,
+    "formula": "A ⇌ B",
+    "prompt": "In a closed constant-volume ideal model, [A] + [B] = 5.15 M and K = [B]/[A] = 1.25. Calculate equilibrium [B].",
+    "answer": 2.861111111111111,
+    "out": "M",
+    "hint": "Use [B] = K[A] together with the total concentration.",
+    "steps": "5.15 × 1.25/(1 + 1.25) = 2.8611111 M.",
+    "meta": [
+      5.15,
+      1.25
+    ]
+  },
+  {
+    "id": "ke0353",
+    "skill": "Average reaction rate",
+    "level": 1,
+    "formula": "A → B",
+    "prompt": "[A] falls from 0.54 M to 0.37 M in 101 s. Calculate the positive average disappearance rate.",
+    "answer": 0.0016831683168316836,
+    "out": "M/s",
+    "hint": "Subtract final concentration from initial, then divide by time.",
+    "steps": "(0.54 − 0.37) / 101 = 0.0016831683 M/s.",
+    "meta": [
+      0.54,
+      0.37,
+      101
+    ]
+  },
+  {
+    "id": "ke0354",
+    "skill": "Stoichiometric rates",
+    "level": 2,
+    "formula": "1A → B",
+    "prompt": "A disappears at 0.14 M/s. Find the reaction rate normalized to the coefficient of A.",
+    "answer": 0.14,
+    "out": "M/s",
+    "hint": "Divide the disappearance rate by the reactant coefficient.",
+    "steps": "0.14 / 1 = 0.14 M/s.",
+    "meta": [
+      0.14,
+      1
+    ]
+  },
+  {
+    "id": "ke0355",
+    "skill": "Rate laws",
+    "level": 2,
+    "formula": "rate = k[A]^2[B]^1",
+    "prompt": "Given k = 0.12 in compatible units, [A] = 0.6 M and [B] = 0.3 M, find the rate.",
+    "answer": 0.012959999999999998,
+    "out": "M/s",
+    "hint": "Raise each concentration to its stated order and multiply by k.",
+    "steps": "0.12 × 0.6^2 × 0.3^1 = 0.01296 M/s.",
+    "meta": [
+      0.12,
+      0.6,
+      0.3,
+      2,
+      1
+    ]
+  },
+  {
+    "id": "ke0356",
+    "skill": "Reaction order",
+    "level": 2,
+    "formula": "rate = k[A]^m",
+    "prompt": "Increasing [A] by a factor of 10 changes the initial rate by a factor of 1, at fixed temperature. Find m.",
+    "answer": 0,
+    "out": "order",
+    "hint": "Compare the rate factor with powers of the concentration factor.",
+    "steps": "10^0 = 1; order = 0.",
+    "meta": [
+      10,
+      0
+    ]
+  },
+  {
+    "id": "ke0357",
+    "skill": "First order decay",
+    "level": 3,
+    "formula": "[A]t = [A]₀ exp(−kt)",
+    "prompt": "A first-order reaction starts at 0.95 M, k = 0.025 s⁻¹. Find [A] after 74 s.",
+    "answer": 0.1493753079979462,
+    "out": "M",
+    "hint": "Use the exponential integrated rate law.",
+    "steps": "0.95 × exp(−0.025 × 74) = 0.14937531 M.",
+    "meta": [
+      0.95,
+      0.025,
+      74
+    ]
+  },
+  {
+    "id": "ke0358",
+    "skill": "Half life",
+    "level": 2,
+    "formula": "First-order reaction",
+    "prompt": "For a first-order reaction with k = 0.106 s⁻¹, calculate its half-life.",
+    "answer": 6.539124344905145,
+    "out": "s",
+    "hint": "For first-order reactions, half-life is ln(2) divided by k.",
+    "steps": "ln(2) / 0.106 = 6.5391243 s.",
+    "meta": [
+      0.106
+    ]
+  },
+  {
+    "id": "ke0359",
+    "skill": "Activation energy",
+    "level": 1,
+    "formula": "Reaction energy profile",
+    "prompt": "Reactants: 74 kJ/mol; products: 84 kJ/mol; transition state: 109 kJ/mol. Calculate forward activation energy.",
+    "answer": 35,
+    "out": "kJ/mol",
+    "hint": "Subtract reactant energy from transition-state energy.",
+    "steps": "109 − 74 = 35 kJ/mol.",
+    "meta": [
+      74,
+      84,
+      109
+    ]
+  },
+  {
+    "id": "ke0360",
+    "skill": "Equilibrium constant",
+    "level": 2,
+    "formula": "A + B ⇌ 2C",
+    "prompt": "At equilibrium, [A] = 0.4 M, [B] = 0.3 M, [C] = 1.58 M. Find Kc using concentrations relative to 1 M.",
+    "answer": 20.803333333333338,
+    "out": "ratio",
+    "hint": "Products over reactants; coefficients are exponents.",
+    "steps": "1.58² / (0.4 × 0.3) = 20.803333.",
+    "meta": [
+      0.4,
+      0.3,
+      1.58
+    ]
+  },
+  {
+    "id": "ke0361",
+    "skill": "Reaction quotient",
+    "level": 2,
+    "formula": "A ⇌ B",
+    "prompt": "At this instant [A] = 1.9 M and [B] = 0.5 M. Find Qc using concentrations relative to 1 M.",
+    "answer": 0.2631578947368421,
+    "out": "ratio",
+    "hint": "Divide product concentration by reactant concentration.",
+    "steps": "0.5 / 1.9 = 0.26315789.",
+    "meta": [
+      1.9,
+      0.5
+    ]
+  },
+  {
+    "id": "ke0363",
+    "skill": "Equilibrium composition",
+    "level": 3,
+    "formula": "A ⇌ B",
+    "prompt": "In a closed constant-volume ideal model, [A] + [B] = 5.3 M and K = [B]/[A] = 1.5. Calculate equilibrium [B].",
+    "answer": 3.1799999999999997,
+    "out": "M",
+    "hint": "Use [B] = K[A] together with the total concentration.",
+    "steps": "5.3 × 1.5/(1 + 1.5) = 3.18 M.",
+    "meta": [
+      5.3,
+      1.5
+    ]
+  },
+  {
+    "id": "ke0364",
+    "skill": "Average reaction rate",
+    "level": 1,
+    "formula": "A → B",
+    "prompt": "[A] falls from 0.61 M to 0.44 M in 104 s. Calculate the positive average disappearance rate.",
+    "answer": 0.0016346153846153845,
+    "out": "M/s",
+    "hint": "Subtract final concentration from initial, then divide by time.",
+    "steps": "(0.61 − 0.44) / 104 = 0.0016346154 M/s.",
+    "meta": [
+      0.61,
+      0.44,
+      104
+    ]
+  },
+  {
+    "id": "ke0365",
+    "skill": "Stoichiometric rates",
+    "level": 2,
+    "formula": "2A → B",
+    "prompt": "A disappears at 0.144 M/s. Find the reaction rate normalized to the coefficient of A.",
+    "answer": 0.072,
+    "out": "M/s",
+    "hint": "Divide the disappearance rate by the reactant coefficient.",
+    "steps": "0.144 / 2 = 0.072 M/s.",
+    "meta": [
+      0.144,
+      2
+    ]
+  },
+  {
+    "id": "ke0366",
+    "skill": "Rate laws",
+    "level": 2,
+    "formula": "rate = k[A]^0[B]^2",
+    "prompt": "Given k = 0.15 in compatible units, [A] = 0.6 M and [B] = 0.35 M, find the rate.",
+    "answer": 0.018374999999999996,
+    "out": "M/s",
+    "hint": "Raise each concentration to its stated order and multiply by k.",
+    "steps": "0.15 × 0.6^0 × 0.35^2 = 0.018375 M/s.",
+    "meta": [
+      0.15,
+      0.6,
+      0.35,
+      0,
+      2
+    ]
+  },
+  {
+    "id": "ke0367",
+    "skill": "Reaction order",
+    "level": 2,
+    "formula": "rate = k[A]^m",
+    "prompt": "Increasing [A] by a factor of 10 changes the initial rate by a factor of 10, at fixed temperature. Find m.",
+    "answer": 1,
+    "out": "order",
+    "hint": "Compare the rate factor with powers of the concentration factor.",
+    "steps": "10^1 = 10; order = 1.",
+    "meta": [
+      10,
+      1
+    ]
+  },
+  {
+    "id": "ke0368",
+    "skill": "First order decay",
+    "level": 3,
+    "formula": "[A]t = [A]₀ exp(−kt)",
+    "prompt": "A first-order reaction starts at 0.95 M, k = 0.03 s⁻¹. Find [A] after 76 s.",
+    "answer": 0.0971699963797606,
+    "out": "M",
+    "hint": "Use the exponential integrated rate law.",
+    "steps": "0.95 × exp(−0.03 × 76) = 0.097169996 M.",
+    "meta": [
+      0.95,
+      0.03,
+      76
+    ]
+  },
+  {
+    "id": "ke0369",
+    "skill": "Half life",
+    "level": 2,
+    "formula": "First-order reaction",
+    "prompt": "For a first-order reaction with k = 0.109 s⁻¹, calculate its half-life.",
+    "answer": 6.359148445504085,
+    "out": "s",
+    "hint": "For first-order reactions, half-life is ln(2) divided by k.",
+    "steps": "ln(2) / 0.109 = 6.3591484 s.",
+    "meta": [
+      0.109
+    ]
+  },
+  {
+    "id": "ke0370",
+    "skill": "Activation energy",
+    "level": 1,
+    "formula": "Reaction energy profile",
+    "prompt": "Reactants: 76 kJ/mol; products: 65 kJ/mol; transition state: 102 kJ/mol. Calculate forward activation energy.",
+    "answer": 26,
+    "out": "kJ/mol",
+    "hint": "Subtract reactant energy from transition-state energy.",
+    "steps": "102 − 76 = 26 kJ/mol.",
+    "meta": [
+      76,
+      65,
+      102
+    ]
+  },
+  {
+    "id": "ke0371",
+    "skill": "Equilibrium constant",
+    "level": 2,
+    "formula": "A + B ⇌ 2C",
+    "prompt": "At equilibrium, [A] = 0.5 M, [B] = 0.3 M, [C] = 1.62 M. Find Kc using concentrations relative to 1 M.",
+    "answer": 17.496000000000006,
+    "out": "ratio",
+    "hint": "Products over reactants; coefficients are exponents.",
+    "steps": "1.62² / (0.5 × 0.3) = 17.496.",
+    "meta": [
+      0.5,
+      0.3,
+      1.62
+    ]
+  },
+  {
+    "id": "ke0372",
+    "skill": "Reaction quotient",
+    "level": 2,
+    "formula": "A ⇌ B",
+    "prompt": "At this instant [A] = 1.95 M and [B] = 0.6 M. Find Qc using concentrations relative to 1 M.",
+    "answer": 0.3076923076923077,
+    "out": "ratio",
+    "hint": "Divide product concentration by reactant concentration.",
+    "steps": "0.6 / 1.95 = 0.30769231.",
+    "meta": [
+      1.95,
+      0.6
+    ]
+  },
+  {
+    "id": "ke0374",
+    "skill": "Equilibrium composition",
+    "level": 3,
+    "formula": "A ⇌ B",
+    "prompt": "In a closed constant-volume ideal model, [A] + [B] = 5.45 M and K = [B]/[A] = 1.75. Calculate equilibrium [B].",
+    "answer": 3.4681818181818183,
+    "out": "M",
+    "hint": "Use [B] = K[A] together with the total concentration.",
+    "steps": "5.45 × 1.75/(1 + 1.75) = 3.4681818 M.",
+    "meta": [
+      5.45,
+      1.75
+    ]
+  },
+  {
+    "id": "ke0375",
+    "skill": "Average reaction rate",
+    "level": 1,
+    "formula": "A → B",
+    "prompt": "[A] falls from 0.68 M to 0.51 M in 107 s. Calculate the positive average disappearance rate.",
+    "answer": 0.0015887850467289724,
+    "out": "M/s",
+    "hint": "Subtract final concentration from initial, then divide by time.",
+    "steps": "(0.68 − 0.51) / 107 = 0.001588785 M/s.",
+    "meta": [
+      0.68,
+      0.51,
+      107
+    ]
+  },
+  {
+    "id": "ke0376",
+    "skill": "Stoichiometric rates",
+    "level": 2,
+    "formula": "3A → B",
+    "prompt": "A disappears at 0.148 M/s. Find the reaction rate normalized to the coefficient of A.",
+    "answer": 0.04933333333333333,
+    "out": "M/s",
+    "hint": "Divide the disappearance rate by the reactant coefficient.",
+    "steps": "0.148 / 3 = 0.049333333 M/s.",
+    "meta": [
+      0.148,
+      3
+    ]
+  },
+  {
+    "id": "ke0377",
+    "skill": "Rate laws",
+    "level": 2,
+    "formula": "rate = k[A]^1[B]^2",
+    "prompt": "Given k = 0.18 in compatible units, [A] = 0.6 M and [B] = 0.4 M, find the rate.",
+    "answer": 0.017280000000000004,
+    "out": "M/s",
+    "hint": "Raise each concentration to its stated order and multiply by k.",
+    "steps": "0.18 × 0.6^1 × 0.4^2 = 0.01728 M/s.",
+    "meta": [
+      0.18,
+      0.6,
+      0.4,
+      1,
+      2
+    ]
+  },
+  {
+    "id": "ke0378",
+    "skill": "Reaction order",
+    "level": 2,
+    "formula": "rate = k[A]^m",
+    "prompt": "Increasing [A] by a factor of 10 changes the initial rate by a factor of 100, at fixed temperature. Find m.",
+    "answer": 2,
+    "out": "order",
+    "hint": "Compare the rate factor with powers of the concentration factor.",
+    "steps": "10^2 = 100; order = 2.",
+    "meta": [
+      10,
+      2
+    ]
+  },
+  {
+    "id": "ke0379",
+    "skill": "First order decay",
+    "level": 3,
+    "formula": "[A]t = [A]₀ exp(−kt)",
+    "prompt": "A first-order reaction starts at 0.95 M, k = 0.035 s⁻¹. Find [A] after 78 s.",
+    "answer": 0.06195832518472112,
+    "out": "M",
+    "hint": "Use the exponential integrated rate law.",
+    "steps": "0.95 × exp(−0.035 × 78) = 0.061958325 M.",
+    "meta": [
+      0.95,
+      0.035,
+      78
+    ]
+  },
+  {
+    "id": "ke0380",
+    "skill": "Half life",
+    "level": 2,
+    "formula": "First-order reaction",
+    "prompt": "For a first-order reaction with k = 0.112 s⁻¹, calculate its half-life.",
+    "answer": 6.188814112142368,
+    "out": "s",
+    "hint": "For first-order reactions, half-life is ln(2) divided by k.",
+    "steps": "ln(2) / 0.112 = 6.1888141 s.",
+    "meta": [
+      0.112
+    ]
+  },
+  {
+    "id": "ke0381",
+    "skill": "Activation energy",
+    "level": 1,
+    "formula": "Reaction energy profile",
+    "prompt": "Reactants: 78 kJ/mol; products: 90 kJ/mol; transition state: 117 kJ/mol. Calculate forward activation energy.",
+    "answer": 39,
+    "out": "kJ/mol",
+    "hint": "Subtract reactant energy from transition-state energy.",
+    "steps": "117 − 78 = 39 kJ/mol.",
+    "meta": [
+      78,
+      90,
+      117
+    ]
+  },
+  {
+    "id": "ke0382",
+    "skill": "Equilibrium constant",
+    "level": 2,
+    "formula": "A + B ⇌ 2C",
+    "prompt": "At equilibrium, [A] = 0.6 M, [B] = 0.3 M, [C] = 1.66 M. Find Kc using concentrations relative to 1 M.",
+    "answer": 15.30888888888889,
+    "out": "ratio",
+    "hint": "Products over reactants; coefficients are exponents.",
+    "steps": "1.66² / (0.6 × 0.3) = 15.308889.",
+    "meta": [
+      0.6,
+      0.3,
+      1.66
+    ]
+  },
+  {
+    "id": "ke0383",
+    "skill": "Reaction quotient",
+    "level": 2,
+    "formula": "A ⇌ B",
+    "prompt": "At this instant [A] = 2.0 M and [B] = 0.7 M. Find Qc using concentrations relative to 1 M.",
+    "answer": 0.35,
+    "out": "ratio",
+    "hint": "Divide product concentration by reactant concentration.",
+    "steps": "0.7 / 2.0 = 0.35.",
+    "meta": [
+      2.0,
+      0.7
+    ]
+  },
+  {
+    "id": "ke0385",
+    "skill": "Equilibrium composition",
+    "level": 3,
+    "formula": "A ⇌ B",
+    "prompt": "In a closed constant-volume ideal model, [A] + [B] = 5.6 M and K = [B]/[A] = 2.0. Calculate equilibrium [B].",
+    "answer": 3.733333333333333,
+    "out": "M",
+    "hint": "Use [B] = K[A] together with the total concentration.",
+    "steps": "5.6 × 2.0/(1 + 2.0) = 3.7333333 M.",
+    "meta": [
+      5.6,
+      2.0
+    ]
+  },
+  {
+    "id": "ke0386",
+    "skill": "Average reaction rate",
+    "level": 1,
+    "formula": "A → B",
+    "prompt": "[A] falls from 0.75 M to 0.58 M in 110 s. Calculate the positive average disappearance rate.",
+    "answer": 0.0015454545454545458,
+    "out": "M/s",
+    "hint": "Subtract final concentration from initial, then divide by time.",
+    "steps": "(0.75 − 0.58) / 110 = 0.0015454545 M/s.",
+    "meta": [
+      0.75,
+      0.58,
+      110
+    ]
+  },
+  {
+    "id": "ke0387",
+    "skill": "Stoichiometric rates",
+    "level": 2,
+    "formula": "4A → B",
+    "prompt": "A disappears at 0.152 M/s. Find the reaction rate normalized to the coefficient of A.",
+    "answer": 0.038,
+    "out": "M/s",
+    "hint": "Divide the disappearance rate by the reactant coefficient.",
+    "steps": "0.152 / 4 = 0.038 M/s.",
+    "meta": [
+      0.152,
+      4
+    ]
+  },
+  {
+    "id": "ke0388",
+    "skill": "Rate laws",
+    "level": 2,
+    "formula": "rate = k[A]^2[B]^2",
+    "prompt": "Given k = 0.21 in compatible units, [A] = 0.6 M and [B] = 0.45 M, find the rate.",
+    "answer": 0.015309000000000001,
+    "out": "M/s",
+    "hint": "Raise each concentration to its stated order and multiply by k.",
+    "steps": "0.21 × 0.6^2 × 0.45^2 = 0.015309 M/s.",
+    "meta": [
+      0.21,
+      0.6,
+      0.45,
+      2,
+      2
+    ]
+  },
+  {
+    "id": "ke0389",
+    "skill": "Reaction order",
+    "level": 2,
+    "formula": "rate = k[A]^m",
+    "prompt": "Increasing [A] by a factor of 10 changes the initial rate by a factor of 1000, at fixed temperature. Find m.",
+    "answer": 3,
+    "out": "order",
+    "hint": "Compare the rate factor with powers of the concentration factor.",
+    "steps": "10^3 = 1000; order = 3.",
+    "meta": [
+      10,
+      3
+    ]
+  },
+  {
+    "id": "ke0390",
+    "skill": "First order decay",
+    "level": 3,
+    "formula": "[A]t = [A]₀ exp(−kt)",
+    "prompt": "A first-order reaction starts at 0.95 M, k = 0.04 s⁻¹. Find [A] after 80 s.",
+    "answer": 0.038724093779447896,
+    "out": "M",
+    "hint": "Use the exponential integrated rate law.",
+    "steps": "0.95 × exp(−0.04 × 80) = 0.038724094 M.",
+    "meta": [
+      0.95,
+      0.04,
+      80
+    ]
+  },
+  {
+    "id": "ke0391",
+    "skill": "Half life",
+    "level": 2,
+    "formula": "First-order reaction",
+    "prompt": "For a first-order reaction with k = 0.115 s⁻¹, calculate its half-life.",
+    "answer": 6.027366787477785,
+    "out": "s",
+    "hint": "For first-order reactions, half-life is ln(2) divided by k.",
+    "steps": "ln(2) / 0.115 = 6.0273668 s.",
+    "meta": [
+      0.115
+    ]
+  },
+  {
+    "id": "ke0392",
+    "skill": "Activation energy",
+    "level": 1,
+    "formula": "Reaction energy profile",
+    "prompt": "Reactants: 80 kJ/mol; products: 67 kJ/mol; transition state: 108 kJ/mol. Calculate forward activation energy.",
+    "answer": 28,
+    "out": "kJ/mol",
+    "hint": "Subtract reactant energy from transition-state energy.",
+    "steps": "108 − 80 = 28 kJ/mol.",
+    "meta": [
+      80,
+      67,
+      108
+    ]
+  },
+  {
+    "id": "ke0393",
+    "skill": "Equilibrium constant",
+    "level": 2,
+    "formula": "A + B ⇌ 2C",
+    "prompt": "At equilibrium, [A] = 0.7 M, [B] = 0.3 M, [C] = 1.7 M. Find Kc using concentrations relative to 1 M.",
+    "answer": 13.761904761904761,
+    "out": "ratio",
+    "hint": "Products over reactants; coefficients are exponents.",
+    "steps": "1.7² / (0.7 × 0.3) = 13.761905.",
+    "meta": [
+      0.7,
+      0.3,
+      1.7
+    ]
+  },
+  {
+    "id": "ke0394",
+    "skill": "Reaction quotient",
+    "level": 2,
+    "formula": "A ⇌ B",
+    "prompt": "At this instant [A] = 2.05 M and [B] = 0.1 M. Find Qc using concentrations relative to 1 M.",
+    "answer": 0.04878048780487806,
+    "out": "ratio",
+    "hint": "Divide product concentration by reactant concentration.",
+    "steps": "0.1 / 2.05 = 0.048780488.",
+    "meta": [
+      2.05,
+      0.1
+    ]
+  },
+  {
+    "id": "ke0396",
+    "skill": "Equilibrium composition",
+    "level": 3,
+    "formula": "A ⇌ B",
+    "prompt": "In a closed constant-volume ideal model, [A] + [B] = 5.75 M and K = [B]/[A] = 2.25. Calculate equilibrium [B].",
+    "answer": 3.980769230769231,
+    "out": "M",
+    "hint": "Use [B] = K[A] together with the total concentration.",
+    "steps": "5.75 × 2.25/(1 + 2.25) = 3.9807692 M.",
+    "meta": [
+      5.75,
+      2.25
+    ]
+  },
+  {
+    "id": "ke0397",
+    "skill": "Average reaction rate",
+    "level": 1,
+    "formula": "A → B",
+    "prompt": "[A] falls from 0.82 M to 0.65 M in 113 s. Calculate the positive average disappearance rate.",
+    "answer": 0.0015044247787610614,
+    "out": "M/s",
+    "hint": "Subtract final concentration from initial, then divide by time.",
+    "steps": "(0.82 − 0.65) / 113 = 0.0015044248 M/s.",
+    "meta": [
+      0.82,
+      0.65,
+      113
+    ]
+  },
+  {
+    "id": "ke0398",
+    "skill": "Stoichiometric rates",
+    "level": 2,
+    "formula": "1A → B",
+    "prompt": "A disappears at 0.156 M/s. Find the reaction rate normalized to the coefficient of A.",
+    "answer": 0.156,
+    "out": "M/s",
+    "hint": "Divide the disappearance rate by the reactant coefficient.",
+    "steps": "0.156 / 1 = 0.156 M/s.",
+    "meta": [
+      0.156,
+      1
+    ]
+  },
+  {
+    "id": "ke0399",
+    "skill": "Rate laws",
+    "level": 2,
+    "formula": "rate = k[A]^0[B]^1",
+    "prompt": "Given k = 0.24 in compatible units, [A] = 0.6 M and [B] = 0.5 M, find the rate.",
+    "answer": 0.12,
+    "out": "M/s",
+    "hint": "Raise each concentration to its stated order and multiply by k.",
+    "steps": "0.24 × 0.6^0 × 0.5^1 = 0.12 M/s.",
+    "meta": [
+      0.24,
+      0.6,
+      0.5,
+      0,
+      1
+    ]
+  },
+  {
+    "id": "ke0400",
+    "skill": "Reaction order",
+    "level": 2,
+    "formula": "rate = k[A]^m",
+    "prompt": "Increasing [A] by a factor of 11 changes the initial rate by a factor of 1, at fixed temperature. Find m.",
+    "answer": 0,
+    "out": "order",
+    "hint": "Compare the rate factor with powers of the concentration factor.",
+    "steps": "11^0 = 1; order = 0.",
+    "meta": [
+      11,
+      0
+    ]
+  },
+  {
+    "id": "ke0401",
+    "skill": "First order decay",
+    "level": 3,
+    "formula": "[A]t = [A]₀ exp(−kt)",
+    "prompt": "A first-order reaction starts at 0.95 M, k = 0.045 s⁻¹. Find [A] after 82 s.",
+    "answer": 0.023723401940162345,
+    "out": "M",
+    "hint": "Use the exponential integrated rate law.",
+    "steps": "0.95 × exp(−0.045 × 82) = 0.023723402 M.",
+    "meta": [
+      0.95,
+      0.045,
+      82
+    ]
+  },
+  {
+    "id": "ke0402",
+    "skill": "Half life",
+    "level": 2,
+    "formula": "First-order reaction",
+    "prompt": "For a first-order reaction with k = 0.118 s⁻¹, calculate its half-life.",
+    "answer": 5.874128648813096,
+    "out": "s",
+    "hint": "For first-order reactions, half-life is ln(2) divided by k.",
+    "steps": "ln(2) / 0.118 = 5.8741286 s.",
+    "meta": [
+      0.118
+    ]
+  },
+  {
+    "id": "ke0403",
+    "skill": "Activation energy",
+    "level": 1,
+    "formula": "Reaction energy profile",
+    "prompt": "Reactants: 82 kJ/mol; products: 96 kJ/mol; transition state: 116 kJ/mol. Calculate forward activation energy.",
+    "answer": 34,
+    "out": "kJ/mol",
+    "hint": "Subtract reactant energy from transition-state energy.",
+    "steps": "116 − 82 = 34 kJ/mol.",
+    "meta": [
+      82,
+      96,
+      116
+    ]
+  },
+  {
+    "id": "ke0404",
+    "skill": "Equilibrium constant",
+    "level": 2,
+    "formula": "A + B ⇌ 2C",
+    "prompt": "At equilibrium, [A] = 0.8 M, [B] = 0.3 M, [C] = 1.74 M. Find Kc using concentrations relative to 1 M.",
+    "answer": 12.615,
+    "out": "ratio",
+    "hint": "Products over reactants; coefficients are exponents.",
+    "steps": "1.74² / (0.8 × 0.3) = 12.615.",
+    "meta": [
+      0.8,
+      0.3,
+      1.74
+    ]
+  },
+  {
+    "id": "ke0405",
+    "skill": "Reaction quotient",
+    "level": 2,
+    "formula": "A ⇌ B",
+    "prompt": "At this instant [A] = 2.1 M and [B] = 0.2 M. Find Qc using concentrations relative to 1 M.",
+    "answer": 0.09523809523809523,
+    "out": "ratio",
+    "hint": "Divide product concentration by reactant concentration.",
+    "steps": "0.2 / 2.1 = 0.095238095.",
+    "meta": [
+      2.1,
+      0.2
+    ]
+  },
+  {
+    "id": "ke0407",
+    "skill": "Equilibrium composition",
+    "level": 3,
+    "formula": "A ⇌ B",
+    "prompt": "In a closed constant-volume ideal model, [A] + [B] = 5.9 M and K = [B]/[A] = 0.25. Calculate equilibrium [B].",
+    "answer": 1.1800000000000002,
+    "out": "M",
+    "hint": "Use [B] = K[A] together with the total concentration.",
+    "steps": "5.9 × 0.25/(1 + 0.25) = 1.18 M.",
+    "meta": [
+      5.9,
+      0.25
+    ]
+  },
+  {
+    "id": "ke0408",
+    "skill": "Average reaction rate",
+    "level": 1,
+    "formula": "A → B",
+    "prompt": "[A] falls from 0.89 M to 0.72 M in 116 s. Calculate the positive average disappearance rate.",
+    "answer": 0.0014655172413793106,
+    "out": "M/s",
+    "hint": "Subtract final concentration from initial, then divide by time.",
+    "steps": "(0.89 − 0.72) / 116 = 0.0014655172 M/s.",
+    "meta": [
+      0.89,
+      0.72,
+      116
+    ]
+  },
+  {
+    "id": "ke0409",
+    "skill": "Stoichiometric rates",
+    "level": 2,
+    "formula": "2A → B",
+    "prompt": "A disappears at 0.16 M/s. Find the reaction rate normalized to the coefficient of A.",
+    "answer": 0.08,
+    "out": "M/s",
+    "hint": "Divide the disappearance rate by the reactant coefficient.",
+    "steps": "0.16 / 2 = 0.08 M/s.",
+    "meta": [
+      0.16,
+      2
+    ]
+  },
+  {
+    "id": "ke0410",
+    "skill": "Rate laws",
+    "level": 2,
+    "formula": "rate = k[A]^1[B]^1",
+    "prompt": "Given k = 0.27 in compatible units, [A] = 0.6 M and [B] = 0.55 M, find the rate.",
+    "answer": 0.08910000000000001,
+    "out": "M/s",
+    "hint": "Raise each concentration to its stated order and multiply by k.",
+    "steps": "0.27 × 0.6^1 × 0.55^1 = 0.0891 M/s.",
+    "meta": [
+      0.27,
+      0.6,
+      0.55,
+      1,
+      1
+    ]
+  },
+  {
+    "id": "ke0411",
+    "skill": "Reaction order",
+    "level": 2,
+    "formula": "rate = k[A]^m",
+    "prompt": "Increasing [A] by a factor of 11 changes the initial rate by a factor of 11, at fixed temperature. Find m.",
+    "answer": 1,
+    "out": "order",
+    "hint": "Compare the rate factor with powers of the concentration factor.",
+    "steps": "11^1 = 11; order = 1.",
+    "meta": [
+      11,
+      1
+    ]
+  },
+  {
+    "id": "ke0412",
+    "skill": "First order decay",
+    "level": 3,
+    "formula": "[A]t = [A]₀ exp(−kt)",
+    "prompt": "A first-order reaction starts at 0.95 M, k = 0.05 s⁻¹. Find [A] after 84 s.",
+    "answer": 0.014245797979453818,
+    "out": "M",
+    "hint": "Use the exponential integrated rate law.",
+    "steps": "0.95 × exp(−0.05 × 84) = 0.014245798 M.",
+    "meta": [
+      0.95,
+      0.05,
+      84
+    ]
+  },
+  {
+    "id": "ke0413",
+    "skill": "Half life",
+    "level": 2,
+    "formula": "First-order reaction",
+    "prompt": "For a first-order reaction with k = 0.121 s⁻¹, calculate its half-life.",
+    "answer": 5.728489095536738,
+    "out": "s",
+    "hint": "For first-order reactions, half-life is ln(2) divided by k.",
+    "steps": "ln(2) / 0.121 = 5.7284891 s.",
+    "meta": [
+      0.121
+    ]
+  },
+  {
+    "id": "ke0414",
+    "skill": "Activation energy",
+    "level": 1,
+    "formula": "Reaction energy profile",
+    "prompt": "Reactants: 84 kJ/mol; products: 69 kJ/mol; transition state: 105 kJ/mol. Calculate forward activation energy.",
+    "answer": 21,
+    "out": "kJ/mol",
+    "hint": "Subtract reactant energy from transition-state energy.",
+    "steps": "105 − 84 = 21 kJ/mol.",
+    "meta": [
+      84,
+      69,
+      105
+    ]
+  },
+  {
+    "id": "ke0415",
+    "skill": "Equilibrium constant",
+    "level": 2,
+    "formula": "A + B ⇌ 2C",
+    "prompt": "At equilibrium, [A] = 0.9 M, [B] = 0.3 M, [C] = 1.78 M. Find Kc using concentrations relative to 1 M.",
+    "answer": 11.734814814814815,
+    "out": "ratio",
+    "hint": "Products over reactants; coefficients are exponents.",
+    "steps": "1.78² / (0.9 × 0.3) = 11.734815.",
+    "meta": [
+      0.9,
+      0.3,
+      1.78
+    ]
+  },
+  {
+    "id": "ke0416",
+    "skill": "Reaction quotient",
+    "level": 2,
+    "formula": "A ⇌ B",
+    "prompt": "At this instant [A] = 2.15 M and [B] = 0.3 M. Find Qc using concentrations relative to 1 M.",
+    "answer": 0.13953488372093023,
+    "out": "ratio",
+    "hint": "Divide product concentration by reactant concentration.",
+    "steps": "0.3 / 2.15 = 0.13953488.",
+    "meta": [
+      2.15,
+      0.3
+    ]
+  },
+  {
+    "id": "ke0418",
+    "skill": "Equilibrium composition",
+    "level": 3,
+    "formula": "A ⇌ B",
+    "prompt": "In a closed constant-volume ideal model, [A] + [B] = 6.05 M and K = [B]/[A] = 0.5. Calculate equilibrium [B].",
+    "answer": 2.0166666666666666,
+    "out": "M",
+    "hint": "Use [B] = K[A] together with the total concentration.",
+    "steps": "6.05 × 0.5/(1 + 0.5) = 2.0166667 M.",
+    "meta": [
+      6.05,
+      0.5
+    ]
+  },
+  {
+    "id": "ke0419",
+    "skill": "Average reaction rate",
+    "level": 1,
+    "formula": "A → B",
+    "prompt": "[A] falls from 0.96 M to 0.79 M in 119 s. Calculate the positive average disappearance rate.",
+    "answer": 0.001428571428571428,
+    "out": "M/s",
+    "hint": "Subtract final concentration from initial, then divide by time.",
+    "steps": "(0.96 − 0.79) / 119 = 0.0014285714 M/s.",
+    "meta": [
+      0.96,
+      0.79,
+      119
+    ]
+  },
+  {
+    "id": "ke0420",
+    "skill": "Stoichiometric rates",
+    "level": 2,
+    "formula": "3A → B",
+    "prompt": "A disappears at 0.164 M/s. Find the reaction rate normalized to the coefficient of A.",
+    "answer": 0.05466666666666667,
+    "out": "M/s",
+    "hint": "Divide the disappearance rate by the reactant coefficient.",
+    "steps": "0.164 / 3 = 0.054666667 M/s.",
+    "meta": [
+      0.164,
+      3
+    ]
+  },
+  {
+    "id": "ke0421",
+    "skill": "Rate laws",
+    "level": 2,
+    "formula": "rate = k[A]^2[B]^1",
+    "prompt": "Given k = 0.3 in compatible units, [A] = 0.6 M and [B] = 0.6 M, find the rate.",
+    "answer": 0.0648,
+    "out": "M/s",
+    "hint": "Raise each concentration to its stated order and multiply by k.",
+    "steps": "0.3 × 0.6^2 × 0.6^1 = 0.0648 M/s.",
+    "meta": [
+      0.3,
+      0.6,
+      0.6,
+      2,
+      1
+    ]
+  },
+  {
+    "id": "ke0422",
+    "skill": "Reaction order",
+    "level": 2,
+    "formula": "rate = k[A]^m",
+    "prompt": "Increasing [A] by a factor of 11 changes the initial rate by a factor of 121, at fixed temperature. Find m.",
+    "answer": 2,
+    "out": "order",
+    "hint": "Compare the rate factor with powers of the concentration factor.",
+    "steps": "11^2 = 121; order = 2.",
+    "meta": [
+      11,
+      2
+    ]
+  },
+  {
+    "id": "ke0423",
+    "skill": "First order decay",
+    "level": 3,
+    "formula": "[A]t = [A]₀ exp(−kt)",
+    "prompt": "A first-order reaction starts at 0.95 M, k = 0.055 s⁻¹. Find [A] after 86 s.",
+    "answer": 0.008385147487740385,
+    "out": "M",
+    "hint": "Use the exponential integrated rate law.",
+    "steps": "0.95 × exp(−0.055 × 86) = 0.0083851475 M.",
+    "meta": [
+      0.95,
+      0.055,
+      86
+    ]
+  },
+  {
+    "id": "ke0424",
+    "skill": "Half life",
+    "level": 2,
+    "formula": "First-order reaction",
+    "prompt": "For a first-order reaction with k = 0.124 s⁻¹, calculate its half-life.",
+    "answer": 5.589896617418914,
+    "out": "s",
+    "hint": "For first-order reactions, half-life is ln(2) divided by k.",
+    "steps": "ln(2) / 0.124 = 5.5898966 s.",
+    "meta": [
+      0.124
+    ]
+  },
+  {
+    "id": "ke0425",
+    "skill": "Activation energy",
+    "level": 1,
+    "formula": "Reaction energy profile",
+    "prompt": "Reactants: 86 kJ/mol; products: 102 kJ/mol; transition state: 124 kJ/mol. Calculate forward activation energy.",
+    "answer": 38,
+    "out": "kJ/mol",
+    "hint": "Subtract reactant energy from transition-state energy.",
+    "steps": "124 − 86 = 38 kJ/mol.",
+    "meta": [
+      86,
+      102,
+      124
+    ]
+  },
+  {
+    "id": "ke0426",
+    "skill": "Equilibrium constant",
+    "level": 2,
+    "formula": "A + B ⇌ 2C",
+    "prompt": "At equilibrium, [A] = 1.0 M, [B] = 0.3 M, [C] = 1.82 M. Find Kc using concentrations relative to 1 M.",
+    "answer": 11.041333333333334,
+    "out": "ratio",
+    "hint": "Products over reactants; coefficients are exponents.",
+    "steps": "1.82² / (1.0 × 0.3) = 11.041333.",
+    "meta": [
+      1.0,
+      0.3,
+      1.82
+    ]
+  },
+  {
+    "id": "ke0427",
+    "skill": "Reaction quotient",
+    "level": 2,
+    "formula": "A ⇌ B",
+    "prompt": "At this instant [A] = 2.2 M and [B] = 0.4 M. Find Qc using concentrations relative to 1 M.",
+    "answer": 0.18181818181818182,
+    "out": "ratio",
+    "hint": "Divide product concentration by reactant concentration.",
+    "steps": "0.4 / 2.2 = 0.18181818.",
+    "meta": [
+      2.2,
+      0.4
+    ]
+  },
+  {
+    "id": "ke0429",
+    "skill": "Equilibrium composition",
+    "level": 3,
+    "formula": "A ⇌ B",
+    "prompt": "In a closed constant-volume ideal model, [A] + [B] = 6.2 M and K = [B]/[A] = 0.75. Calculate equilibrium [B].",
+    "answer": 2.6571428571428575,
+    "out": "M",
+    "hint": "Use [B] = K[A] together with the total concentration.",
+    "steps": "6.2 × 0.75/(1 + 0.75) = 2.6571429 M.",
+    "meta": [
+      6.2,
+      0.75
+    ]
+  },
+  {
+    "id": "ke0430",
+    "skill": "Average reaction rate",
+    "level": 1,
+    "formula": "A → B",
+    "prompt": "[A] falls from 1.03 M to 0.86 M in 122 s. Calculate the positive average disappearance rate.",
+    "answer": 0.00139344262295082,
+    "out": "M/s",
+    "hint": "Subtract final concentration from initial, then divide by time.",
+    "steps": "(1.03 − 0.86) / 122 = 0.0013934426 M/s.",
+    "meta": [
+      1.03,
+      0.86,
+      122
+    ]
+  },
+  {
+    "id": "ke0431",
+    "skill": "Stoichiometric rates",
+    "level": 2,
+    "formula": "4A → B",
+    "prompt": "A disappears at 0.168 M/s. Find the reaction rate normalized to the coefficient of A.",
+    "answer": 0.042,
+    "out": "M/s",
+    "hint": "Divide the disappearance rate by the reactant coefficient.",
+    "steps": "0.168 / 4 = 0.042 M/s.",
+    "meta": [
+      0.168,
+      4
+    ]
+  },
+  {
+    "id": "ke0432",
+    "skill": "Rate laws",
+    "level": 2,
+    "formula": "rate = k[A]^0[B]^2",
+    "prompt": "Given k = 0.33 in compatible units, [A] = 0.6 M and [B] = 0.65 M, find the rate.",
+    "answer": 0.13942500000000002,
+    "out": "M/s",
+    "hint": "Raise each concentration to its stated order and multiply by k.",
+    "steps": "0.33 × 0.6^0 × 0.65^2 = 0.139425 M/s.",
+    "meta": [
+      0.33,
+      0.6,
+      0.65,
+      0,
+      2
+    ]
+  },
+  {
+    "id": "ke0433",
+    "skill": "Reaction order",
+    "level": 2,
+    "formula": "rate = k[A]^m",
+    "prompt": "Increasing [A] by a factor of 11 changes the initial rate by a factor of 1331, at fixed temperature. Find m.",
+    "answer": 3,
+    "out": "order",
+    "hint": "Compare the rate factor with powers of the concentration factor.",
+    "steps": "11^3 = 1331; order = 3.",
+    "meta": [
+      11,
+      3
+    ]
+  },
+  {
+    "id": "ke0434",
+    "skill": "First order decay",
+    "level": 3,
+    "formula": "[A]t = [A]₀ exp(−kt)",
+    "prompt": "A first-order reaction starts at 0.95 M, k = 0.06 s⁻¹. Find [A] after 88 s.",
+    "answer": 0.004837809253064236,
+    "out": "M",
+    "hint": "Use the exponential integrated rate law.",
+    "steps": "0.95 × exp(−0.06 × 88) = 0.0048378093 M.",
+    "meta": [
+      0.95,
+      0.06,
+      88
+    ]
+  },
+  {
+    "id": "ke0435",
+    "skill": "Half life",
+    "level": 2,
+    "formula": "First-order reaction",
+    "prompt": "For a first-order reaction with k = 0.127 s⁻¹, calculate its half-life.",
+    "answer": 5.45785181543264,
+    "out": "s",
+    "hint": "For first-order reactions, half-life is ln(2) divided by k.",
+    "steps": "ln(2) / 0.127 = 5.4578518 s.",
+    "meta": [
+      0.127
+    ]
+  },
+  {
+    "id": "ke0436",
+    "skill": "Activation energy",
+    "level": 1,
+    "formula": "Reaction energy profile",
+    "prompt": "Reactants: 88 kJ/mol; products: 71 kJ/mol; transition state: 111 kJ/mol. Calculate forward activation energy.",
+    "answer": 23,
+    "out": "kJ/mol",
+    "hint": "Subtract reactant energy from transition-state energy.",
+    "steps": "111 − 88 = 23 kJ/mol.",
+    "meta": [
+      88,
+      71,
+      111
+    ]
+  },
+  {
+    "id": "ke0437",
+    "skill": "Equilibrium constant",
+    "level": 2,
+    "formula": "A + B ⇌ 2C",
+    "prompt": "At equilibrium, [A] = 1.1 M, [B] = 0.3 M, [C] = 1.86 M. Find Kc using concentrations relative to 1 M.",
+    "answer": 10.483636363636364,
+    "out": "ratio",
+    "hint": "Products over reactants; coefficients are exponents.",
+    "steps": "1.86² / (1.1 × 0.3) = 10.483636.",
+    "meta": [
+      1.1,
+      0.3,
+      1.86
+    ]
+  },
+  {
+    "id": "ke0438",
+    "skill": "Reaction quotient",
+    "level": 2,
+    "formula": "A ⇌ B",
+    "prompt": "At this instant [A] = 2.25 M and [B] = 0.5 M. Find Qc using concentrations relative to 1 M.",
+    "answer": 0.2222222222222222,
+    "out": "ratio",
+    "hint": "Divide product concentration by reactant concentration.",
+    "steps": "0.5 / 2.25 = 0.22222222.",
+    "meta": [
+      2.25,
+      0.5
+    ]
+  },
+  {
+    "id": "ke0440",
+    "skill": "Equilibrium composition",
+    "level": 3,
+    "formula": "A ⇌ B",
+    "prompt": "In a closed constant-volume ideal model, [A] + [B] = 6.35 M and K = [B]/[A] = 1.0. Calculate equilibrium [B].",
+    "answer": 3.175,
+    "out": "M",
+    "hint": "Use [B] = K[A] together with the total concentration.",
+    "steps": "6.35 × 1.0/(1 + 1.0) = 3.175 M.",
+    "meta": [
+      6.35,
+      1.0
+    ]
+  },
+  {
+    "id": "ke0441",
+    "skill": "Rate factors",
+    "level": 1,
+    "formula": "Concept check",
+    "prompt": "For the same reaction, increasing temperature typically changes the rate how? Enter increase or decrease.",
+    "answer": "increase",
+    "out": "text",
+    "hint": "Think about what changes the rate or the ratio Q/K.",
+    "steps": "More molecules can overcome the activation barrier.",
+    "meta": [
+      0
+    ]
+  },
+  {
+    "id": "ke0442",
+    "skill": "Rate factors",
+    "level": 1,
+    "formula": "Concept check",
+    "prompt": "At fixed temperature, adding a suitable catalyst changes the reaction rate how? Enter increase or decrease.",
+    "answer": "increase",
+    "out": "text",
+    "hint": "Think about what changes the rate or the ratio Q/K.",
+    "steps": "A catalyst provides a different pathway with a lower activation barrier.",
+    "meta": [
+      1
+    ]
+  },
+  {
+    "id": "ke0443",
+    "skill": "Rate factors",
+    "level": 1,
+    "formula": "Concept check",
+    "prompt": "For a surface-limited reaction, crushing a solid into smaller pieces changes the exposed area how? Enter increase or decrease.",
+    "answer": "increase",
+    "out": "text",
+    "hint": "Think about what changes the rate or the ratio Q/K.",
+    "steps": "Smaller particles expose more area for a given mass.",
+    "meta": [
+      2
+    ]
+  },
+  {
+    "id": "ke0444",
+    "skill": "Rate factors",
+    "level": 1,
+    "formula": "Concept check",
+    "prompt": "In a positive-order reaction, reducing the concentration of that reactant changes the initial rate how? Enter increase or decrease.",
+    "answer": "decrease",
+    "out": "text",
+    "hint": "Think about what changes the rate or the ratio Q/K.",
+    "steps": "The rate law gives a smaller rate at lower concentration.",
+    "meta": [
+      3
+    ]
+  },
+  {
+    "id": "ke0445",
+    "skill": "Rate factors",
+    "level": 1,
+    "formula": "Concept check",
+    "prompt": "At fixed temperature, does a catalyst change the equilibrium constant? Enter yes or no.",
+    "answer": "no",
+    "out": "text",
+    "hint": "Think about what changes the rate or the ratio Q/K.",
+    "steps": "A catalyst affects kinetics, not the equilibrium constant.",
+    "meta": [
+      4
+    ]
+  },
+  {
+    "id": "ke0446",
+    "skill": "Rate factors",
+    "level": 1,
+    "formula": "Concept check",
+    "prompt": "At dynamic equilibrium, are forward and reverse rates equal? Enter yes or no.",
+    "answer": "yes",
+    "out": "text",
+    "hint": "Think about what changes the rate or the ratio Q/K.",
+    "steps": "Equal rates yield no net composition change.",
+    "meta": [
+      5
+    ]
+  },
+  {
+    "id": "ke0447",
+    "skill": "Rate factors",
+    "level": 1,
+    "formula": "Concept check",
+    "prompt": "At dynamic equilibrium, do individual forward and reverse reactions stop? Enter yes or no.",
+    "answer": "no",
+    "out": "text",
+    "hint": "Think about what changes the rate or the ratio Q/K.",
+    "steps": "Both directions continue at equal rates.",
+    "meta": [
+      6
+    ]
+  },
+  {
+    "id": "ke0448",
+    "skill": "Rate factors",
+    "level": 1,
+    "formula": "Concept check",
+    "prompt": "Must reactant and product concentrations be equal at equilibrium? Enter yes or no.",
+    "answer": "no",
+    "out": "text",
+    "hint": "Think about what changes the rate or the ratio Q/K.",
+    "steps": "Equal rates do not require equal concentrations.",
+    "meta": [
+      7
+    ]
+  },
+  {
+    "id": "ke0449",
+    "skill": "Le Chatelier principle",
+    "level": 2,
+    "formula": "Concept check",
+    "prompt": "For A ⇌ B at equilibrium, add A at fixed volume and temperature. Net shift: forward, reverse, or neither?",
+    "answer": "forward",
+    "out": "text",
+    "hint": "Think about what changes the rate or the ratio Q/K.",
+    "steps": "Adding A lowers Q below K.",
+    "meta": [
+      8
+    ]
+  },
+  {
+    "id": "ke0450",
+    "skill": "Le Chatelier principle",
+    "level": 2,
+    "formula": "Concept check",
+    "prompt": "For A ⇌ B at equilibrium, remove A at fixed volume and temperature. Net shift: forward, reverse, or neither?",
+    "answer": "reverse",
+    "out": "text",
+    "hint": "Think about what changes the rate or the ratio Q/K.",
+    "steps": "Removing A raises Q above K.",
+    "meta": [
+      9
+    ]
+  },
+  {
+    "id": "ke0451",
+    "skill": "Le Chatelier principle",
+    "level": 2,
+    "formula": "Concept check",
+    "prompt": "For A ⇌ B at equilibrium, add B at fixed volume and temperature. Net shift: forward, reverse, or neither?",
+    "answer": "reverse",
+    "out": "text",
+    "hint": "Think about what changes the rate or the ratio Q/K.",
+    "steps": "Adding B raises Q above K.",
+    "meta": [
+      10
+    ]
+  },
+  {
+    "id": "ke0452",
+    "skill": "Le Chatelier principle",
+    "level": 2,
+    "formula": "Concept check",
+    "prompt": "For A ⇌ B at equilibrium, remove B at fixed volume and temperature. Net shift: forward, reverse, or neither?",
+    "answer": "forward",
+    "out": "text",
+    "hint": "Think about what changes the rate or the ratio Q/K.",
+    "steps": "Removing B lowers Q below K.",
+    "meta": [
+      11
+    ]
+  },
+  {
+    "id": "ke0453",
+    "skill": "Le Chatelier principle",
+    "level": 2,
+    "formula": "Concept check",
+    "prompt": "For an exothermic forward reaction at equilibrium, increase temperature. Net shift: forward, reverse, or neither?",
+    "answer": "reverse",
+    "out": "text",
+    "hint": "Think about what changes the rate or the ratio Q/K.",
+    "steps": "Higher temperature favors the endothermic direction.",
+    "meta": [
+      12
+    ]
+  },
+  {
+    "id": "ke0454",
+    "skill": "Le Chatelier principle",
+    "level": 2,
+    "formula": "Concept check",
+    "prompt": "For an endothermic forward reaction at equilibrium, increase temperature. Net shift: forward, reverse, or neither?",
+    "answer": "forward",
+    "out": "text",
+    "hint": "Think about what changes the rate or the ratio Q/K.",
+    "steps": "Higher temperature favors the endothermic direction.",
+    "meta": [
+      13
+    ]
+  },
+  {
+    "id": "ke0455",
+    "skill": "Le Chatelier principle",
+    "level": 2,
+    "formula": "Concept check",
+    "prompt": "For an exothermic forward reaction at equilibrium, decrease temperature. Net shift: forward, reverse, or neither?",
+    "answer": "forward",
+    "out": "text",
+    "hint": "Think about what changes the rate or the ratio Q/K.",
+    "steps": "Lower temperature favors the exothermic direction.",
+    "meta": [
+      14
+    ]
+  },
+  {
+    "id": "ke0456",
+    "skill": "Le Chatelier principle",
+    "level": 2,
+    "formula": "Concept check",
+    "prompt": "For an endothermic forward reaction at equilibrium, decrease temperature. Net shift: forward, reverse, or neither?",
+    "answer": "reverse",
+    "out": "text",
+    "hint": "Think about what changes the rate or the ratio Q/K.",
+    "steps": "Lower temperature favors the exothermic direction.",
+    "meta": [
+      15
+    ]
+  },
+  {
+    "id": "ke0457",
+    "skill": "Le Chatelier principle",
+    "level": 2,
+    "formula": "Concept check",
+    "prompt": "For 2A(g) ⇌ B(g) at equilibrium, decrease volume at fixed temperature (ideal gases). Net shift: forward, reverse, or neither?",
+    "answer": "forward",
+    "out": "text",
+    "hint": "Think about what changes the rate or the ratio Q/K.",
+    "steps": "Compression favors fewer gas particles.",
+    "meta": [
+      16
+    ]
+  },
+  {
+    "id": "ke0458",
+    "skill": "Le Chatelier principle",
+    "level": 2,
+    "formula": "Concept check",
+    "prompt": "For A(g) ⇌ 2B(g) at equilibrium, decrease volume at fixed temperature (ideal gases). Net shift: forward, reverse, or neither?",
+    "answer": "reverse",
+    "out": "text",
+    "hint": "Think about what changes the rate or the ratio Q/K.",
+    "steps": "Compression favors fewer gas particles.",
+    "meta": [
+      17
+    ]
+  },
+  {
+    "id": "ke0459",
+    "skill": "Le Chatelier principle",
+    "level": 2,
+    "formula": "Concept check",
+    "prompt": "For A(g) ⇌ B(g) at equilibrium, decrease volume at fixed temperature (ideal gases). Net shift: forward, reverse, or neither?",
+    "answer": "neither",
+    "out": "text",
+    "hint": "Think about what changes the rate or the ratio Q/K.",
+    "steps": "Equal gas coefficients leave Q unchanged.",
+    "meta": [
+      18
+    ]
+  },
+  {
+    "id": "ke0460",
+    "skill": "Le Chatelier principle",
+    "level": 2,
+    "formula": "Concept check",
+    "prompt": "For 2A(g) ⇌ B(g) at equilibrium, increase volume at fixed temperature (ideal gases). Net shift: forward, reverse, or neither?",
+    "answer": "reverse",
+    "out": "text",
+    "hint": "Think about what changes the rate or the ratio Q/K.",
+    "steps": "Expansion favors more gas particles.",
+    "meta": [
+      19
+    ]
+  },
+  {
+    "id": "ke0461",
+    "skill": "Le Chatelier principle",
+    "level": 2,
+    "formula": "Concept check",
+    "prompt": "For A(g) ⇌ 2B(g) at equilibrium, increase volume at fixed temperature (ideal gases). Net shift: forward, reverse, or neither?",
+    "answer": "forward",
+    "out": "text",
+    "hint": "Think about what changes the rate or the ratio Q/K.",
+    "steps": "Expansion favors more gas particles.",
+    "meta": [
+      20
+    ]
+  },
+  {
+    "id": "ke0462",
+    "skill": "Le Chatelier principle",
+    "level": 2,
+    "formula": "Concept check",
+    "prompt": "For A ⇌ B at equilibrium, add a catalyst at fixed temperature. Net shift: forward, reverse, or neither?",
+    "answer": "neither",
+    "out": "text",
+    "hint": "Think about what changes the rate or the ratio Q/K.",
+    "steps": "Both directions speed up; the equilibrium composition is unchanged.",
+    "meta": [
+      21
+    ]
+  }
+]
